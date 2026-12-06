@@ -32,6 +32,8 @@ export function FacultyPhoto({
         ref={ref}
         src={profile.photo}
         alt={profile.imageAlt ?? ""}
+        width={1122}
+        height={1402}
         className={`h-full w-full object-top ${contain ? "object-contain" : "object-cover"}`}
         onError={() => setFailed(true)}
       />

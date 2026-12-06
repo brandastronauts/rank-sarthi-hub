@@ -104,3 +104,8 @@
 - [x] Validate tabs, SSR, responsive layouts and diagnostic regressions; deliver report
 - [ ] Complete genuine-cover showcase and publisher logo (blocked: all nine original image requests return 403; upload authorised artwork)
 - [ ] Production asset-use approval and deployment approval (blocked on publisher/user confirmation)
+
+## Production NDA link and homepage portrait corrections
+- [x] Remove unavailable NDA mock-test references without adding pages
+- [x] Recover genuine portraits to public images and verify local image/preload URLs
+- [x] Verify homepage images, NDA links and regression tests; report changed files without publishing

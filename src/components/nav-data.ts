@@ -149,7 +149,6 @@ export const navItems: NavItem[] = [
       {
         title: "Practice",
         links: [
-          { label: "Mock tests", href: "/nda/mock-tests" },
           { label: "Previous year papers", href: "/nda/previous-year-papers" },
           { label: "Answer key", href: "/nda/answer-key/2026-2" },
           { label: "Paper analysis", href: "/nda/analysis" },

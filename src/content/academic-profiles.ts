@@ -1,6 +1,4 @@
 import type { AcademicProfile, AcademicSubject } from "./types";
-import aparnaPortrait from "@/assets/aparna-arya-biology-zoology-faculty-rank-sarthi.png.asset.json";
-import pallaviPortrait from "@/assets/pallavi-biology-zoology-expert-rank-sarthi.png.asset.json";
 
 /**
  * Approved faculty records.
@@ -530,7 +528,7 @@ export const academicProfiles: AcademicProfile[] = [
       { label: "Previous institutional experience", value: "Narayana IIT/NEET Academy, Aakash Digital, FIITJEE and Studymate", section: "Teaching Experience" },
     ],
     verificationStatus: partial,
-    photo: `https://rank-sarthi-hub.lovable.app${pallaviPortrait.url}`,
+    photo: "/images/pallavi-biology-zoology-expert-rank-sarthi.png",
     photoFilename: "pallavi-biology-zoology-expert-rank-sarthi.png",
     imageAlt: "Pallavi, Senior Biology and Zoology Expert at Rank Sarthi",
     initials: "P",
@@ -562,7 +560,7 @@ export const academicProfiles: AcademicProfile[] = [
       { label: "Academic association", value: "Biology Content Development – Balaji Publications", section: "Academic Association" },
     ],
     verificationStatus: partial,
-    photo: `https://rank-sarthi-hub.lovable.app${aparnaPortrait.url}`,
+    photo: "/images/aparna-arya-biology-zoology-faculty-rank-sarthi.png",
     photoFilename: "aparna-arya-biology-zoology-faculty-rank-sarthi.png",
     imageAlt: "Mrs. Aparna Arya, Biology Faculty and Zoology Expert at Rank Sarthi",
     initials: "AA",

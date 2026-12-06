@@ -119,7 +119,6 @@ export const platforms: Record<string, PlatformData> = {
         title: "I need practice, not another broad explanation",
         body: "Use one baseline paper first. Review it before choosing more chapters, books or tests.",
         links: [
-          { label: "NDA mock tests", url: "/nda/mock-tests" },
           { label: "Previous year papers", url: "/nda/previous-year-papers" },
           { label: "NDA preparation roadmap", url: "/nda/preparation-roadmap" },
           { label: "NDA score calculator", url: "/nda/score-calculator" },
@@ -295,7 +294,6 @@ export const platforms: Record<string, PlatformData> = {
       "/nda/exam-dates",
       "/nda/eligibility",
       "/nda/syllabus",
-      "/nda/mock-tests",
       "/nda/previous-year-papers",
       "/nda/preparation-roadmap",
       "/nda/ssb-interview",
