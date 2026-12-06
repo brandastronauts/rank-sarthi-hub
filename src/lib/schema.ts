@@ -54,6 +54,23 @@ export function breadcrumbSchema(url: string) {
   return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items };
 }
 
+/** Blog categories are included only when their public hub is live. */
+export function blogBreadcrumbSchema(title: string, category: string, url: string) {
+  const categoryHub = category === "JEE" ? "https://ranksarthi.com/jee/blog"
+    : category === "NEET" ? "https://ranksarthi.com/neet/blog" : undefined;
+  const crumbs = [
+    { name: "Homepage", item: absolute("/") },
+    { name: "Blog", item: absolute("/blog") },
+    ...(categoryHub ? [{ name: category, item: categoryHub }] : []),
+    { name: title, item: absolute(url) },
+  ];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((crumb, index) => ({ "@type": "ListItem", position: index + 1, ...crumb })),
+  };
+}
+
 export function collectionPageSchema(opts: {
   url: string;
   name: string;
