@@ -28,6 +28,7 @@ export type Database = {
           source_page: string | null
           visitor_type: string | null
         }
+        ComputedFields: never
         Insert: {
           client_hash?: string | null
           created_at?: string
