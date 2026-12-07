@@ -345,6 +345,314 @@ export const jeeMathematicsProbability: ChapterContent = {
     },
   ],
 
+  /* Approved ordered/unordered sample-space diagnostic add-on (8 December 2026): original practice
+   * questions, not PYQs; answers checked by substitution/enumeration. */
+  sections: [
+    {
+      "id": "jee-probability-order-sample-space-diagnostic",
+      "slot": "practice",
+      "heading": "JEE probability diagnostic: when does order change the sample space?",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-probability/jee-probability-ordered-unordered-sample-space-hero.webp",
+              "alt": "Two cards contrast ordered sequences with unordered groups, using red and blue draws.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The words "
+                },
+                {
+                  "text": "“first”",
+                  "bold": true
+                },
+                {
+                  "text": " and "
+                },
+                {
+                  "text": "“second”",
+                  "bold": true
+                },
+                {
+                  "text": " often tell you what the event records. They don't, by themselves, decide which denominator to use. Pick one unit of outcome and keep it throughout. A sequence can be a uniform outcome even when an unordered group is not. The useful question is: "
+                },
+                {
+                  "text": "what probability weight does each outcome get once you forget order?",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Practise with these original problems. "
+                },
+                {
+                  "text": "NTA’s JEE Main 2027 syllabus, Paper 1 Mathematics",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": " lists counting in Unit 4 and probability in Unit 13. The drills complement the "
+                },
+                {
+                  "text": "Permutations and Combinations",
+                  "href": "https://ranksarthi.com/jee/mathematics/permutations-combinations"
+                },
+                {
+                  "text": " chapter rather than retelling it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-question-1-two-correct-models-for-the-same-event",
+          "title": "Question 1: Two correct models for the same event",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A bag contains three red and two blue balls. The five balls are distinguishable and drawn uniformly without replacement. Two are drawn. What is the probability that the colours differ?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. 3/10 · B. 3/5 · C. 6/25 · D. 1/2"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: B.",
+                  "bold": true
+                },
+                {
+                  "text": " Unordered: 10 equally likely pairs; choosing one red and one blue gives 3 × 2 = 6 pairs, so "
+                },
+                {
+                  "text": "6/10 = 3/5",
+                  "bold": true
+                },
+                {
+                  "text": ". Ordered: there are 5 × 4 = 20 equally likely sequences. Six have red first and six have blue first, so "
+                },
+                {
+                  "text": "12/20 = 3/5",
+                  "bold": true
+                },
+                {
+                  "text": ". The descriptions agree because every distinct pair has two orders and the event includes both. Answer A counts one order in the numerator and two in the denominator. Answer C uses the denominator for replacement instead."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-probability/jee-probability-ordered-unordered-sample-space-visual-1.webp",
+              "alt": "The same different-colour probability is six of ten unordered pairs or twelve of twenty ordered sequences.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-question-2-with-replacement-some-unordered-outco",
+          "title": "Question 2: With replacement, some unordered outcomes carry double weight",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Roll a fair die twice. What is the chance the sum is exactly 8?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. 3/21 · B. 5/36 · C. 6/36 · D. 5/21"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: B.",
+                  "bold": true
+                },
+                {
+                  "text": " The equally likely ordered pairs are 36 in number. The winning outcomes are (2,6), (3,5), (4,4), (5,3), and (6,2): "
+                },
+                {
+                  "text": "5/36",
+                  "bold": true
+                },
+                {
+                  "text": ". Unordered descriptions can still work if weighted: {2,6} and {3,5} each represent two ordered outcomes; {4,4} represents one. The 21 unordered descriptions are not equally likely. Choosing A means you counted three correct descriptions and then incorrectly treated every description as one equally likely outcome. Choosing C means you doubled the (4,4) outcome even though reversing it gives exactly the same outcome."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-probability/jee-probability-ordered-unordered-sample-space-visual-2.webp",
+              "alt": "For a dice sum of eight, groups 2 and 6 and 3 and 5 count twice, but 4 and 4 counts once.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-question-3-the-event-itself-distinguishes-order",
+          "title": "Question 3: The event itself distinguishes order",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Back to the bag of three red and two blue balls, drawn without replacement. Find the probability that the first ball is red "
+                },
+                {
+                  "text": "given that at least one of the two balls is blue",
+                  "bold": true
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. 3/5 · B. 6/14 · C. 6/20 · D. 1/2"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: B (3/7).",
+                  "bold": true
+                },
+                {
+                  "text": " Restrict the 20 ordered outcomes to the 12 mixed-colour sequences and two blue-blue sequences. Among those 14, exactly six have a red first and then a blue. Answer C ignores the condition by dividing by all 20 sequences. Answer D assumes the restricted space contains only mixed pairs, missing both blue-blue sequences. With unordered pairs, you can still solve it: six mixed pairs and one blue-blue pair make seven equally likely pairs; each mixed pair contributes a one-half chance of red first. The answer is (6/7) × (1/2) = 3/7, not 6/7."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-a-check-you-can-use-under-time-pressure",
+          "title": "A check you can use under time pressure",
+          "body": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Name one elementary outcome.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Is it a sequence, a set of distinct objects or a grouped description with a weight?"
+                  }
+                ],
+                [
+                  {
+                    "text": "Count numerator and denominator in the same representation.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Avoid an ordered denominator with an unordered numerator unless you explicitly add the missing multiplicities."
+                  }
+                ],
+                [
+                  {
+                    "text": "Check replacement and repeated values.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Reversing unequal outcomes may create another sequence; reversing equal values doesn't."
+                  }
+                ],
+                [
+                  {
+                    "text": "Apply the condition before the final division.",
+                    "bold": true
+                  },
+                  {
+                    "text": " You can think of a conditional probability as a new list of allowed outcomes, then count the successes inside that list."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-probability-order-sample-space-diagnostic-retest-same-wording-different-experiments",
+          "title": "Retest: Same wording, different experiments",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Draw twice with replacement from a bag of three distinct red balls and one blue ball, each draw uniform. What is the probability of exactly one blue? It is "
+                },
+                {
+                  "text": "2 × (1/4)(3/4) = 3/8",
+                  "bold": true
+                },
+                {
+                  "text": ", not 3/6 or 1/3. The two mixed "
+                },
+                {
+                  "text": "colour orders",
+                  "italic": true
+                },
+                {
+                  "text": " have equal weight with each other, but the four colour sequences RR, RB, BR and BB have different weights overall. For instance RR occurs with probability 9/16; BB with 1/16. The equiprobable elementary outcomes are sequences of "
+                },
+                {
+                  "text": "ball identities",
+                  "bold": true
+                },
+                {
+                  "text": ", not sequences of colour labels."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If you miss a retest, record the mistake as “outcome unit,” “multiplicity,” or “conditioning.” Redo a similar question with different numbers and write the denominator before looking at the options."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+  ],
+
   mistakes: [
     {
       id: "assumed-equally-likely",

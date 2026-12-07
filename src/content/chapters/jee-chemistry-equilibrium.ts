@@ -478,6 +478,232 @@ export const jeeChemistryEquilibrium: ChapterContent = {
     },
   ],
 
+  /* Approved ICE-table unknown-start diagnostic add-on (8 December 2026): original practice
+   * questions, not PYQs; answers checked by substitution/enumeration. */
+  sections: [
+    {
+      "id": "jee-equilibrium-ice-unknown-start-diagnostic",
+      "slot": "practice",
+      "heading": "JEE equilibrium diagnostic: use the unknown starting amount in the ICE table",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-equilibrium-ice-unknown-start-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-equilibrium/jee-equilibrium-ice-unknown-initial-concentration-hero.webp",
+              "alt": "ICE table sequence: initial concentrations, stoichiometric changes, and equilibrium concentrations.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "An ICE table is not a reason to assume the reaction starts with pure reactant. Its initial row is where you write "
+                },
+                {
+                  "text": "what the question tells you and what it leaves unknown",
+                  "bold": true
+                },
+                {
+                  "text": ". If the starting amount is missing, name it. Use the balanced equation to fill the change row, then use the equilibrium measurement or expression to close the calculation."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This diagnostic uses chemical equilibrium and equilibrium constants from "
+                },
+                {
+                  "text": "NTA’s JEE Main 2027 syllabus, Chemistry Unit 6",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": ". All exercises are original."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-equilibrium-ice-unknown-start-diagnostic-question-1-an-equilibrium-reading-is-not-a-chang",
+          "title": "Question 1: An equilibrium reading is not a change",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For the model reaction A(g) ⇌ 2B(g) in a fixed-volume vessel, [B] begins at 0.20 mol/L and ends at 0.80 mol/L. At equilibrium [A] is 0.50 mol/L. What was [A] initially?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. 0.50 mol/L · B. 0.70 mol/L · C. 0.80 mol/L · D. 1.10 mol/L"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: C.",
+                  "bold": true
+                },
+                {
+                  "text": " Let [A] initially be a. The actual change in B is +0.60 mol/L, not +0.80. Since two B form per A consumed, the change in A is −0.30 mol/L. The equilibrium row for A is a − 0.30 = 0.50, so "
+                },
+                {
+                  "text": "a = 0.80 mol/L",
+                  "bold": true
+                },
+                {
+                  "text": ". If you chose D, you used the actual change in B but forgot the coefficient ratio. If you chose B, you used the initial B value (0.20) as the change in A; only the change row, scaled by the coefficient ratio, links the two species."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-equilibrium/jee-equilibrium-ice-unknown-initial-concentration-visual-1.webp",
+              "alt": "A table for A reversible to 2B has A rows a, minus 0.30, 0.50, and B rows 0.20, plus 0.60, 0.80 molar.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-equilibrium-ice-unknown-start-diagnostic-question-2-don-t-force-the-reaction-forward",
+          "title": "Question 2: Don’t force the reaction forward",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For X(g) ⇌ Y(g), use the classroom concentration ratio Kc = [Y]/[X] = 2.00. The vessel starts with 0.20 mol/L X and an unknown amount of Y. At equilibrium [Y] = 0.60 mol/L. What was initially present, and which way did the net reaction proceed?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. [Y] = 0.50 mol/L, towards Y · B. [Y] = 0.70 mol/L, towards X · C. [Y] = 0.30 mol/L, towards Y · D. [Y] = 0.50 mol/L, towards X"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: B.",
+                  "bold": true
+                },
+                {
+                  "text": " At equilibrium [X] = 0.60/2.00 = 0.30 mol/L. X rose by 0.10 mol/L, which means Y fell by 0.10 mol/L, so initially [Y] = 0.70 mol/L. As a check, the initial quotient is 0.70/0.20 = 3.50, above 2.00. Going towards X decreases that quotient. Mark the direction from the measurements or use a signed extent. Do not decide it from the placement of species on the page."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-equilibrium/jee-equilibrium-ice-unknown-initial-concentration-visual-2.webp",
+              "alt": "For X reversible to Y, X rises from 0.20 to 0.30 and Y drops from 0.70 to 0.60 molar.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-equilibrium-ice-unknown-start-diagnostic-question-3-find-the-starting-concentration-from-",
+          "title": "Question 3: Find the starting concentration from Kc",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "At fixed volume consider A(g) + B(g) ⇌ C(g). Initially [B] = 0.60 mol/L and [C] = 0.00 mol/L. The initial A is unknown. At equilibrium [C] = 0.20 mol/L. Using the textbook concentration expression, Kc = [C]/([A][B]) has the numerical value 2.50 at this temperature when concentrations are entered in mol/L. Find the initial [A]."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. 0.20 mol/L · B. 0.30 mol/L · C. 0.40 mol/L · D. 0.60 mol/L"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: C.",
+                  "bold": true
+                },
+                {
+                  "text": " C gained 0.20, so A and B each lost 0.20. Hence [B]eq = 0.40. From the expression, [A]eq = 0.20/(2.50 × 0.40) = 0.20 mol/L. The question asks for "
+                },
+                {
+                  "text": "initial",
+                  "bold": true
+                },
+                {
+                  "text": " A, so add back the 0.20 consumed: "
+                },
+                {
+                  "text": "0.40 mol/L",
+                  "bold": true
+                },
+                {
+                  "text": ". Choosing A means you solved correctly but answered for the wrong row. Substitute the result in the final expression and confirm every concentration is nonnegative. Here the numerical Kc is supplied with its classroom convention; don't infer an unrelated unit convention from the exercise."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-equilibrium-ice-unknown-start-diagnostic-what-if-one-number-is-still-missing",
+          "title": "What if one number is still missing?",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For A ⇌ B with only [B]eq = 0.60 and no initial measurement, equilibrium constant, or total concentration, the initial [A] is not uniquely determined. Multiple choices of starting concentrations can give the same measured value under different conditions. Even a known Kc fixes the ratio at equilibrium but does not, on its own, tell you how much A and B were present initially. Count the independent unknowns and observations before solving. If a quadratic leaves two roots, reject any root that makes an initial or equilibrium amount negative or violates the measured direction or given concentrations."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Fresh retest:",
+                  "bold": true
+                },
+                {
+                  "text": " In A ⇌ 2B, [B] goes from 0.50 to 0.30 mol/L and [A]eq is 0.40 mol/L. B fell by 0.20, so A "
+                },
+                {
+                  "text": "rose by 0.10",
+                  "bold": true
+                },
+                {
+                  "text": "; initial [A] = 0.30 mol/L. This is the reverse-direction version of Question 1. Reusing the forward sign would give 0.50 and fail the change-row check."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+  ],
+
   mistakes: [
     {
       id: "equilibrium-means-stopped",
