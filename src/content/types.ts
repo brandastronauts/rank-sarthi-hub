@@ -65,7 +65,9 @@ export type RichTextNode =
   | { type: "heading"; level: 2 | 3 | 4; id?: string; children: InlineText[] }
   | { type: "list"; ordered?: boolean; items: InlineText[][] }
   | { type: "note"; tone?: "info" | "caution" | "source"; children: InlineText[] }
-  | { type: "definition"; term: string; children: InlineText[] };
+  | { type: "definition"; term: string; children: InlineText[] }
+  /** Root-relative image under /public with required alt text and intrinsic size. */
+  | { type: "figure"; src: string; alt: string; width: number; height: number; caption?: string };
 
 export type RichText = RichTextNode[];
 

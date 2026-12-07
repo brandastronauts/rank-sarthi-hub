@@ -125,6 +125,26 @@ export function RichText({ nodes, className = "" }: { nodes?: RichTextNodes; cla
                 </dd>
               </dl>
             );
+          case "figure":
+            // Root-relative public assets only, so custom-domain deploys never
+            // depend on preview-host asset proxies.
+            if (!node.src.startsWith("/") || node.src.startsWith("//") || !node.alt.trim()) return null;
+            return (
+              <figure key={i} className="overflow-hidden rounded-lg border border-border bg-white">
+                <img
+                  src={node.src}
+                  alt={node.alt}
+                  width={node.width}
+                  height={node.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full"
+                />
+                {node.caption ? (
+                  <figcaption className="px-4 py-2 text-sm text-muted-foreground">{node.caption}</figcaption>
+                ) : null}
+              </figure>
+            );
           default:
             return null;
         }
