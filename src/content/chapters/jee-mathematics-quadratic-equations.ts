@@ -282,6 +282,271 @@ export const jeeMathematicsQuadraticEquations: ChapterContent = {
         },
       ],
     },
+    /* Approved radical-equation extraneous-root diagnostic add-on (9 December 2026): original practice
+     * questions, not PYQs. */
+    {
+      "id": "jee-radical-extraneous-roots-diagnostic",
+      "slot": "practice",
+      "heading": "JEE algebra: why squaring can give you a root that isn’t a solution",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-radical-extraneous-roots-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-radicals/jee-radical-equations-extraneous-roots-hero.webp",
+              "alt": "A small orange cube stops at a gate, illustrating how a candidate root can fail the original equation check.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A polynomial solved correctly can still give the wrong answer to the equation you started with. Squaring preserves equality, but it also turns unequal numbers such as 3 and −3 into the same square. "
+                },
+                {
+                  "text": "If you square both sides, carry forward the sign conditions and check every candidate in the original equation.",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These are original problems for the real-root checking skill. "
+                },
+                {
+                  "text": "NTA JEE Main 2027 Mathematics Unit 2",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": " lists quadratic equations; it does not list these radical examples as a separate topic. The exercises practise using a quadratic as an intermediate step without confusing its roots with the original solutions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-radical-extraneous-roots-diagnostic-1-the-quadratic-gives-two-numbers-which-one-surv",
+          "title": "1. The quadratic gives two numbers. Which one survives?",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Solve √(2x+3)=x over the reals."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " x=3 only."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The radical is defined if x≥−3/2, but the equation gives the tighter requirement x≥0 because a principal square root is nonnegative. Squaring gives x²−2x−3=0, or (x−3)(x+1)=0. Both 3 and −1 solve the quadratic; only 3 meets the sign requirement. In the original equation, √9=3 passes. At −1, √1=1, not −1."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you kept −1 because the expression inside the radical is positive, you checked whether the root exists but not whether its value can equal the right side. A domain check and a sign check are not the same."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-radicals/jee-radical-equations-extraneous-roots-visual-1.webp",
+              "alt": "Squaring gives negative one and three, but only three satisfies the original radical equation.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-radical-extraneous-roots-diagnostic-2-the-right-hand-side-is-an-expression-not-a-con",
+          "title": "2. The right-hand side is an expression, not a constant",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Solve √(x+1)=x−1."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " x=3 only."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The radical requires x≥−1, and the right side must satisfy x−1≥0. Keep x≥1. Squaring gives x+1=(x−1)²=x²−2x+1. Rearranging gives x²−3x=0, so the candidates are 0 and 3. At 0, the original equation reads 1=−1 and fails. At 3, it reads 2=2 and passes. Here the minimum allowed value for the "
+                },
+                {
+                  "text": "equation",
+                  "bold": true
+                },
+                {
+                  "text": " is 1, not the minimum value −1 for the radical alone."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you automatically wrote x≥0 as in Question 1, you haven't used this equation's right side. Write the full inequality before simplifying it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-radical-extraneous-roots-diagnostic-3-two-radicals-isolate-first-and-keep-the-restri",
+          "title": "3. Two radicals: isolate first and keep the restriction in view",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Solve √(x+1)+√(x−2)=3."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " x=3 only."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Both radicals exist for x≥2. Isolate the first one: √(x+1)=3−√(x−2). Since the left side is nonnegative, the right side must be nonnegative too, giving √(x−2)≤3 and hence x≤11. The candidate interval is now 2≤x≤11."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Square the isolated equation: x+1=9−6√(x−2)+(x−2)=x+7−6√(x−2). Therefore √(x−2)=1 and x=3. The original sum is √4+√1=3, so it passes. Squaring a sum without the cross-term, or squaring repeatedly without checking the sign of the isolated expression, makes the work harder to audit."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you obtained no solution by replacing (a+b)² with a²+b², recover the missing 2ab term or isolate one radical first."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-radicals/jee-radical-equations-extraneous-roots-visual-2.webp",
+              "alt": "Sign and domain checks restrict x to the closed interval from two to eleven; x equals three lies inside.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-radical-extraneous-roots-diagnostic-retest-can-a-quick-sign-check-solve-it-without-a",
+          "title": "Retest: Can a quick sign check solve it without a quadratic?",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Find the real solutions to √(x+6)=−x."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " x=−2 only. Here the right side requires x≤0 and the radical requires x≥−6. Squaring gives x²−x−6=0, with candidates 3 and −2. Keep −2 and check √4=2=−(−2). The candidate 3 fails because √9 is +3 while the right side is −3. The sign restriction follows the right-hand side, not the fact that a square root appears."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For a fast paper check, draw two columns: "
+                },
+                {
+                  "text": "candidates from the transformed equation",
+                  "bold": true
+                },
+                {
+                  "text": " and "
+                },
+                {
+                  "text": "survivors in the original equation",
+                  "bold": true
+                },
+                {
+                  "text": ". Check constraints as you go, but finish with substitution. If both isolated sides are known to be nonnegative, squaring is reversible there; if not, the transformed equation can admit extra candidates."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
   ],
 
   mistakes: [

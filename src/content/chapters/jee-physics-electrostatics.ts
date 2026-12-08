@@ -866,6 +866,277 @@ export const jeePhysicsElectrostatics: ChapterContent = {
         },
       ],
     },
+    /* Approved electrostatics potential-reference diagnostic add-on (9 December 2026):
+     * original practice questions, not PYQs. */
+    {
+      "id": "jee-electrostatics-zero-potential-diagnostic",
+      "slot": "practice",
+      "heading": "JEE electrostatics: choose the potential zero without changing the physics",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-electrostatics-zero-potential-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-electrostatics/jee-electrostatics-zero-potential-reference-hero.webp",
+              "alt": "Two laboratory spheres and a reference marker illustrate that electric potential is measured relative to a chosen reference.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A point can be at zero electric potential while the electric field there is nonzero. A different question may put the zero at a different point and give you different numbers for the same physical arrangement. "
+                },
+                {
+                  "text": "Changing the reference shifts every potential by the same constant; it does not change potential differences, the electric field or the work done by that field.",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The "
+                },
+                {
+                  "text": "official NTA JEE Main 2027 syllabus, Physics Unit 11",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": " includes electric potential and potential difference. The convention and examples below assume static fields. They are original practice, not official questions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-electrostatics-zero-potential-diagnostic-1-re-zero-a-point-charge-at-a-finite-distance",
+          "title": "1. Re-zero a point charge at a finite distance",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A positive point charge has kQ=12 V·m. With V=0 at infinity, find V at 2 m and 4 m. Now choose V=0 at 4 m. What are those same two potentials? Does the 2 m field change?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " In the infinity convention, the potentials are 6 V and 3 V. Subtract 3 V everywhere in the new convention: 3 V and 0 V. At 2 m the electric field stays 3 N/C radially outward."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A point charge with infinity used as zero gives V=kQ/r. Setting the reference at a radius r₀ replaces it with kQ/r − kQ/r₀. In either convention, the potential change from 2 m to 4 m is −3 V. Differentiating in r removes the constant entirely. If you set V(4 m)=0 and then also insist V at infinity remains zero, you're mixing conventions."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " Subtract the value at the new reference "
+                },
+                {
+                  "text": "from the entire potential function",
+                  "bold": true
+                },
+                {
+                  "text": ", not just from the one listed point."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-electrostatics/jee-electrostatics-zero-potential-reference-visual-1.webp",
+              "alt": "Both reference conventions give a potential drop of three volts from two to four metres.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-electrostatics-zero-potential-diagnostic-2-two-charges-zero-potential-nonzero-field",
+          "title": "2. Two charges: zero potential, nonzero field",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Place +Q at x=−a and −Q at x=+a, where Q and a are positive. Use V=0 at infinity. Find the potential and electric field at x=0."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " V=0, and E has magnitude 2kQ/a² directed along +x."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Potential is a scalar. The equal distances give +kQ/a and −kQ/a, so the contributions cancel. The fields are vectors: at the midpoint the positive charge's field points away from +Q (right), and the negative charge's field points towards −Q (also right). Add their magnitudes. If the reference is shifted by +5 V, the midpoint potential becomes +5 V while both field arrows stay the same. The number zero by itself says nothing about the local slope of the potential."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you got E=0, you applied scalar cancellation to two arrows that point the same way."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-electrostatics/jee-electrostatics-zero-potential-reference-visual-2.webp",
+              "alt": "The two electric fields at the midpoint both point right, while the scalar potentials cancel.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-electrostatics-zero-potential-diagnostic-3-track-v-the-sign-of-charge-and-whose-work-is-a",
+          "title": "3. Track ΔV, the sign of charge, and whose work is asked for",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A test charge q=−2 μC moves from A at +5 V to B at −1 V through a static field. Find its potential-energy change and the work done by the field. What if the reference is shifted by +10 V?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " ΔU=+12 μJ; Wfield=−12 μJ. Both results are unchanged under the shift."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "First ΔV=VB−VA=−6 V. Then ΔU=qΔV=(−2 μC)(−6 V)=+12 μJ. The work done by the field is −ΔU. After the shift the endpoints read +15 V and +9 V, again giving −6 V. The negative charge gains potential energy by moving to the lower potential. If an external agent moves it quasistatically, with no net change in kinetic energy and no other work, that agent does +12 μJ of work. Those qualifications matter."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " Write “B minus A,” keep the sign of q, and label the work as field or external before doing arithmetic."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-electrostatics-zero-potential-diagnostic-retest-a-surprising-positive-value-around-a-nega",
+          "title": "Retest: A surprising positive value around a negative charge",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A negative point charge has kQ=−18 V·m. If the potential is set to zero at 3 m, what is the potential at 6 m? Does the field point away from the source?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " +3 V at 6 m, and the field points "
+                },
+                {
+                  "text": "towards",
+                  "bold": true
+                },
+                {
+                  "text": " the source. In the infinity convention, V(3)=−6 V and V(6)=−3 V. Subtracting −6 V from both gives 0 V and +3 V. Changing the reference cannot make a negative source repel a positive test charge."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Before a timed solution, write "
+                },
+                {
+                  "text": "zero chosen at ___",
+                  "bold": true
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "text": "which point is final?",
+                  "bold": true
+                },
+                {
+                  "text": ", and "
+                },
+                {
+                  "text": "scalar or vector?",
+                  "bold": true
+                },
+                {
+                  "text": " These prompts are more useful than memorising a separate sign rule for every diagram."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
   ],
 
   /* ------------------------------------------------------------------ */

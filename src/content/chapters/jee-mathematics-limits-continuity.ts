@@ -348,6 +348,270 @@ export const jeeMathematicsLimitsContinuity: ChapterContent = {
         },
       ],
     },
+    /* Approved limits domain-before-cancellation diagnostic add-on (9 December 2026): original practice
+     * questions, not PYQs. */
+    {
+      "id": "jee-limits-domain-cancellation-diagnostic",
+      "slot": "practice",
+      "heading": "JEE limits: check the domain before you cancel",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-limits-domain-cancellation-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-limits/jee-limits-domain-before-cancellation-hero.webp",
+              "alt": "A drafting ruler has a gap that blocks a marker, a metaphor for an excluded point in a function.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cancelling a factor can tell you what a function approaches near a missing point. It cannot add that point back to the original function. The habit to practise is simple: "
+                },
+                {
+                  "text": "write the original domain, simplify only where the original formula exists, and answer the exact question asked.",
+                  "bold": true
+                },
+                {
+                  "text": " A limit, a function value and a derivative are different requests."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The NTA JEE Main 2027 syllabus, Mathematics Unit 7",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": " includes limits, continuity and differentiability. These are original practice problems, not previous-year questions or predictions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-limits-domain-cancellation-diagnostic-1-a-line-with-a-hole",
+          "title": "1. A line with a hole",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Let f(x) = (x² − 9)/(x − 3). Give its domain, f(3), and its limit as x approaches 3."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " All real x except 3; f(3) is undefined; the limit is 6."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Factoring gives (x−3)(x+3)/(x−3) = x+3 "
+                },
+                {
+                  "text": "for x ≠ 3",
+                  "bold": true
+                },
+                {
+                  "text": ". Values close to 3 approach 6, so the graph has a hole at (3,6). The time to write “undefined” is when the question asks about f(3), not when it asks about the limit. To define a continuous extension, supply a new value f(3) = 6 explicitly. The original quotient remains undefined there."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you put f(3)=6, you changed the domain without permission. If you said the limit does not exist, you confused the point with its neighbourhood."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-limits/jee-limits-domain-before-cancellation-visual-1.webp",
+              "alt": "Line y equals x plus 3, with an open circle at x equals 3 and y equals 6.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-limits-domain-cancellation-diagnostic-2-one-cancellation-does-not-remove-every-exclude",
+          "title": "2. One cancellation does not remove every excluded point",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Consider g(x) = (x² − 4)/(x−2)². Evaluate the left- and right-hand limits at 2."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " The left-hand limit is −∞ and the right-hand limit is +∞; there is no common two-sided limit."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Factor the numerator. One copy of (x−2) cancels, giving (x+2)/(x−2) for x≠2. Near 2, x+2 is positive. On the left, the remaining denominator is negative and close to zero. On the right, it is positive and close to zero. The sign comparison matters more here than the fact that g(2) is undefined. A hole and a vertical asymptote can both exclude a point, but they describe very different nearby values."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you got 4, you cancelled two denominator factors against one numerator factor. If you got +∞ on both sides, you remembered the squared denominator but forgot the sign of the numerator."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-limits-domain-cancellation-diagnostic-3-a-continuous-patch-need-not-be-differentiable",
+          "title": "3. A continuous patch need not be differentiable",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For x≠1, define h(x) = (x−1)|x−1|/(x−1). At x=1, define h(1)=k. Which k makes the function continuous? Is it differentiable there?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " k=0 makes it continuous; it is not differentiable at 1."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Off the excluded point, h(x)=|x−1|, with limit 0. Hence continuity requires k=0. With this patch, the difference quotient at 1 becomes |s|/s for nonzero s. The left-hand slope is −1, the right-hand slope is +1. The slopes do not agree. The patch closes the point; it does not remove the corner."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your miss:",
+                  "bold": true
+                },
+                {
+                  "text": " If you picked k=0 and assumed a derivative exists, use the two one-sided slopes. If you tried to plug s=0 into the difference quotient, remember that the derivative comes from a limit through nearby nonzero increments."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-limits/jee-limits-domain-before-cancellation-visual-2.webp",
+              "alt": "A filled corner at (1,0) joins a descending line with slope minus one and an ascending line with slope plus one.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-limits-domain-cancellation-diagnostic-retest-what-can-you-repair",
+          "title": "Retest: What can you repair?",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Let r(x)=(x²−1)/(x−1) for x≠1 and r(1)=7. Is r continuous at 1? Is there a value that would make it differentiable there?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " It is not continuous because the nearby expression x+1 approaches 2, not 7. Defining r(1)=2 makes the whole function exactly x+1, so it is differentiable with derivative 1. For k=7, the difference quotient is 1−5/s, and no finite derivative exists. A removable hole or a misplaced point can sometimes be repaired all the way to differentiability. A corner cannot be repaired just by moving one point."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Before submitting an answer, write one of three labels beside your result: "
+                },
+                {
+                  "text": "formula value",
+                  "bold": true
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "text": "limit",
+                  "bold": true
+                },
+                {
+                  "text": ", or "
+                },
+                {
+                  "text": "derivative",
+                  "bold": true
+                },
+                {
+                  "text": ". If the question asks for two of them, write two separate lines."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
   ],
 
   mistakes: [
