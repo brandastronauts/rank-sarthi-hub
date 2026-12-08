@@ -494,7 +494,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
             {
               "type": "figure",
               "src": "/images/editorial/jee-equilibrium/jee-equilibrium-ice-unknown-initial-concentration-hero.webp",
-              "alt": "ICE table sequence: initial concentrations, stoichiometric changes, and equilibrium concentrations.",
+              "alt": "Laboratory vessels and contrasting beads illustrate the idea of chemical equilibrium.",
               "width": 1200,
               "height": 675
             },

@@ -352,7 +352,7 @@ export const jeeMathematicsVectors: ChapterContent = {
             {
               "type": "figure",
               "src": "/images/editorial/jee-vectors/jee-rotated-axes-vector-signs-hero.webp",
-              "alt": "Rotated axes leave the arrow fixed while the component signs can change.",
+              "alt": "An orange arrow remains fixed over two coordinate frames placed at different angles.",
               "width": 1200,
               "height": 675
             },

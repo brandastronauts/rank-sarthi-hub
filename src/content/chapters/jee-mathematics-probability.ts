@@ -361,7 +361,7 @@ export const jeeMathematicsProbability: ChapterContent = {
             {
               "type": "figure",
               "src": "/images/editorial/jee-probability/jee-probability-ordered-unordered-sample-space-hero.webp",
-              "alt": "Two cards contrast ordered sequences with unordered groups, using red and blue draws.",
+              "alt": "Dice and coloured counters show different ways of arranging outcomes.",
               "width": 1200,
               "height": 675
             },
