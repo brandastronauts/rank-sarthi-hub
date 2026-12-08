@@ -336,6 +336,306 @@ export const jeeMathematicsVectors: ChapterContent = {
     },
   ],
 
+  /* Approved vector-component sign diagnostic add-on (8 December 2026): original practice
+   * questions, not PYQs; answers checked by substitution/enumeration. */
+  sections: [
+    {
+      "id": "jee-vectors-rotated-axes-diagnostic",
+      "slot": "practice",
+      "heading": "JEE vector components: catch sign errors when the axes rotate",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-vectors/jee-rotated-axes-vector-signs-hero.webp",
+              "alt": "An orange arrow remains fixed over two coordinate frames placed at different angles.",
+              "width": 1200,
+              "height": 675
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The arrow hasn't moved. The axes have. That distinction is the quickest way to find a sign error: a vector points in the same physical direction when you change coordinates, but its projections onto the new positive axes can change sign. "
+                },
+                {
+                  "text": "Project onto the axes the question actually gives you, not the axes you first sketched.",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These original exercises practise vector components and scalar products, which appear in "
+                },
+                {
+                  "text": "NTA’s JEE Main 2027 syllabus, Mathematics Unit 12",
+                  "href": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+                },
+                {
+                  "text": ". They aren't past-paper questions or predictions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-question-1-an-eastward-arrow-a-negative-componen",
+          "title": "Question 1: An eastward arrow, a negative component",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "In the ordinary horizontal/vertical axes, a vector of magnitude 10 points along positive x. Rotate "
+                },
+                {
+                  "text": "both axes",
+                  "bold": true
+                },
+                {
+                  "text": " counterclockwise by 30°, leaving the vector fixed. What are its new components?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. (5√3, +5) · B. (5√3, −5) · C. (−5√3, −5) · D. (−5, 5√3)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: B.",
+                  "bold": true
+                },
+                {
+                  "text": " The angle from positive x′ to the arrow is −30°. Therefore x′ = 10 cos(−30°) = 5√3 and y′ = 10 sin(−30°) = −5. The arrow lies on the negative-y′ side of the new x′ axis. The components reconstruct the length: √(75 + 25) = 10."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Picked A? You rotated the vector counterclockwise while keeping the axes fixed. Picked D? You changed coordinates without checking which value belongs to which axis."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-vectors/jee-rotated-axes-vector-signs-visual-1.webp",
+              "alt": "The vector remains along old positive x; new x-prime rises 30 degrees above it and new y-prime points left and up.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-build-the-two-projections-instead-of-memorising-",
+          "title": "Build the two projections instead of memorising a sign table",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For an anticlockwise rotation of the axes by θ, the new positive x′ unit direction is (cos θ, sin θ), and the new positive y′ unit direction is (−sin θ, cos θ), both written in old coordinates. Dot the original vector (x, y) with each new unit vector:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "x′ = x cos θ + y sin θ"
+                  }
+                ],
+                [
+                  {
+                    "text": "y′ = −x sin θ + y cos θ"
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Those expressions are a check, not a substitute for the sketch. Turn positive x′ counterclockwise by 90° and you get positive y′. If you instead turn clockwise, you've drawn a different frame. If needed, verify the coordinates by rebuilding the original arrow from x′ along the new x′ basis direction and y′ along the new y′ direction."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-question-2-the-axis-angle-is-not-the-vector-angl",
+          "title": "Question 2: The axis angle is not the vector angle",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A vector has original components (3, 4). The axes rotate counterclockwise by 90°, with the vector unchanged. Which components are correct?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A. (−4, 3) · B. (3, −4) · C. (4, −3) · D. (4, 3)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer: C.",
+                  "bold": true
+                },
+                {
+                  "text": " Positive x′ points along the old positive y, so the component there is +4. Positive y′ points along old negative x, so the +3 old-x contribution becomes −3. Option A would be correct for a counterclockwise 90° rotation of the "
+                },
+                {
+                  "text": "arrow",
+                  "bold": true
+                },
+                {
+                  "text": " in the original frame, not of the axes."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-vectors/jee-rotated-axes-vector-signs-visual-2.webp",
+              "alt": "After a 90-degree anticlockwise rotation, new positive x aligns with old positive y and new positive y aligns with old negative x.",
+              "width": 1200,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-question-3-one-check-catches-a-flipped-sign",
+          "title": "Question 3: One check catches a flipped sign",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The axes rotate counterclockwise by 45°. Two vectors originally have components a = (2, 0) and b = (0, 3). Find their new components. A student gets a′ = (√2, √2) and b′ = (3/√2, 3/√2). How can you spot the error without converting back?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer:",
+                  "bold": true
+                },
+                {
+                  "text": " a′ = (√2, −√2), b′ = (3/√2, 3/√2). The original vectors are perpendicular, so their dot product must stay zero after a common rotation of the axes. The student's results give a dot product of 6. Both incorrectly reported component pairs still have the correct lengths, which shows why length alone is not a complete sign check. With the corrected sign the dot product is 3 − 3 = 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jee-vectors-rotated-axes-diagnostic-a-20-second-test-for-your-next-mock",
+          "title": "A 20-second test for your next mock",
+          "body": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Write "
+                  },
+                  {
+                    "text": "what moves",
+                    "bold": true
+                  },
+                  {
+                    "text": ": the arrow, the axes or both."
+                  }
+                ],
+                [
+                  {
+                    "text": "Mark the two "
+                  },
+                  {
+                    "text": "positive",
+                    "bold": true
+                  },
+                  {
+                    "text": " axis directions. Check the sense of rotation."
+                  }
+                ],
+                [
+                  {
+                    "text": "Decide the signs before calculating. If the arrow is exactly perpendicular to a new axis, that projection is zero."
+                  }
+                ],
+                [
+                  {
+                    "text": "If there's time, check length and a known dot product; if not, test a simple limiting case such as 0° or 90°."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Fresh retest:",
+                  "bold": true
+                },
+                {
+                  "text": " The axes are turned "
+                },
+                {
+                  "text": "clockwise",
+                  "bold": true
+                },
+                {
+                  "text": " by 30° and a fixed 8-unit vector originally points along +x. Its components are (4√3, +4): from positive x′ to the arrow the angle is now +30°. If you obtained a negative second component, check whether you silently substituted counterclockwise rotation for clockwise rotation."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For the same idea applied to motion, see the "
+                },
+                {
+                  "text": "Kinematics chapter",
+                  "href": "https://ranksarthi.com/jee/physics/kinematics"
+                },
+                {
+                  "text": ". These questions are a component-sign drill, not another introduction to vector algebra."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+  ],
+
   mistakes: [
     {
       id: "zero-vector-direction",

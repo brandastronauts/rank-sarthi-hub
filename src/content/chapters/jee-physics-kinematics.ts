@@ -384,6 +384,823 @@ export const jeePhysicsKinematics: ChapterContent = {
         },
       ],
     },
+    /* JEE motion-graph diagnostic add-on (approved 7 December 2026): original
+     * practice questions, not PYQs; graph rules checked against OpenStax 2.3/2.4. */
+    {
+      "id": "jee-kinematics-graph-diagnostic",
+      "slot": "practice",
+      "heading": "JEE Kinematics graph diagnostic: 5 questions to check your method",
+      "jump": true,
+      "concepts": [
+        {
+          "id": "jee-kinematics-graph-diagnostic-intro",
+          "title": "",
+          "body": [
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-kinematics/kinematics-graph-diagnostic-hero.webp",
+              "alt": "Position–time and velocity–time sketches introduce the JEE motion-graph diagnostic.",
+              "width": 1440,
+              "height": 810
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A velocity–time graph can show that a particle travels eight metres and finishes exactly where it began. That is not a contradiction. One number measures the path; the other measures the change in position."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These five original questions test whether you can choose the right graph operation before doing the arithmetic. Use a positive direction of your choice, then stick to it. For each question, note "
+                },
+                {
+                  "text": "the axes, the quantity asked for, and its expected units",
+                  "bold": true
+                },
+                {
+                  "text": " before choosing an answer. These are practice questions, not previous-year JEE questions or a prediction of what will appear."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-q1",
+          "title": "Question 1. Same place, different distance",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A particle’s velocity decreases along a straight line from +4 m/s at 0 s to −4 m/s at 4 s. It crosses zero at 2 s. What are its acceleration, displacement and distance travelled, in that order?"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-kinematics/kinematics-graph-diagnostic-velocity-q1.webp",
+              "alt": "Velocity falls along a straight line from +4 m/s at 0 s to −4 m/s at 4 s, crossing zero at 2 s.",
+              "width": 1440,
+              "height": 678
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "A.",
+                    "bold": true
+                  },
+                  {
+                    "text": " −2 m/s², 0 m, 8 m"
+                  }
+                ],
+                [
+                  {
+                    "text": "B.",
+                    "bold": true
+                  },
+                  {
+                    "text": " −2 m/s², 8 m, 8 m"
+                  }
+                ],
+                [
+                  {
+                    "text": "C.",
+                    "bold": true
+                  },
+                  {
+                    "text": " −2 m/s², 0 m, 0 m"
+                  }
+                ],
+                [
+                  {
+                    "text": "D.",
+                    "bold": true
+                  },
+                  {
+                    "text": " +2 m/s², 0 m, 8 m"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-q2",
+          "title": "Question 2. A flat line at six metres",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A position–time graph consists of straight segments joining (0 s, 0 m), (2 s, 6 m), (4 s, 6 m) and (6 s, 2 m). Which statement is correct?"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "src": "/images/editorial/jee-kinematics/kinematics-graph-diagnostic-position-q2.webp",
+              "alt": "Position rises from 0 to 6 m in 2 s, stays at 6 m until 4 s, then falls to 2 m at 6 s.",
+              "width": 1440,
+              "height": 678
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "A.",
+                    "bold": true
+                  },
+                  {
+                    "text": " The particle moves at +6 m/s between 2 s and 4 s, and its net displacement is +2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "B.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It is at rest between 2 s and 4 s, and travels a total distance of 2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "C.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It is at rest between 2 s and 4 s, travels 10 m in total, and has net displacement +2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "D.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It moves at +2 m/s between 4 s and 6 s, and travels 10 m in total."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-q3",
+          "title": "Question 3. The reversal is not where the graph bends",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A particle starts at x = 0. Its velocity is −2 m/s from 0 s to 3 s, rises linearly to +2 m/s over the next 2 s, and stays at +2 m/s until 7 s. When is it furthest to the left of its starting point, and where is it at 7 s?"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "A.",
+                    "bold": true
+                  },
+                  {
+                    "text": " At 3 s; final position −2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "B.",
+                    "bold": true
+                  },
+                  {
+                    "text": " At 4 s; final position −2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "C.",
+                    "bold": true
+                  },
+                  {
+                    "text": " At 5 s; final position +2 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "D.",
+                    "bold": true
+                  },
+                  {
+                    "text": " At 7 s; final position −7 m."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-q4",
+          "title": "Question 4. A particle passes the origin without turning there",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For 0 ≤ t ≤ 4 s, a position–time curve is described by x = t² − 6t + 8, with x in metres and t in seconds. The particle passes the origin at 2 s. Which statement is correct?"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "A.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It changes direction at 2 s, and its average speed is 2 m/s over the four seconds."
+                  }
+                ],
+                [
+                  {
+                    "text": "B.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It changes direction at 3 s, and its average velocity is +2.5 m/s."
+                  }
+                ],
+                [
+                  {
+                    "text": "C.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It changes direction at 4 s, and its average speed is 2 m/s."
+                  }
+                ],
+                [
+                  {
+                    "text": "D.",
+                    "bold": true
+                  },
+                  {
+                    "text": " It changes direction at 3 s, and its average speed is 2.5 m/s."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-q5",
+          "title": "Question 5. Two lines have the same shape. Read the axes.",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Graph P is a "
+                },
+                {
+                  "text": "position–time",
+                  "bold": true
+                },
+                {
+                  "text": " graph: a line from x = 2 m at 0 s to x = 8 m at 3 s. Graph V is a "
+                },
+                {
+                  "text": "velocity–time",
+                  "bold": true
+                },
+                {
+                  "text": " graph: a line from v = 2 m/s at 0 s to v = 8 m/s at 3 s. What is the displacement over the three seconds for each?"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "A.",
+                    "bold": true
+                  },
+                  {
+                    "text": " P: 15 m; V: 15 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "B.",
+                    "bold": true
+                  },
+                  {
+                    "text": " P: 6 m; V: 15 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "C.",
+                    "bold": true
+                  },
+                  {
+                    "text": " P: 6 m; V: 6 m."
+                  }
+                ],
+                [
+                  {
+                    "text": "D.",
+                    "bold": true
+                  },
+                  {
+                    "text": " P: 2 m; V: 2 m."
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinematics-graph-diagnostic-answers",
+      "slot": "practice",
+      "heading": "Graph diagnostic answers and what each miss tells you",
+      "concepts": [
+        {
+          "id": "kinematics-graph-diagnostic-answer-key",
+          "title": "",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Answer key:",
+                  "bold": true
+                },
+                {
+                  "text": " 1 A · 2 C · 3 B · 4 D · 5 B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-a1",
+          "title": "Answer 1. A: use slope once and area twice",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The slope is (−4 − 4) ÷ 4 = "
+                },
+                {
+                  "text": "−2 m/s²",
+                  "bold": true
+                },
+                {
+                  "text": ". From 0 to 2 s the area is +½ × 2 × 4 = +4 m. From 2 to 4 s it is −4 m. The two contributions cancel for "
+                },
+                {
+                  "text": "displacement (0 m)",
+                  "bold": true
+                },
+                {
+                  "text": ", but their magnitudes add for "
+                },
+                {
+                  "text": "distance (8 m)",
+                  "bold": true
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Picked B?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You added both area magnitudes when calculating displacement. Preserve the sign below the time axis."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked C?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You treated a return to the start as no travel. Add the distance covered in each direction."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked D?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You used the size of the drop for acceleration but lost its negative sign."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-a2",
+          "title": "Answer 2. C: height tells you where; slope tells you how fast",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Between 2 and 4 s, the position stays at 6 m. Its slope is zero, so the particle is at rest. On the last segment, velocity is (2 − 6) ÷ (6 − 4) = "
+                },
+                {
+                  "text": "−2 m/s",
+                  "bold": true
+                },
+                {
+                  "text": ". Its displacement is "
+                },
+                {
+                  "text": "+2 m",
+                  "bold": true
+                },
+                {
+                  "text": ": final position minus initial position. Its distance is "
+                },
+                {
+                  "text": "10 m",
+                  "bold": true
+                },
+                {
+                  "text": ": first 6 m forwards, then 4 m back."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Picked A?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You read a position value as velocity. Look at the vertical-axis unit before using any number."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked B?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You used the final minus initial position for distance."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked D?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You found the right speed on the last segment but gave velocity the wrong sign."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-a3",
+          "title": "Answer 3. B: look for a change in the sign of velocity",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The particle is still moving left after 3 s, even though its velocity starts increasing then. The rising segment reaches v = 0 at "
+                },
+                {
+                  "text": "4 s",
+                  "bold": true
+                },
+                {
+                  "text": ", with v negative before and positive afterwards. That is the furthest-left point. Over 0–3 s the signed area is −6 m; over 3–5 s the two opposite triangles cancel; over 5–7 s it is +4 m. The final position is "
+                },
+                {
+                  "text": "−2 m",
+                  "bold": true
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "At the turnaround itself, the position is −6 m minus another 1 m from 3–4 s, so x(4) = −7 m. That is the minimum position, not the final one."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Picked A or C?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You used a vertex, where the acceleration changes, as the turnaround. Check the "
+                  },
+                  {
+                    "text": "sign of v",
+                    "italic": true
+                  },
+                  {
+                    "text": " on both sides of your chosen time."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked D?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You substituted the turnaround position for the final position. Track the last interval separately."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-a4",
+          "title": "Answer 4. D: the origin is not a turning condition",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The tangent slope is v = dx/dt = 2t − 6. At 2 s, x = 0 but v = −2 m/s; it passes the origin while moving left. At 3 s, v switches from negative to positive, and x(3) = −1 m. Then the particle moves right to x(4) = 0."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "It travels from 8 m to −1 m (9 m) and then from −1 m to 0 m (1 m): "
+                },
+                {
+                  "text": "10 m total in 4 s",
+                  "bold": true
+                },
+                {
+                  "text": ", giving "
+                },
+                {
+                  "text": "2.5 m/s average speed",
+                  "bold": true
+                },
+                {
+                  "text": ". Its average velocity instead uses the displacement −8 m and equals "
+                },
+                {
+                  "text": "−2 m/s",
+                  "bold": true
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Picked A or C?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You chose a time when x = 0. On a position–time graph, a reversal requires the slope to change sign."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked B?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You found the turnaround and the magnitude of average speed, but labelled it average velocity."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinematics-graph-diagnostic-a5",
+          "title": "Answer 5. B: the axis label beats the shape",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For "
+                },
+                {
+                  "text": "P",
+                  "bold": true
+                },
+                {
+                  "text": ", the endpoints give displacement directly: 8 − 2 = "
+                },
+                {
+                  "text": "6 m",
+                  "bold": true
+                },
+                {
+                  "text": ". Its slope is 2 m/s. For "
+                },
+                {
+                  "text": "V",
+                  "bold": true
+                },
+                {
+                  "text": ", displacement is the area under the straight line: ½ × (2 + 8) × 3 = "
+                },
+                {
+                  "text": "15 m",
+                  "bold": true
+                },
+                {
+                  "text": ". Its slope is 2 m/s². The equal-looking numerical slopes describe different things."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Picked A?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You used area on both graphs. On position–time, the displacement is the vertical difference."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked C?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You used endpoints on the velocity graph. That difference is 6 m/s, a "
+                  },
+                  {
+                    "text": "change in velocity",
+                    "italic": true
+                  },
+                  {
+                    "text": ", not displacement."
+                  }
+                ],
+                [
+                  {
+                    "text": "Picked D?",
+                    "bold": true
+                  },
+                  {
+                    "text": " You reported slope values for displacement. Write the units before choosing."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The graph rules in these solutions follow the "
+                },
+                {
+                  "text": "OpenStax position–time explanation",
+                  "href": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs"
+                },
+                {
+                  "text": " and its "
+                },
+                {
+                  "text": "velocity–time explanation",
+                  "href": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs"
+                },
+                {
+                  "text": ". Every question and numerical example here was written for this diagnostic."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinematics-graph-diagnostic-next",
+      "slot": "practice",
+      "heading": "Decide what to practise next",
+      "concepts": [
+        {
+          "id": "kinematics-graph-diagnostic-next-step",
+          "title": "",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "A raw score is less useful than the error that keeps repeating. Pick the first category that matches your work, redo the relevant question without looking at the options, then explain your chosen method aloud in one sentence."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Missed 2 or 5: ",
+                    "bold": true
+                  },
+                  {
+                    "text": "Starting from the shape and ignoring the axes. Label the units, then name what the slope or change actually measures."
+                  }
+                ],
+                [
+                  {
+                    "text": "Missed 1 or 3: ",
+                    "bold": true
+                  },
+                  {
+                    "text": "Cancelling magnitudes or forgetting a negative interval. Draw a divider wherever the velocity crosses zero. Find each signed area before deciding what to add."
+                  }
+                ],
+                [
+                  {
+                    "text": "Missed 3 or 4: ",
+                    "bold": true
+                  },
+                  {
+                    "text": "Confusing zero position, zero velocity and a reversal. Mark the sign of velocity just before and after the proposed turning point."
+                  }
+                ],
+                [
+                  {
+                    "text": "Missed 1, 2 or 4: ",
+                    "bold": true
+                  },
+                  {
+                    "text": "Treating displacement, distance, average speed and average velocity as interchangeable. Write both displacement and distance. Divide by time only after choosing the correct numerator."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Before your next graph question:",
+                  "bold": true
+                },
+                {
+                  "text": " ask “What does this axis measure?”, “Am I taking a slope, an area or a difference?”, and “Do the units match the answer I’m about to report?” A line can look familiar and still be asking for a different operation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
   ],
 
   /* ------------------------------------------------------------------ */
