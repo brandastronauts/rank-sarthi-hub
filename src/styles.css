@@ -55,6 +55,8 @@
   --color-jee: var(--jee);
   --color-neet: var(--neet);
   --color-nda: var(--nda);
+  --color-exam: var(--exam);
+  --color-exam-soft: var(--exam-soft);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -85,6 +87,13 @@
   --jee: #2f5bd0;
   --neet: #1f8a5b;
   --nda: #cca760;
+  /* Campaign landing pages: lighter exam tints for dark surfaces, and the
+     per-page exam colour (set on the page wrapper). */
+  --jee-soft: #a9c0ff;
+  --neet-soft: #86dcb4;
+  --nda-olive: #55622b;
+  --exam: var(--navy);
+  --exam-soft: var(--gold);
   --ivory: #fbf7f0;
   --paleblue: #f1f7fd;
 

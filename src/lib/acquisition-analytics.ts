@@ -7,7 +7,12 @@ export type AcquisitionEvent =
   | "exam_selected"
   | "rankup_handoff"
   | "landing_page_view"
-  | "cta_click";
+  | "primary_cta_click"
+  | "secondary_cta_click"
+  | "pricing_cta_click"
+  | "exam_selection"
+  | "outbound_rankup_click"
+  | "resource_click";
 
 export type AcquisitionProperties = {
   exam?: DiagnosticExam;
@@ -18,6 +23,8 @@ export type AcquisitionProperties = {
   /** Campaign landing page key and button, for landing-page events. */
   landing_page?: string;
   cta_label?: string;
+  /** Rank Sarthi path a resource link opens. */
+  destination_path?: string;
 };
 
 type AnalyticsWindow = Window & {

@@ -1,3 +1,14 @@
+# Campaign landing pages — Phase 2 (preview only)
+- [x] Streamlined landing header and short footer; global navigation untouched
+- [x] Two-column heroes with free-offer tag, exam visuals and verified trust points; exam chooser inside the free page hero
+- [x] Free diagnostic section, illustrative sample report, enlarged real JeeRankUp crops (JEE only)
+- [x] Stronger faculty, pricing and student/parent sections; mid-page main buttons
+- [x] Event names: landing_page_view, primary/secondary/pricing_cta_click, exam_selection, outbound_rankup_click, resource_click
+- [x] Verified at 360/390/430/1280 px, accessibility scan, keyboard, tracking; 142 tests pass
+- [ ] Waiting on management: package year vs 2027 headings; GST wording
+- [ ] Waiting on RankUp team: NeetRankUp screenshots, diagnostic question count/duration, NDA onboarding decision, sign-up/purchase events on RankUp
+- [ ] Not published — awaiting approval
+
 # Academic team and faculty profiles
 
 ## Editorial faculty replacement — one-profile approval
