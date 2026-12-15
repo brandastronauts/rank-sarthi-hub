@@ -30,3 +30,4 @@
 - Publisher uses a shared lockup/bundled logo and one book catalogue/block; missing covers stay absent. Why: consistent genuine artwork and details.
 - Social links use one account list and shared renderer. Why: footer and Contact destinations stay consistent.
 - The /presentation showcase is self-contained: scenes, screenshots and feature inventory live in src/content/presentation/*, components in src/components/presentation/*, and it touches no shared site components. Why: the investor showcase must not alter live site journeys or SEO.
+- Website tracking scripts belong in the root route head, with dataLayer initialized before the asynchronous container script. Why: every page shares one initialization without navigation duplicates.
