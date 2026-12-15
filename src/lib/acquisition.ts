@@ -118,3 +118,34 @@ function normaliseEntryPath(path: string): string {
 function campaignFor(entryPath: string): string {
   return entryPath.replace(/^\/+|\/+$/g, "").replace(/\//g, "-") || "home";
 }
+
+/** Campaign parameters only, as a query string ("" when there are none). */
+export function pickAttribution(search: string): string {
+  const kept = new URLSearchParams();
+  for (const [key, value] of new URLSearchParams(search)) {
+    if (ATTRIBUTION_KEYS.has(key) && value) kept.set(key, value);
+  }
+  const out = kept.toString();
+  return out ? `?${out}` : "";
+}
+
+const ATTRIBUTION_STORE_KEY = "rs-attribution";
+
+/**
+ * Campaign parameters for a handoff: the current address when it carries any,
+ * otherwise the ones this visit arrived with. Kept for the browser session
+ * only, and never holds personal information.
+ */
+export function attributionSearch(): string {
+  if (typeof window === "undefined") return "";
+  const current = pickAttribution(window.location.search);
+  try {
+    if (current) {
+      window.sessionStorage.setItem(ATTRIBUTION_STORE_KEY, current);
+      return current;
+    }
+    return window.sessionStorage.getItem(ATTRIBUTION_STORE_KEY) ?? "";
+  } catch {
+    return current;
+  }
+}

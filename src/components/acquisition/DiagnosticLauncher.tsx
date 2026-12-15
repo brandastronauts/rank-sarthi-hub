@@ -11,6 +11,7 @@ import {
 import { cn } from "@/lib/utils";
 import {
   buildRankUpHandoff,
+  attributionSearch,
   examForPath,
   isOnboardingOpen,
   NDA_RESOURCES_PATH,
@@ -87,7 +88,7 @@ export function DiagnosticLauncher({
   function handoff(exam: DiagnosticExam) {
     const href = buildRankUpHandoff({
       exam,
-      search: window.location.search,
+      search: attributionSearch(),
       entryPath: window.location.pathname,
       cta: ctaLocation,
       path,

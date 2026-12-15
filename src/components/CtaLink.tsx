@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { isLinkable, relFor, type Destination } from "@/content/destinations";
-import { buildRankUpHandoff } from "@/lib/acquisition";
+import { attributionSearch, buildRankUpHandoff } from "@/lib/acquisition";
 import { emitAcquisitionEvent } from "@/lib/acquisition-analytics";
 
 /**
@@ -57,7 +57,7 @@ export function CtaLink({
         className={className}
         onClick={(event) => {
           const entryPath = window.location.pathname;
-          event.currentTarget.href = buildRankUpHandoff({ exam, search: window.location.search, entryPath, cta });
+          event.currentTarget.href = buildRankUpHandoff({ exam, search: attributionSearch(), entryPath, cta });
           emitAcquisitionEvent("rankup_handoff", {
             exam,
             entry_path: entryPath,

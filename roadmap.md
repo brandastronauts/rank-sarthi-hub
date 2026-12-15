@@ -109,3 +109,9 @@
 - [x] Remove unavailable NDA mock-test references without adding pages
 - [x] Recover genuine portraits to public images and verify local image/preload URLs
 - [x] Verify homepage images, NDA links and regression tests; report changed files without publishing
+
+## Campaign landing pages — preview only
+- [x] Shared landing page system + NDA, JEE Main, NEET and Free pages (ads-only, noindex)
+- [x] Verify desktop/tablet/mobile, buttons, tracking events and regressions — 138 tests passed
+- Held by user decision: Landing Page Manager (no admin panel on this site)
+- Waiting on RankUp: live test list feed, NDA sign-up, NEET portal screenshots, conversion events after sign-up

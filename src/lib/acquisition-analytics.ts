@@ -5,7 +5,9 @@ export type AcquisitionEvent =
   | "diagnostic_cta_click"
   | "exam_chooser_view"
   | "exam_selected"
-  | "rankup_handoff";
+  | "rankup_handoff"
+  | "landing_page_view"
+  | "cta_click";
 
 export type AcquisitionProperties = {
   exam?: DiagnosticExam;
@@ -13,6 +15,9 @@ export type AcquisitionProperties = {
   cta?: string;
   intent?: RankUpIntent;
   destination_origin?: string;
+  /** Campaign landing page key and button, for landing-page events. */
+  landing_page?: string;
+  cta_label?: string;
 };
 
 type AnalyticsWindow = Window & {

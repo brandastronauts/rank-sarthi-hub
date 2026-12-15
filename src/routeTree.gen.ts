@@ -14,7 +14,11 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DataDeletionRouteImport } from './routes/data-deletion'
 import { Route as DiagnosticRouteImport } from './routes/diagnostic'
 import { Route as FacultyDesignPreviewRouteImport } from './routes/faculty-design-preview'
+import { Route as FreeMockTestsRouteImport } from './routes/free-mock-tests'
+import { Route as JeeMainMockTestRouteImport } from './routes/jee-main-mock-test'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as NdaMockTestRouteImport } from './routes/nda-mock-test'
+import { Route as NeetMockTestRouteImport } from './routes/neet-mock-test'
 import { Route as OffersRouteImport } from './routes/offers'
 import { Route as PresentationRouteImport } from './routes/presentation'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
@@ -64,9 +68,29 @@ const FacultyDesignPreviewRoute = FacultyDesignPreviewRouteImport.update({
   path: '/faculty-design-preview',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FreeMockTestsRoute = FreeMockTestsRouteImport.update({
+  id: '/free-mock-tests',
+  path: '/free-mock-tests',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JeeMainMockTestRoute = JeeMainMockTestRouteImport.update({
+  id: '/jee-main-mock-test',
+  path: '/jee-main-mock-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NdaMockTestRoute = NdaMockTestRouteImport.update({
+  id: '/nda-mock-test',
+  path: '/nda-mock-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NeetMockTestRoute = NeetMockTestRouteImport.update({
+  id: '/neet-mock-test',
+  path: '/neet-mock-test',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OffersRoute = OffersRouteImport.update({
@@ -193,7 +217,11 @@ export interface FileRoutesByFullPath {
   '/data-deletion': typeof DataDeletionRoute
   '/diagnostic': typeof DiagnosticRoute
   '/faculty-design-preview': typeof FacultyDesignPreviewRoute
+  '/free-mock-tests': typeof FreeMockTestsRoute
+  '/jee-main-mock-test': typeof JeeMainMockTestRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/nda-mock-test': typeof NdaMockTestRoute
+  '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -224,7 +252,11 @@ export interface FileRoutesByTo {
   '/data-deletion': typeof DataDeletionRoute
   '/diagnostic': typeof DiagnosticRoute
   '/faculty-design-preview': typeof FacultyDesignPreviewRoute
+  '/free-mock-tests': typeof FreeMockTestsRoute
+  '/jee-main-mock-test': typeof JeeMainMockTestRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/nda-mock-test': typeof NdaMockTestRoute
+  '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -256,7 +288,11 @@ export interface FileRoutesById {
   '/data-deletion': typeof DataDeletionRoute
   '/diagnostic': typeof DiagnosticRoute
   '/faculty-design-preview': typeof FacultyDesignPreviewRoute
+  '/free-mock-tests': typeof FreeMockTestsRoute
+  '/jee-main-mock-test': typeof JeeMainMockTestRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/nda-mock-test': typeof NdaMockTestRoute
+  '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -289,7 +325,11 @@ export interface FileRouteTypes {
     | '/data-deletion'
     | '/diagnostic'
     | '/faculty-design-preview'
+    | '/free-mock-tests'
+    | '/jee-main-mock-test'
     | '/llms.txt'
+    | '/nda-mock-test'
+    | '/neet-mock-test'
     | '/offers'
     | '/presentation'
     | '/privacy-policy'
@@ -320,7 +360,11 @@ export interface FileRouteTypes {
     | '/data-deletion'
     | '/diagnostic'
     | '/faculty-design-preview'
+    | '/free-mock-tests'
+    | '/jee-main-mock-test'
     | '/llms.txt'
+    | '/nda-mock-test'
+    | '/neet-mock-test'
     | '/offers'
     | '/presentation'
     | '/privacy-policy'
@@ -351,7 +395,11 @@ export interface FileRouteTypes {
     | '/data-deletion'
     | '/diagnostic'
     | '/faculty-design-preview'
+    | '/free-mock-tests'
+    | '/jee-main-mock-test'
     | '/llms.txt'
+    | '/nda-mock-test'
+    | '/neet-mock-test'
     | '/offers'
     | '/presentation'
     | '/privacy-policy'
@@ -383,7 +431,11 @@ export interface RootRouteChildren {
   DataDeletionRoute: typeof DataDeletionRoute
   DiagnosticRoute: typeof DiagnosticRoute
   FacultyDesignPreviewRoute: typeof FacultyDesignPreviewRoute
+  FreeMockTestsRoute: typeof FreeMockTestsRoute
+  JeeMainMockTestRoute: typeof JeeMainMockTestRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  NdaMockTestRoute: typeof NdaMockTestRoute
+  NeetMockTestRoute: typeof NeetMockTestRoute
   OffersRoute: typeof OffersRoute
   PresentationRoute: typeof PresentationRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
@@ -446,11 +498,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FacultyDesignPreviewRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/free-mock-tests': {
+      id: '/free-mock-tests'
+      path: '/free-mock-tests'
+      fullPath: '/free-mock-tests'
+      preLoaderRoute: typeof FreeMockTestsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jee-main-mock-test': {
+      id: '/jee-main-mock-test'
+      path: '/jee-main-mock-test'
+      fullPath: '/jee-main-mock-test'
+      preLoaderRoute: typeof JeeMainMockTestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/llms.txt': {
       id: '/llms.txt'
       path: '/llms.txt'
       fullPath: '/llms.txt'
       preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nda-mock-test': {
+      id: '/nda-mock-test'
+      path: '/nda-mock-test'
+      fullPath: '/nda-mock-test'
+      preLoaderRoute: typeof NdaMockTestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/neet-mock-test': {
+      id: '/neet-mock-test'
+      path: '/neet-mock-test'
+      fullPath: '/neet-mock-test'
+      preLoaderRoute: typeof NeetMockTestRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/offers': {
@@ -623,7 +703,11 @@ const rootRouteChildren: RootRouteChildren = {
   DataDeletionRoute: DataDeletionRoute,
   DiagnosticRoute: DiagnosticRoute,
   FacultyDesignPreviewRoute: FacultyDesignPreviewRoute,
+  FreeMockTestsRoute: FreeMockTestsRoute,
+  JeeMainMockTestRoute: JeeMainMockTestRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  NdaMockTestRoute: NdaMockTestRoute,
+  NeetMockTestRoute: NeetMockTestRoute,
   OffersRoute: OffersRoute,
   PresentationRoute: PresentationRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,

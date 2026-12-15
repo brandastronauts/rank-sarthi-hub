@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { platformOrigins } from "@/content/site";
 import { getPlatform } from "@/content/platforms";
-import { buildRankUpHandoff } from "@/lib/acquisition";
+import { attributionSearch, buildRankUpHandoff } from "@/lib/acquisition";
 import { emitAcquisitionEvent } from "@/lib/acquisition-analytics";
 
 const tint: Record<"jee" | "neet" | "nda", { text: string; bar: string; chip: string }> = {
@@ -52,7 +52,7 @@ export function DiagnosticChooser() {
                       event.preventDefault();
                       const href = buildRankUpHandoff({
                         exam: slug,
-                        search: window.location.search,
+                        search: attributionSearch(),
                         entryPath: window.location.pathname,
                         cta: "diagnostic_page",
                       });
