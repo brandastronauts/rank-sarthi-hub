@@ -1,3 +1,10 @@
+# Campaign landing pages — goal photos (preview only)
+- [x] Doctor, engineer and cadet photos in each page's top section, with the product card layered over them
+- [x] "Why you are preparing" section on all four pages; photo on each exam card of the free page
+- [x] Checked at 1280, 390 and 360 px: no sideways scroll, no broken images, main button on first screen
+- [ ] Waiting on approval of the photos and the new motivational wording
+- [ ] Not published — awaiting approval
+
 # Campaign landing pages — Phase 2 (preview only)
 - [x] Streamlined landing header and short footer; global navigation untouched
 - [x] Two-column heroes with free-offer tag, exam visuals and verified trust points; exam chooser inside the free page hero

@@ -8,6 +8,7 @@ export type LandingSectionId =
   | "diagnostic"
   | "benefits"
   | "report"
+  | "aspiration"
   | "faculty"
   | "steps"
   | "preparation"
@@ -44,6 +45,18 @@ export type LandingIcon =
 export interface LandingCta {
   label: string;
   action: { type: "signup"; exam?: DiagnosticExam } | { type: "page"; url: string } | { type: "anchor"; id: string };
+}
+
+/**
+ * A motivational photograph of a doctor, engineer or cadet. These are
+ * representative images, never Rank Sarthi students or results, and the
+ * page always labels them as such.
+ */
+export interface LandingPhoto {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
 }
 
 export interface LandingShot {
@@ -103,6 +116,7 @@ export interface LandingExamCard {
   points: string[];
   cta: LandingCta;
   resource: { label: string; url: string };
+  photo: LandingPhoto;
 }
 
 export interface LandingQa {
@@ -134,6 +148,8 @@ export interface LandingPageConfig {
     clickNote: string;
     /** Two to four verified trust points. */
     trust: string[];
+    /** Photo behind the hero card, with one short line of encouragement. */
+    photo?: LandingPhoto & { caption: string };
     visual:
       | { type: "shot"; shot: LandingShot }
       | { type: "report" }
@@ -165,6 +181,15 @@ export interface LandingPageConfig {
     sample: LandingSampleReport;
     /** Real product screens only, from this exam's own RankUp site. */
     shots: LandingShot[];
+  };
+  /** Why the student is preparing: photos of the goal, with no promise of an outcome. */
+  aspiration?: {
+    eyebrow: string;
+    heading: string;
+    text: string;
+    /** Extra line under the photos, such as a no-affiliation statement. */
+    note?: string;
+    photos: (LandingPhoto & { label?: string })[];
   };
   /** Faculty whose confirmed exam scope mentions this word; omitted hides the section. */
   facultyScope?: string;

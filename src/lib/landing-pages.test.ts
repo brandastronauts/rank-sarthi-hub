@@ -118,4 +118,15 @@ describe("campaign landing pages", () => {
     );
     expect(pickAttribution("?page=2")).toBe("");
   });
+
+  it("gives every landing page described goal photos and never promises an outcome", () => {
+    for (const p of landingPages) {
+      const shown = [...(p.hero.photo ? [p.hero.photo] : []), ...(p.examCards ?? []).map((c) => c.photo), ...(p.aspiration?.photos ?? [])];
+      expect(shown.length).toBeGreaterThan(0);
+      for (const photo of shown) expect(photo.alt.length).toBeGreaterThan(10);
+      const words = `${p.hero.photo?.caption ?? ""} ${p.aspiration?.heading ?? ""} ${p.aspiration?.text ?? ""}`;
+      expect(/guarantee|assured|will get|selection/i.test(words)).toBe(false);
+    }
+    expect(page("/nda-mock-test").aspiration?.note).toMatch(/not affiliated/);
+  });
 });

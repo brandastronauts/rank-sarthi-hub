@@ -1,11 +1,20 @@
 import insightsCrop from "@/assets/landing/jee-insights.webp";
 import weakTopicsCrop from "@/assets/landing/jee-weak-topics.webp";
 import bySubjectCrop from "@/assets/landing/jee-by-subject.webp";
+import jeeEngineer from "@/assets/landing/jee-engineer.webp";
+import jeeEngineerCard from "@/assets/landing/jee-engineer-card.webp";
+import jeeLab from "@/assets/landing/jee-lab.webp";
+import neetDoctor from "@/assets/landing/neet-doctor.webp";
+import neetDoctorCard from "@/assets/landing/neet-doctor-card.webp";
+import neetRounds from "@/assets/landing/neet-rounds.webp";
+import ndaCadet from "@/assets/landing/nda-cadet.webp";
+import ndaCadetCard from "@/assets/landing/nda-cadet-card.webp";
+import ndaMorningRun from "@/assets/landing/nda-morning-run.webp";
 import { jeeTestSeriesPackages, jeeTestSeriesTerms } from "@/content/offers/jee-test-series";
 import { neetAnalysisAreas, neetTestSeriesPackages } from "@/content/offers/neet-test-series";
 import { company } from "@/content/company";
 import type { LandingPath } from "./paths";
-import type { LandingCta, LandingPageConfig, LandingQa, LandingShot } from "./types";
+import type { LandingCta, LandingPageConfig, LandingPhoto, LandingQa, LandingShot } from "./types";
 
 /**
  * Campaign landing pages. One shared component renders every page from the
@@ -46,6 +55,22 @@ const jeeShots = {
     height: 268,
   },
 } satisfies Record<string, LandingShot>;
+
+/**
+ * Representative photographs of the goal each exam leads to. They were created
+ * for these pages and show no real student, result, institution or insignia.
+ */
+const photos = {
+  engineer: { src: jeeEngineer, alt: "A young engineer standing beside a robotic arm in an engineering lab", width: 880, height: 1100 },
+  engineerCard: { src: jeeEngineerCard, alt: "A young engineer in an engineering lab", width: 640, height: 400 },
+  lab: { src: jeeLab, alt: "Three engineering students assembling a drone prototype at a lab workbench", width: 1320, height: 880 },
+  doctor: { src: neetDoctor, alt: "A young doctor in a white coat with a stethoscope in a hospital corridor", width: 880, height: 1100 },
+  doctorCard: { src: neetDoctorCard, alt: "A young doctor in a white coat", width: 640, height: 400 },
+  rounds: { src: neetRounds, alt: "Three young doctors in white coats walking through a hospital corridor", width: 1320, height: 880 },
+  cadet: { src: ndaCadet, alt: "A young man in plain olive training clothes standing on a training ground at sunrise", width: 880, height: 1100 },
+  cadetCard: { src: ndaCadetCard, alt: "A young man in plain olive training clothes at sunrise", width: 640, height: 400 },
+  morningRun: { src: ndaMorningRun, alt: "Young men and women on a morning training run at sunrise", width: 1320, height: 880 },
+} satisfies Record<string, LandingPhoto>;
 
 const signup = (label: string): LandingCta => ({ label, action: { type: "signup" } });
 const page = (label: string, url: string): LandingCta => ({ label, action: { type: "page", url } });
@@ -129,6 +154,7 @@ const nda: LandingPageConfig = {
     secondary: page("Practise NDA Previous-Year Papers", "/nda/previous-year-papers"),
     clickNote: "Everything opens here on Rank Sarthi. No account is needed.",
     trust: ["Free to read and use", "No account needed", "Paper sources stated"],
+    photo: { ...photos.cadet, caption: "The uniform is earned one paper at a time." },
     visual: {
       type: "resources",
       heading: "Your NDA written-exam kit",
@@ -141,7 +167,14 @@ const nda: LandingPageConfig = {
       ],
     },
   },
-  sections: ["trustStrip", "preparation", "steps", "benefits", "tests", "trust", "faq", "final"],
+  sections: ["trustStrip", "aspiration", "preparation", "steps", "benefits", "tests", "trust", "faq", "final"],
+  aspiration: {
+    eyebrow: "Why you are preparing",
+    heading: "You are not studying for a paper. You are preparing to serve.",
+    text: "The written exam is the first gate. Previous-year papers, the syllabus and a score calculator help you see where you stand in Mathematics and the General Ability Test before exam day.",
+    note: "Rank Sarthi is an independent preparation website. It is not affiliated with or endorsed by UPSC or the armed forces.",
+    photos: [photos.morningRun],
+  },
   trustStrip: [
     { icon: "file", title: "Sources stated", text: "Each paper shows where it comes from." },
     policyStrip,
@@ -241,9 +274,16 @@ const jee: LandingPageConfig = {
     secondary: anchor("Explore JEE Test Series", "pricing"),
     clickNote: "Free to start. The button opens JeeRankUp, the JEE site run by Rank Sarthi, where you create your account.",
     trust: ["Named subject faculty", "Prices shown upfront", "Published refund policy"],
+    photo: { ...photos.engineer, caption: "The engineer you want to be starts with an honest baseline." },
     visual: { type: "shot", shot: jeeShots.insights },
   },
-  sections: ["trustStrip", "diagnostic", "report", "faculty", "steps", "preparation", "tests", "pricing", "trust", "faq", "final"],
+  aspiration: {
+    eyebrow: "Why you are preparing",
+    heading: "You are not studying for a mock test. You are studying to build things.",
+    text: "No test can promise a seat, and we will not either. What a diagnostic can do is show where your marks are going today, so the hours you put in move you closer to the campus and the work you want.",
+    photos: [photos.lab],
+  },
+  sections: ["trustStrip", "diagnostic", "report", "aspiration", "faculty", "steps", "preparation", "tests", "pricing", "trust", "faq", "final"],
   trustStrip: [
     { icon: "users", title: "Named subject faculty", text: "Physics, Chemistry and Mathematics, with stated qualifications." },
     { icon: "tag", title: "Prices shown upfront", text: "Every package and its price is on this page." },
@@ -375,9 +415,16 @@ const neet: LandingPageConfig = {
     secondary: anchor("Explore NEET Test Series", "pricing"),
     clickNote: "Free to start. The button opens NeetRankUp, the NEET site run by Rank Sarthi, where you create your account.",
     trust: ["Named subject faculty", "Prices shown upfront", "Published refund policy"],
+    photo: { ...photos.doctor, caption: "The white coat starts with knowing where you stand." },
     visual: { type: "report" },
   },
-  sections: ["trustStrip", "diagnostic", "report", "faculty", "steps", "preparation", "tests", "pricing", "trust", "faq", "final"],
+  aspiration: {
+    eyebrow: "Why you are preparing",
+    heading: "You are not studying for a score. You are studying to be a doctor.",
+    text: "No test can promise a seat, and we will not either. What a diagnostic can do is show where your marks are going today, so the hours you put in move you closer to the white coat.",
+    photos: [photos.rounds],
+  },
+  sections: ["trustStrip", "diagnostic", "report", "aspiration", "faculty", "steps", "preparation", "tests", "pricing", "trust", "faq", "final"],
   trustStrip: [
     { icon: "users", title: "Named subject faculty", text: "Physics, Chemistry and Biology, with stated qualifications." },
     { icon: "tag", title: "Prices shown upfront", text: "Every package and its price is on this page." },
@@ -516,6 +563,7 @@ const free: LandingPageConfig = {
       points: ["Free diagnostic assessment", "JEE preparation resources"],
       cta: { label: "Start JEE Diagnostic", action: { type: "signup", exam: "jee" } },
       resource: { label: "JEE resources", url: "/jee" },
+      photo: photos.engineerCard,
     },
     {
       theme: "neet",
@@ -524,6 +572,7 @@ const free: LandingPageConfig = {
       points: ["Free diagnostic assessment", "NEET preparation resources"],
       cta: { label: "Start NEET Diagnostic", action: { type: "signup", exam: "neet" } },
       resource: { label: "NEET resources", url: "/neet" },
+      photo: photos.doctorCard,
     },
     {
       theme: "nda",
@@ -532,9 +581,21 @@ const free: LandingPageConfig = {
       points: ["Free previous-year papers", "Syllabus and preparation resources"],
       cta: page("Explore NDA Resources", "/nda"),
       resource: { label: "NDA previous-year papers", url: "/nda/previous-year-papers" },
+      photo: photos.cadetCard,
     },
   ],
-  sections: ["trustStrip", "benefits", "preparation", "tests", "steps", "trust", "faq", "final"],
+  sections: ["trustStrip", "benefits", "aspiration", "preparation", "tests", "steps", "trust", "faq", "final"],
+  aspiration: {
+    eyebrow: "Why you are preparing",
+    heading: "Engineer. Doctor. Officer. Choose the one you are working towards.",
+    text: "Whichever you choose, the first step is the same: find out where you stand today, then put your hours where they count.",
+    note: "Rank Sarthi is an independent preparation website. It is not affiliated with or endorsed by NTA, UPSC or the armed forces.",
+    photos: [
+      { ...photos.lab, label: "JEE Main & Advanced" },
+      { ...photos.rounds, label: "NEET UG" },
+      { ...photos.morningRun, label: "NDA" },
+    ],
+  },
   trustStrip: [
     { icon: "users", title: "Named subject faculty", text: "Profiles list verified qualifications only." },
     policyStrip,
