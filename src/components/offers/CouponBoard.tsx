@@ -13,7 +13,7 @@ import {
   type CouponPlatform,
   type PublicCoupon,
 } from "@/content/offers/coupons";
-import { buildRankUpHandoff } from "@/lib/acquisition";
+import { attributionSearch, buildRankUpHandoff } from "@/lib/acquisition";
 import { emitAcquisitionEvent } from "@/lib/acquisition-analytics";
 
 /**
@@ -42,7 +42,7 @@ export function CouponBoard({ feed }: { feed: CouponFeed }) {
   const [filters, setFilters] = useState<CouponFilters>(DEFAULT_COUPON_FILTERS);
   // The visitor's inbound attribution is read after hydration, as in every other handoff.
   const [inbound, setInbound] = useState("");
-  useEffect(() => setInbound(window.location.search), []);
+  useEffect(() => setInbound(attributionSearch()), []);
 
   const shown = useMemo(() => filterCoupons(feed.items, filters), [feed.items, filters]);
   const counts = useMemo(() => {

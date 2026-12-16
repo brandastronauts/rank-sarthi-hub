@@ -51,13 +51,20 @@ export function CtaLink({
     const { exam, cta } = d.handoff;
     // Same tab, like the exam chooser; the href is rebuilt before the browser
     // follows it so the entry path and inbound attribution are real.
+    const rebuild = (anchor: HTMLAnchorElement) => {
+      const entryPath = window.location.pathname;
+      anchor.href = buildRankUpHandoff({ exam, search: attributionSearch(), entryPath, cta });
+      return entryPath;
+    };
     return (
       <a
         href={d.href}
         className={className}
+        // New-tab and copy-link routes get the same attributed address as a click.
+        onAuxClick={(event) => void rebuild(event.currentTarget)}
+        onContextMenu={(event) => void rebuild(event.currentTarget)}
         onClick={(event) => {
-          const entryPath = window.location.pathname;
-          event.currentTarget.href = buildRankUpHandoff({ exam, search: attributionSearch(), entryPath, cta });
+          const entryPath = rebuild(event.currentTarget);
           emitAcquisitionEvent("rankup_handoff", {
             exam,
             entry_path: entryPath,

@@ -16,7 +16,10 @@ export const CONVERSION_EVENTS = {
   resource_click: { firedBy: "ranksarthi", trigger: "Free resource link selected" },
   registration_started: { firedBy: "rankup", trigger: "Registration form opened" },
   sign_up: { firedBy: "rankup", trigger: "Account created" },
-  verified_registration: { firedBy: "rankup", trigger: "Account verification completed" },
+  verified_registration: {
+    firedBy: "rankup",
+    trigger: "Account verification completed: the one primary conversion (Google Ads completed registration, Meta CompleteRegistration), once per account",
+  },
   mock_test_started: { firedBy: "rankup", trigger: "Assessment started" },
   mock_test_completed: { firedBy: "rankup", trigger: "Assessment submitted" },
   view_item: { firedBy: "rankup", trigger: "Paid plan viewed" },

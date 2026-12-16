@@ -1,5 +1,5 @@
 
-**Last updated: 28 September 2026**
+**Last updated: 16 December 2026**
 
 This Privacy Policy explains how **RANKSARTHI- NEW GEN PRIVATE LIMITED**
 ("Rank Sarthi", "we", "us" or "our") collects, uses, stores and protects
@@ -192,6 +192,26 @@ Where legally required, consent mechanisms may be used for non-essential
 cookies or analytics technologies.
 
 Browser settings may also allow you to control or delete certain cookies.
+
+### Advertising measurement
+
+With your permission, ranksarthi.com loads advertising tags from Google
+(Google Ads) and Meta (Facebook and Instagram). These tags may set cookies
+and receive the pages you view, the buttons you select that lead to a RankUp
+sign-up page, your browser and device details, your IP address and the
+advertisement's click reference. We use this to measure which advertisements
+bring visitors to Rank Sarthi and to improve our advertising. When you
+continue to a RankUp site, the advertisement's click reference is carried in
+the link only if you have allowed advertising.
+
+We do not send names, email addresses, phone numbers, ages, examination
+scores or answers to advertising platforms from ranksarthi.com.
+
+You are asked before these tags load. You can change your choice at any time
+through **Cookie settings** in the website footer; a refusal takes effect
+immediately. A browser Global Privacy Control signal is treated as a refusal.
+Google's use of data is described at
+<https://business.safety.google/privacy/>.
 
 ## 5. Data Retention
 

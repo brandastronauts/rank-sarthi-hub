@@ -133,3 +133,8 @@
 - [x] Verify desktop/tablet/mobile, buttons, tracking events and regressions — 138 tests passed
 - Held by user decision: Landing Page Manager (no admin panel on this site)
 - Waiting on RankUp: live test list feed, NDA sign-up, NEET portal screenshots, conversion events after sign-up
+
+## Conversion tracking (preview, 16 Dec 2026)
+- [x] Consent banner, consent-gated Google tag and Meta Pixel, attribution fix on RankUp links
+- [ ] Portal team: tags, CompleteRegistration, diagnostic and Purchase events on JeeRankUp / NeetRankUp (docs/rankup-conversion-tracking.md) — waits on Prashant
+- [ ] Receipt checks in Google Tag Assistant and Meta Test Events — waits on publishing and on account access

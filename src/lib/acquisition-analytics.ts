@@ -1,4 +1,5 @@
 import type { DiagnosticExam, RankUpIntent } from "./acquisition";
+import { sendAdEngagement } from "./ad-tags";
 
 export type AcquisitionEvent =
   | "homepage_view"
@@ -47,5 +48,7 @@ export function emitAcquisitionEvent(event: AcquisitionEvent, properties: Acquis
     host.analytics.track(event, properties);
     emitted = true;
   }
+  // Advertising receives engagement only, and only with the visitor's permission.
+  if (sendAdEngagement(event, properties)) emitted = true;
   return emitted;
 }

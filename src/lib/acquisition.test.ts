@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildRankUpHandoff, RANKUP_PATHS } from "./acquisition";
+import { buildRankUpHandoff, RANKUP_PATHS, withoutClickIds } from "./acquisition";
 
 describe("RankUp diagnostic handoff", () => {
   it("preserves inbound campaign attribution and adds separate Rank Sarthi fields", () => {
@@ -110,3 +110,53 @@ describe("RankUp diagnostic handoff", () => {
   });
 });
 
+
+describe("paid campaign attribution on RankUp links", () => {
+  const paid = "?utm_source=google&utm_medium=cpc&utm_campaign=jee_dec&utm_content=ad1&utm_term=jee+mock&gclid=G1&gbraid=B1&wbraid=W1&fbclid=F1";
+
+  it("keeps all five utm fields and the click identifiers exactly, with rs_* fields beside them", () => {
+    const url = new URL(buildRankUpHandoff({ exam: "jee", search: paid, entryPath: "/jee-main-mock-test", cta: "hero" }));
+    expect(url.origin + url.pathname).toBe("https://jeerankup.com/signup");
+    expect(Object.fromEntries(url.searchParams)).toEqual({
+      utm_source: "google", utm_medium: "cpc", utm_campaign: "jee_dec", utm_content: "ad1", utm_term: "jee mock",
+      gclid: "G1", gbraid: "B1", wbraid: "W1", fbclid: "F1",
+      rs_source: "ranksarthi", rs_exam: "jee", rs_entry_path: "/jee-main-mock-test", rs_cta: "hero",
+    });
+  });
+
+  it("never relabels a click-identifier-only or partial-utm ad visit as a Rank Sarthi referral", () => {
+    for (const search of ["?gclid=G1", "?fbclid=F1", "?utm_campaign=neet_dec&utm_medium=paid_social"]) {
+      const url = new URL(buildRankUpHandoff({ exam: "neet", search, entryPath: "/neet-mock-test", cta: "hero" }));
+      expect(url.origin).toBe("https://neetrankup.com");
+      expect(url.searchParams.has("utm_source")).toBe(false);
+      expect(url.searchParams.get("utm_campaign")).toBe(search.includes("neet_dec") ? "neet_dec" : null);
+    }
+  });
+
+  it("drops click identifiers without advertising permission but keeps utm fields and never forwards the marker", () => {
+    const gated = withoutClickIds(paid);
+    const url = new URL(buildRankUpHandoff({ exam: "jee", search: gated, entryPath: "/jee-main-mock-test", cta: "hero" }));
+    for (const key of ["gclid", "gbraid", "wbraid", "fbclid", "rs_inbound"]) expect(url.searchParams.has(key)).toBe(false);
+    expect(url.searchParams.get("utm_source")).toBe("google");
+    expect(url.searchParams.get("utm_term")).toBe("jee mock");
+
+    const clickOnly = new URL(buildRankUpHandoff({ exam: "jee", search: withoutClickIds("?gclid=G1"), entryPath: "/jee-main-mock-test", cta: "hero" }));
+    expect(clickOnly.search).toBe("?rs_source=ranksarthi&rs_exam=jee&rs_entry_path=%2Fjee-main-mock-test&rs_cta=hero");
+    expect(withoutClickIds("")).toBe("");
+  });
+
+  it("still credits a visit with no campaign to Rank Sarthi", () => {
+    const url = new URL(buildRankUpHandoff({ exam: "jee", search: "", entryPath: "/jee-main-mock-test", cta: "hero" }));
+    expect(url.searchParams.get("utm_source")).toBe("ranksarthi");
+  });
+});
+
+describe("advertising tags never see personal fields in the address", () => {
+  it("removes personal fields and keeps campaign fields", async () => {
+    const { withoutPersonalFields } = await import("./ad-tags");
+    expect(withoutPersonalFields("?utm_source=google&email=a%40b.com&phone=99&Name=x&gclid=G1&score=120")).toBe(
+      "?utm_source=google&gclid=G1",
+    );
+    expect(withoutPersonalFields("?email=a%40b.com")).toBe("");
+  });
+});

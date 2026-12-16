@@ -5,6 +5,7 @@ import { site } from "@/content/site";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PublisherLockup } from "@/components/publisher/PublisherLockup";
 import { SocialLinks } from "@/components/SocialLinks";
+import { CookieSettingsButton } from "@/components/consent/CookieConsent";
 
 /**
  * The footer communicates the full information architecture. Visibility comes
@@ -54,6 +55,7 @@ export function SiteFooter() {
             d={destinations.nav("Site map", "/sitemap")}
             className="text-sm text-primary-foreground/70 transition-colors hover:text-gold"
           />
+          <CookieSettingsButton className="text-sm text-primary-foreground/70 transition-colors hover:text-gold" />
           <p className="text-xs font-bold uppercase text-gold">Preparation Intelligence</p>
         </div>
       </div>

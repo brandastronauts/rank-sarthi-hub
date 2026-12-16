@@ -16,6 +16,16 @@ const ATTRIBUTION_KEYS = new Set([
   "fbclid",
 ]);
 
+/** Advertising click identifiers: forwarded and kept only with advertising permission. */
+const CLICK_ID_KEYS = new Set(["gclid", "gbraid", "wbraid", "msclkid", "fbclid"]);
+
+/**
+ * Internal marker, never forwarded: the visit arrived from a campaign whose
+ * click identifier was withheld, so it must not be relabelled as a Rank
+ * Sarthi referral.
+ */
+const INBOUND_MARKER = "rs_inbound";
+
 /** Controlled rs_cta vocabulary shared with the RankUp team. */
 export const RS_CTA_VALUES = ["header", "hero", "sticky", "section", "final", "pricing", "offer"] as const;
 export type RsCta = (typeof RS_CTA_VALUES)[number];
@@ -92,11 +102,14 @@ export function buildRankUpHandoff({
 
   const entry = normaliseEntryPath(entryPath);
   const rsCta = normaliseCta(cta);
+  const inboundCampaign =
+    inbound.get(INBOUND_MARKER) === "1" || [...inbound].some(([key, value]) => ATTRIBUTION_KEYS.has(key) && !!value);
 
-  // RankUp records attribution from utm_* only. A visit that arrived without
-  // its own campaign source is credited to Rank Sarthi, by button and page;
-  // an inbound campaign (an ad, a coupon link) is never mixed with ours.
-  if (!destination.searchParams.has("utm_source")) {
+  // RankUp records attribution from utm_* only. Only a visit that arrived with
+  // no campaign of its own is credited to Rank Sarthi, by button and page. An
+  // inbound campaign (an ad, a coupon link) is never mixed with or replaced by
+  // ours, even when it carries only a click identifier or a partial utm set.
+  if (!destination.searchParams.has("utm_source") && !inboundCampaign) {
     destination.searchParams.set("utm_source", "ranksarthi");
     if (!destination.searchParams.has("utm_medium")) destination.searchParams.set("utm_medium", rsCta);
     if (!destination.searchParams.has("utm_campaign")) destination.searchParams.set("utm_campaign", campaignFor(entry));
@@ -123,7 +136,7 @@ function campaignFor(entryPath: string): string {
 export function pickAttribution(search: string): string {
   const kept = new URLSearchParams();
   for (const [key, value] of new URLSearchParams(search)) {
-    if (ATTRIBUTION_KEYS.has(key) && value) kept.set(key, value);
+    if ((ATTRIBUTION_KEYS.has(key) || key === INBOUND_MARKER) && value) kept.set(key, value);
   }
   const out = kept.toString();
   return out ? `?${out}` : "";
@@ -131,20 +144,45 @@ export function pickAttribution(search: string): string {
 
 const ATTRIBUTION_STORE_KEY = "rs-attribution";
 
+let clickIdsAllowed = false;
+/** Set from the visitor's advertising choice (src/lib/ad-tags.ts). Off until allowed. */
+export function setClickIdPermission(allowed: boolean) {
+  clickIdsAllowed = allowed;
+}
+
+/** Drops click identifiers, leaving the marker that a campaign was present. */
+export function withoutClickIds(search: string): string {
+  const kept = new URLSearchParams();
+  let any = false;
+  for (const [key, value] of new URLSearchParams(search)) {
+    if (key === INBOUND_MARKER || !value) continue;
+    any = true;
+    if (!CLICK_ID_KEYS.has(key)) kept.set(key, value);
+  }
+  if (!any) return "";
+  kept.set(INBOUND_MARKER, "1");
+  return `?${kept.toString()}`;
+}
+
 /**
  * Campaign parameters for a handoff: the current address when it carries any,
- * otherwise the ones this visit arrived with. Kept for the browser session
- * only, and never holds personal information.
+ * otherwise the ones this visit arrived with. utm fields always travel; click
+ * identifiers travel and are kept only with advertising permission. Held for
+ * the browser session only, and never holds personal information.
  */
 export function attributionSearch(): string {
   if (typeof window === "undefined") return "";
-  const current = pickAttribution(window.location.search);
+  const gate = (search: string) => (clickIdsAllowed || !search ? search : withoutClickIds(search));
+  const current = gate(pickAttribution(window.location.search));
   try {
     if (current) {
       window.sessionStorage.setItem(ATTRIBUTION_STORE_KEY, current);
       return current;
     }
-    return window.sessionStorage.getItem(ATTRIBUTION_STORE_KEY) ?? "";
+    const stored = window.sessionStorage.getItem(ATTRIBUTION_STORE_KEY) ?? "";
+    const allowed = gate(stored);
+    if (allowed !== stored) window.sessionStorage.setItem(ATTRIBUTION_STORE_KEY, allowed);
+    return allowed;
   } catch {
     return current;
   }

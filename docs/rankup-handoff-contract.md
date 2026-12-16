@@ -17,7 +17,7 @@ Audience: RankUp technical team. Status: frozen (change only with an approved bu
 Handoffs never land on a RankUp homepage. Every "start" button (diagnostic CTAs, exam-page product buttons) goes to `/signup`; the "Log in" button opens the same exam chooser and goes to `/login`. All of them use one helper (`buildRankUpHandoff`, paths in `RANKUP_PATHS`), so links cannot drift.
 
 ## Incoming marketing fields (preserved exactly, never overwritten)
-`utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content`, `utm_id`, and click IDs `gclid`, `gbraid`, `wbraid`, `msclkid`, `fbclid`. Every other inbound parameter is dropped.
+`utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content`, `utm_id` always. Click IDs `gclid`, `gbraid`, `wbraid`, `msclkid`, `fbclid` only when the visitor has allowed advertising on Rank Sarthi. Every other inbound parameter is dropped.
 
 ## Rank Sarthi fields (always added)
 | Field | Value |
@@ -27,8 +27,8 @@ Handoffs never land on a RankUp homepage. Every "start" button (diagnostic CTAs,
 | `rs_entry_path` | Rank Sarthi page path where the click happened (no query/hash), e.g. `/`, `/jee` |
 | `rs_cta` | `header` \| `hero` \| `sticky` \| `section` \| `final` \| `pricing` \| `offer` |
 
-## Rank Sarthi utm fields (added only when the visit has no `utm_source`)
-RankUp's sites record attribution from `utm_*` only, so a visitor who reached Rank Sarthi without a campaign of their own is credited to Rank Sarthi:
+## Rank Sarthi utm fields (added only when the visit has no campaign field at all)
+RankUp's sites record attribution from `utm_*` only, so a visitor who reached Rank Sarthi without any campaign is credited to Rank Sarthi:
 
 | Field | Value |
 |-------|-------|
@@ -36,7 +36,7 @@ RankUp's sites record attribution from `utm_*` only, so a visitor who reached Ra
 | `utm_medium` | the `rs_cta` value: where on the page the button was |
 | `utm_campaign` | the entry path as a slug: `home` for `/`, `jee-physics` for `/jee/physics` |
 
-If the visit already carries a `utm_source` (an ad, a coupon link), none of these are added and the inbound campaign stays exactly as it arrived.
+If the visit carries any utm field or click ID (an ad, a coupon link), none of these are added and the inbound campaign stays exactly as it arrived, even when it has no `utm_source` (for example Google auto-tagging with only `gclid`).
 
 ## Coupon redeem links (`/offers`)
 The offers page lists each platform's public coupons (see `docs/public-coupons.md`). Its "Apply" button uses the same helper with `rs_cta=offer`, sent to the platform's `/redeem` path:
@@ -68,6 +68,7 @@ https://neetrankup.com/signup?utm_source=ranksarthi&utm_medium=sticky&utm_campai
 
 ## Event ownership
 - **Rank Sarthi emits** (to `dataLayer`/analytics only where configured): `diagnostic_cta_click`, `exam_chooser_view`, `exam_selected`, `rankup_handoff`, each with `intent` = `start` | `login`.
+- Conversion events (registration, diagnostic, purchase) are specified in `docs/rankup-conversion-tracking.md`.
 - **RankUp owns:** Rank Sarthi arrival, signup completed, diagnostic started/completed, result viewed, plan viewed, purchase completed. Rank Sarthi does not track these.
 
 ## RankUp dependencies (external)

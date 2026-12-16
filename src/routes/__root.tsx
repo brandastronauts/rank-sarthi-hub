@@ -10,6 +10,11 @@ import {
 import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { CookieConsent, CookieSettingsButton } from "@/components/consent/CookieConsent";
+
+/** Google Consent Mode defaults; must stay the first script in the head. */
+const CONSENT_DEFAULTS = "window.consentAskEverywhere = false;\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag() {\n  dataLayer.push(arguments);\n}\nvar outsideConsentRegions = window.consentAskEverywhere === true ? \"denied\" : \"granted\";\ngtag(\"consent\", \"default\", {\n  analytics_storage: outsideConsentRegions,\n  ad_storage: outsideConsentRegions,\n  ad_user_data: outsideConsentRegions,\n  ad_personalization: outsideConsentRegions,\n});\ngtag(\"consent\", \"default\", {\n  analytics_storage: \"denied\",\n  ad_storage: \"denied\",\n  ad_user_data: \"denied\",\n  ad_personalization: \"denied\",\n  wait_for_update: 500,\n  region:\n    \"AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH,RE,GP,MQ,GF,YT,MF,AX,CA-QC\".split(\n      \",\",\n    ),\n});\n(function () {\n  var signals = {\n    analytics: [\"analytics_storage\"],\n    advertising: [\"ad_storage\", \"ad_user_data\", \"ad_personalization\"],\n  };\n  for (var purpose in signals) {\n    var choice = null;\n    try {\n      var saved = JSON.parse(localStorage.getItem(\"cookie_consent_\" + purpose) || \"null\");\n      if (\n        saved &&\n        (saved.choice === \"denied\" || (saved.choice === \"granted\" && Date.now() - saved.at < 365 * 86400000))\n      ) {\n        choice = saved.choice;\n      }\n    } catch (e) {}\n    if (navigator.globalPrivacyControl === true) choice = \"denied\";\n    if (!choice) continue;\n    var update = {};\n    signals[purpose].forEach(function (signal) {\n      update[signal] = choice;\n    });\n    gtag(\"consent\", \"update\", update);\n  }\n})();\n";
+
 
 function NotFoundComponent() {
   return (
@@ -28,6 +33,7 @@ function NotFoundComponent() {
             Go home
           </Link>
         </div>
+        <CookieSettingsButton className="mt-6 text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground" />
       </div>
     </div>
   );
@@ -63,6 +69,7 @@ function ErrorComponent({ error, reset }: import("@tanstack/react-router").Error
             Go home
           </a>
         </div>
+        <CookieSettingsButton className="mt-6 text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground" />
       </div>
     </div>
   );
@@ -70,16 +77,8 @@ function ErrorComponent({ error, reset }: import("@tanstack/react-router").Error
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    scripts: [
-      {
-        children:
-          "window.dataLayer = window.dataLayer || []; function gtag(){window.dataLayer.push(arguments);} gtag('js', new Date());",
-      },
-      {
-        async: true,
-        src: "https://www.googletagmanager.com/gtm.js?id=GTM-T3WW3M7W",
-      },
-    ],
+    // Consent defaults only. Advertising tags are loaded by src/lib/ad-tags.ts once the visitor's choice allows them.
+    scripts: [{ children: CONSENT_DEFAULTS }],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -121,7 +120,9 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        {/* One hydrated wrapper, so the privacy dialog can hide the page behind it. */}
+        <div className="contents">{children}</div>
+        <CookieConsent />
         <Scripts />
       </body>
     </html>

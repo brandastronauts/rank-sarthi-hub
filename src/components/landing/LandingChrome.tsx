@@ -10,6 +10,7 @@ import { attributionSearch, buildRankUpHandoff, isOnboardingOpen, RANKUP_PATHS }
 import { emitAcquisitionEvent } from "@/lib/acquisition-analytics";
 import type { LandingPageConfig, LandingSectionId } from "@/content/landing/types";
 import { COMPACT_BTN, Cta, mainCta, PRIMARY_BTN } from "./cta";
+import { CookieSettingsButton } from "@/components/consent/CookieConsent";
 
 const NAV: { section: LandingSectionId; id: string; label: string }[] = [
   { section: "diagnostic", id: "benefits", label: "Benefits" },
@@ -43,6 +44,12 @@ function StudentLogin({ config }: { config: LandingPageConfig }) {
     <a
       href={build("")}
       className="hidden min-h-11 items-center rounded-lg px-3 text-sm font-semibold text-primary-foreground/85 hover:bg-white/10 hover:text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold sm:inline-flex"
+      onAuxClick={(event) => {
+        event.currentTarget.href = build(attributionSearch());
+      }}
+      onContextMenu={(event) => {
+        event.currentTarget.href = build(attributionSearch());
+      }}
       onClick={(event) => {
         event.currentTarget.href = build(attributionSearch());
         emitAcquisitionEvent("rankup_handoff", {
@@ -150,6 +157,9 @@ export function LandingFooter() {
                 <CtaLink d={d} className="inline-flex min-h-8 items-center text-primary-foreground/90 hover:text-gold" />
               </li>
             ))}
+            <li>
+              <CookieSettingsButton className="inline-flex min-h-8 items-center text-primary-foreground/90 hover:text-gold" />
+            </li>
           </ul>
         </nav>
       </div>
