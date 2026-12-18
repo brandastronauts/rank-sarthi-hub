@@ -195,6 +195,10 @@ Browser settings may also allow you to control or delete certain cookies.
 
 ### Website analytics
 
+On the version of this website hosted on Lovable, Lovable also provides
+website visit and click analytics. This provider disclosure does not change
+your separate analytics and advertising choices in **Cookie settings**.
+
 With your analytics permission, ranksarthi.com uses Google Analytics 4 to
 measure page visits and actions such as selecting an examination, opening
 resources and continuing to a RankUp site. Google Analytics may use cookies.

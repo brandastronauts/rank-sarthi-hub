@@ -14,13 +14,13 @@ const POLICY_PATH = "/privacy-policy";
 const ROWS: { purpose: Purpose; title: string; text: string }[] = [
   {
     purpose: "analytics",
-    title: "Analytics, provided by Lovable and Google Analytics",
+    title: "Analytics & Performance",
     text: "Measures page visits and clicks on the site so we can improve it. Google Analytics uses cookies after you allow analytics.",
   },
   {
     purpose: "advertising",
-    title: "Advertising, provided by Google and Meta",
-    text: "Uses cookies to measure which advertisements bring students to Rank Sarthi, and carries the advertisement's click reference to the RankUp sign-up page.",
+    title: "Advertising & Marketing",
+    text: "Google and Meta use cookies to measure which advertisements bring students to Rank Sarthi, and carry the advertisement's click reference to the RankUp sign-up page.",
   },
 ];
 
