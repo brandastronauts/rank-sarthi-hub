@@ -68,7 +68,7 @@ function storedAnswer(purpose: Purpose): { choice: Choice; stale: boolean } | nu
   try {
     const saved = JSON.parse(localStorage.getItem(keyOf(purpose)) ?? "null");
     const choice = saved?.choice;
-    if ((choice !== "granted" && choice !== "denied") || typeof saved.at !== "number") return null;
+    if ((choice !== "granted" && choice !== "denied") || typeof saved.at !== "number" || !Number.isFinite(saved.at) || saved.at > Date.now() || saved.at <= 0) return null;
     return { choice, stale: Date.now() - saved.at >= MAX_AGE_DAYS[choice as Choice] * DAY_MS };
   } catch {
     return null;
@@ -103,8 +103,9 @@ export async function canTrack(purpose: Purpose): Promise<boolean> {
 export function applySignals(purpose: Purpose, choice: Choice) {
   if (!isPurpose(purpose)) return;
   if (globalPrivacyControl()) choice = "denied";
-  if (purpose === "advertising" && choice === "denied") gtag("set", "user_data", null);
-  gtag("consent", "update", Object.fromEntries(PURPOSES[purpose].map((signal) => [signal, choice])));
+  if (purpose === "advertising") gtag("set", "user_data", null);
+  // Advertising permission is measurement only, never ad personalization or matching.
+  gtag("consent", "update", Object.fromEntries(PURPOSES[purpose].map((signal) => [signal, signal === "ad_personalization" || signal === "ad_user_data" ? "denied" : choice])));
 }
 
 function restoreChoices(purposes: Purpose[]) {

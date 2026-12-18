@@ -71,6 +71,7 @@ export function CtaLink({
             cta,
             intent: "start",
             destination_origin: new URL(d.href).origin,
+            destination_path: new URL(d.href).pathname,
           });
         }}
       >

@@ -4,6 +4,8 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Switch } from "@/components/ui/switch";
 import { needsAnswer, onConsentChange, readChoice, saveChoices, type Purpose } from "@/lib/consent";
 import { startAdTags } from "@/lib/ad-tags";
+import { startGa4, noteGa4Route } from "@/lib/ga4";
+import { getAnalyticsConfig } from "@/lib/analytics-config.functions";
 
 const PURPOSES: Purpose[] = ["analytics", "advertising"];
 const OPEN_EVENT = "open-cookie-settings";
@@ -12,8 +14,8 @@ const POLICY_PATH = "/privacy-policy";
 const ROWS: { purpose: Purpose; title: string; text: string }[] = [
   {
     purpose: "analytics",
-    title: "Analytics, provided by Lovable",
-    text: "Measures clicks on the site so we can improve it.",
+    title: "Analytics, provided by Lovable and Google Analytics",
+    text: "Measures page visits and clicks on the site so we can improve it. Google Analytics uses cookies after you allow analytics.",
   },
   {
     purpose: "advertising",
@@ -71,12 +73,18 @@ export function CookieConsent() {
   }, []);
 
   useEffect(() => {
+    noteGa4Route(pathname);
+  }, [pathname]);
+
+  useEffect(() => {
     const stopTags = startAdTags();
+    const stopGa4 = startGa4(getAnalyticsConfig);
     check();
     const stopConsent = onConsentChange(check);
     window.addEventListener(OPEN_EVENT, showSettings);
     return () => {
       stopTags();
+      stopGa4();
       stopConsent();
       window.removeEventListener(OPEN_EVENT, showSettings);
     };

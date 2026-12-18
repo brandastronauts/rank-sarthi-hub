@@ -1,5 +1,5 @@
 
-**Last updated: 16 December 2026**
+**Last updated: 18 December 2026**
 
 This Privacy Policy explains how **RANKSARTHI- NEW GEN PRIVATE LIMITED**
 ("Rank Sarthi", "we", "us" or "our") collects, uses, stores and protects
@@ -192,6 +192,22 @@ Where legally required, consent mechanisms may be used for non-essential
 cookies or analytics technologies.
 
 Browser settings may also allow you to control or delete certain cookies.
+
+### Website analytics
+
+With your analytics permission, ranksarthi.com uses Google Analytics 4 to
+measure page visits and actions such as selecting an examination, opening
+resources and continuing to a RankUp site. Google Analytics may use cookies.
+We send the site name, page paths without query strings, a sanitised referring
+page and limited examination, button and destination details. We do not send
+student names, emails, phone numbers, identity, scores or answers in these
+events. A button click is not recorded as a completed registration or purchase.
+Analytics and advertising have separate choices in **Cookie settings**.
+Google signals, advertising personalisation and user-provided data collection
+are disabled in this site's analytics setup. Analytics does not load for a
+visitor identified to this website as a minor. The policy and process for
+identifying minors and obtaining any required guardian consent remain subject
+to review.
 
 ### Advertising measurement
 

@@ -1,4 +1,5 @@
 import { platformOrigins } from "@/content/site";
+import { safeAttributionValue } from "./tracking-policy";
 
 export type DiagnosticExam = "jee" | "neet" | "nda";
 
@@ -96,9 +97,11 @@ export function buildRankUpHandoff({
     fixed.add(key);
   }
   for (const [key, value] of inbound) {
-    if (ATTRIBUTION_KEYS.has(key) && value && !fixed.has(key))
+    if (ATTRIBUTION_KEYS.has(key) && value && safeAttributionValue(value) && !fixed.has(key))
       destination.searchParams.set(key, value);
   }
+  const linker = inbound.get("_gl");
+  if (linker && validLinker(linker)) destination.searchParams.set("_gl", linker);
 
   const entry = normaliseEntryPath(entryPath);
   const rsCta = normaliseCta(cta);
@@ -136,7 +139,7 @@ function campaignFor(entryPath: string): string {
 export function pickAttribution(search: string): string {
   const kept = new URLSearchParams();
   for (const [key, value] of new URLSearchParams(search)) {
-    if ((ATTRIBUTION_KEYS.has(key) || key === INBOUND_MARKER) && value) kept.set(key, value);
+    if ((ATTRIBUTION_KEYS.has(key) || key === INBOUND_MARKER) && value && safeAttributionValue(value)) kept.set(key, value);
   }
   const out = kept.toString();
   return out ? `?${out}` : "";
@@ -145,6 +148,9 @@ export function pickAttribution(search: string): string {
 const ATTRIBUTION_STORE_KEY = "rs-attribution";
 
 let clickIdsAllowed = false;
+let analyticsLinkerAllowed = false;
+export function setAnalyticsLinkerPermission(allowed: boolean) { analyticsLinkerAllowed = allowed; }
+function validLinker(value: string): boolean { return value.length <= 2048 && /^[a-z0-9_*.-]+$/i.test(value); }
 /** Set from the visitor's advertising choice (src/lib/ad-tags.ts). Off until allowed. */
 export function setClickIdPermission(allowed: boolean) {
   clickIdsAllowed = allowed;
@@ -172,18 +178,26 @@ export function withoutClickIds(search: string): string {
  */
 export function attributionSearch(): string {
   if (typeof window === "undefined") return "";
+  const linker = new URLSearchParams(window.location.search).get("_gl");
+  // Page-local linker only: never persist it or replay one from another route.
+  const withLinker = (search: string) => {
+    if (!analyticsLinkerAllowed || !linker || !validLinker(linker)) return search;
+    const params = new URLSearchParams(search);
+    params.set("_gl", linker);
+    return `?${params.toString()}`;
+  };
   const gate = (search: string) => (clickIdsAllowed || !search ? search : withoutClickIds(search));
   const current = gate(pickAttribution(window.location.search));
   try {
     if (current) {
       window.sessionStorage.setItem(ATTRIBUTION_STORE_KEY, current);
-      return current;
+      return withLinker(current);
     }
     const stored = window.sessionStorage.getItem(ATTRIBUTION_STORE_KEY) ?? "";
     const allowed = gate(stored);
     if (allowed !== stored) window.sessionStorage.setItem(ATTRIBUTION_STORE_KEY, allowed);
-    return allowed;
+    return withLinker(allowed);
   } catch {
-    return current;
+    return withLinker(current);
   }
 }

@@ -138,3 +138,9 @@
 - [x] Consent banner, consent-gated Google tag and Meta Pixel, attribution fix on RankUp links
 - [ ] Portal team: tags, CompleteRegistration, diagnostic and Purchase events on JeeRankUp / NeetRankUp (docs/rankup-conversion-tracking.md) — waits on Prashant
 - [ ] Receipt checks in Google Tag Assistant and Meta Test Events — waits on publishing and on account access
+
+## GA4 — preview only
+- [x] Add one analytics-consent-gated GA4 setup and safe explicit route/events; keep GTM/Ads/Meta unchanged
+- [x] Test reject, analytics-only, accept, withdrawal, SPA duplicates, event fields and portal attribution; run regression tests
+- [x] Report account settings, minor-policy review and own-server deployment prerequisites (no publishing) — docs/ga4-implementation.md
+- [ ] Client/Prashant: verify Enhanced measurement/GTM duplicates, review minor policy, deploy after approval, then confirm GA4 receipt (external account/host access required)

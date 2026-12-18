@@ -46,7 +46,8 @@ const ROLE_EVENT: Record<CtaRole, AcquisitionEvent> = {
 /** One event per click for the button's role, plus one when it leaves for RankUp. */
 export function trackLandingClick(config: LandingPageConfig, role: CtaRole, position: RsCta, cta: LandingCta, d: Destination) {
   const exam = (cta.action.type === "signup" ? cta.action.exam : undefined) ?? config.exam;
-  const base = { landing_page: config.campaign, cta: position, cta_label: cta.label, ...(exam ? { exam } : {}) };
+  const target = d.kind === "external" ? new URL(d.href) : null;
+  const base = { landing_page: config.campaign, cta: position, cta_label: cta.label, ...(exam ? { exam } : {}), ...(target ? { destination_origin: target.origin, destination_path: target.pathname } : {}) };
   emitAcquisitionEvent(ROLE_EVENT[role], base);
   if (d.kind === "external" && d.handoff) {
     emitAcquisitionEvent("outbound_rankup_click", { ...base, destination_origin: new URL(d.href).origin });
