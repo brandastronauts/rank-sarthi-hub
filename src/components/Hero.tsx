@@ -29,15 +29,15 @@ export function Hero() {
               <span className="h-px w-10 bg-gold" aria-hidden="true" />
               Preparation Intelligence
             </p>
-            <h1 className="mt-5 max-w-4xl text-5xl font-bold leading-none sm:text-6xl lg:text-7xl">
+            <h1 className="mt-5 max-w-4xl text-[2.75rem] font-bold leading-none sm:text-[3.5rem] lg:text-[4rem]">
               Your rank has
               <br />
               <span className="text-gold">a reason.</span>
             </h1>
-            <p className="mt-3 font-display text-lg font-semibold text-gold sm:mt-4 sm:text-2xl">
+            <p className="mt-3 font-display text-xl font-semibold text-gold sm:mt-4 sm:text-2xl">
               Every Arjuna Deserves a Sarthi.
             </p>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-primary-foreground/80">
               Find out where you&rsquo;re losing marks and what to work on next for JEE and NEET. Free NDA resources are on Rank Sarthi too.
             </p>
 
