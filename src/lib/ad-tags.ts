@@ -1,11 +1,11 @@
 import { applySignals, canTrack, onConsentChange, readChoice } from "@/lib/consent";
 import { attributionSearch, setClickIdPermission } from "@/lib/acquisition";
-import { ensureGoogleStarted, safeAttributionValue, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
+import { ensureGoogleStarted, knownMinor, safeAttributionValue, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
 
 /**
- * Advertising tags for the marketing site. GTM loads on every page with
- * Consent Mode; the Meta Pixel loads only once the visitor's advertising
- * choice allows it. Registrations, diagnostics and
+ * Advertising tags for the marketing site. GTM (with Consent Mode) and the
+ * Meta Pixel load on every page from the root head; an explicit advertising
+ * refusal revokes the Pixel. Registrations, diagnostics and
  * purchases are never reported from this site: they happen on the RankUp
  * sites (docs/rankup-conversion-tracking.md).
  */
@@ -108,14 +108,28 @@ async function sync() {
   if (allowed) {
     scrubAddress();
     if (readChoice("advertising") === null) applySignals("advertising", "granted");
-    loadMetaPixel();
-    return;
   }
-  if (metaActive) {
+  // The Pixel runs from the root head before any choice; only an explicit refusal (or a known minor) stops it.
+  if (readChoice("advertising") === "denied" || knownMinor()) {
     (window as TagWindow).fbq?.("consent", "revoke");
     metaActive = false;
+  } else {
+    loadMetaPixel();
   }
   // GTM stays loaded; a withdrawal reaches its Google tags as a Consent Mode update (src/lib/consent.ts).
+}
+
+let lastMetaRoute = "";
+/** In-app navigation does not reload the page, so each new route is a Meta PageView of its own. */
+export function noteAdRoute(pathname: string) {
+  if (!lastMetaRoute) {
+    // The first page's PageView is sent by the head snippet.
+    lastMetaRoute = pathname;
+    return;
+  }
+  if (pathname === lastMetaRoute) return;
+  lastMetaRoute = pathname;
+  if (metaActive) (window as TagWindow).fbq?.("track", "PageView");
 }
 
 /** Starts the tags when allowed and follows later changes; returns the unsubscribe. */
@@ -133,7 +147,7 @@ const META_FIELDS = ["exam", "cta", "entry_path", "landing_page", "intent"] as c
 
 export function sendAdEngagement(event: string, properties: Record<string, unknown>): boolean {
   const name = META_ENGAGEMENT[event];
-  if (!name || !metaActive || typeof window === "undefined" || !trackingAllowed("advertising")) return false;
+  if (!name || !metaActive || typeof window === "undefined") return false;
   const data: Record<string, string> = {};
   for (const field of META_FIELDS) {
     const value = properties[field];

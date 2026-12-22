@@ -3,7 +3,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { Switch } from "@/components/ui/switch";
 import { needsAnswer, onConsentChange, readChoice, saveChoices, type Purpose } from "@/lib/consent";
-import { startAdTags } from "@/lib/ad-tags";
+import { noteAdRoute, startAdTags } from "@/lib/ad-tags";
 import { startGa4, noteGa4Route } from "@/lib/ga4";
 import { getAnalyticsConfig } from "@/lib/analytics-config.functions";
 
@@ -74,6 +74,7 @@ export function CookieConsent() {
 
   useEffect(() => {
     noteGa4Route(pathname);
+    noteAdRoute(pathname);
   }, [pathname]);
 
   useEffect(() => {
