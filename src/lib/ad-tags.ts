@@ -11,6 +11,7 @@ import { ensureGoogleStarted, knownMinor, safeAttributionValue, safeTrackingUrl,
  */
 export const GOOGLE_TAG_ID = "GTM-T3WW3M7W";
 export const GOOGLE_ADS_ID = "AW-18636371343";
+export const GA4_MEASUREMENT_ID = "G-HXSCG21B8T";
 export const META_PIXEL_ID = "1472682541666590";
 
 type Fbq = ((...args: unknown[]) => void) & {

@@ -1,7 +1,7 @@
-import { onConsentChange } from "./consent";
+import { onConsentChange, readChoice } from "./consent";
 import { attributionSearch, setAnalyticsLinkerPermission } from "./acquisition";
 import { scrubAddress } from "./ad-tags";
-import { GA4_EVENTS, ensureGoogleStarted, landingForPath, reloadTrackingPage, safeGa4Fields, safeTrackingPath, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
+import { GA4_EVENTS, ensureGoogleStarted, knownMinor, landingForPath, safeGa4Fields, safeTrackingPath, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
 
 type Host = Window & { gtag?: (...args: unknown[]) => void };
 let measurementId: string | null = null;
@@ -12,6 +12,13 @@ let lastViewedRoute = "";
 let previousLocation = "";
 let pending: Promise<void> | null = null;
 function command(...args: unknown[]) { (window as Host).gtag?.(...args); }
+/**
+ * GA4 loads on every page from the root head and runs under Consent Mode before a choice, like GTM.
+ * Only an explicit analytics refusal or a known minor stops it.
+ */
+function measuring(): boolean {
+  return typeof window !== "undefined" && !knownMinor() && readChoice("analytics") !== "denied";
+}
 function locationFields() {
   // Keep approved campaign labels without putting the raw query in page_location.
   const campaign: Record<string, string> = {};
@@ -29,13 +36,17 @@ function locationFields() {
   };
 }
 function send(event: string, properties: Record<string, unknown> = {}) {
-  if (!active || !measurementId || !trackingAllowed("analytics")) return false;
+  if (!active || !measurementId || !measuring()) return false;
   command("event", event, { ...safeGa4Fields(properties), ...locationFields(), send_to: measurementId });
   return true;
 }
+/**
+ * Page views come from Google itself: the head gtag config sends the first one and the stream's
+ * Enhanced measurement sends one per in-app (history) navigation. Sending them here as well
+ * counted every page twice. This adds only the landing-page event.
+ */
 function viewRoute() {
-  if (!active || !route || route === lastViewedRoute) return;
-  if (!send("page_view")) return;
+  if (!active || !route || route === lastViewedRoute || !measuring()) return;
   lastViewedRoute = route;
   const landing = landingForPath(route);
   if (landing) send("landing_page_view", { ...landing, entry_path: route });
@@ -51,19 +62,18 @@ export function noteGa4Route(pathname: string) {
 export function startGa4(getConfig: () => Promise<{ measurementId: string | null }>): () => void {
   let disposed = false;
   const sync = async () => {
-    const allowed = trackingAllowed("analytics");
-    setAnalyticsLinkerPermission(allowed);
-    if (!allowed) {
+    // Cross-domain linker ids travel only with an explicit analytics grant.
+    setAnalyticsLinkerPermission(trackingAllowed("analytics"));
+    if (!measuring()) {
       active = false;
       if (measurementId) (window as unknown as Record<string, unknown>)[`ga-disable-${measurementId}`] = true;
-      if (configured) reloadTrackingPage();
       return;
     }
     if (!measurementId) {
       pending ??= getConfig().then((config) => { measurementId = config.measurementId; }).catch(() => {}).finally(() => { pending = null; });
       await pending;
     }
-    if (disposed || !trackingAllowed("analytics") || !measurementId) return;
+    if (disposed || !measuring() || !measurementId) return;
     scrubAddress();
     (window as unknown as Record<string, unknown>)[`ga-disable-${measurementId}`] = false;
     if (!configured) {

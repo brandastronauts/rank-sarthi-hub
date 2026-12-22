@@ -38,15 +38,15 @@ describe("consent-gated GA4", () => {
     ga.noteGa4Route("/jee-main-mock-test");
     ga.startGa4(async () => ({ measurementId: "G-TESTONLY" }));
     expect(commands.filter((a) => a[0] === "config")).toHaveLength(1);
-    expect(events("page_view")).toHaveLength(1); expect(events("landing_page_view")).toHaveLength(1);
+    expect(events("page_view")).toHaveLength(0); expect(events("landing_page_view")).toHaveLength(1);
     expect(commands.find((a) => a[0] === "config")?.[2]).toMatchObject({ send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false, user_id: null, user_data: null });
     expect(scripts[0]?.src).toContain("/gtag/js?");
   });
-  it("counts actual SPA route changes once, including a return to an earlier page", async () => {
+  it("leaves page views to Google and sends landing events once per actual route change", async () => {
     state.analytics = "granted"; const ga = await start(); await vi.waitFor(() => expect(scripts).toHaveLength(1));
     host.location.pathname = "/about"; ga.noteGa4Route("/about"); ga.noteGa4Route("/about");
     host.location.pathname = "/jee-main-mock-test"; ga.noteGa4Route("/jee-main-mock-test");
-    expect(events("page_view")).toHaveLength(3); expect(events("landing_page_view")).toHaveLength(2);
+    expect(events("page_view")).toHaveLength(0); expect(events("landing_page_view")).toHaveLength(2);
   });
   it("sends every requested engagement event with only bounded nonpersonal fields", async () => {
     state.analytics = "granted"; const ga = await start(); await vi.waitFor(() => expect(scripts).toHaveLength(1));
@@ -62,16 +62,20 @@ describe("consent-gated GA4", () => {
     state.analytics = "granted"; state.advertising = "granted"; host.rankSarthiKnownMinor = true;
     const ga = await start(); expect(scripts).toHaveLength(0); expect(ga.sendGa4Engagement("rankup_handoff", {})).toBe(false);
   });
-  it("withdrawal immediately blocks sends, disables GA and requests a clean reload", async () => {
+  it("withdrawal immediately blocks sends and disables GA", async () => {
     state.analytics = "granted"; const ga = await start(); await vi.waitFor(() => expect(scripts).toHaveLength(1));
     state.analytics = "denied"; for (const listener of state.listeners) listener();
     expect(ga.sendGa4Engagement("rankup_handoff", {})).toBe(false);
-    expect(host.location.reload).toHaveBeenCalled(); expect((host as unknown as Record<string, unknown>)["ga-disable-G-TESTONLY"]).toBe(true);
+    expect((host as unknown as Record<string, unknown>)["ga-disable-G-TESTONLY"]).toBe(true);
+  });
+  it("measures before any choice, under Consent Mode", async () => {
+    (state as Record<string, unknown>)["analytics"] = null; const ga = await start(); await vi.waitFor(() => expect(scripts).toHaveLength(1));
+    expect(events("landing_page_view")).toHaveLength(1); expect(ga.sendGa4Engagement("primary_cta_click", { cta: "hero" })).toBe(true);
   });
   it("does not replay clicks made before consent or after withdrawal", async () => {
     const ga = await start(); ga.sendGa4Engagement("primary_cta_click", { cta: "hero" });
     state.analytics = "granted"; for (const listener of state.listeners) listener(); await vi.waitFor(() => expect(scripts).toHaveLength(1));
-    expect(events("primary_cta_click")).toHaveLength(0); expect(events("page_view")).toHaveLength(1);
+    expect(events("primary_cta_click")).toHaveLength(0); expect(events("landing_page_view")).toHaveLength(1);
   });
   it("maps existing non-GA exam_selected producers to GA4 exam_selection", async () => {
     state.analytics = "granted"; const ga = await start(); await vi.waitFor(() => expect(scripts).toHaveLength(1));

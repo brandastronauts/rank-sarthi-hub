@@ -11,7 +11,7 @@ import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { CookieConsent, CookieSettingsButton } from "@/components/consent/CookieConsent";
-import { GOOGLE_TAG_ID, META_PIXEL_ID } from "@/lib/ad-tags";
+import { GA4_MEASUREMENT_ID, GOOGLE_ADS_ID, GOOGLE_TAG_ID, META_PIXEL_ID } from "@/lib/ad-tags";
 
 /** Google Consent Mode defaults; must stay the first script in the head. */
 const CONSENT_DEFAULTS = "window.consentAskEverywhere = true;\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag() {\n  dataLayer.push(arguments);\n}\nvar outsideConsentRegions = window.consentAskEverywhere === true ? \"denied\" : \"granted\";\ngtag(\"consent\", \"default\", {\n  analytics_storage: outsideConsentRegions,\n  ad_storage: outsideConsentRegions,\n  ad_user_data: outsideConsentRegions,\n  ad_personalization: outsideConsentRegions,\n});\ngtag(\"consent\", \"default\", {\n  analytics_storage: \"denied\",\n  ad_storage: \"denied\",\n  ad_user_data: \"denied\",\n  ad_personalization: \"denied\",\n  wait_for_update: 500,\n  region:\n    \"AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH,RE,GP,MQ,GF,YT,MF,AX,CA-QC\".split(\n      \",\",\n    ),\n});\n(function () {\n  var signals = {\n    analytics: [\"analytics_storage\"],\n    advertising: [\"ad_storage\", \"ad_user_data\", \"ad_personalization\"],\n  };\n  for (var purpose in signals) {\n    var choice = null;\n    try {\n      var saved = JSON.parse(localStorage.getItem(\"cookie_consent_\" + purpose) || \"null\");\n      if (\n        saved && typeof saved.at === \"number\" && Number.isFinite(saved.at) && saved.at > 0 && saved.at <= Date.now() &&\n        (saved.choice === \"denied\" || (saved.choice === \"granted\" && Date.now() - saved.at < 365 * 86400000))\n      ) {\n        choice = saved.choice;\n      }\n    } catch (e) {}\n    if (navigator.globalPrivacyControl === true) choice = \"denied\";\n    if (!choice) continue;\n    var update = {};\n    signals[purpose].forEach(function (signal) {\n      update[signal] = signal === \"ad_user_data\" || signal === \"ad_personalization\" ? \"denied\" : choice;\n    });\n    gtag(\"consent\", \"update\", update);\n  }\n})();\n";
@@ -80,7 +80,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     // Consent Mode defaults first, then Google Tag Manager and the Meta Pixel on every page. GTM's
     // Google tags follow the consent signals; an explicit refusal revokes the Pixel (src/lib/ad-tags.ts).
-    scripts: [{ children: CONSENT_DEFAULTS }, { children: GTM_SNIPPET }, { children: META_PIXEL_SNIPPET }],
+    scripts: [{ children: CONSENT_DEFAULTS }, { children: GTM_SNIPPET }, { children: GTAG_SNIPPET }, { children: META_PIXEL_SNIPPET }],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -118,6 +118,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 /** Standard Google Tag Manager loader, placed right after the Consent Mode defaults. */
 // Head scripts re-run on in-app navigation, so each snippet guards itself to run once per page load.
 const GTM_SNIPPET = `if(!window.__rsGtm){window.__rsGtm=true;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.dataset.googleTag='';j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GOOGLE_TAG_ID}');}`;
+
+/**
+ * Supplied Google tag (gtag.js) for GA4 and Google Ads. GA4 sends the first page view itself and the
+ * stream's Enhanced measurement counts in-app navigation; src/lib/ga4.ts adds only custom events.
+ */
+const GTAG_SNIPPET = `if(!window.__rsGtag){window.__rsGtag=true;(function(d){var j=d.createElement('script');j.async=true;j.dataset.rsGa4='';j.src='https://www.googletagmanager.com/gtag/js?id=${GA4_MEASUREMENT_ID}';d.head.appendChild(j);})(document);
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','${GA4_MEASUREMENT_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});
+gtag('config','${GOOGLE_ADS_ID}');}`;
 
 /**
  * Supplied Meta Pixel code. A saved refusal or Global Privacy Control revokes it before the first
