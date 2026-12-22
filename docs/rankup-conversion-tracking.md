@@ -23,11 +23,11 @@ IDs supplied by the business (not read from the accounts: neither Google Ads nor
 - `src/lib/consent.ts` stores one answer per purpose (`analytics`, `advertising`); the first `<head>` script sets Google Consent Mode defaults.
 - `src/components/consent/CookieConsent.tsx`: "Your privacy choices" dialog with **Reject all** / **Accept all** / **Cookie settings**; permanent "Cookie settings" control in both footers and on the 404 and error pages. On `/privacy-policy` it is a bottom panel so the policy can be read first.
 - The visitor is asked wherever a location lookup (`/cdn-cgi/trace`) says consent is required **or the lookup fails**. ranksarthi.com is served by its own nginx host where that lookup returns 404, so on ranksarthi.com every visitor is asked and no advertising tag loads before "Accept".
-- Global Privacy Control counts as a refusal. A withdrawal reloads the page so the already-loaded Google tag stops.
+- Global Privacy Control counts as a refusal. GTM is loaded on every page (root head, after the Consent Mode defaults); a withdrawal reaches its Google tags as a Consent Mode update, and the Meta Pixel is revoked.
 
 ### Tags (`src/lib/ad-tags.ts`)
 Loaded only when the advertising choice allows it, once per page:
-- Google: the existing `gtm.js?id=GTM-T3WW3M7W` (no second Google tag added).
+- Google: the existing `gtm.js?id=GTM-T3WW3M7W` (no second Google tag added), loaded from the root head before consent with Consent Mode defaults denied.
 - Meta Pixel `1472682541666590`, initialised with empty user data (no advanced matching) and `autoConfig` off (no automatic button/form detection).
 - Before either loads, personal-looking query fields (`email`, `phone`, `name`, `dob`, `score`, …) are removed from the address bar so a tag can never read them from the page URL.
 

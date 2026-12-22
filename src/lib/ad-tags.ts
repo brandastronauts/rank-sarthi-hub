@@ -1,10 +1,11 @@
 import { applySignals, canTrack, onConsentChange, readChoice } from "@/lib/consent";
 import { attributionSearch, setClickIdPermission } from "@/lib/acquisition";
-import { ensureGoogleStarted, reloadTrackingPage, safeAttributionValue, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
+import { ensureGoogleStarted, safeAttributionValue, safeTrackingUrl, trackingAllowed } from "./tracking-policy";
 
 /**
- * Advertising tags for the marketing site. Nothing here loads until the
- * visitor's advertising choice allows it. Registrations, diagnostics and
+ * Advertising tags for the marketing site. GTM loads on every page with
+ * Consent Mode; the Meta Pixel loads only once the visitor's advertising
+ * choice allows it. Registrations, diagnostics and
  * purchases are never reported from this site: they happen on the RankUp
  * sites (docs/rankup-conversion-tracking.md).
  */
@@ -21,21 +22,21 @@ type Fbq = ((...args: unknown[]) => void) & {
 };
 type TagWindow = Window & { gtag?: (...args: unknown[]) => void; fbq?: Fbq; _fbq?: Fbq };
 
-let googleLoaded = false;
+let googleConfigured = false;
 let metaActive = false;
 
-function loadGoogleTag() {
-  if (googleLoaded || document.querySelector("script[data-google-tag]")) return;
-  googleLoaded = true;
+/**
+ * GTM itself is loaded on every page by the root head (src/routes/__root.tsx), right after the
+ * Consent Mode defaults, so its Google tags follow the visitor's consent signals. This only gives
+ * those tags the safe page fields, once.
+ */
+function configureGoogleTag() {
+  if (googleConfigured) return;
+  googleConfigured = true;
   const host = window as TagWindow;
   host.gtag?.("set", "developer_id.dZjgwMW", true);
   host.gtag?.("set", { page_location: safeTrackingUrl(window.location.href), page_referrer: safeTrackingUrl(document.referrer), allow_ad_personalization_signals: false, allow_google_signals: false, user_data: null });
   ensureGoogleStarted();
-  const script = document.createElement("script");
-  script.src = `https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}`;
-  script.async = true;
-  script.dataset["googleTag"] = "";
-  document.head.appendChild(script);
 }
 
 function loadMetaPixel() {
@@ -100,13 +101,13 @@ export function scrubAddress() {
 }
 
 async function sync() {
+  configureGoogleTag();
   const allowed = (await canTrack("advertising")) && trackingAllowed("advertising");
   setClickIdPermission(allowed);
   attributionSearch();
   if (allowed) {
     scrubAddress();
     if (readChoice("advertising") === null) applySignals("advertising", "granted");
-    loadGoogleTag();
     loadMetaPixel();
     return;
   }
@@ -114,8 +115,7 @@ async function sync() {
     (window as TagWindow).fbq?.("consent", "revoke");
     metaActive = false;
   }
-  // A loaded Google tag keeps running in this page, so a withdrawal starts a clean one.
-  if (googleLoaded) reloadTrackingPage();
+  // GTM stays loaded; a withdrawal reaches its Google tags as a Consent Mode update (src/lib/consent.ts).
 }
 
 /** Starts the tags when allowed and follows later changes; returns the unsubscribe. */

@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { needsAnswer, onConsentChange } from "@/lib/consent";
 import { Gift, Sparkles } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
@@ -34,6 +35,19 @@ export function LaunchOfferProvider({ url, enabled, children }: { url: string; e
   const [offers, setOffers] = useState<LaunchOffer[]>([]);
   const [open, setOpen] = useState(false);
   const [selected, setSelected] = useState<LaunchOfferExam | null>(null);
+  // The privacy choice comes first: the automatic popup never covers the consent banner.
+  const [consentSettled, setConsentSettled] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    const check = () => void needsAnswer(["analytics", "advertising"]).then((needed) => alive && setConsentSettled(!needed));
+    check();
+    const stop = onConsentChange(check);
+    return () => {
+      alive = false;
+      stop();
+    };
+  }, []);
 
   const refresh = useCallback(async () => {
     const results = await Promise.all(exams.map((e) => getLaunchOffer(e)));
@@ -65,16 +79,16 @@ export function LaunchOfferProvider({ url, enabled, children }: { url: string; e
     [refresh],
   );
 
-  // Automatic display: once per session, after a delay, never over another dialog.
+  // Automatic display: once per session, after the privacy choice, after a delay, never over another dialog.
   useEffect(() => {
-    if (offers.length === 0 || sessionStorage.getItem(SESSION_KEY)) return;
+    if (!consentSettled || offers.length === 0 || sessionStorage.getItem(SESSION_KEY)) return;
     const t = window.setTimeout(() => {
       if (document.querySelector('[role="dialog"][data-state="open"], [data-mobile-menu][aria-hidden="false"]')) return;
       sessionStorage.setItem(SESSION_KEY, "shown");
       openPopup();
     }, AUTO_DELAY_MS);
     return () => window.clearTimeout(t);
-  }, [offers.length, openPopup]);
+  }, [consentSettled, offers.length, openPopup]);
 
   const current = offers.find((o) => o.exam === selected) ?? offers[0];
 
