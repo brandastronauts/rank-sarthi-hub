@@ -40,7 +40,14 @@ export type BlogContentNode =
 
 export interface BlogPerson {
   name: string;
+  /** A named person, or the shared editorial byline. */
+  kind?: "person" | "team";
   role?: string;
+  /** One approved credential line. */
+  credential?: string;
+  bio?: string;
+  /** Internal path of the public profile page. */
+  profileUrl?: string;
   avatarUrl?: string;
   verified: boolean;
 }

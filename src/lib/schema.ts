@@ -108,6 +108,8 @@ export function articleSchema(opts: {
   image?: string;
   authorId?: string;
   reviewerId?: string;
+  /** Byline shown on the page. A shared team byline is an Organization, never a Person. */
+  byline?: { name: string; kind?: "person" | "team"; role?: string; profileUrl?: string; avatarUrl?: string };
 }) {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -124,6 +126,16 @@ export function articleSchema(opts: {
 
   const author = getPerson(opts.authorId);
   if (author) schema["author"] = { "@type": "Person", name: author.name, jobTitle: author.role };
+  else if (opts.byline) {
+    const { name, kind, role, profileUrl, avatarUrl } = opts.byline;
+    schema["author"] = {
+      "@type": kind === "team" ? "Organization" : "Person",
+      name,
+      ...(profileUrl ? { url: absolute(profileUrl) } : {}),
+      ...(kind !== "team" && role ? { jobTitle: role } : {}),
+      ...(kind !== "team" && avatarUrl?.startsWith("/") ? { image: absolute(avatarUrl) } : {}),
+    };
+  }
 
   const reviewer = getPerson(opts.reviewerId);
   if (reviewer) schema["reviewedBy"] = { "@type": "Person", name: reviewer.name, jobTitle: reviewer.role };
