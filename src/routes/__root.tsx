@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -141,8 +142,10 @@ fbq('init','${META_PIXEL_ID}');
 fbq('track','PageView');}`;
 
 function RootShell({ children }: { children: ReactNode }) {
+  // Hindi pages live under /hi; every other page is English.
+  const hindi = useRouterState({ select: (state) => state.location.pathname === "/hi" || state.location.pathname.startsWith("/hi/") });
   return (
-    <html lang="en">
+    <html lang={hindi ? "hi" : "en"}>
       <head>
         <HeadContent />
       </head>

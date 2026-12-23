@@ -144,3 +144,8 @@
 - [x] Test reject, analytics-only, accept, withdrawal, SPA duplicates, event fields and portal attribution; run regression tests
 - [x] Report account settings, minor-policy review and own-server deployment prerequisites (no publishing) — docs/ga4-implementation.md
 - [ ] Client/Prashant: verify Enhanced measurement/GTM duplicates, review minor policy, deploy after approval, then confirm GA4 receipt (external account/host access required)
+
+## Pathfinder (preview only)
+- [x] /pathfinder and /hi/pathfinder built from the supplied 42-row dataset; tests in src/lib/pathfinder.test.ts.
+- [ ] Waiting on Prashant: source-link review in docs/pathfinder-source-review.md; name/availability of the Pathfinder guide; chapter titles for the universal reading.
+- [ ] Waiting on owner: approval to publish; whether the site header/footer should also be translated on the Hindi page.

@@ -20,6 +20,7 @@ import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as NdaMockTestRouteImport } from './routes/nda-mock-test'
 import { Route as NeetMockTestRouteImport } from './routes/neet-mock-test'
 import { Route as OffersRouteImport } from './routes/offers'
+import { Route as PathfinderRouteImport } from './routes/pathfinder'
 import { Route as PresentationRouteImport } from './routes/presentation'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
@@ -30,6 +31,7 @@ import { Route as PlatformIndexRouteImport } from './routes/$platform.index'
 import { Route as PlatformSyllabusRouteImport } from './routes/$platform.syllabus'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as HiPathfinderRouteImport } from './routes/hi.pathfinder'
 import { Route as InstitutesIndexRouteImport } from './routes/institutes.index'
 import { Route as InstitutesCaseStudiesRouteImport } from './routes/institutes.case-studies'
 import { Route as InstitutesPricingRouteImport } from './routes/institutes.pricing'
@@ -98,6 +100,11 @@ const OffersRoute = OffersRouteImport.update({
   path: '/offers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PathfinderRoute = PathfinderRouteImport.update({
+  id: '/pathfinder',
+  path: '/pathfinder',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PresentationRoute = PresentationRouteImport.update({
   id: '/presentation',
   path: '/presentation',
@@ -146,6 +153,11 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog/$slug',
   path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HiPathfinderRoute = HiPathfinderRouteImport.update({
+  id: '/hi/pathfinder',
+  path: '/hi/pathfinder',
   getParentRoute: () => rootRouteImport,
 } as any)
 const InstitutesIndexRoute = InstitutesIndexRouteImport.update({
@@ -223,6 +235,7 @@ export interface FileRoutesByFullPath {
   '/nda-mock-test': typeof NdaMockTestRoute
   '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
+  '/pathfinder': typeof PathfinderRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -231,6 +244,7 @@ export interface FileRoutesByFullPath {
   '/terms': typeof TermsRoute
   '/$platform/syllabus': typeof PlatformSyllabusRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/hi/pathfinder': typeof HiPathfinderRoute
   '/institutes/case-studies': typeof InstitutesCaseStudiesRoute
   '/institutes/pricing': typeof InstitutesPricingRoute
   '/institutes/request-demo': typeof InstitutesRequestDemoRoute
@@ -258,6 +272,7 @@ export interface FileRoutesByTo {
   '/nda-mock-test': typeof NdaMockTestRoute
   '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
+  '/pathfinder': typeof PathfinderRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -266,6 +281,7 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/$platform/syllabus': typeof PlatformSyllabusRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/hi/pathfinder': typeof HiPathfinderRoute
   '/institutes/case-studies': typeof InstitutesCaseStudiesRoute
   '/institutes/pricing': typeof InstitutesPricingRoute
   '/institutes/request-demo': typeof InstitutesRequestDemoRoute
@@ -294,6 +310,7 @@ export interface FileRoutesById {
   '/nda-mock-test': typeof NdaMockTestRoute
   '/neet-mock-test': typeof NeetMockTestRoute
   '/offers': typeof OffersRoute
+  '/pathfinder': typeof PathfinderRoute
   '/presentation': typeof PresentationRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -302,6 +319,7 @@ export interface FileRoutesById {
   '/terms': typeof TermsRoute
   '/$platform/syllabus': typeof PlatformSyllabusRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/hi/pathfinder': typeof HiPathfinderRoute
   '/institutes/case-studies': typeof InstitutesCaseStudiesRoute
   '/institutes/pricing': typeof InstitutesPricingRoute
   '/institutes/request-demo': typeof InstitutesRequestDemoRoute
@@ -331,6 +349,7 @@ export interface FileRouteTypes {
     | '/nda-mock-test'
     | '/neet-mock-test'
     | '/offers'
+    | '/pathfinder'
     | '/presentation'
     | '/privacy-policy'
     | '/refund-policy'
@@ -339,6 +358,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/$platform/syllabus'
     | '/blog/$slug'
+    | '/hi/pathfinder'
     | '/institutes/case-studies'
     | '/institutes/pricing'
     | '/institutes/request-demo'
@@ -366,6 +386,7 @@ export interface FileRouteTypes {
     | '/nda-mock-test'
     | '/neet-mock-test'
     | '/offers'
+    | '/pathfinder'
     | '/presentation'
     | '/privacy-policy'
     | '/refund-policy'
@@ -374,6 +395,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/$platform/syllabus'
     | '/blog/$slug'
+    | '/hi/pathfinder'
     | '/institutes/case-studies'
     | '/institutes/pricing'
     | '/institutes/request-demo'
@@ -401,6 +423,7 @@ export interface FileRouteTypes {
     | '/nda-mock-test'
     | '/neet-mock-test'
     | '/offers'
+    | '/pathfinder'
     | '/presentation'
     | '/privacy-policy'
     | '/refund-policy'
@@ -409,6 +432,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/$platform/syllabus'
     | '/blog/$slug'
+    | '/hi/pathfinder'
     | '/institutes/case-studies'
     | '/institutes/pricing'
     | '/institutes/request-demo'
@@ -437,6 +461,7 @@ export interface RootRouteChildren {
   NdaMockTestRoute: typeof NdaMockTestRoute
   NeetMockTestRoute: typeof NeetMockTestRoute
   OffersRoute: typeof OffersRoute
+  PathfinderRoute: typeof PathfinderRoute
   PresentationRoute: typeof PresentationRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RefundPolicyRoute: typeof RefundPolicyRoute
@@ -445,6 +470,7 @@ export interface RootRouteChildren {
   TermsRoute: typeof TermsRoute
   PlatformSyllabusRoute: typeof PlatformSyllabusRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  HiPathfinderRoute: typeof HiPathfinderRoute
   InstitutesCaseStudiesRoute: typeof InstitutesCaseStudiesRoute
   InstitutesPricingRoute: typeof InstitutesPricingRoute
   InstitutesRequestDemoRoute: typeof InstitutesRequestDemoRoute
@@ -540,6 +566,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OffersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pathfinder': {
+      id: '/pathfinder'
+      path: '/pathfinder'
+      fullPath: '/pathfinder'
+      preLoaderRoute: typeof PathfinderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/presentation': {
       id: '/presentation'
       path: '/presentation'
@@ -608,6 +641,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hi/pathfinder': {
+      id: '/hi/pathfinder'
+      path: '/hi/pathfinder'
+      fullPath: '/hi/pathfinder'
+      preLoaderRoute: typeof HiPathfinderRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/institutes/': {
@@ -709,6 +749,7 @@ const rootRouteChildren: RootRouteChildren = {
   NdaMockTestRoute: NdaMockTestRoute,
   NeetMockTestRoute: NeetMockTestRoute,
   OffersRoute: OffersRoute,
+  PathfinderRoute: PathfinderRoute,
   PresentationRoute: PresentationRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RefundPolicyRoute: RefundPolicyRoute,
@@ -717,6 +758,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermsRoute: TermsRoute,
   PlatformSyllabusRoute: PlatformSyllabusRoute,
   BlogSlugRoute: BlogSlugRoute,
+  HiPathfinderRoute: HiPathfinderRoute,
   InstitutesCaseStudiesRoute: InstitutesCaseStudiesRoute,
   InstitutesPricingRoute: InstitutesPricingRoute,
   InstitutesRequestDemoRoute: InstitutesRequestDemoRoute,

@@ -200,6 +200,10 @@ export const navItems: NavItem[] = [
   {
     label: "Tools",
     href: "/tools",
+    simple: [
+      { label: "Calculators & tools", href: "/tools" },
+      { label: "Pathfinder (Classes VIII–XII)", href: "/pathfinder" },
+    ],
   },
   { label: "Blog", href: "/blog" },
 ];

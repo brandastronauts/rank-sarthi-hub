@@ -35,6 +35,12 @@ export function ResourcePathways({ id = "resources" }: { id?: string }) {
             </Reveal>
           ))}
         </div>
+        <p className="mt-5 text-sm text-muted-foreground sm:mt-6">
+          In Class VIII to XII and still deciding?{" "}
+          <CtaLink d={destinations.page("Pathfinder", "/pathfinder")} className="inline-flex items-center gap-1 font-bold text-accent underline-offset-4 hover:underline">
+            Find your next academic opportunity with Pathfinder <ArrowRight className="size-4" aria-hidden="true" />
+          </CtaLink>
+        </p>
       </div>
     </section>
   );
