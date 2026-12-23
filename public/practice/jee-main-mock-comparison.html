@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Compare two JEE Main mocks | Rank Sarthi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#122d43;font:16px/1.5 system-ui,sans-serif}main{width:min(940px,94%);margin:30px auto}header{color:#097064;letter-spacing:2px;font-size:13px;font-weight:bold}h1{font:700 clamp(25px,5vw,41px) Georgia;margin:.45em 0}h2{font-size:20px;margin-top:0}p{max-width:760px}article,section{background:white;border:1px solid #d1dfe6;padding:clamp(12px,2vw,24px);border-radius:14px}.pair{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr));margin:18px 0}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px 3px;border-bottom:1px solid #e4ebee}th:first-child{text-align:left}button,input{font:inherit;border:1px solid #9fb6c4;border-radius:6px;color:#123049;background:white;padding:7px}input{background:#eff8ff;text-align:center;width:52px;padding:7px 1px}button{cursor:pointer;margin-right:5px}button:first-child{background:#18445d;color:white;border-color:#18445d}output{display:block;padding-top:16px;color:#036e64;font-weight:bold}#note{color:#17445e;font-size:17px}small{display:block;margin:14px 0;color:#425b6a}a{color:#075d74}b{font-variant-numeric:tabular-nums}button:focus-visible,input:focus-visible{outline:3px solid #cc8000}input:invalid{border-color:#a72136} @media print{body{background:white}nav{display:none}main{width:100%;margin:0}.pair{grid-template-columns:1fr 1fr}article{padding:8px}input{width:38px}}
+</style>
+<main><header>RANK SARTHI &nbsp; / &nbsp; JEE MAIN 2027</header><h1>What changed between two mocks?</h1>
+<p>Enter correct and wrong answers for each subject in two full Paper 1 practice tests. Start with the sample to see why two scores of 156 can call for different revision plans.</p>
+<nav><button id="blank">Enter my results</button><button id="demo">Restore example</button><button onclick="window.print()">Print comparison</button></nav>
+<div class="pair" id="pair"></div>
+<section aria-live="polite"><h2>Change from A to B</h2><div id="detail"></div><p id="note"></p></section>
+<small>Uses 25 questions per subject. Ordinary scoring awards 4 per correct answer, deducts 1 per incorrect answer and gives 0 for a blank. Accuracy is correct answers divided by attempts. Use comparable papers without dropped questions. The result cannot predict an NTA percentile or rank. Entries stay in this open page and clear on reload.</small>
+<a href="https://ranksarthi.com/jee/mock-tests">Explore JEE practice tests</a> &nbsp; / &nbsp; <a href="https://ranksarthi.com/blog/jee-main-progress-tracker-mock-scores">Read the progress guide</a> &nbsp; / &nbsp; <a href="https://jeemain.nta.nic.in/">Check NTA exam instructions</a></main>
+<script>
+const subjects=['Mathematics','Physics','Chemistry'], $=id=>document.getElementById(id);
+const samples=[[10,4,15,3,17,5],[14,5,15,3,13,4]];
+function score(c,w){if(!Number.isInteger(c)||!Number.isInteger(w)||c<0||w<0||c+w>25)return null;return {mark:4*c-w,left:25-c-w,att:c+w,c:c}}
+function total(rows){if(rows.includes(null))return null;let m=0,a=0,right=0;for(let row of rows){m+=row.mark;a+=row.att;right+=row.c}return {m,a,acc:a?(100*right/a).toFixed(1)+'%':'—'}}
+function setup(demo){
+ $('pair').innerHTML=['A','B'].map((t,i)=>'<article><h2>Mock '+t+'</h2><table><thead><tr><th>Subject</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr></thead><tbody>'+subjects.map((s,j)=>'<tr><th scope="row">'+s+'</th>'+['correct','wrong'].map((label,k)=>'<td><input id="v'+i+j+k+'" aria-label="Mock '+t+' '+s+' '+label+'" type="number" min="0" max="25" step="1" required value="'+(demo?samples[i][j*2+k]:'')+'"></td>').join('')+'<td id="l'+i+j+'"></td><td id="m'+i+j+'"></td></tr>').join('')+'</tbody></table><output id="o'+i+'"></output></article>').join('');update()
+}
+const sign=v=>v>0?'+'+v:String(v);
+function update(){
+ let data=[0,1].map(i=>subjects.map((s,j)=>{
+ let r=score($('v'+i+j+0).valueAsNumber,$('v'+i+j+1).valueAsNumber);
+ $('l'+i+j).textContent=r?r.left:'—';$('m'+i+j).textContent=r?r.mark:'—';return r}));
+ let totals=data.map(total);
+ totals.forEach((t,i)=>$('o'+i).textContent=t?t.m+' / 300   ·   '+t.a+' attempts   ·   '+t.acc+' accuracy':'Enter whole numbers totalling at most 25 per subject.');
+ if(totals.includes(null)){$('detail').textContent='Complete both papers to compare them.';$('note').textContent='';return}
+ let delta=subjects.map((_,i)=>data[1][i].mark-data[0][i].mark),diff=totals[1].m-totals[0].m;
+ $('detail').innerHTML='<table><tr><th>Subject</th><th>Marks</th><th>Attempts</th><th>Blanks</th></tr>'+subjects.map((s,i)=>'<tr><th>'+s+'</th><td>'+sign(delta[i])+'</td><td>'+sign(data[1][i].att-data[0][i].att)+'</td><td>'+sign(data[1][i].left-data[0][i].left)+'</td></tr>').join('')+'</table>';
+ let low=delta.indexOf(Math.min(...delta));
+ $('note').textContent='Total change in marks is '+sign(diff)+'. '+(delta[low]<0?'Review '+subjects[low]+' first. Retry one missed problem without the timer, then decide whether the issue was time, method or a missing topic.':'Check a fresh question from each subject after a short break. Confirm that you can still start it without a hint.');
+}
+$('pair').addEventListener('input',update);$('blank').onclick=()=>{setup(false);$('v000').focus()};$('demo').onclick=()=>setup(true);setup(true)
+</script></html>
