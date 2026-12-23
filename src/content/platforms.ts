@@ -594,8 +594,8 @@ export const platforms: Record<string, PlatformData> = {
         a: "Build shared concept foundations together. Add Advanced-specific depth, instruction reading and multi-concept practice as a distinct layer. Near each exam, shift the paper practice to its actual behavior.",
       },
       {
-        q: "Why does this page not publish JEE 2027 dates or pattern claims?",
-        a: "The official sources used here are for the 2026 cycle. The page should update only after the competent authority publishes the next bulletin or notice.",
+        q: "Where can I find the JEE 2027 exam dates?",
+        a: "JEE Main 2027 Session 1 is on 20 to 24 and 28 January, and Session 2 is on 2 to 7 April. JEE Advanced 2027 is on 23 May. The JEE exam dates page lists the application and admit-card dates from the official bulletin.",
       },
       {
         q: "What should happen after a mock test?",
@@ -616,7 +616,7 @@ export const platforms: Record<string, PlatformData> = {
     },
 
     sourceStatus:
-      "Structural statements follow the official NTA JEE Main 2026 and JEE Advanced 2026 documents. No 2027 date, pattern, eligibility, cutoff or result claim is published here.",
+      "Structural statements follow the official NTA JEE Main 2026 and JEE Advanced 2026 documents. The 2027 examination dates follow the NTA JEE Main 2027 bulletin and the IIT Delhi press release. No 2027 cutoff or result claim is published here.",
     sourceRefs: ["nta-jee-syllabus", "jee-advanced-syllabus"],
     lastVerified: "27 August 2026",
 

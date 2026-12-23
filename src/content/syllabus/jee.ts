@@ -59,7 +59,7 @@ export const jeeSyllabus: SyllabusContent = {
       type: "paragraph",
       children: [
         {
-          text: "The latest official documents available when this page was verified were JEE Main 2026 and JEE Advanced 2026. No 2027 syllabus was listed on the official portals on 27 August 2026. Students preparing for 2027 can use this as a planning baseline, but must recheck when the new official documents are published.",
+          text: "The latest official documents available when this page was verified were JEE Main 2026 and JEE Advanced 2026. NTA has since published the JEE Main 2027 syllabus. The unit lists on this page were prepared from the 2026 documents, so check each topic against the 2027 file. The JEE Advanced 2027 syllabus had not been published when checked on 24 December 2026.",
         },
       ],
     },
@@ -75,7 +75,7 @@ export const jeeSyllabus: SyllabusContent = {
   ],
 
   officialSource: sources["nta-jee-syllabus"]!,
-  sourceRefs: ["nta-jee-syllabus", "jee-advanced-syllabus"],
+  sourceRefs: ["nta-jee-main-syllabus-2027", "nta-jee-syllabus", "jee-advanced-syllabus"],
 
   /* B03 equivalent — cycle-dependent official status, rendered through B25. */
   cycleStatus: {
@@ -83,14 +83,14 @@ export const jeeSyllabus: SyllabusContent = {
     heading: "Official syllabus status at a glance",
     columns: ["Item", "Verified position"],
     rows: [
-      ["Latest JEE Main syllabus listed by NTA", "JEE Main 2026"],
+      ["Latest JEE Main syllabus listed by NTA", "JEE Main 2027, published October 2026"],
       ["JEE Main scope on this page", "Paper 1 for B.E./B.Tech: Mathematics, Physics and Chemistry"],
       ["JEE Main official unit count", "Mathematics 14, Physics 20, Chemistry 20"],
       ["Latest JEE Advanced syllabus listed", "JEE Advanced 2026"],
       ["JEE Advanced official note", "The 2026 syllabus remains the same as the 2025 syllabus"],
       [
-        "2027 status on verification date",
-        "No 2027 syllabus was listed on the official JEE Main or JEE Advanced syllabus pages checked on 27 August 2026",
+        "2027 status on 24 December 2026",
+        "JEE Main 2027 syllabus published. JEE Advanced 2027 syllabus awaited. The unit lists below follow the 2026 documents.",
       ],
       [
         "B.Arch and B.Planning",
@@ -536,11 +536,11 @@ export const jeeSyllabus: SyllabusContent = {
   faqs: [
     faq(
       "What is the latest official JEE syllabus?",
-      "On 27 August 2026, the latest syllabus documents listed on the official portals were JEE Main 2026 and JEE Advanced 2026. The JEE Advanced document states that its 2026 syllabus remains the same as 2025.",
+      "The latest documents are the JEE Main 2027 syllabus and the JEE Advanced 2026 syllabus, as checked on 24 December 2026. The JEE Advanced document states that its 2026 syllabus remains the same as 2025.",
     ),
     faq(
       "Is the JEE 2027 syllabus officially released?",
-      "No 2027 syllabus was listed on the official JEE Main or JEE Advanced syllabus pages checked on 27 August 2026. Use the latest official 2026 documents as a temporary planning baseline and recheck when the authorities publish the next cycle.",
+      "The JEE Main 2027 syllabus has been published by NTA. The JEE Advanced 2027 syllabus had not been published when checked on 24 December 2026. The unit lists on this page follow the 2026 documents, so check your topics against the 2027 file.",
     ),
     faq(
       "How many units are in JEE Main Paper 1?",

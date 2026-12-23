@@ -155,7 +155,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "No inferred 2027 age date, attempt rule, board-year rule or organiser."
+                    "text": "The criteria above are the 2026 rules. Do not apply their dates to 2027."
                   }
                 ],
                 [
@@ -169,7 +169,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "2027 state: Not officially announced."
+                  "text": "2027 status: IIT Delhi has published the 2027 criteria. For Indian nationals they include being among the top 2,50,000 in the JEE Main 2027 B.E./B.Tech paper, being born on or after 1 October 2002 (with a five-year relaxation for SC, ST and PwD candidates) and first appearing for Class XII in 2026 or 2027, subject to a listed exception. Read all five criteria on the official 2027 eligibility page."
                 }
               ]
             }
@@ -201,6 +201,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
     }
   ],
   "sourceRefs": [
+    "jee-advanced-eligibility-2027",
     "jee-advanced-eligibility-2026",
     "jee-advanced-home-2026"
   ],
@@ -212,7 +213,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
     "Sources checked: visible",
     "Reviewer requirement: exam-process reviewer"
   ],
-  "lastVerified": "13 September 2026",
+  "lastVerified": "24 December 2026",
   "seo": {
     "title": "JEE Advanced Eligibility 2026: Criteria, Age & Attempts | Rank Sarthi",
     "description": "Check the five official JEE Advanced 2026 eligibility criteria covering JEE Main performance, age, attempts, Class XII appearance and prior IIT admission.",
