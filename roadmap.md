@@ -154,3 +154,8 @@
 - [x] Shared photographic hero, class and interest cards, result counts, grouped cards and guidance/FAQ styling.
 - [x] Both languages verified at 360/390/768/1280px; image renders, native choices/counts, language-switch persistence, print and SEO preserved; 180 tests passed. Original browser checks 1–12 passed (50 combinations, edition references, pagination, keyboard and private selections). Existing shared consent-dialog hydration warning recorded; no tracking changes.
 - [ ] Publication withheld pending owner approval.
+
+## Pathfinder image correction (preview only)
+- [x] Simplify the hero to one existing image source; preserve the photograph and layout.
+- [x] Remove the visible representative-image caption from both languages as requested.
+- [x] Both pages passed image decoding, caption removal and overflow checks at 390, 809 and 1280px; build OK.
