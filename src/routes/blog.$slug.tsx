@@ -35,7 +35,7 @@ export const Route = createFileRoute("/blog/$slug")({
       ogDescription: article.excerpt,
       ogImage: article.featuredImage,
       ogType: "article",
-      jsonLd: [articleSchema({ url, headline: article.title, description: article.excerpt, ...(article.publishedAt ? { published: article.publishedAt } : {}), ...(article.updatedAt ? { updated: article.updatedAt } : {}) }), blogBreadcrumbSchema(article.title, article.category, url)],
+      jsonLd: [articleSchema({ url, headline: article.title, description: article.excerpt, ...(article.publishedAt ? { published: article.publishedAt } : {}), ...(article.updatedAt ? { updated: article.updatedAt } : {}), ...(article.author ? { byline: article.author } : {}) }), blogBreadcrumbSchema(article.title, article.category, url)],
     });
     const meta = head.meta.map((entry) => (entry["property"] === "og:url" ? { ...entry, content: canonical } : entry));
     if (isHiddenBlogSlug(params.slug)) meta.push({ name: "robots", content: "noindex, follow" });

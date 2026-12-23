@@ -2,6 +2,7 @@ import * as cheerio from "cheerio/slim";
 import type { AnyNode } from "domhandler";
 import { getUrl } from "@/content/registry";
 import { isHiddenBlogSlug } from "@/content/blog/visibility";
+import { resolveBlogAuthor, type WpAuthor } from "./blog-authors";
 import type {
   BlogAlign,
   BlogArticle,
@@ -334,7 +335,7 @@ interface WpPost {
   _embedded?: {
     "wp:featuredmedia"?: { source_url: string; alt_text?: string }[];
     "wp:term"?: WpTerm[][];
-    author?: { name: string; avatar_urls?: Record<string, string> }[];
+    author?: WpAuthor[];
   };
   yoast_head_json?: {
     title?: string;
@@ -415,11 +416,7 @@ function normalisePost(post: WpPost, hierarchy: Map<number, WpCategory>): BlogAr
   const yoast = post.yoast_head_json;
   const keywords = readStringArrayMeta(post, "meta_keywords").join(", ") || undefined;
 
-  const wpAuthor = post._embedded?.author?.[0];
-  const authorAvatar = wpAuthor?.avatar_urls ? Object.values(wpAuthor.avatar_urls).pop() : undefined;
-  const author: BlogPerson | null = wpAuthor?.name
-    ? { name: wpAuthor.name, verified: true, ...(authorAvatar ? { avatarUrl: authorAvatar } : {}) }
-    : null;
+  const author = resolveBlogAuthor(post._embedded?.author?.[0]);
   const reviewerName = readMeta(post, "reviewer_name");
   const reviewer: BlogPerson | null = typeof reviewerName === "string" && reviewerName.trim() ? { name: reviewerName.trim(), verified: true } : null;
 

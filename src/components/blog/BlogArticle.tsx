@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { BlogAuthorAvatar, BlogAuthorBio } from "./BlogAuthorBio";
 import { BlogCard } from "./BlogCard";
 import { BlogComments } from "./BlogComments";
 import { BlogContentRenderer } from "./BlogContentRenderer";
@@ -76,12 +77,10 @@ export function BlogArticle({
           <dl className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm">
             {article.author ? (
               <div className="flex items-center gap-2.5">
-                {article.author.avatarUrl ? (
-                  <img src={article.author.avatarUrl} alt="" className="size-8 rounded-full" width={32} height={32} />
-                ) : null}
+                <BlogAuthorAvatar author={article.author} size="sm" />
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">Author</dt>
-                  <dd className="font-medium text-primary">{article.author.name}</dd>
+                  <dd className="font-medium text-primary">{article.author.profileUrl ? <Link to={article.author.profileUrl} className="underline-offset-4 hover:underline">{article.author.name}</Link> : article.author.name}</dd>
                 </div>
               </div>
             ) : null}
@@ -105,6 +104,8 @@ export function BlogArticle({
             <BlogContentRenderer content={article.content} />
 
             {article.sources.length ? <section className="mt-12 border-t border-border pt-8"><h2 className="text-2xl font-bold text-primary">Sources and references</h2><ul className="mt-5 space-y-3">{article.sources.map((source) => <li key={source.url} className="rounded-lg border border-border bg-card p-4"><p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">{source.sourceType}{source.official ? " · Official" : ""}</p><a href={source.url} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex items-center gap-1 font-semibold text-accent hover:text-red-hover">{source.name}<ArrowUpRight className="size-4" aria-hidden /></a></li>)}</ul></section> : null}
+
+            {article.author ? <BlogAuthorBio author={article.author} /> : null}
           </div>
         </div>
 
