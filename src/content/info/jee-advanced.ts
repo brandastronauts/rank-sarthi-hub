@@ -27,15 +27,18 @@ export const jeeAdvanced: InfoPageContent = {
       columns: ["Field", "Verified position"],
       rows: [
         ["Current monitored cycle", "2027"],
-        ["JEE Advanced 2027 schedule", "Not officially announced on the official channels checked on 9 September 2026"],
+        ["JEE Advanced 2027 examination", "Sunday, 23 May 2027"],
+        ["2027 organising institute", "Indian Institute of Technology Delhi"],
+        ["2027 calculator", "A basic, non-scientific on-screen calculator will be provided"],
+        ["2027 registration, paper timings and syllabus", "Not published on the official site when checked on 24 December 2026"],
         ["Latest completed cycle", "2026"],
         ["2026 organising institute", "Indian Institute of Technology Roorkee"],
         ["2026 examination", "Held on 17 May 2026"],
         ["2026 result and final keys", "Published on 1 June 2026"],
-        ["Official owner", "JEE Advanced 2026 organising authority"],
-        ["Last verified", "9 September 2026, IST"],
+        ["Official owner", "JEE Advanced 2027 organising institute, IIT Delhi"],
+        ["Last verified", "24 December 2026, IST"],
       ],
-      note: "The 2026 organising institute and dates are historical facts. They must not be carried into 2027 unless the next authority publishes them.",
+      note: "The 2026 organising institute and dates are historical facts. Only the 2027 details listed above are confirmed. Do not carry other 2026 dates or rules into 2027.",
       jump: true,
     },
     {
@@ -51,7 +54,7 @@ export const jeeAdvanced: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "For Indian-national candidates in 2026, the official eligibility page required candidates to be among the top 250,000 successful candidates, including all categories, in the JEE Main 2026 B.E./B.Tech paper. That was only one criterion. Other attempt, Class XII, age and prior-IIT-admission rules also applied.",
+                  text: "For Indian-national candidates in 2026, the official eligibility page required candidates to be among the top 250,000 successful candidates, including all categories, in the JEE Main 2026 B.E./B.Tech paper. That was only one criterion. Other attempt, Class XII, age and prior-IIT-admission rules also applied. The official site has now published the 2027 criteria separately.",
                 },
               ],
             },
@@ -272,12 +275,12 @@ export const jeeAdvanced: InfoPageContent = {
       answer: [
         {
           type: "paragraph",
-          children: [{ text: "The official schedule had not been announced on the channels checked on 9 September 2026." }],
+          children: [{ text: "JEE Advanced 2027 is on Sunday, 23 May 2027, organised by IIT Delhi. Registration dates and paper timings had not been published on the official site when checked on 24 December 2026." }],
         },
       ],
     },
   ],
-  sourceRefs: ["jee-advanced-home-2026", "jee-advanced-dates-2026", "jee-advanced-syllabus"],
+  sourceRefs: ["jee-advanced-press-release-2027", "jee-advanced-eligibility-2027", "jee-advanced-home-2026", "jee-advanced-dates-2026", "jee-advanced-syllabus"],
   contributorPolicy: [
     "Written by: Senior JEE academic editor familiar with official Advanced processes",
     "Fact-checked by: Exam Process Reviewer",
@@ -285,11 +288,11 @@ export const jeeAdvanced: InfoPageContent = {
     "Minimum qualification: Relevant postgraduate degree for academic review; documented experience with JEE Advanced papers and official instructions",
     "Review scope: Eligibility wording, two-paper framework, Main/Advanced distinction, academic preparation claims, date status and source ownership",
   ],
-  lastVerified: "9 September 2026",
+  lastVerified: "24 December 2026",
   seo: {
-    title: "JEE Advanced: Official Status, Eligibility and Preparation",
+    title: "JEE Advanced 2027: Exam Date, Eligibility and Preparation",
     description:
-      "Understand JEE Advanced, its verified relationship with JEE Main, the official 2026 paper framework and the right PCM preparation route.",
+      "JEE Advanced 2027 is on 23 May 2027, organised by IIT Delhi. Check the official status, the link with JEE Main and the right PCM preparation route.",
     ogTitle: "JEE Advanced Official Status and Preparation Route",
     ogDescription: "A cycle-safe guide to eligibility, paper structure, official sources and advanced PCM preparation.",
     ogType: "article",
