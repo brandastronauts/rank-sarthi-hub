@@ -539,3 +539,28 @@
     border: 0 !important;
   }
 }
+
+/* Pathfinder visual layer: both languages, no shared site styling changes. */
+.pf-photo { position: relative; }
+.pf-photo img { aspect-ratio: 4 / 3; }
+.pf-photo figcaption { position: absolute; bottom: 0; left: 0; right: 0; }
+.pf-builder { box-shadow: var(--shadow-elevated); }
+.pf-content .pf-choice { min-height: 92px; }
+.pf-content .pf-class { min-height: 64px; }
+.pf-result-card { box-shadow: var(--shadow-card); }
+.pf-now .pf-result-card { border-top: 3px solid var(--gold); }
+.pf-next .pf-result-card { border-top: 3px solid var(--primary); }
+.pf-next .pf-category { background: var(--secondary); color: var(--primary); }
+@media (max-width: 767px) {
+  .pf-photo img { aspect-ratio: 2.5 / 1; object-position: center 37%; }
+  .pf-hero h1 { font-size: 1.75rem; }
+  .pf-hero-top .eyebrow { min-width: 0; max-width: 48%; line-height: 1.5; }
+  .pf-hero-top a { flex-shrink: 0; }
+  .pf-hero .container-page { padding-top: 1rem; padding-bottom: 1rem; }
+  .pf-hero p { margin-top: 0.75rem; }
+  .pf-hero .eyebrow { font-size: 0.7rem; }
+}
+@media print {
+  .pf-results, .pf-result-card { box-shadow: none; }
+  .pf-now .pf-result-card, .pf-next .pf-result-card { border-top: 1px solid var(--border); }
+}

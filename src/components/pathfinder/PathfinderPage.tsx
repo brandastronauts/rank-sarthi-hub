@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, CalendarClock, Check, ExternalLink, GraduationCap, Languages, Pencil, Printer, RotateCcw } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarClock, Check, ExternalLink, GraduationCap, Languages, Pencil, Printer, RotateCcw, Compass, Calculator, Cog, Code2, HeartPulse, FlaskConical, Palette, Plane, BriefcaseBusiness, Globe2, HelpCircle, ShieldCheck, Route, ChevronDown, Users } from "lucide-react";
+import students from "@/assets/pathfinder/students.webp.asset.json";
+import studentsSmall from "@/assets/pathfinder/students-small.webp.asset.json";
 import { PageFrame } from "@/components/shell/PageFrame";
 import { CtaLink } from "@/components/CtaLink";
 import { destinations } from "@/content/destinations";
@@ -39,7 +41,7 @@ export function PathfinderPage({ lang }: { lang: PathfinderLang }) {
   const url = PATHFINDER_PATHS[lang];
   return (
     <PageFrame frame="F2" url={url} masthead={<Hero copy={copy} lang={lang} />}>
-      <div data-pathfinder lang={lang} className={`space-y-14 md:space-y-20 ${lang === "hi" ? "leading-[1.75]" : ""}`}>
+      <div data-pathfinder lang={lang} className={`pf-content space-y-10 md:space-y-14 ${lang === "hi" ? "leading-[1.75]" : ""}`}>
         <Tool copy={copy} lang={lang} />
         <HowItWorks copy={copy} />
         <Family copy={copy} />
@@ -51,34 +53,41 @@ export function PathfinderPage({ lang }: { lang: PathfinderLang }) {
   );
 }
 
+const interestIcons: Record<InterestId, typeof BookOpen> = {
+  maths: Calculator, engg: Cog, code: Code2, med: HeartPulse, res: FlaskConical,
+  design: Palette, def: Plane, biz: BriefcaseBusiness, abroad: Globe2, unsure: HelpCircle,
+};
+
 function Hero({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
   const other: PathfinderLang = lang === "en" ? "hi" : "en";
   return (
-    <section data-pathfinder lang={lang} className="border-b border-border bg-ivory print:border-0 print:bg-transparent">
-      <div className="container-page py-10 md:py-14">
-        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
-          <div className="min-w-0">
-            <p className="eyebrow text-accent print:hidden">{copy.eyebrow}</p>
-            <h1 className={`mt-3 max-w-3xl font-bold text-primary ${lang === "hi" ? "text-3xl leading-[1.4] sm:text-4xl sm:leading-[1.4] md:text-5xl md:leading-[1.35]" : "text-3xl leading-tight sm:text-4xl md:text-5xl md:leading-[1.12]"}`}>
-              {copy.h1}
-            </h1>
-            <p lang={other} className="mt-3 max-w-3xl text-lg font-medium leading-relaxed text-primary/70 print:hidden">
-              {copy.h1Other}
-            </p>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-foreground/80 print:hidden">{copy.intro}</p>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground print:hidden">{copy.privacyNote}</p>
-          </div>
-          <Link
-            to={PATHFINDER_PATHS[other]}
-            hrefLang={other === "hi" ? "hi-IN" : "en-IN"}
-            lang={other}
-            aria-label={copy.switchAria}
-            data-testid="pathfinder-language-switch"
-            className="inline-flex min-h-11 items-center gap-2 justify-self-start rounded-lg border border-primary/25 bg-card px-4 py-2 text-sm font-semibold text-primary transition-colors hover:border-primary/60 focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-ring print:hidden"
-          >
-            <Languages className="size-4 shrink-0" aria-hidden="true" />
-            <span aria-hidden="true">{copy.switchLabel}</span>
+    <section data-pathfinder lang={lang} className="pf-hero border-b border-border bg-ivory print:border-0 print:bg-transparent">
+      <div className="container-page py-6 md:py-8">
+        <div className="pf-hero-top mb-4 flex items-center justify-between gap-3 print:hidden">
+          <p className="eyebrow flex items-center gap-2 text-accent"><Compass className="size-4" aria-hidden="true" />{copy.eyebrow}</p>
+          <Link to={PATHFINDER_PATHS[other]} hrefLang={other === "hi" ? "hi-IN" : "en-IN"} lang={other}
+            aria-label={copy.switchAria} data-testid="pathfinder-language-switch" className={quietButton}>
+            <Languages className="size-4 shrink-0" aria-hidden="true" /><span aria-hidden="true">{copy.switchLabel}</span>
           </Link>
+        </div>
+        <div className="grid items-center gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
+          <div className="min-w-0">
+            <h1 className={`max-w-3xl font-bold tracking-tight text-primary ${lang === "hi" ? "text-3xl leading-[1.4] lg:text-[2.65rem]" : "text-3xl leading-[1.15] lg:text-[2.85rem]"}`}>{copy.h1}</h1>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-foreground/80 print:hidden">{copy.heroIntro}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-3 print:hidden">
+              <a href="#pathfinder-tool" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-accent px-5 py-3 text-base font-bold text-accent-foreground hover:bg-red-hover focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-2">
+                {copy.heroCta}<ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+              <span className="flex items-center gap-2 text-sm font-medium text-primary"><ShieldCheck className="size-4 shrink-0" aria-hidden="true" />{copy.freeFact}</span>
+            </div>
+            <p className="mt-4 flex items-center gap-2 text-sm font-semibold text-primary/75 print:hidden"><BookOpen className="size-4 shrink-0" aria-hidden="true" />{copy.opportunityFact}</p>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground print:hidden">{copy.privacyNote}</p>
+          </div>
+          <figure className="pf-photo min-w-0 overflow-hidden rounded-2xl border border-primary/10 bg-secondary print:hidden">
+            <img src={students.url} srcSet={`${studentsSmall.url} 640w, ${students.url} 1200w`} sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1280px) 43vw, 520px"
+              width={1200} height={900} fetchPriority="high" alt={copy.photoAlt} className="h-full w-full object-cover" />
+            <figcaption className="bg-primary px-4 py-2 text-xs font-medium text-primary-foreground">{copy.photoLabel}</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -86,9 +95,9 @@ function Hero({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
 }
 
 const choiceBase =
-  "relative flex min-h-12 cursor-pointer items-center gap-3 rounded-lg border bg-card px-4 py-3 text-left text-sm font-semibold transition-colors motion-reduce:transition-none has-[:focus-visible]:ring-3 has-[:focus-visible]:ring-ring";
-const choiceOff = "border-border text-foreground/85 hover:border-primary/50";
-const choiceOn = "border-primary bg-primary text-primary-foreground";
+  "pf-choice relative flex min-h-16 cursor-pointer items-center gap-3 rounded-xl border-2 bg-card px-4 py-3 text-left text-sm font-semibold transition-colors motion-reduce:transition-none has-[:focus-visible]:ring-3 has-[:focus-visible]:ring-ring has-[:focus-visible]:ring-offset-2";
+const choiceOff = "border-border text-foreground/85 hover:border-primary/40 hover:bg-secondary/50";
+const choiceOn = "border-primary bg-secondary text-primary";
 
 function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
   const [selection, setSelection] = useState<PathfinderSelection>(EMPTY_SELECTION);
@@ -157,30 +166,37 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
   const interestNames = PATHFINDER_INTERESTS.filter((interest) => interests.includes(interest.id)).map((interest) => interest[lang]);
 
   return (
-    <section aria-labelledby="pathfinder-tool" className="scroll-mt-28">
-      <div className="print:hidden">
-        <h2 id="pathfinder-tool" ref={formRef} tabIndex={-1} className="scroll-mt-28 text-2xl font-bold text-primary focus-visible:outline-hidden md:text-3xl">
+    <section aria-labelledby="pathfinder-tool" className="scroll-mt-40">
+      <div className="pf-builder rounded-2xl border border-primary/15 bg-card p-4 sm:p-7 print:hidden">
+        <div className="mb-5 flex items-center gap-3"><span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground"><Route className="size-6" aria-hidden="true" /></span><p className="eyebrow text-accent">{copy.builderEyebrow}</p></div>
+        <h2 id="pathfinder-tool" ref={formRef} tabIndex={-1} className="scroll-mt-40 text-2xl font-bold text-primary focus-visible:outline-hidden md:text-3xl">
           {copy.toolHeading}
         </h2>
         <form
           noValidate
-          className="mt-6 space-y-8"
+          className="mt-6 space-y-6"
           onSubmit={(event) => {
             event.preventDefault();
             submit();
           }}
         >
+          <ol className="pf-progress grid grid-cols-3 gap-2 border-b border-border pb-5" aria-label={copy.progressLabel}>
+            {[copy.classStep, copy.interestsStep, copy.roadmapStep].map((label, index) => {
+              const complete = index === 0 ? cls !== null : index === 1 ? interests.length > 0 : shown;
+              return <li key={label} className="flex min-w-0 flex-col gap-2 text-sm font-semibold text-primary sm:flex-row sm:items-center"><span className={`flex size-8 shrink-0 items-center justify-center rounded-full ${complete ? "bg-primary text-primary-foreground" : "bg-secondary text-primary"}`} aria-hidden="true">{complete ? <Check className="size-4" /> : index + 1}</span><span>{label}</span></li>;
+            })}
+          </ol>
           <fieldset aria-describedby={error === "class" ? "pathfinder-error" : undefined}>
             <legend className="w-full">
-              <span className="eyebrow text-accent">{copy.step(1)}</span>
               <span className="mt-1.5 block text-lg font-bold text-primary">{copy.classLegend}</span>
               <span className="mt-1 block text-sm font-normal text-muted-foreground">{copy.classHint}</span>
             </legend>
-            <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+            <div className="mt-4 grid grid-cols-2 gap-2.5 min-[480px]:grid-cols-5">
               {PATHFINDER_CLASSES.map((value) => (
-                <label key={value} className={`${choiceBase} justify-center ${cls === value ? choiceOn : choiceOff}`}>
+                <label key={value} className={`${choiceBase} pf-class justify-center ${cls === value ? choiceOn : choiceOff}`}>
                   <input type="radio" name="pathfinder-class" value={value} checked={cls === value} onChange={() => pickClass(value)} className="sr-only" />
-                  {classLabel(value, lang)}
+                  <span>{classLabel(value, lang)}</span>
+                  {cls === value ? <Check className="size-4 shrink-0" aria-hidden="true" /> : null}
                 </label>
               ))}
             </div>
@@ -188,20 +204,22 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
 
           <fieldset aria-describedby={error === "interest" ? "pathfinder-error" : undefined}>
             <legend className="w-full">
-              <span className="eyebrow text-accent">{copy.step(2)}</span>
               <span className="mt-1.5 block text-lg font-bold text-primary">{copy.interestLegend}</span>
               <span className="mt-1 block text-sm font-normal text-muted-foreground">{copy.interestHint}</span>
             </legend>
-            <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
+            <p className="mt-3 text-sm font-semibold text-accent" aria-live="polite" data-testid="pathfinder-selected-count">{copy.selectedCount(interests.length)}</p>
+            <div className="mt-3 grid gap-3 min-[560px]:grid-cols-2 lg:grid-cols-3">
               {PATHFINDER_INTERESTS.map((interest) => {
                 const on = interests.includes(interest.id);
+                const Icon = interestIcons[interest.id];
                 return (
                   <label key={interest.id} className={`${choiceBase} ${on ? choiceOn : choiceOff}`}>
                     <input type="checkbox" name="pathfinder-interest" value={interest.id} checked={on} onChange={() => toggleInterest(interest.id)} className="sr-only" />
-                    <span className={`flex size-5 shrink-0 items-center justify-center rounded border ${on ? "border-primary-foreground bg-primary-foreground text-primary" : "border-primary/40"}`} aria-hidden="true">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary" aria-hidden="true"><Icon className="size-5" /></span>
+                    <span className="min-w-0 flex-1">{interest[lang]}</span>
+                    <span className={`flex size-5 shrink-0 items-center justify-center rounded border ${on ? "border-primary bg-primary text-primary-foreground" : "border-primary/40"}`} aria-hidden="true">
                       {on ? <Check className="size-3.5" strokeWidth={3} /> : null}
                     </span>
-                    <span className="min-w-0">{interest[lang]}</span>
                   </label>
                 );
               })}
@@ -209,7 +227,7 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
           </fieldset>
 
           <div>
-            <p className="eyebrow text-accent">{copy.step(3)}</p>
+            <p className="flex items-center gap-2 text-sm font-medium text-primary"><ShieldCheck className="size-4" aria-hidden="true" />{copy.freeFact}</p>
             <div className="mt-3 flex flex-wrap items-center gap-3">
               <button
                 type="submit"
@@ -233,10 +251,11 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
       </div>
 
       {roadmap && cls !== null ? (
-        <div className="mt-6 rounded-2xl border border-border bg-paleblue/40 p-4 sm:p-7 print:mt-0 print:border-0 print:bg-transparent print:p-0" data-testid="pathfinder-results">
+        <div className="pf-results mt-8 rounded-2xl border border-primary/15 bg-secondary/40 p-4 sm:p-7 print:mt-0 print:border-0 print:bg-transparent print:p-0" data-testid="pathfinder-results">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="min-w-0">
-              <h2 ref={resultsRef} tabIndex={-1} className="scroll-mt-28 text-2xl font-bold text-primary focus-visible:outline-hidden md:text-3xl">
+              <p className="eyebrow mb-2 text-accent">{copy.roadmapStep}</p>
+              <h2 ref={resultsRef} tabIndex={-1} className="scroll-mt-40 text-2xl font-bold text-primary focus-visible:outline-hidden md:text-3xl">
                 {copy.resultsHeading}
               </h2>
               <p className="mt-1.5 text-sm font-medium text-foreground/80" data-testid="pathfinder-summary">
@@ -259,7 +278,12 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
             </div>
           </div>
 
-          <section className="mt-7" aria-labelledby="pathfinder-now" data-testid="pathfinder-now">
+          <div className="mt-5 grid grid-cols-2 gap-3" data-testid="pathfinder-counts">
+            <div className="rounded-xl border border-gold/40 bg-ivory p-4"><strong className="block text-3xl text-primary">{roadmap.now.length}</strong><span className="text-sm font-semibold text-primary">{copy.exploreNow}</span></div>
+            <div className="rounded-xl border border-primary/15 bg-secondary p-4"><strong className="block text-3xl text-primary">{roadmap.next.length}</strong><span className="text-sm font-semibold text-primary">{copy.comingNext}</span></div>
+          </div>
+          <section className="pf-now mt-7" aria-labelledby="pathfinder-now" data-testid="pathfinder-now">
+            <p className="eyebrow mb-2 text-accent">{copy.exploreNow}</p>
             <h3 id="pathfinder-now" className="text-xl font-bold text-primary">
               {copy.nowHeading(classLabel(cls, lang))}
             </h3>
@@ -285,7 +309,8 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
           </section>
 
           {roadmap.nextClass !== null && roadmap.next.length > 0 ? (
-            <section className="mt-9" aria-labelledby="pathfinder-next" data-testid="pathfinder-next">
+            <section className="pf-next mt-8 border-t border-primary/15 pt-6" aria-labelledby="pathfinder-next" data-testid="pathfinder-next">
+              <p className="eyebrow mb-2 text-primary">{copy.comingNext}</p>
               <h3 id="pathfinder-next" className="text-xl font-bold text-primary">
                 {copy.nextHeading(classLabel(roadmap.nextClass, lang))}
               </h3>
@@ -301,7 +326,7 @@ function Tool({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
             </section>
           ) : null}
 
-          <section className="mt-9 rounded-xl border border-border bg-card p-4 sm:p-5 print:break-inside-avoid" aria-labelledby="pathfinder-universal">
+          <section className="mt-8 rounded-xl border border-gold/40 bg-ivory p-4 sm:p-5 print:break-inside-avoid" aria-labelledby="pathfinder-universal">
             <h3 id="pathfinder-universal" className="flex items-center gap-2 text-lg font-bold text-primary">
               <BookOpen className="size-5 shrink-0 text-accent" aria-hidden="true" />
               {copy.universalHeading}
@@ -375,12 +400,13 @@ function Card({ row, copy, lang, interests }: { row: PathfinderRow; copy: Pathfi
   const review = SOURCE_REVIEW[row.id];
   const timing = row.timing[lang];
   return (
-    <article className="flex h-full flex-col rounded-xl border border-border bg-card p-4 sm:p-5 print:break-inside-avoid print:p-3">
-      <h4 className="text-base font-bold leading-snug text-primary sm:text-lg">{title}</h4>
+    <article className="pf-result-card flex h-full flex-col rounded-xl border border-border bg-card p-4 sm:p-5 print:break-inside-avoid print:p-3">
+      <div className="flex items-start gap-3"><span className="pf-category flex size-10 shrink-0 items-center justify-center rounded-xl bg-ivory text-accent" aria-hidden="true">{(() => { const Icon = interestIcons[matched[0]?.id ?? row.interests[0] ?? "unsure"]; return <Icon className="size-5" />; })()}</span>
+      <h4 className="min-w-0 text-base font-bold leading-snug text-primary sm:text-lg">{title}</h4></div>
       <dl className="mt-3 flex-1 space-y-2.5 text-sm">
         <Fact icon={GraduationCap} label={copy.listedFor} value={classRange(row.classes, lang)} />
         <Fact icon={CalendarClock} label={copy.timing} value={timing === "-" ? copy.noTiming : timing} />
-        <Fact icon={BookOpen} label={copy.guide} value={copy.guideRef(row.chapter, row.page[lang])} />
+        <div className="rounded-lg border border-gold/25 bg-ivory px-3 py-2.5"><Fact icon={BookOpen} label={copy.guide} value={copy.guideRef(row.chapter, row.page[lang])} /></div>
         {matched.length > 0 ? (
           <div className="print:hidden">
             <dt className="text-xs font-semibold text-muted-foreground">{copy.matched}</dt>
@@ -447,9 +473,7 @@ function HowItWorks({ copy }: { copy: PathfinderCopy }) {
       <ol className="mt-6 grid gap-4 md:grid-cols-3">
         {copy.how.map((item, index) => (
           <li key={item.title} className="rounded-xl border border-border bg-card p-5">
-            <span className="flex size-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground" aria-hidden="true">
-              {index + 1}
-            </span>
+            <div className="flex items-center justify-between"><span className="flex size-11 items-center justify-center rounded-xl bg-secondary text-primary" aria-hidden="true">{(() => { const Icon = [GraduationCap, Compass, Route][index] ?? Route; return <Icon className="size-6" />; })()}</span><span className="text-sm font-bold text-accent" aria-hidden="true">0{index + 1}</span></div>
             <h3 className="mt-3 text-lg font-bold text-primary">{item.title}</h3>
             <p className="mt-1.5 text-sm leading-relaxed text-foreground/80">{item.body}</p>
           </li>
@@ -461,9 +485,9 @@ function HowItWorks({ copy }: { copy: PathfinderCopy }) {
 
 function Family({ copy }: { copy: PathfinderCopy }) {
   return (
-    <section aria-labelledby="pathfinder-family" className="print:hidden">
+    <section aria-labelledby="pathfinder-family" className="rounded-2xl border border-primary/10 bg-secondary p-5 sm:p-7 print:hidden">
       <h2 id="pathfinder-family" className="text-2xl font-bold text-primary md:text-3xl">
-        {copy.familyHeading}
+        <Users className="mb-3 size-7 text-primary" aria-hidden="true" />{copy.familyHeading}
       </h2>
       <div className="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2">
         {copy.family.map((item) => (
@@ -510,14 +534,16 @@ function Faq({ copy }: { copy: PathfinderCopy }) {
       <h2 id="pathfinder-faq" className="text-2xl font-bold text-primary md:text-3xl">
         {copy.faqHeading}
       </h2>
-      <dl className="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2">
+      <div className="mt-5 space-y-3">
         {copy.faq.map((item) => (
-          <div key={item.q}>
-            <dt className="text-base font-bold text-primary">{item.q}</dt>
-            <dd className="mt-1.5 text-sm leading-relaxed text-foreground/80">{item.a}</dd>
-          </div>
+          <details key={item.q} className="group rounded-xl border border-border bg-card open:border-primary/25 open:bg-secondary/40">
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 rounded-xl p-4 text-base font-bold text-primary focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-ring">
+              <span>{item.q}</span><ChevronDown className="size-5 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" />
+            </summary>
+            <p className="px-4 pb-5 text-sm leading-relaxed text-foreground/80">{item.a}</p>
+          </details>
         ))}
-      </dl>
+      </div>
     </section>
   );
 }

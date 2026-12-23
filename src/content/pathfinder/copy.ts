@@ -12,6 +12,20 @@ export interface PathfinderCopy {
   privacyNote: string;
   switchLabel: string;
   switchAria: string;
+  heroIntro: string;
+  heroCta: string;
+  freeFact: string;
+  opportunityFact: string;
+  photoAlt: string;
+  photoLabel: string;
+  builderEyebrow: string;
+  progressLabel: string;
+  classStep: string;
+  interestsStep: string;
+  roadmapStep: string;
+  selectedCount: (n: number) => string;
+  exploreNow: string;
+  comingNext: string;
   toolHeading: string;
   step: (n: number) => string;
   classLegend: string;
@@ -73,6 +87,20 @@ const en: PathfinderCopy = {
   privacyNote: "No sign-up and no personal details. Your choices stay in this browser tab and are not sent to Rank Sarthi.",
   switchLabel: "हिंदी में देखें",
   switchAria: "View Pathfinder in Hindi. Your class and interests are kept.",
+  heroIntro: "Explore Olympiads, scholarships, entrance exams and study routes for your class — and see what comes next year.",
+  heroCta: "Build my roadmap",
+  freeFact: "Free to explore · No sign-up",
+  opportunityFact: "42 opportunities · Classes VIII–XII",
+  photoAlt: "Indian school students exploring study pathways together with a laptop and notebook in a library",
+  photoLabel: "Representative image · AI-generated",
+  builderEyebrow: "Your next step starts here",
+  progressLabel: "Roadmap builder steps",
+  classStep: "Class",
+  interestsStep: "Interests",
+  roadmapStep: "Roadmap",
+  selectedCount: (n) => `${n} ${n === 1 ? "interest" : "interests"} selected`,
+  exploreNow: "Explore now",
+  comingNext: "Coming next year",
   toolHeading: "Build your roadmap",
   step: (n) => `Step ${n} of 3`,
   classLegend: "Which class are you in?",
@@ -194,6 +222,20 @@ const hi: PathfinderCopy = {
   privacyNote: "न साइन-अप, न कोई निजी जानकारी। आपके चुनाव इसी ब्राउज़र टैब में रहते हैं और Rank Sarthi को नहीं भेजे जाते।",
   switchLabel: "View in English",
   switchAria: "पाथफ़ाइंडर अंग्रेज़ी में देखें। आपकी क्लास और रुचियाँ बनी रहेंगी।",
+  heroIntro: "अपनी क्लास के ओलंपियाड, स्कॉलरशिप, प्रवेश परीक्षाएँ और पढ़ाई के रास्ते खोजें — और देखें कि अगले साल क्या आएगा।",
+  heroCta: "मेरा रोडमैप बनाएँ",
+  freeFact: "मुफ़्त खोजें · साइन-अप नहीं",
+  opportunityFact: "42 अवसर · क्लास 8 से 12",
+  photoAlt: "लाइब्रेरी में लैपटॉप और नोटबुक के साथ पढ़ाई के रास्ते खोजते भारतीय स्कूली छात्र",
+  photoLabel: "प्रतिनिधि तस्वीर · AI से बनाई गई",
+  builderEyebrow: "आपका अगला क़दम यहाँ से शुरू होता है",
+  progressLabel: "रोडमैप बनाने के चरण",
+  classStep: "क्लास",
+  interestsStep: "रुचियाँ",
+  roadmapStep: "रोडमैप",
+  selectedCount: (n) => `${n} ${n === 1 ? "रुचि चुनी गई" : "रुचियाँ चुनी गईं"}`,
+  exploreNow: "अभी खोजें",
+  comingNext: "अगले साल आने वाले अवसर",
   toolHeading: "अपना रोडमैप बनाइए",
   step: (n) => `चरण ${n} / 3`,
   classLegend: "आप किस क्लास में हैं?",

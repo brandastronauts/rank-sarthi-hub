@@ -149,3 +149,8 @@
 - [x] /pathfinder and /hi/pathfinder built from the supplied 42-row dataset; tests in src/lib/pathfinder.test.ts.
 - [ ] Waiting on Prashant: source-link review in docs/pathfinder-source-review.md; name/availability of the Pathfinder guide; chapter titles for the universal reading.
 - [ ] Waiting on owner: approval to publish; whether the site header/footer should also be translated on the Hindi page.
+
+## Pathfinder visual redesign (preview only)
+- [x] Shared photographic hero, class and interest cards, result counts, grouped cards and guidance/FAQ styling.
+- [x] Both languages verified at 360/390/768/1280px; image renders, native choices/counts, language-switch persistence, print and SEO preserved; 180 tests passed. Original browser checks 1–12 passed (50 combinations, edition references, pagination, keyboard and private selections). Existing shared consent-dialog hydration warning recorded; no tracking changes.
+- [ ] Publication withheld pending owner approval.
