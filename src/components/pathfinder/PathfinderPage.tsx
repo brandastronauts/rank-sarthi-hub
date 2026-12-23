@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, CalendarClock, Check, ExternalLink, GraduationCap, Languages, Pencil, Printer, RotateCcw, Compass, Calculator, Cog, Code2, HeartPulse, FlaskConical, Palette, Plane, BriefcaseBusiness, Globe2, HelpCircle, ShieldCheck, Route, ChevronDown, Users } from "lucide-react";
-import students from "@/assets/pathfinder/students.webp.asset.json";
 import { PageFrame } from "@/components/shell/PageFrame";
 import { CtaLink } from "@/components/CtaLink";
 import { destinations } from "@/content/destinations";
@@ -83,7 +82,7 @@ function Hero({ copy, lang }: { copy: PathfinderCopy; lang: PathfinderLang }) {
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground print:hidden">{copy.privacyNote}</p>
           </div>
           <figure className="pf-photo min-w-0 overflow-hidden rounded-2xl border border-primary/10 bg-secondary print:hidden">
-            <img src={students.url}
+            <img src="/images/pathfinder-students.webp"
               width={1200} height={900} fetchPriority="high" alt={copy.photoAlt} className="h-full w-full object-cover" />
           </figure>
         </div>

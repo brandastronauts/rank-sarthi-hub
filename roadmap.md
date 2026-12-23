@@ -159,3 +159,8 @@
 - [x] Simplify the hero to one existing image source; preserve the photograph and layout.
 - [x] Remove the visible representative-image caption from both languages as requested.
 - [x] Both pages passed image decoding, caption removal and overflow checks at 390, 809 and 1280px; build OK.
+
+## Persistent Pathfinder image failure (preview only)
+- [x] Recheck the original image: local browser decodes it; shared-preview image endpoint returns 200, but the page requires the owner's sign-in.
+- [x] Serve the same photograph directly from the site's public images, bypassing editor asset-address rewriting; retain the original CDN pointers.
+- [x] Both languages decode the direct photograph at 390, 809 and 1280px with no overflow or visible caption; 13 Pathfinder tests passed and build OK. Owner's signed-in editor view remains unavailable to the sandbox.
