@@ -524,13 +524,6 @@ export const jeeMathematicsMatricesDeterminants: ChapterContent = {
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus. The triangle-area application, elementary transformations and special matrix types are listed differently in the two exams.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: linear algebra foundations, determinants and JEE Mathematics. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: operation dimensions, determinant properties, adjoint/inverse conditions, system-consistency language, row/column transformations, triangle-area formula and worked solution.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Matrices and Determinants for JEE 2026: Inverse and Systems",

@@ -895,15 +895,7 @@ export const jeePhysicsCenterOfMass: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, which use terse wording for this unit. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator or academic content specialist experienced in mechanics, particle systems and collision analysis.",
-    "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Centre of Mass teaching and solution-review experience, covering discrete and continuous centre of mass, momentum conservation, impulse, and one- and two-dimensional collisions with the coefficient of restitution.",
-    "Independent checker: verifies official mapping, formula conditions, collision classification, restitution direction, centre of mass frame reasoning and internal links.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Centre of Mass for JEE: Systems, Momentum and Collisions",

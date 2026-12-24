@@ -342,13 +342,6 @@ export const neetBiologyBreathingExchangeGases: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official syllabus and current NCERT Breathing and Exchange of Gases and Biology Class XI Unit V contents. Respiratory volumes are retained as textbook relationships without personal reference values, and listed disorders are represented at educational, syllabus-bound depth only, with no diagnosis or treatment guidance.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Breathing and Exchange of Gases 2026: Process Map",
     description:

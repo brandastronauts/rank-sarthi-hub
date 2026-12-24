@@ -10,7 +10,6 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
   "platform": "nda",
   "slug": "nda-vs-cds-vs-afcat",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA vs CDS vs AFCAT: Which Defence Entry Fits Your Stage and Qualification?",
   "eyebrow": "NDA vs CDS vs AFCAT",
   "intent": "Compare NDA, CDS and AFCAT by conducting body, education stage, service scope and post-written selection using official UPSC and IAF sources.",
@@ -161,13 +160,6 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
     "iaf-afcat-entry"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: Defence-entry eligibility reviewer",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA vs CDS vs AFCAT: Eligibility, Stage & Defence Entry Comparison",

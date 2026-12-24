@@ -10,7 +10,6 @@ export const ndaMathematicsStatistics: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/statistics",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Statistics: Data, Central Tendency, Dispersion, Correlation and Regression",
   "eyebrow": "Statistics",
   "intent": "Learn the NDA-specific Statistics scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -452,11 +451,6 @@ export const ndaMathematicsStatistics: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Statistics 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

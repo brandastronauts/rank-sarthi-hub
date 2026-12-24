@@ -426,16 +426,6 @@ export const neetBiologyEvolution: ChapterContent = {
   sourceNote:
     "Additional official reference reviewed for this page: NCERT Biology Class XII Evolution chapter, used for source-controlled evidence examples.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Genetics, Zoology or Life Sciences specialist with NEET/medical-entrance academic experience.",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Evolution: Evidence, Selection & Hardy-Weinberg",
     description:

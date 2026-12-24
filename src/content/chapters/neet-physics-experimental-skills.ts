@@ -247,7 +247,6 @@ export const neetPhysicsExperimentalSkills: ChapterContent = {
   sources: ["nmc-neet-ug-2026-syllabus", "ncert-physics-11-contents", "ncert-physics-12-contents"],
   sourceNote:
     "Activity scope is taken from the official NEET (UG) 2026 syllabus. No performance, weightage or question-frequency data is asserted.",
-  contentStatus: "verified",
   meta: {
     title: "NEET Experimental Skills 2026: Unit 20 Activities & Graphs | Rank Sarthi",
     description:

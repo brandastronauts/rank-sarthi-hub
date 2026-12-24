@@ -831,15 +831,7 @@ export const jeePhysicsThermalProperties: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator or academic content specialist experienced in thermal physics and heat transfer.",
-    "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE teaching and solution-review experience, covering thermal expansion, calorimetry, conduction with thermal resistance, and radiation laws.",
-    "Independent checker: verifies official mapping, formula conditions, the boundary against Thermodynamics and Kinetic Theory of Gases, and internal links.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Thermal Properties of Matter for JEE: Expansion, Heat and Transfer",

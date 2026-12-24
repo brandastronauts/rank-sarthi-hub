@@ -35,7 +35,6 @@ export const neetChemistryDAndFBlockElements: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -245,13 +244,6 @@ export const neetChemistryDAndFBlockElements: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "d- and f-Block Elements for NEET: Trends & KMnO4 | Rank Sarthi",
     "description": "Learn NEET d/f-block chemistry with transition trends, magnetic moment, K2Cr2O7 and KMnO4 reactions, lanthanoid contraction and actinoid scope.",

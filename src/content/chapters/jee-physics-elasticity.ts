@@ -812,15 +812,7 @@ export const jeePhysicsElasticity: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Poisson's ratio, compressibility, elastic potential energy and thermal stress are standard NCERT-level supporting concepts, not independently notified syllabus line items, and this page states that boundary explicitly. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
-    "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
-    "Independent checker: a physics educator or subject editor who verifies equations, units, syllabus-boundary claims and worked reasoning separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Elasticity for JEE Physics: Official Scope, Method and Formulas",

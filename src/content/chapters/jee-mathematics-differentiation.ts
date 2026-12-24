@@ -502,13 +502,6 @@ export const jeeMathematicsDifferentiation: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits", "ncert-math-exemplar-12-inverse-trig"],
   sourceNote:
     "Check the domain and conditions for standard derivatives, the chain and quotient rules, inverse trigonometric derivatives and implicit differentiation.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: derivative definition, all standard derivative domains, chain/quotient conditions, inverse-trig derivatives, differentiability-continuity implication and implicit differentiation. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: derivative definition, all standard derivative domains, chain/quotient conditions, inverse-trig derivatives, differentiability-continuity implication, implicit differentiation, links, metadata, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Differentiation for JEE 2026: Rules, Chain Rule and Domains",

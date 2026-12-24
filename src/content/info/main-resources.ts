@@ -9,7 +9,6 @@ export const mainResources: InfoPageContent = {
   "platform": "main",
   "slug": "resources",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Rank Sarthi Study Resources",
   "eyebrow": "Resources",
   "intent": "Open the real Rank Sarthi exam and resource routes for JEE, NEET and NDA.",
@@ -207,13 +206,6 @@ export const mainResources: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: content owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Study Resources for JEE, NEET & NDA | Rank Sarthi",

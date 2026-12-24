@@ -70,7 +70,6 @@ export function syllabusRecipe(
           title: content.title,
           intent: content.hero?.intent,
           answer: content.intro,
-          contentStatus: content.contentStatus,
           meta: publicMastheadMeta(`/${content.platform}/syllabus`, [
             { label: "Exam", value: content.exam },
             { label: "Official source", value: content.officialSource.publisher },

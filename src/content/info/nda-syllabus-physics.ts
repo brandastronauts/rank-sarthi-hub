@@ -10,7 +10,6 @@ export const ndaSyllabusPhysics: InfoPageContent = {
   "platform": "nda",
   "slug": "syllabus/physics",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Physics Syllabus 2026: Official GAT Physics Scope",
   "eyebrow": "Physics Syllabus",
   "intent": "Check the official NDA GAT Physics scope and understand the 25% official approximate proportion within GAT Part B.",
@@ -186,13 +185,6 @@ export const ndaSyllabusPhysics: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA Physics / GAT faculty",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Physics Syllabus 2026: Official GAT Physics Topics",

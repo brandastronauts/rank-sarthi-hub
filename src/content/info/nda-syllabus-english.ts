@@ -10,7 +10,6 @@ export const ndaSyllabusEnglish: InfoPageContent = {
   "platform": "nda",
   "slug": "syllabus/english",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA English Syllabus 2026: Official GAT Part A Scope",
   "eyebrow": "English Syllabus",
   "intent": "Check the official NDA English syllabus covering grammar and usage, vocabulary, comprehension and cohesion in extended text.",
@@ -152,13 +151,6 @@ export const ndaSyllabusEnglish: InfoPageContent = {
     "upsc-nda-ii-2026-notification"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA English faculty",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA English Syllabus 2026: Official GAT Part A Scope",

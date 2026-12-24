@@ -9,7 +9,6 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/vectors-3d-advanced",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "draft",
   "title": "Vectors and 3D Geometry for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
   "intent": "Choose the right method for vectors and 3D geometry questions, follow three solved problems and test yourself.",
@@ -412,13 +411,6 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
     "jee-advanced-paper-archive"
   ],
   "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Advanced subject faculty"
-  ],
   "lastVerified": "24 December 2026",
   "seo": {
     "title": "Vectors and 3D Geometry for JEE Advanced: Solved Problems",

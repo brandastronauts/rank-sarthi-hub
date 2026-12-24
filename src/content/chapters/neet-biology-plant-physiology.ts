@@ -398,12 +398,6 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "nmc-neet-ug-2026-syllabus", "ncert-biology-11-contents"],
   sourceNote:
     "Additional official documents used in production: the NCERT Photosynthesis in Higher Plants, Respiration in Plants and Plant Growth and Development chapter PDFs (Class XI, current reprint). Current NCERT Class XI contents place these three topics together in Unit IV. No chapter weightage, PYQ frequency, expected-question count, prediction or score promise is included.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
 
   faqs: [
     {
@@ -428,8 +422,6 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
       ],
     },
   ],
-
-  contentStatus: "draft",
   meta: {
     title: "NEET Plant Physiology 2026: Photosynthesis, Respiration, Plant Growth",
     description:

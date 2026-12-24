@@ -398,15 +398,6 @@ export const neetBiologyCellBiology: ChapterContent = {
   sourceNote:
     "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 3 (Cell Structure and Function), and NCERT Biology Class XI contents, especially Cell: The Unit of Life, Biomolecules, and Cell Cycle and Cell Division. This overview page uses original relationship mapping and paraphrased explanation; it does not reproduce NCERT diagrams or text.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Cell Biology: Structure, Organelles & Cell Division | Rank Sarthi",
     description:

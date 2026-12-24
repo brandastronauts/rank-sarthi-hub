@@ -562,13 +562,6 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-carbonyl-acids", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Scope statements are drawn only from the current JEE Main 2026 and JEE Advanced 2026 syllabus documents and NCERT Aldehydes, Ketones and Carboxylic Acids. Decarboxylation is deliberately not asserted as current syllabus content because it is not named in these documents. No weightage, frequency, or PYQ-count claim is made from official paper archives; they are cited for provenance handling only.",
-  contributorPolicy: [
-    "Author: unassigned. Ideal author type is a JEE Organic Chemistry educator experienced in carboxyl and acid-derivative chemistry.",
-    "Academic reviewer: unassigned. Required specialisation is physical organic acidity, carboxylic-acid preparation, reduction, alpha-halogenation and nucleophilic acyl chemistry, with a postgraduate degree in Chemistry or a closely related discipline.",
-    "Every reviewer must eventually link to a centralized, visible, verified contributor profile.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Carboxylic Acids for JEE: Acidity, Preparation and Reactions",

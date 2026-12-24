@@ -528,25 +528,7 @@ export const jeePhysicsCommunicationSystems: ChapterContent = {
   sourceNote:
     "This page carries no PYQ, weightage or trend claims because exam relevance is unconfirmed.",
 
-  contributorPolicy: [
-    "Written by an academic content writer with a physics background covering electronics and communication concepts at the undergraduate level or higher.",
-    "Academically reviewed by a subject-matter reviewer with verified expertise in JEE-level physics and current familiarity with the official NTA JEE Main and JEE Advanced syllabus documents.",
-    "Last reviewed: 8 September 2026.",
-    "Sources checked: official NTA JEE Main syllabus document and the official JEE (Advanced) syllabus PDF.",
-    "Ideal author type: physics educator or electronics/communication engineering graduate with JEE-level teaching experience.",
-    "Minimum reviewer qualification: postgraduate qualification in physics or electronics, or equivalent verified JEE-level teaching experience.",
-    "Review scope: conceptual accuracy of communication systems content and verification of current syllabus status against official documents.",
-    "Source authorities: NTA and the JEE Advanced organising IIT.",
-  ],
-
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: [
-    "no-weightage",
-    "no-pyq-count",
-    "no-trend",
-    "non-examinable-unconfirmed",
-  ],
 
   meta: {
     title: "Communication Systems: Not in the JEE Main 2026 Syllabus | Rank Sarthi",

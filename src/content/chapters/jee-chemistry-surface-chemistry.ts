@@ -515,11 +515,6 @@ export const jeeChemistrySurfaceChemistry: ChapterContent = {
   ],
   sourceNote:
     "Official Advanced archive items are used for current theory examples. A Main item is eligible only when it maps to the current practical-sol scope or another explicit current unit. No frequency or weightage is derived from the archive.",
-  contributorPolicy: [
-    "Contributor fields remain unassigned until a centralized, visible, verified profile is linked.",
-  ],
-
-  contentStatus: "draft",
   meta: {
     title: "Surface Chemistry for JEE Advanced 2026: Adsorption and Colloids",
     description:

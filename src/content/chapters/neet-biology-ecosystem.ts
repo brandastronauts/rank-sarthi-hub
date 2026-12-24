@@ -446,13 +446,6 @@ export const neetBiologyEcosystem: ChapterContent = {
   sourceNote:
     "Verified against the NMC/NTA NEET UG 2026 syllabus Unit 10 and current NCERT Class XII Ecosystem content. NCERT wording is paraphrased; NCERT diagrams are not reproduced. NCERT Ecosystem chapter access: https://ncert.gov.in/textbook/pdf/lebo112.pdf. SATHEE mirror used only where direct NCERT retrieval was difficult: https://sathee.iitk.ac.in/ncert-books/ncert-books-theory/class-12/nbt-bio-12/bio-12-chapter-14-ecosystem/.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Ecosystem 2026: GPP, NPP, Decomposition, Energy Flow and Pyramids",
     description:

@@ -10,7 +10,6 @@ export const ndaExamDates: InfoPageContent = {
   "platform": "nda",
   "slug": "exam-dates",
   "exam": "NDA & NA 2026",
-  "contentStatus": "draft",
   "title": "NDA Exam Dates 2026: NDA I and NDA II Official UPSC Schedule",
   "eyebrow": "Exam dates",
   "intent": "See verified NDA I and NDA II 2026 milestones separately, from notification to result status.",
@@ -265,11 +264,6 @@ export const ndaExamDates: InfoPageContent = {
     "upsc-nda-exam-page",
     "upsc-nda-ii-2026-time-table",
     "upsc-nda-ii-2026-press-note"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

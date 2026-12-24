@@ -478,13 +478,6 @@ export const jeeMathematicsCalculus: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "This overview keeps formulas short. Each chapter page gives the full method. We do not list weightage or expected questions.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Calculus and Mathematical Analysis. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: routing logic, Main/Advanced umbrella wording, conceptual bridges and cannibalisation boundary.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "JEE Calculus 2026: Complete Method and Chapter Map",

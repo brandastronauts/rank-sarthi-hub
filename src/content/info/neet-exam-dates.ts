@@ -24,7 +24,6 @@ export const neetExamDates: InfoPageContent = {
   platform: "neet",
   slug: "exam-dates",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Exam Dates: Official Milestone Timeline and Current Status",
   eyebrow: "Official timeline",
   intent: "See what is officially announced now, separated from the completed 2026 cycle",
@@ -258,13 +257,6 @@ export const neetExamDates: InfoPageContent = {
   ],
   sourceNote:
     "Milestones are transcribed from official NTA notices and the official result press release. No date is inferred from a previous cycle.",
-  contributorPolicy: [
-    "Prepared by: UNASSIGNED",
-    "Verified against official source",
-    "Last checked: 2026-09-10",
-    "Last verified: 2026-09-10",
-    "Exam process reviewer required before indexation.",
-  ],
   seo: {
     title: "NEET Exam Dates: Official Milestone Timeline and Status | Rank Sarthi",
     description:

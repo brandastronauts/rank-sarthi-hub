@@ -538,12 +538,6 @@ export const jeeChemistryIonicEquilibrium: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-equilibrium", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Scope verified against the current JEE Main 2026 and JEE Advanced 2026 syllabus documents. NCERT Equilibrium resources support acid-base models, equilibrium constants, pH, buffers, hydrolysis, solubility, and approximations. Official-paper archives are cited for provenance only; no frequency, marks, or trend claims are made from them.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type is a JEE Physical Chemistry educator experienced in aqueous equilibria and approximation-led problem solving.",
-    "Academically reviewed by: unassigned. Reviewer specialization: solution thermodynamics, acid-base chemistry, ionic activity, solubility equilibria, and current JEE scope, holding a postgraduate degree in Physical Chemistry, Analytical Chemistry, or a closely related discipline.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Ionic Equilibrium for JEE 2026: pH, Buffers and Ksp",

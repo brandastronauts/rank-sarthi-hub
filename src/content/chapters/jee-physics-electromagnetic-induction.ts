@@ -828,15 +828,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Ideal author type: a JEE Physics educator or academic content specialist experienced in electromagnetic induction and circuit reasoning.",
-    "Required reviewer expertise: flux orientation, Faraday and Lenz laws, motional emf, inductance, energy conservation, transients, and EMI versus AC route ownership.",
-    "Required qualification: a master's degree or higher in Physics or Electrical Engineering, or an equivalent qualification with documented JEE Electromagnetism teaching and assessment experience.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Electromagnetic Induction for JEE: Flux, EMF and Lenz's Law",

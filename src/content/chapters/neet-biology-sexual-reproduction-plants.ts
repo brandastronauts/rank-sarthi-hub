@@ -345,14 +345,6 @@ export const neetBiologySexualReproductionPlants: ChapterContent = {
   sourceNote:
     "Aligned to the current NCERT Sexual Reproduction in Flowering Plants chapter (https://ncert.nic.in/textbook/pdf/lebo101.pdf) and the exact 2026 Unit 6 scope. Visuals are redrawn conceptually and do not copy NCERT figures.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Sexual Reproduction in Flowering Plants 2026",
     description:

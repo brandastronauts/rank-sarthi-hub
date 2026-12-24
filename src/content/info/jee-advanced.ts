@@ -5,7 +5,6 @@ export const jeeAdvanced: InfoPageContent = {
   platform: "jee",
   slug: "jee-advanced",
   exam: "JEE Advanced",
-  contentStatus: "draft",
   title: "JEE Advanced: Official Status, Eligibility Boundary and Preparation Route",
   eyebrow: "JEE Advanced",
   intent: "Understand the Advanced exam, its verified eligibility boundary and how preparation differs from Main",
@@ -281,13 +280,6 @@ export const jeeAdvanced: InfoPageContent = {
     },
   ],
   sourceRefs: ["jee-advanced-press-release-2027", "jee-advanced-eligibility-2027", "jee-advanced-home-2026", "jee-advanced-dates-2026", "jee-advanced-syllabus"],
-  contributorPolicy: [
-    "Written by: Senior JEE academic editor familiar with official Advanced processes",
-    "Fact-checked by: Exam Process Reviewer",
-    "Academic review: PCM faculty reviewer required for any preparation or reasoning interpretation retained on the final page",
-    "Minimum qualification: Relevant postgraduate degree for academic review; documented experience with JEE Advanced papers and official instructions",
-    "Review scope: Eligibility wording, two-paper framework, Main/Advanced distinction, academic preparation claims, date status and source ownership",
-  ],
   lastVerified: "24 December 2026",
   seo: {
     title: "JEE Advanced 2027: Exam Date, Eligibility and Preparation",

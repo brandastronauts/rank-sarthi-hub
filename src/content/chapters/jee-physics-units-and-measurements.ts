@@ -601,16 +601,7 @@ export const jeePhysicsUnitsAndMeasurements: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the current official NTA JEE Main syllabus and JEE Advanced syllabus, with NCERT Physics XI and XII used to verify measurement rules and standard conditions. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in experimental skills and quantitative reporting.",
-    "Academically reviewed by: Unassigned. Required expertise: experimental Physics, metrology fundamentals, uncertainty, and JEE practical-skill conventions. Required qualification: postgraduate degree in Physics or a closely related experimental science or engineering discipline, with relevant measurement expertise.",
-    "Last reviewed: pending completed academic review; no date is published until review is recorded.",
-    "Sources checked: the current official NTA JEE Main syllabus, JEE Advanced syllabus, NCERT Units and Measurements and experiment guidance, and official paper archives.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Units and Measurements for JEE: Errors, Dimensions, Rules",

@@ -1118,7 +1118,6 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
     "contentVersion": "2026-09-28"
   },
   "updated": "28 September 2026",
-  "contentStatus": "draft",
   "meta": {
     "title": "JEE Purification & Characterisation of Organic Compounds 2026 | Rank Sarthi",
     "description": "Study crystallisation, sublimation, distillation, extraction, chromatography, elemental analysis and empirical/molecular-formula reasoning for JEE Main 2026.",

@@ -10,7 +10,6 @@ export const ndaWingsArmy: InfoPageContent = {
   "platform": "nda",
   "slug": "wings/army",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Army Wing: what the pathway covers and what is decided later",
   "eyebrow": "Army Wing",
   "intent": "Understand the NDA Army pathway, training progression and why service preference does not guarantee a later arm, regiment or posting.",
@@ -284,16 +283,6 @@ export const ndaWingsArmy: InfoPageContent = {
     "nda-official-site"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Defence-career / official-source reviewer",
-    "Evidence Required: Current UPSC Army eligibility/training progression and official NDA/service context; preference/allocation caveats.",
-    "Current Evidence State: Current UPSC source located; reviewer unassigned.",
-    "Publication Blocker: Defence-career / official-source review.",
-    "Refresh Trigger: Every NDA notification cycle and material Army training pathway change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Army Wing: Training Pathway & Key Caveats | Rank Sarthi",

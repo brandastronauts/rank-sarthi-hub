@@ -519,15 +519,7 @@ export const jeeChemistrySBlockElements: ChapterContent = {
   ],
   sourceNote:
     "Sources: s-Block Elements is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit; JEE Main names s-block only within periodic classification and general periodic trends. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Inorganic Chemistry educator who teaches periodic causes before compound recall.",
-    "Academic reviewer: postgraduate qualification in Inorganic Chemistry or a closely related discipline with documented main-group expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies equations, conditions, syllabus-boundary claims and worked reasoning separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "s-Block Elements for JEE Advanced 2026: Trends and Compounds",

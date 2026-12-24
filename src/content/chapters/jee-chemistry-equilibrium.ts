@@ -879,15 +879,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and reaction and formula treatment follows NCERT Chemistry Equilibrium. Deep ionic-equilibrium derivations are directed to the Ionic Equilibrium chapter. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physical Chemistry educator experienced in chemical and ionic equilibrium.",
-    "Academic reviewer: postgraduate degree in Chemistry, preferably Physical or Analytical Chemistry, or a closely related discipline with documented equilibrium expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies equilibrium expressions, units, syllabus-boundary claims and worked reasoning separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Chemical Equilibrium for JEE: K, Q, pH, Buffers, Ksp",

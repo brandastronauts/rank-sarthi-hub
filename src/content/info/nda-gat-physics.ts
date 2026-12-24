@@ -10,7 +10,6 @@ export const ndaGatPhysics: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/physics",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Physics Syllabus and Preparation Guide for GAT",
   "eyebrow": "Physics",
   "intent": "Study GAT Physics at the official UPSC depth, from matter and motion to optics, electricity, magnetism and everyday devices.",
@@ -164,11 +163,6 @@ export const ndaGatPhysics: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

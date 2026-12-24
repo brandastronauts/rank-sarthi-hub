@@ -35,7 +35,6 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "tables": [
@@ -371,13 +370,6 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA/NMC documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Alcohols, Phenols and Ethers: Structure, Acidity and Reactions | Rank Sarthi",
     "description": "Learn Alcohols, Phenols and Ethers for NEET UG 2026 with verified scope, concept logic, reaction conditions, mistakes, reasoning checks and source-led boundaries.",

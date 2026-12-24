@@ -381,15 +381,6 @@ export const neetBiologyBiotechnology: ChapterContent = {
   sourceNote:
     "NCERT Biotechnology: Principles and Processes: https://ncert.nic.in/textbook/pdf/lebo109.pdf. NCERT Exemplar index: https://ncert.nic.in/exemplar-problems.php?ln=en",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Biotechnology 2026: Recombinant DNA Tools and Process",
     description:

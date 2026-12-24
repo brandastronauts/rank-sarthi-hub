@@ -9,7 +9,6 @@ export const mainAbout: InfoPageContent = {
   "platform": "main",
   "slug": "about",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "About Rank Sarthi",
   "eyebrow": "About",
   "intent": "Understand what Rank Sarthi is, how it sources exam facts and how its preparation method works.",
@@ -240,13 +239,6 @@ export const mainAbout: InfoPageContent = {
     }
   ],
   "sourceNote": "This page establishes brand purpose, methodology, academic-team profiles and trust rules.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: brand and editorial owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "About Rank Sarthi: Purpose, Methodology & Trust | Rank Sarthi",

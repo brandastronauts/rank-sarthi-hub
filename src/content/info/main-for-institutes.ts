@@ -9,7 +9,6 @@ export const mainForInstitutes: InfoPageContent = {
   "platform": "main",
   "slug": "for-institutes",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Rank Sarthi for Institutes",
   "eyebrow": "For institutes",
   "intent": "Evaluate the Rank Sarthi content architecture, source governance and preparation method at institution level.",
@@ -212,13 +211,6 @@ export const mainForInstitutes: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: partnerships owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Rank Sarthi for Institutes: Exam Prep Methodology & Platform",

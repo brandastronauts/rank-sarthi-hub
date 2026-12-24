@@ -790,15 +790,7 @@ export const jeePhysicsOptics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Ideal author type: a JEE Physics educator or academic content specialist experienced in geometrical and wave optics.",
-    "Required reviewer expertise: Cartesian sign conventions, optical instruments, prism optics, interference, diffraction, polarization and official scope boundaries.",
-    "Required qualification: a Master's degree or higher in Physics, or an engineering degree with documented JEE Optics teaching and solution-review experience.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Optics for JEE: Ray and Wave Models, Formulas and Traps",

@@ -10,7 +10,6 @@ export const toolsDailyQuestionTargetCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "daily-question-target-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Daily Question Target Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Turn a question goal and a deadline into a daily practice number",

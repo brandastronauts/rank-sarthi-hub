@@ -433,13 +433,6 @@ export const jeeMathematicsSetsRelations: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "Use verified NTA or JEE Advanced questions only after matching year, paper and question. ",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: algebra, discrete mathematics and JEE Mathematics. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: notation, relation definitions, De Morgan conditions, equivalence proofs, scope labels and the worked example.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Sets and Relations for JEE Main and Advanced 2026",

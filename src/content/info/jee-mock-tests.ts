@@ -25,7 +25,6 @@ export const jeeMockTests: InfoPageContent = {
   platform: "jee",
   slug: "mock-tests",
   exam: "JEE",
-  contentStatus: "draft",
   title: "JEE Test Series 2026",
   eyebrow: "Inaugural offer",
   intent: "Part Tests • Full Tests • CBT Previous-Year Practice • Performance Analysis",
@@ -262,10 +261,6 @@ export const jeeMockTests: InfoPageContent = {
       relation: "related",
       description: "Advanced-stage exam information.",
     },
-  ],
-  contributorPolicy: [
-    "Commercial content on this page is limited to the approved inaugural-offer document.",
-    "Access duration, attempt rules and enrolment terms are published only after commercial review.",
   ],
   sourceNote:
     "This page describes a Rank Sarthi product offer. JEE and NTA references describe the examination and test format only.",

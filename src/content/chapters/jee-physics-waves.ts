@@ -831,15 +831,7 @@ export const jeePhysicsWaves: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Doppler and speed-of-sound formulas are scoped to JEE Advanced only, matching the official syllabus wording. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
-    "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Physics teaching or curriculum-review experience with oscillations, waves and acoustics.",
-    "Independent checker: a physics educator or subject editor who verifies equations, boundary conditions, direction signs, SI units, worked reasoning and mobile rendering separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Waves for JEE: Phase, Standing Waves, Sound and Formulas",

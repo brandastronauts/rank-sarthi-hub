@@ -354,14 +354,6 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
   sourceNote:
     "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) published through the NTA NEET source stack, and the official NCERT Biology Class XI chapter Biological Classification.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Botany, Zoology, Microbiology or Life Sciences specialist with classification competence.",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Biological Classification: Five Kingdoms | Rank Sarthi",
     description:

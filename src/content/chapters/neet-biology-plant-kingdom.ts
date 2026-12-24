@@ -269,14 +269,6 @@ export const neetBiologyPlantKingdom: ChapterContent = {
   sourceNote:
     "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Plant Kingdom.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Botany, Plant Sciences or Life Sciences specialist.",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Plant Kingdom: Algae to Gymnosperms | Rank Sarthi",
     description:

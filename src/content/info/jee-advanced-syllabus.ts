@@ -10,7 +10,6 @@ export const jeeAdvancedSyllabus: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/syllabus",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "verified",
   "title": "JEE Advanced Syllabus 2026: Physics, Chemistry and Mathematics",
   "eyebrow": "Official syllabus",
   "intent": "See the official JEE Advanced 2026 scope for Physics, Chemistry and Mathematics, kept separate from JEE Main.",
@@ -280,13 +279,6 @@ export const jeeAdvancedSyllabus: InfoPageContent = {
     "jee-advanced-syllabus"
   ],
   "sourceNote": "The official JEE (Advanced) 2026 syllabus document is the scope authority for this page.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Advanced PCM faculty"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Advanced Syllabus 2026: Physics, Chemistry, Maths | Rank Sarthi",

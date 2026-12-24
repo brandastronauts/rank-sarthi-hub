@@ -662,13 +662,6 @@ export const jeeMathematicsQuadraticEquations: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote: "Use exact verified sources only.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: algebra and polynomial equations. Minimum qualification: postgraduate qualification in Mathematics or equivalent.",
-    "Review scope: every coefficient and coefficient-domain condition, and every symmetric-root identity.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Quadratic Equations for JEE: Roots and Discriminant",

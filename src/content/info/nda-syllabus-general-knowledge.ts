@@ -10,7 +10,6 @@ export const ndaSyllabusGeneralKnowledge: InfoPageContent = {
   "platform": "nda",
   "slug": "syllabus/general-knowledge",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA General Knowledge Syllabus 2026: Physics, Chemistry, Science, History, Geography and Current Events",
   "eyebrow": "GK Syllabus",
   "intent": "See the official NDA General Knowledge syllabus and UPSC's approximate Part B proportions for Physics, Chemistry, Science, History, Geography and Current Events.",
@@ -201,13 +200,6 @@ export const ndaSyllabusGeneralKnowledge: InfoPageContent = {
     "upsc-nda-ii-2026-notification"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA GAT / GS faculty",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA GK Syllabus 2026: Official GAT General Knowledge Scope",

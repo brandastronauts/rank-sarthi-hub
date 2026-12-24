@@ -467,16 +467,6 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
   sourceNote:
     "Additional official references reviewed for this page: NCERT Biology Class XII textbook (https://www.ncert.nic.in/textbook/pdf/lebo1ps.pdf) and ePathshala Class XII, Principles of Inheritance and Variation (https://epathshala.nic.in/topicc.php?id=12083CH05).",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Genetics, Molecular Biology, Biotechnology or Life Sciences specialist with NEET/medical-entrance academic experience.",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Principles of Inheritance: Mendelian Genetics, Variation and Chromosome Relationships",
     description:

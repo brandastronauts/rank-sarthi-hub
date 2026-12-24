@@ -367,13 +367,6 @@ export const jeeMathematicsPermutationsCombinations: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-11-permutations"],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: combinatorics and probability foundations.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: model conditions for every count, overlap logic, repetition assumptions, indistinguishable-object formula and worked example.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Permutations and Combinations for JEE 2026: Counting Methods",

@@ -15,7 +15,6 @@ export const jeeCutoff: InfoPageContent = {
   eyebrow: "Official qualifying threshold",
   intent: "Read the correct cutoff type before comparing any number",
   chips: ["Official NTA", "Qualifying threshold only", "No predicted marks"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "The General/UR lower boundary in the official JEE Main 2026 category-wise table used for JEE Advanced eligibility is an NTA Score of 93.4123549. This is a qualifying threshold for Paper 1 candidates, not an NIT, IIIT or GFTI admission closing rank." }] },
     { type: "note", tone: "source", children: [{ text: "Rank Sarthi does not publish expected marks, predicted cutoffs or a cutoff derived from paper difficulty." }] },
@@ -98,13 +97,6 @@ export const jeeCutoff: InfoPageContent = {
     { question: "What is the expected 2027 cutoff?", answer: [{ type: "paragraph", children: [{ text: "Not officially announced, and Rank Sarthi does not publish an expected or predicted cutoff." }] }] },
   ],
   sourceRefs: ["nta-jee-main-result-notice-2026"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main Cutoff 2026: Advanced Eligibility NTA Score | Rank Sarthi",

@@ -29,7 +29,6 @@ export const neetMockTests: InfoPageContent = {
   platform: "neet",
   slug: "mock-tests",
   exam: "NEET",
-  contentStatus: "verified",
   eyebrow: "Rank Sarthi | Inaugural Offer",
   title: "NEET Test Series Offers 2026",
   intent: "Real CBT Practice | Detailed Performance Analysis | Personal Improvement Path",
@@ -141,7 +140,6 @@ export const neetMockTests: InfoPageContent = {
     { label: "NEET exam overview", url: "/neet/neet-exam", relation: "up", description: "Verified exam structure and official status." },
   ],
   sourceNote: "This page describes a Rank Sarthi product offer. NEET and NTA references describe the examination and test format only.",
-  contributorPolicy: ["Commercial content is limited to the approved NEET inaugural-offer document and the later ₹50 add-on instruction."],
   seo: {
     title: "NEET Test Series Offers 2026 | Rank Sarthi",
     description: "Compare Rank Sarthi NEET Test Series inaugural offers: Starter ₹499, Test Series ₹1,599 and Complete Bundle ₹3,000, with eligible add-on tests at ₹50.",

@@ -465,13 +465,6 @@ export const jeeMathematicsHyperbola: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus and official archives for paper examples.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Analytic Geometry educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry SME, postgraduate Mathematics or Applied Mathematics or equivalent.",
-    "Review scope: focal relation, eccentricity range, asymptotes, directrices, parameter domain and tangent/normal.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Hyperbola for JEE 2026: Eccentricity, Asymptotes and Tangents",

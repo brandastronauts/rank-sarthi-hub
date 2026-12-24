@@ -10,7 +10,6 @@ export const ndaGatEnglishGrammar: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/english/grammar",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA English Grammar for GAT",
   "eyebrow": "English · Grammar",
   "intent": "Build GAT grammar and usage skills within the official UPSC Part A English scope.",
@@ -183,11 +182,6 @@ export const ndaGatEnglishGrammar: InfoPageContent = {
   ],
   "sourceRefs": [
     "upsc-nda-i-2026-notification"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

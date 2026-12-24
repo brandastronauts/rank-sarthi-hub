@@ -77,7 +77,6 @@ export interface BlogArticle {
   updatedAt?: string;
   author: BlogPerson | null;
   reviewer: BlogPerson | null;
-  reviewStatus: "UNASSIGNED" | "REVIEW_PENDING" | "REVIEWED";
   sources: BlogSource[];
   relatedArticleSlugs: string[];
   relatedInternalRoutes: string[];

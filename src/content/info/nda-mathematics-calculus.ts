@@ -10,7 +10,6 @@ export const ndaMathematicsCalculus: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/calculus",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Calculus: Functions, Limits, Continuity and Derivatives",
   "eyebrow": "Calculus",
   "intent": "Learn the NDA-specific Calculus scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -467,11 +466,6 @@ export const ndaMathematicsCalculus: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Calculus 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

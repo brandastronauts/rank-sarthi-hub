@@ -35,7 +35,6 @@ export const neetPhysicsElectromagneticWaves: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -184,13 +183,6 @@ export const neetPhysicsElectromagneticWaves: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Electromagnetic Waves: Spectrum & Properties | Rank Sarthi",
     "description": "Learn NEET 2026 electromagnetic waves through displacement current, transverse E-B fields, wave relations, spectrum order and applications.",

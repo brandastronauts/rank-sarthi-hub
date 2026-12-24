@@ -2074,15 +2074,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Concept, formula and circuit explanations are checked against NCERT Class 12 Physics Part I, Chapter 3 and standard SI conventions. We do not list chapter weightage or predicted questions, because no official source publishes them, and no paper-level topic-tagging dataset has been approved.",
-  contributorPolicy: [
-    "Author: a physics education writer able to explain carrier-level and network-level models without mixing notation or oversimplifying circuit behaviour.",
-    "Academic reviewer: postgraduate qualification in Physics, Electrical Engineering or a closely related discipline, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
-    "Independent technical checker: a second qualified educator who separately verifies carrier directions, drift and mobility forms, Ohmic wording and graph slopes, resistance and resistivity distinctions, temperature approximation, cell polarity and power relations, Kirchhoff equation independence, bridge arm labels and metre-bridge placement, worked calculations, units and Main versus Advanced scope wording.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "27 August 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer", "diagnostic-cta-suppressed"],
 
   meta: {
     title: "Current Electricity for JEE: Concepts, Circuits and Formulas",

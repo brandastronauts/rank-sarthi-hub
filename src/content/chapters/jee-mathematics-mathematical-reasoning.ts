@@ -405,13 +405,6 @@ export const jeeMathematicsMathematicalReasoning: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "No current Mathematical Reasoning mapping exists in JEE Main 2026 or JEE Advanced 2026 official syllabus documents. This page is contextual and historical only, with no weightage, frequency or PYQ-count claim.",
-  contributorPolicy: [
-    "Reviewer specialisation: Logic and Discrete Mathematics.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: propositions, connectives, implication family, quantifiers, logical equivalence and the current-scope warning.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Mathematical Reasoning: Logic and Statements Resource",

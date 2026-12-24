@@ -15,7 +15,6 @@ export const jeeAdvancedCutoff: InfoPageContent = {
   eyebrow: "Rank-list qualifying criteria",
   intent: "Read the criteria for inclusion in a rank list, not an admission closing rank",
   chips: ["Official JEE Advanced", "Rank-list criteria only", "No IIT closing ranks"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "For the JEE Advanced 2026 Common Rank List, the official minimum was 8 marks in each subject and 92 aggregate marks out of a maximum aggregate of 360. This is a rank-list inclusion criterion, not an IIT programme admission closing rank." }] },
     { type: "note", tone: "source", children: [{ text: "A JoSAA opening or closing rank never appears inside this table." }] },
@@ -88,13 +87,6 @@ export const jeeAdvancedCutoff: InfoPageContent = {
     { question: "Are 2027 criteria known?", answer: [{ type: "paragraph", children: [{ text: "Not officially announced." }] }] },
   ],
   sourceRefs: ["jee-advanced-2026-result-press-release"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Advanced Cutoff 2026: Rank-List Qualifying Marks | Rank Sarthi",

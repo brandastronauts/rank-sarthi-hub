@@ -10,7 +10,6 @@ export const ndaGatChemistry: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/chemistry",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Chemistry Syllabus and Preparation Guide for GAT",
   "eyebrow": "Chemistry",
   "intent": "Study GAT Chemistry at the official UPSC depth: changes, substances, equations, gases, acids and salts, carbon and everyday materials.",
@@ -213,11 +212,6 @@ export const ndaGatChemistry: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

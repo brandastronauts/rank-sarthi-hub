@@ -727,13 +727,6 @@ export const jeeMathematicsProbability: ChapterContent = {
     "ncert-math-exemplar",
   ],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: probability, combinatorics and statistics.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics, Statistics or equivalent.",
-    "Review scope: sample-space assumptions, all conditional denominators, independence criteria, total-probability partition conditions, Bayes denominator, random-variable distribution validity and worked example.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Probability for JEE 2026: Conditional Probability and Bayes",

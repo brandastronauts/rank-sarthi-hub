@@ -348,15 +348,6 @@ export const neetBiologyBiotechnologyApplications: ChapterContent = {
   sourceNote:
     "NCERT Biotechnology and Its Applications: https://ncert.nic.in/textbook/pdf/lebo110.pdf. NCERT Biotechnology: Principles and Processes: https://ncert.nic.in/textbook/pdf/lebo109.pdf",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Biotechnology Applications 2026: Insulin, Bt Crops, Gene Therapy",
     description:

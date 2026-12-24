@@ -9,7 +9,6 @@ export const main404: InfoPageContent = {
   "platform": "main",
   "slug": "404",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Page Not Found",
   "eyebrow": "Utility",
   "intent": "Return to a real Rank Sarthi destination.",

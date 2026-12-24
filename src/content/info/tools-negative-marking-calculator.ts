@@ -10,7 +10,6 @@ export const toolsNegativeMarkingCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "negative-marking-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Negative Marking Calculator",
   "eyebrow": "Interactive tool",
   "intent": "See exactly how many marks wrong answers cost you in any exam",

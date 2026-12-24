@@ -570,13 +570,6 @@ export const jeeChemistryAlcoholsPhenolsEthers: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-alcohols-phenols-ethers", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Scope statements are drawn only from the current JEE Main 2026 and JEE Advanced 2026 syllabus documents and NCERT Alcohols, Phenols and Ethers. No weightage, frequency, or PYQ-count claim is made from official paper archives; they are cited for provenance handling only.",
-  contributorPolicy: [
-    "Author: unassigned. Ideal author type is a JEE Organic Chemistry educator experienced in oxygen-functional-group chemistry.",
-    "Academic reviewer: unassigned. Required specialisation is physical organic chemistry covering alcohol and phenol acidity, elimination, oxidation, aromatic substitution and ether cleavage, with a postgraduate degree in Chemistry or a closely related discipline.",
-    "Every reviewer must eventually link to a centralized, visible, verified contributor profile.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Alcohols, Phenols and Ethers for JEE: Acidity, Reactions and Conditions",

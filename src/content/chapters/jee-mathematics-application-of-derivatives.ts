@@ -510,13 +510,6 @@ export const jeeMathematicsApplicationOfDerivatives: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits"],
   sourceNote:
     "Check the conditions before you use a result, especially for monotonicity, maxima and minima, Rolle's theorem and Lagrange's mean value theorem.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: derivative-based rate, monotonicity and extremum tests, tangent/normal conditions, Rolle's theorem and Lagrange's mean value theorem hypotheses. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: rate of change, monotonicity, maxima/minima, tangent/normal conditions, Rolle's and Lagrange's theorem hypotheses, links, metadata, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Application of Derivatives for JEE 2026: Extrema and Monotonicity",

@@ -84,7 +84,6 @@ export function subjectHubRecipe(
           title: content.title,
           intent: content.intent,
           answer: content.answer,
-          contentStatus: content.contentStatus,
           chips: publicMastheadChips(content.url, content.chips),
           meta: publicMastheadMeta(content.url, [
             { label: "Exam", value: content.exam },

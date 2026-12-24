@@ -449,13 +449,6 @@ export const jeeMathematicsThreeDGeometry: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. Plane content is kept explicitly Advanced-only. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: Vector Geometry, Linear Algebra and Analytic Geometry.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: direction conventions, line forms, shortest-distance cases, coplanarity, all plane content and the Main-versus-Advanced scope boundary.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "3D Geometry for JEE 2026: Lines, Skew Distance and Planes",

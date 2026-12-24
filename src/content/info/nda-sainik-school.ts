@@ -10,7 +10,6 @@ export const ndaSainikSchool: InfoPageContent = {
   "platform": "nda",
   "slug": "sainik-school",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "Sainik School and NDA: the relationship, the pathway myth and what is actually required",
   "eyebrow": "Sainik School",
   "intent": "Understand the relationship between Sainik Schools and NDA, why Sainik School is not required, and which official eligibility rules actually matter.",
@@ -254,16 +253,6 @@ export const ndaSainikSchool: InfoPageContent = {
     "upsc-nda-ii-2026-exam-page"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Defence-education / official-source reviewer",
-    "Evidence Required: Sainik Schools Society official admissions context plus current UPSC NDA eligibility; explicit myth correction that Sainik School is not required.",
-    "Current Evidence State: Official Sainik Schools Society and UPSC sources located; reviewer unassigned.",
-    "Publication Blocker: Official-source review and internal-link QA.",
-    "Refresh Trigger: AISSEE/Sainik School policy change or NDA eligibility change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "Sainik School to NDA: What Is and Is Not Required | Rank Sarthi",

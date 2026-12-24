@@ -15,7 +15,6 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
   eyebrow: "Official paper archive",
   intent: "Open an official Advanced paper by year, paper and language",
   chips: ["Official JEE Advanced", "Paper 1 and Paper 2 separate", "2007 to 2026"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "The official JEE Advanced archive exposes past question papers from 2007 through 2025, and the official 2026 site exposes Paper 1 and Paper 2 in both English and Hindi. Three archive files do not open, so they have no link here." }] },
     { type: "note", tone: "source", children: [{ text: "JEE Advanced has its own owning authority. An Advanced paper is never labelled as an NTA document." }] },
@@ -351,13 +350,6 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
     { question: "Are these NTA papers?", answer: [{ type: "paragraph", children: [{ text: "No. JEE Advanced is conducted by its own organising authority, and these files are hosted on the official JEE Advanced channel." }] }] },
   ],
   sourceRefs: ["jee-advanced-paper-archive", "jee-advanced-2026-papers"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Advanced Previous Year Papers: Official Paper 1 & 2 PDFs | Rank Sarthi",

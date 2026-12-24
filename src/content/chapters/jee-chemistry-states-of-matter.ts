@@ -537,15 +537,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
   ],
   sourceNote:
     "Sources: this page states plainly that no named States of Matter unit appears in the current JEE Main 2026 Chemistry syllabus, and that the current JEE Advanced 2026 syllabus explicitly includes gases, liquids and intermolecular-interaction scope. Any official Main item testing an overlapping concept is tagged to its own current unit, not treated as States of Matter scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physical Chemistry educator who teaches particle models and intermolecular forces.",
-    "Academic reviewer: postgraduate qualification in Physical Chemistry, Chemical Physics, or a closely related discipline, with documented subject expertise in molecular thermodynamics and fluid properties.",
-    "Independent checker: a chemistry educator or subject editor who verifies every model assumption, definition, unit and comparative claim separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer", "advanced-only-not-main"],
 
   meta: {
     title: "States of Matter for JEE Advanced 2026: Gases and Liquids",

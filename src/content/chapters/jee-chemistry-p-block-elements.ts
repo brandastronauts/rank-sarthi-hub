@@ -516,15 +516,7 @@ export const jeeChemistryPBlockElements: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and the Main-versus-Advanced compound-depth boundary is deliberately kept explicit because the two documents differ materially in scope. Baseline trend and structure treatment follows NCERT p-block syllabus and exemplar materials. Periodic Table covers global periodic trends and Chemical Bonding covers general structure models; this page covers only group-specific trend-to-exception and compound behaviour within the official scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Inorganic Chemistry educator experienced in periodic causation and condition-aware compound chemistry.",
-    "Academic reviewer: postgraduate qualification in Chemistry, preferably Inorganic Chemistry, with documented main-group expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies configurations, trend causes, exceptions and named-compound scope separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "p-Block Elements for JEE: Trends, Exceptions, Scope",

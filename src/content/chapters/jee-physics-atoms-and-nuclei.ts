@@ -726,17 +726,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Radioactive-decay law and X-ray treatment are labeled as Advanced scope because they are explicit there and not in this Main mapping. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in atomic, nuclear, and model-based instruction.",
-    "Academically reviewed by: Unassigned. Required expertise: atomic Physics, nuclear Physics, spectroscopy fundamentals, and radioactive decay, with a postgraduate degree in Physics, Nuclear Physics, Atomic Physics, or a closely related discipline, and documented JEE-scope familiarity.",
-    "Last reviewed: to be recorded after completed academic review.",
-    "Sources checked: NTA JEE Main syllabus, JEE Advanced syllabus, NCERT Atoms and Nuclei, and official paper archives.",
-    "Review scope required before indexation: Main and Advanced boundaries, Bohr-domain limits, spectral signs, mass conventions, radius and decay models, worked reasoning, cannibalization boundary with Modern Physics, links, metadata, and schema parity.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Atoms and Nuclei for JEE: Bohr, Binding, Decay",

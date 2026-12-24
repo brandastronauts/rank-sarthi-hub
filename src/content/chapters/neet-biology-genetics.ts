@@ -400,15 +400,6 @@ export const neetBiologyGenetics: ChapterContent = {
   sourceNote:
     "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 7 (Genetics and Evolution), and NCERT Biology Class XII contents (Principles of Inheritance and Variation; Molecular Basis of Inheritance). This overview page paraphrases and maps concepts; it does not reproduce NCERT text or diagrams.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Genetics: Inheritance & Molecular Genetics Map | Rank Sarthi",
     description:

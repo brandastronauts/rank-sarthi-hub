@@ -17,7 +17,6 @@ export const neetPricingPage: InfoPageContent = {
   platform: "neet",
   slug: "pricing",
   exam: "NEET",
-  contentStatus: "verified",
   eyebrow: "Inaugural / Promotional Pricing",
   title: "NEET Test Series Pricing",
   intent: "Compare tests, papers, analysis and practice access across all three plans.",

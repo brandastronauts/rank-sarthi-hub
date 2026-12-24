@@ -10,7 +10,6 @@ export const jeeSyllabusPhysics: InfoPageContent = {
   "platform": "jee",
   "slug": "syllabus/physics",
   "exam": "JEE Main 2026",
-  "contentStatus": "verified",
   "title": "JEE Main Physics Syllabus 2026",
   "eyebrow": "Official syllabus",
   "intent": "See the official JEE Main 2026 Physics syllabus unit map with clear scope boundaries.",
@@ -239,13 +238,6 @@ export const jeeSyllabusPhysics: InfoPageContent = {
     "nta-jee-main-2026-syllabus-pdf"
   ],
   "sourceNote": "The official NTA JEE (Main) 2026 syllabus document is the only authority for this unit map. Rank Sarthi commentary is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Physics faculty"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Main Physics Syllabus 2026: 20 Official Units | Rank Sarthi",

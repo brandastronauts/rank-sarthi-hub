@@ -304,14 +304,6 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
   sourceNote:
     "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Anatomy of Flowering Plants.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Botany or Plant Sciences specialist with anatomy competence.",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Anatomy of Plants: Tissues, Root, Stem & Leaf | Rank Sarthi",
     description:

@@ -10,7 +10,6 @@ export const ndaPhysicalStandards: InfoPageContent = {
   "platform": "nda",
   "slug": "physical-standards",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA physical and medical standards: how to read the current official rules safely",
   "eyebrow": "Physical Standards",
   "intent": "Use the current official NDA medical and physical standards by service and branch, with safe measurement context and medical-board guidance.",
@@ -381,16 +380,6 @@ export const ndaPhysicalStandards: InfoPageContent = {
     "iaf-nda-entry"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Qualified appropriate medical/physical reviewer",
-    "Evidence Required: Current NDA II 2026 official medical/physical appendices, service-specific standards and medical-board process; exact numerical tables must be checked against current notification before publication.",
-    "Current Evidence State: Current UPSC 2026 source located; publication copy deliberately avoids unsupported self-diagnosis; reviewer unassigned.",
-    "Publication Blocker: Qualified medical/physical review plus current-cycle table verification.",
-    "Refresh Trigger: Every NDA notification cycle and whenever a service medical standard changes."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Physical & Medical Standards 2026 | Rank Sarthi",

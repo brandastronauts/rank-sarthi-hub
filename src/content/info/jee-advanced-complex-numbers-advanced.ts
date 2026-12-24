@@ -9,7 +9,6 @@ export const jeeAdvancedComplexNumbersAdvanced: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/complex-numbers-advanced",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "draft",
   "title": "Complex Numbers for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
   "intent": "Choose the right method for Complex Numbers questions, follow three solved problems and test yourself.",
@@ -412,13 +411,6 @@ export const jeeAdvancedComplexNumbersAdvanced: InfoPageContent = {
     "jee-advanced-paper-archive"
   ],
   "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Advanced subject faculty"
-  ],
   "lastVerified": "24 December 2026",
   "seo": {
     "title": "Complex Numbers for JEE Advanced: Solved Problems",

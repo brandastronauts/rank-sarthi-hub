@@ -16,7 +16,6 @@ export const jeePreviousYearPapers: InfoPageContent = {
   eyebrow: "Official paper finder",
   intent: "Find a JEE Main Paper 1 resource by year, session, date and shift",
   chips: ["Official NTA", "Session and shift separated", "No coaching copies"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "NTA currently exposes nine official JEE Main 2026 Session 2 Paper 1 shift papers: 2, 4, 5 and 6 April in both shifts and 8 April Shift 2. Session 1 date and shift identity is verified for 21, 22, 23, 24 and 28 January in both shifts, but no exact public authority-hosted question-paper PDF is active for those ten events." }] },
     { type: "note", tone: "source", children: [{ text: "Where an official paper file is not verified, the row stays inactive and says so. A memory-based or coaching reconstruction is never presented as an official paper." }] },
@@ -87,13 +86,6 @@ export const jeePreviousYearPapers: InfoPageContent = {
     { question: "Is there an 8 April 2026 Shift 1 Paper 1?", answer: [{ type: "paragraph", children: [{ text: "No. The official record identifies 8 April Paper 1 as Shift 2, and the official paper menu exposes no 8 April Shift 1 Paper 1 file, so no such event is created here." }] }] },
   ],
   sourceRefs: ["nta-jee-main-question-papers", "nta-jee-main-s1-final-key-2026", "nta-jee-main-s2-final-key-2026"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main Previous Year Papers: Official Shift-Wise PDFs | Rank Sarthi",

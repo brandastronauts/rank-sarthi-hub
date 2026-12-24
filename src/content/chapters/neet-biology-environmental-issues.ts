@@ -381,13 +381,6 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
   sourceNote:
     "Checked against the NMC/NTA NEET UG 2026 syllabus for non-inclusion. This contextual page draws on official NCERT teaching material that historically contained Environmental Issues and remains represented in NCERT Exemplar resources: https://ncert.nic.in/exemplar-problems.php?ln=en. SATHEE mirror used only where direct NCERT retrieval was difficult: https://sathee.iitk.ac.in/ncert-books/neet-ncert-books/neet-nb-bio-12/bio-12-chapter-16-enviromental-issues/. That historical teaching relationship does not override the official NEET UG 2026 syllabus.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "Environmental Biology Context: Pollution and Environmental Change | NEET 2026 Status",
     description:

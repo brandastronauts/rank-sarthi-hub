@@ -10,7 +10,6 @@ export const ndaWingsNavy: InfoPageContent = {
   "platform": "nda",
   "slug": "wings/navy",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Navy Wing: entry, training progression and the Naval Academy distinction",
   "eyebrow": "Navy Wing",
   "intent": "Understand the NDA Navy pathway, education context, follow-on naval training and the distinction from other Naval Academy entries.",
@@ -260,16 +259,6 @@ export const ndaWingsNavy: InfoPageContent = {
     "indian-navy-official"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Defence-career / official-source reviewer",
-    "Evidence Required: Current UPSC Navy pathway and official Indian Navy entry context; distinguish NDA Naval Wing from other Naval Academy entry schemes.",
-    "Current Evidence State: Current UPSC source and official Navy entry reference located; reviewer unassigned.",
-    "Publication Blocker: Navy/defence-career official-source review.",
-    "Refresh Trigger: Every NDA notification cycle and material Navy entry/training change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Navy Wing: Entry & Training Pathway | Rank Sarthi",

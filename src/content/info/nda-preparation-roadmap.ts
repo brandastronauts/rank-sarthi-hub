@@ -10,7 +10,6 @@ export const ndaPreparationRoadmap: InfoPageContent = {
   "platform": "nda",
   "slug": "preparation-roadmap",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA preparation roadmap: build a plan from the official syllabus, PYQs and your own error log",
   "eyebrow": "Preparation Roadmap",
   "intent": "Build an NDA plan from the official syllabus, Maths, GAT, English, PYQs, revision and an error log.",
@@ -551,16 +550,6 @@ export const ndaPreparationRoadmap: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: NDA academic strategy reviewer",
-    "Evidence Required: Current official syllabus/notification and official PYQs; preparation framework labelled as Rank Sarthi editorial guidance.",
-    "Current Evidence State: Current UPSC notification and PYQ repository located; reviewer unassigned.",
-    "Publication Blocker: Academic strategy review and internal-link QA.",
-    "Refresh Trigger: Every NDA syllabus/pattern change; annual framework review."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Preparation Roadmap: Maths, GAT, PYQs & Revision | Rank Sarthi",

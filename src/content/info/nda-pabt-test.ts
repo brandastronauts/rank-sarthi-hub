@@ -11,7 +11,6 @@ export const ndaPabtTest: InfoPageContent = {
   "platform": "nda",
   "slug": "pabt-test",
   "exam": "CPSS/PABT",
-  "contentStatus": "draft",
   "title": "CPSS/PABT status meaning: what to select in the AFCAT form",
   "eyebrow": "CPSS / PABT guide",
   "intent": "Find out what CPSS/PABT status means, which option to choose, and what a pass or fail means for AFCAT and NDA.",
@@ -315,16 +314,6 @@ export const ndaPabtTest: InfoPageContent = {
     "iaf-afsb-testing"
   ],
   "sourceNote": "Form options and flying-branch rules come from the Indian Air Force. NDA rules come from UPSC.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Aviation / CPSS reviewer",
-    "Evidence Required: Current UPSC and IAF terminology and eligibility consequences; frozen URL retained while visible copy uses CPSS.",
-    "Current Evidence State: Official IAF source confirms CPSS terminology and once-in-a-lifetime rule; reviewer unassigned.",
-    "Publication Blocker: Aviation/CPSS reviewer and current NDA-notification cross-check.",
-    "Refresh Trigger: Every NDA notification cycle and any official CPSS policy change."
-  ],
   "lastVerified": "24 December 2026",
   "seo": {
     "title": "CPSS/PABT Status Meaning in AFCAT Form: What to Select",

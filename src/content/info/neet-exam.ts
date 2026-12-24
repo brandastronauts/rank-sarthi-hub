@@ -12,7 +12,6 @@ export const neetExam: InfoPageContent = {
   platform: "neet",
   slug: "neet-exam",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET (UG) Exam 2026: Current Status, Pattern, Eligibility and Official Sources",
   eyebrow: "NEET (UG) Exam",
   intent: "Understand the current official NEET (UG) status, verified 2026 pattern, marking scheme and eligibility baseline",
@@ -199,12 +198,6 @@ export const neetExam: InfoPageContent = {
   ],
   sourceRefs: ["nta-neet-documents", "nta-neet-2026-bulletin", "nmc-neet-ug-2026-syllabus"],
   sourceNote: "Pattern, marking, mode, age and eligibility sections verified against the official NEET (UG) 2026 Information Bulletin. Counselling facts remain outside the scope of this page.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: not yet recorded",
-    "Sources checked: 9 September 2026",
-  ],
   lastVerified: "9 September 2026",
   seo: {
     title: "NEET Exam 2026: Pattern, Eligibility & Current Status | Rank Sarthi",

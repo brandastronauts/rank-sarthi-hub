@@ -544,11 +544,6 @@ export const jeeChemistryMoleConcept: ChapterContent = {
   ],
   sourceNote:
     "Official-paper items are tagged by given quantity, required conversion, reaction class, limiting condition, and output unit. No question counts, weightage, or trend claims are published from these archives.",
-  contributorPolicy: [
-    "Contributor fields remain unassigned until a centralized, visible, verified profile is linked.",
-  ],
-
-  contentStatus: "draft",
   meta: {
     title: "Mole Concept for JEE 2026: Stoichiometry and Limiting Reagent",
     description:

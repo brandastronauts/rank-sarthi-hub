@@ -910,15 +910,7 @@ export const jeePhysicsMagnetism: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Ideal author: a JEE Physics educator or academic content specialist experienced in electromagnetism and vector-based problem solving.",
-    "Academic reviewer: master's degree or higher in Physics or Electrical Engineering, or equivalent qualification with documented JEE Magnetism teaching and solution-review experience, covering Biot-Savart and Ampere methods, magnetic force and trajectories, dipole torque, galvanometer conversion, materials, and official scope distinctions.",
-    "Independent checker: verifies official mapping, vector directions, symmetry conditions, standard-field formulas, material-scope boundary, instrument conversion, worked reasoning and internal links separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Magnetic Effects of Current and Magnetism for JEE",

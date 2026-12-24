@@ -10,7 +10,6 @@ export const ndaGatEnglishComprehension: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/english/comprehension",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA English Comprehension for GAT",
   "eyebrow": "English · Comprehension",
   "intent": "Prepare GAT comprehension and cohesion with an evidence-safe reading method.",
@@ -228,11 +227,6 @@ export const ndaGatEnglishComprehension: InfoPageContent = {
   ],
   "sourceRefs": [
     "upsc-nda-i-2026-notification"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

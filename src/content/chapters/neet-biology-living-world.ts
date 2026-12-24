@@ -174,16 +174,6 @@ export const neetBiologyLivingWorld: ChapterContent = {
   sources: ["nmc-neet-ug-2026-syllabus", "nta-neet-documents", "ncert-biology-11-contents", "ncert-exemplar-index"],
   sourceNote: "Official ePathshala Class XI Biology resources were also reviewed for this page.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Botany, Zoology or Life Sciences specialist with taxonomy/systematics competence.",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Living World: Taxonomy, Systematics & Hierarchy",
     description:

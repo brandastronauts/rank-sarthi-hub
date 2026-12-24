@@ -10,7 +10,6 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
   "platform": "nda",
   "slug": "ssb-interview/questions",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "SSB interview questions: prepare your thinking, not a memorised answer bank",
   "eyebrow": "SSB Questions",
   "intent": "Use reflection prompts and preparation frameworks for SSB interview questions, so your answers stay honest and personal.",
@@ -457,16 +456,6 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
     "iaf-afsb-testing"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: SSB / defence-selection SME",
-    "Evidence Required: Official SSB/AFSB process context; candidate-facing reflection prompts only; no answer bank or assessor-scoring claims.",
-    "Current Evidence State: Official stage source located; question framework is editorial and clearly labelled; reviewer unassigned.",
-    "Publication Blocker: SSB / defence-selection SME sign-off.",
-    "Refresh Trigger: Annual review and any material official SSB/AFSB process change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "SSB Interview Questions: Prepare Without Scripts | Rank Sarthi",

@@ -10,7 +10,6 @@ export const ndaMathematicsProbability: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/probability",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Probability: Events, Conditional Probability, Bayes and Binomial Distribution",
   "eyebrow": "Probability",
   "intent": "Learn the NDA-specific Probability scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -457,11 +456,6 @@ export const ndaMathematicsProbability: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Probability 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

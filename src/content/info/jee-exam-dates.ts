@@ -15,7 +15,6 @@ export const jeeExamDates: InfoPageContent = {
   eyebrow: "Official timeline",
   intent: "See the official 2027 schedule, separated from the completed 2026 cycle",
   chips: ["Official NTA", "Session-separated", "No inferred dates"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "JEE Main 2027 Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027. Session 2 is on 2, 3, 4, 5, 6 and 7 April 2027. The dates come from the NTA 2027 Information Bulletin. The latest completed verified cycle is 2026: Session 1 Paper 1 ran on 21, 22, 23, 24 and 28 January with the result on 16 February, and Session 2 Paper 1 ran on 2, 4, 5, 6 and 8 April with the result on 20 April." }] },
     { type: "note", tone: "source", children: [{ text: "The January dates replace the earlier tentative calendar of 22 to 24 and 28 to 30 January. Answer-key and result dates are not estimated here because the bulletin does not give them." }] },
@@ -113,13 +112,6 @@ export const jeeExamDates: InfoPageContent = {
     { question: "Did Session 2 Paper 1 run on 8 April in both shifts?", answer: [{ type: "paragraph", children: [{ text: "No. The official 2026 record identifies 8 April Paper 1 as Shift 2 only." }] }] },
   ],
   sourceRefs: ["nta-jee-main-bulletin-2027", "nta-jee-main-s1-application-2026", "nta-jee-main-s2-application-2026", "nta-jee-main-result-notice-2026"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "24 December 2026",
   seo: {
     title: "JEE Main 2027 Exam Dates: Session 1 & 2 Schedule | Rank Sarthi",

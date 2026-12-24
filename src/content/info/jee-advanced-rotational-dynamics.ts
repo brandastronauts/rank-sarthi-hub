@@ -9,7 +9,6 @@ export const jeeAdvancedRotationalDynamics: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/rotational-dynamics",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "draft",
   "title": "Rotational Dynamics for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
   "intent": "Choose the right method for Rotational Dynamics questions, follow three solved problems and test yourself.",
@@ -407,13 +406,6 @@ export const jeeAdvancedRotationalDynamics: InfoPageContent = {
     "jee-advanced-paper-archive"
   ],
   "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Advanced subject faculty"
-  ],
   "lastVerified": "24 December 2026",
   "seo": {
     "title": "Rotational Dynamics for JEE Advanced: Solved Problems",

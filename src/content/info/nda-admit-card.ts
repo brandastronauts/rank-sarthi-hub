@@ -9,7 +9,6 @@ export const ndaAdmitCard: InfoPageContent = {
   "platform": "nda",
   "slug": "admit-card",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA II 2026 Admit Card: Official UPSC e-Admit Card Status",
   "eyebrow": "Current event",
   "intent": "Check the official NDA II 2026 e-Admit Card status, exam date and UPSC exam-day entry instructions.",
@@ -208,11 +207,6 @@ export const ndaAdmitCard: InfoPageContent = {
     "upsc-nda-i-2026-exam-page"
   ],
   "sourceNote": "No admit-card file is mirrored. Candidates reach UPSC's own destination.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Admit Card 2026 - NDA II e-Admit Card | Rank Sarthi",

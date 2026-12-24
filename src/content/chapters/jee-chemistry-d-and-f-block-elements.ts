@@ -610,15 +610,7 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and configuration, trend, and reaction detail follows NCERT The d- and f-Block Elements. Ligand-field structure and complex geometry are kept on the Coordination Compounds page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Inorganic Chemistry educator experienced in transition-metal trends and medium-dependent redox chemistry.",
-    "Academic reviewer: postgraduate degree in Chemistry, preferably Inorganic Chemistry, or a closely related discipline with documented transition-metal expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies configurations, oxidation states, half-reactions, and contraction claims separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "d- and f-Block Elements for JEE: Configuration to Property",

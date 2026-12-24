@@ -31,7 +31,6 @@ export const neetAnswerKey: InfoPageContent = {
   platform: "neet",
   slug: "answer-key",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Answer Key: Official Provisional and Final Key Status",
   eyebrow: "Official keys",
   intent: "Open the correct official key for the exact examination event you sat",
@@ -323,13 +322,6 @@ export const neetAnswerKey: InfoPageContent = {
   ],
   sourceNote:
     "Answer-key provenance is restricted to the National Testing Agency and its official document hosts. No coaching key is used as a substitute.",
-  contributorPolicy: [
-    "Prepared by: UNASSIGNED",
-    "Verified against official source",
-    "Last checked: 2026-09-10",
-    "Last verified: 2026-09-10",
-    "Exam process reviewer required before indexation.",
-  ],
   seo: {
     title: "NEET Answer Key: Official Provisional and Final Key Status | Rank Sarthi",
     description:

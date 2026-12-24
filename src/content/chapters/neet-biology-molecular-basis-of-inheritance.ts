@@ -435,16 +435,6 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
   sourceNote:
     "Additional official references reviewed for this page: NCERT Biology Class XII textbook chapter Molecular Basis of Inheritance and official ePathshala resources for the chapter.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Genetics, Molecular Biology or Biotechnology specialist with NEET/medical-entrance academic experience.",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Molecular Basis of Inheritance: DNA to Protein",
     description:

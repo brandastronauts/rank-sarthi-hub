@@ -18,7 +18,6 @@ const S = ["upsc-nda-ii-2026-exam-page", "upsc-nda-ii-2026-notification"];
 export const ndaSyllabus: SyllabusContent = {
   exam: "NDA & NA (II) 2026",
   platform: "nda",
-  contentStatus: "draft",
   title: "NDA Syllabus 2026: Official Mathematics and GAT Scope for NDA II",
   lastVerified: "12 September 2026",
 

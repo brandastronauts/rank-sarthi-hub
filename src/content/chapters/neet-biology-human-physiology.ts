@@ -386,15 +386,6 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
   sourceNote:
     "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 5 (Human Physiology), and NCERT Biology Class XI contents covering Breathing and Exchange of Gases, Body Fluids and Circulation, Excretory Products and their Elimination, Locomotion and Movement, Neural Control and Coordination, and Chemical Coordination and Integration. This overview page paraphrases and connects those chapters rather than copying their text or diagrams.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Human Physiology: System Map & Current Topics | Rank Sarthi",
     description:

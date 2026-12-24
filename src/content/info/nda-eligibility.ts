@@ -10,7 +10,6 @@ export const ndaEligibility: InfoPageContent = {
   "platform": "nda",
   "slug": "eligibility",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA II 2026 Eligibility: DOB, Marital Status, Education, Nationality and Medical Conditions",
   "eyebrow": "Eligibility",
   "intent": "Check the exact NDA II 2026 date-of-birth window, marital status, Army vs Air Force / Navy education rules and medical caveat.",
@@ -268,13 +267,6 @@ export const ndaEligibility: InfoPageContent = {
     "upsc-nda-ii-2026-notification"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA eligibility reviewer",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Eligibility 2026: Age, DOB, Education & Marital Status",

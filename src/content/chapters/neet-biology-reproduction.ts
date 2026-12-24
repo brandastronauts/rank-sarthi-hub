@@ -246,14 +246,6 @@ export const neetBiologyReproduction: ChapterContent = {
   sourceNote:
     "Verified against the NMC/NTA NEET UG 2026 syllabus Unit 6 wording and current NCERT Class XII contents. NCERT Sexual Reproduction in Flowering Plants, Human Reproduction and Reproductive Health chapters are the child-topic teaching sources; the older Reproduction in Organisms material is not used to create current 2026 relevance.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Reproduction 2026: Plant, Human and Health Unit Map",
     description:

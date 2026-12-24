@@ -461,13 +461,6 @@ export const jeeMathematicsFunctions: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "Practise with official previous papers.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: functions, algebra and calculus foundations. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: domain and range claims, inverse restrictions, composition conditions and parity definitions.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Functions for JEE 2026: Domain, Range and Inverse",

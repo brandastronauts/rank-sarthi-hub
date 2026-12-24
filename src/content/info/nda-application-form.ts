@@ -9,7 +9,6 @@ export const ndaApplicationForm: InfoPageContent = {
   "platform": "nda",
   "slug": "application-form",
   "exam": "NDA & NA 2026",
-  "contentStatus": "draft",
   "title": "NDA Application Form 2026: Official UPSC Status",
   "eyebrow": "Application status",
   "intent": "Check the verified 2026 UPSC NDA application status and official closing dates for NDA I and NDA II.",
@@ -228,11 +227,6 @@ export const ndaApplicationForm: InfoPageContent = {
     "upsc-nda-notification"
   ],
   "sourceNote": "Application status comes from official UPSC examination pages and notifications only.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Application Form 2026 - NDA I & II Status | Rank Sarthi",

@@ -309,14 +309,6 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
   sourceNote:
     "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Morphology of Flowering Plants.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Botany or Plant Sciences specialist with morphology competence.",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Morphology of Plants: Organs, Modifications & Families | Rank Sarthi",
     description:

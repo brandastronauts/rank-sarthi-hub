@@ -499,13 +499,6 @@ export const neetBiologyTransportInPlants: ChapterContent = {
   sourceNote:
     "Checked against the NMC/NTA NEET UG 2026 syllabus for non-inclusion. This contextual page draws on official NCERT teaching material that historically contained Transport in Plants, including the NCERT Class XI Exemplar chapter, and remains represented in NCERT Exemplar resources. A SATHEE mirror was used only where direct NCERT retrieval was difficult. That historical teaching relationship does not override the official NEET UG 2026 syllabus.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "Plant Biology Foundation: Transport in Plants | Current NEET 2026 Status",
     description:

@@ -72,6 +72,22 @@ describe("student-facing copy", () => {
     }
     expect(found).toEqual([]);
   });
+  it("keeps author, reviewer and draft notes out of page data, which is sent to the browser", () => {
+    const NOTE =
+      /\b(contributorPolicy|contentStatus|contentFlags)\b|["'`](written by|academically reviewed by|last reviewed|draft|author|reviewer)\s*:|human review pending|reviewer requirement/i;
+    const found: string[] = [];
+    for (const dir of ["chapters", "info", "subjects", "syllabus", "resources", "offers"]) {
+      for (const file of readdirSync(`src/content/${dir}`)) {
+        if (!file.endsWith(".ts")) continue;
+        const code = readFileSync(`src/content/${dir}/${file}`, "utf8").replace(
+          /\/\*[\s\S]*?\*\//g,
+          "",
+        );
+        if (NOTE.test(code)) found.push(`${dir}/${file}`);
+      }
+    }
+    expect(found).toEqual([]);
+  });
   it("opens every chapter with a line for the student, not an instruction to the writer", () => {
     const dir = "src/content/chapters";
     const found = readdirSync(dir)

@@ -10,7 +10,6 @@ export const ndaGatEnglishVocabulary: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/english/vocabulary",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA English Vocabulary for GAT",
   "eyebrow": "English · Vocabulary",
   "intent": "Improve GAT vocabulary through context, word relationships and spaced revision.",
@@ -184,11 +183,6 @@ export const ndaGatEnglishVocabulary: InfoPageContent = {
   ],
   "sourceRefs": [
     "upsc-nda-i-2026-notification"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

@@ -533,15 +533,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
   ],
   sourceNote:
     "Sources: Environmental Chemistry is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. No current concentration, health-threshold, regulatory or ranking claim is published, and we do not list chapter weightage or predicted questions.",
-  contributorPolicy: [
-    "Author: a JEE Chemistry educator experienced in environmental reaction pathways and applied Chemistry.",
-    "Academic reviewer: postgraduate qualification in Environmental Chemistry, Chemistry, or Environmental Science with substantial Chemistry training, or a closely related discipline.",
-    "Independent checker: a chemistry educator or subject editor who verifies pathways, compartments, control statements and the medical/regulatory safety boundary separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Environmental Chemistry for JEE Advanced 2026: Scope and Logic",

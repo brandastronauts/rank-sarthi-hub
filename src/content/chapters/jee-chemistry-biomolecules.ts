@@ -588,13 +588,6 @@ export const jeeChemistryBiomolecules: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-biomolecules", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Record exam, molecule class, representation, linkage, transformation, tested scope, paper identity, and official source. Never convert selected examples into a frequency or expected-question claim.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Chemistry educator with strong Organic and Biomolecular Chemistry teaching experience.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: carbohydrate chemistry, peptide and protein chemistry, nucleic-acid composition, and current JEE scope. Minimum qualification: postgraduate degree in Chemistry, Biochemistry, or a closely related discipline with documented biomolecular expertise and JEE syllabus familiarity.",
-    "Review scope: Main-Advanced boundary, every sugar identity and linkage, reducing behaviour, protein-structure wording, denaturation, DNA/RNA composition, excluded biological detail, links, metadata, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Biomolecules for JEE: Scope, Linkages and Structures",

@@ -10,7 +10,6 @@ export const ndaSyllabusGat: InfoPageContent = {
   "platform": "nda",
   "slug": "syllabus/gat",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA GAT Syllabus 2026: English and General Knowledge Official Scope",
   "eyebrow": "GAT Syllabus",
   "intent": "See the official NDA GAT syllabus with English and General Knowledge scope plus UPSC's approximate Part B proportions.",
@@ -223,13 +222,6 @@ export const ndaSyllabusGat: InfoPageContent = {
     "upsc-nda-ii-2026-notification"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA GAT / GS faculty",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA GAT Syllabus 2026: English, Physics, GK & Current Events",

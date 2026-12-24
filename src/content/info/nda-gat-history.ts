@@ -10,7 +10,6 @@ export const ndaGatHistory: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/history",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA History Syllabus and Preparation Guide for GAT",
   "eyebrow": "History",
   "intent": "Study GAT History within the official UPSC scope: Indian history and culture, the freedom movement and named modern-world themes.",
@@ -266,11 +265,6 @@ export const ndaGatHistory: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

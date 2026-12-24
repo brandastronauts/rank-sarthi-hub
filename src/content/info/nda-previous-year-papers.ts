@@ -10,7 +10,6 @@ export const ndaPreviousYearPapers: InfoPageContent = {
   "platform": "nda",
   "slug": "previous-year-papers",
   "exam": "NDA & NA",
-  "contentStatus": "draft",
   "title": "NDA Previous Year Question Papers: Official UPSC PDFs",
   "eyebrow": "Resource finder",
   "intent": "Open verified UPSC NDA previous-year question papers by year and event for Mathematics and General Ability Test.",
@@ -205,11 +204,6 @@ export const ndaPreviousYearPapers: InfoPageContent = {
     "upsc-answer-key-index"
   ],
   "sourceNote": "We link to the official papers and have not published a question-by-question analysis.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Previous Year Papers - NDA I & II Official PDFs | Rank Sarthi",

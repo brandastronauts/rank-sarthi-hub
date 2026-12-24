@@ -741,17 +741,6 @@ export const jeePhysicsLawsOfMotion: ChapterContent = {
     },
   ],
 
-  /* ------------------------------------------------------------------ */
-  /* Authority, sources and metadata                                     */
-  /* ------------------------------------------------------------------ */
-  contributorPolicy: [
-    "Ideal author type: JEE Physics educator or academic content specialist with strong mechanics teaching experience.",
-    "Required reviewer expertise: Newtonian mechanics, friction, frames, constraints, circular motion, and JEE solution evaluation.",
-    "Required qualification: Master's degree or higher in Physics, or an engineering degree with documented JEE Physics teaching and assessment experience.",
-    "Review scope: official Main and Advanced mapping; force diagrams; frame conventions; friction regimes; banking assumptions; formula conditions; worked reasoning; internal-link accuracy.",
-    "No contributor is named until identity, qualification, role and profile content are verified; no Person schema is emitted before that gate closes.",
-  ],
-
   sources: [
     "nta-jee-syllabus",
     "jee-advanced-syllabus",
@@ -762,8 +751,6 @@ export const jeePhysicsLawsOfMotion: ChapterContent = {
     "Scope claims are checked against the current NTA JEE Main 2026 syllabus and the official JEE Advanced 2026 syllabus. Official paper archives are linked for practice only; this page does not assert PYQ counts, frequency, weightage or trend for Laws of Motion.",
 
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Laws of Motion for JEE: Concepts, Formulas and Force Models",

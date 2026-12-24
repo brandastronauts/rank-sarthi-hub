@@ -9,7 +9,6 @@ export const mainBlog: InfoPageContent = {
   "platform": "main",
   "slug": "blog",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Rank Sarthi Exam Preparation Hub",
   "eyebrow": "Preparation hub",
   "intent": "Move straight into real Rank Sarthi JEE, NEET, NDA and resource destinations.",
@@ -162,13 +161,6 @@ export const mainBlog: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: editorial owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Rank Sarthi Exam Preparation Hub: JEE, NEET & NDA",

@@ -10,7 +10,6 @@ export const ndaWingsAirForce: InfoPageContent = {
   "platform": "nda",
   "slug": "wings/air-force",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Air Force Wing: Flying, Ground Duty pathways, AFSB and CPSS",
   "eyebrow": "Air Force Wing",
   "intent": "Understand Air Force NDA entry, AFSB, CPSS, Flying/Ground Duty training and why preference does not guarantee final allocation.",
@@ -281,16 +280,6 @@ export const ndaWingsAirForce: InfoPageContent = {
     "iaf-flying-training"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Defence-career / Air Force / official-source reviewer",
-    "Evidence Required: Current UPSC notification; official IAF NDA entry, AFSB and training pages; CPSS/flying caveats.",
-    "Current Evidence State: Official IAF sources located; reviewer unassigned.",
-    "Publication Blocker: Air Force / defence-career review and current-cycle branch/vacancy cross-check.",
-    "Refresh Trigger: Every NDA notification cycle and any IAF entry/training/CPSS change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Air Force Wing: AFSB, CPSS & Training | Rank Sarthi",

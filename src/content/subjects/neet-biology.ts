@@ -20,7 +20,6 @@ export const neetBiologyHub: SubjectHubContent = {
   title: "NEET Biology: Current Syllabus Map, NCERT Learning Paths and Error Diagnosis",
   intent:
     "Orient a student to the current Biology syllabus, route through all 38 Biology topics with transparent status, teach a Biology-specific NCERT/retrieval method, and diagnose Biology mistakes using the five-label PI model.",
-  contentStatus: "draft",
   chips: ["NEET UG 2026 syllabus", "10 official Biology units", "38 Biology routes reconciled"],
   answer: [
     {

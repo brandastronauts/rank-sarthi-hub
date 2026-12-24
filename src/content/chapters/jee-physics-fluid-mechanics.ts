@@ -710,16 +710,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, with Poiseuille's equation explicitly excluded from Advanced viscosity scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type is a JEE Physics educator experienced in mechanics and fluid-model instruction.",
-    "Academically reviewed by: Unassigned. Required expertise is classical fluid mechanics, hydrostatics, ideal flow, and viscous-flow approximations, with a postgraduate degree in Physics, Mechanical Engineering, Fluid Mechanics, or a closely related discipline, and documented JEE-scope familiarity.",
-    "Last reviewed: pending, to be recorded only after a completed academic review.",
-    "Sources checked: NTA JEE Main syllabus, JEE Advanced syllabus, NCERT Mechanical Properties of Fluids, and official paper archives.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Fluid Mechanics for JEE: Pressure, Bernoulli, Viscosity",
