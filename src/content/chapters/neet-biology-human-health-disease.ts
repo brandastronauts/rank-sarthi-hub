@@ -16,7 +16,7 @@ export const neetBiologyHumanHealthDisease: ChapterContent = {
   slug: "human-health-disease",
   url: "/neet/biology/human-health-disease",
   canonicalIntent:
-    "Teach disease-pathogen relationships for the current named infections, basic immunology and vaccines, cancer, HIV/AIDS, and adolescent drug/alcohol/tobacco abuse without personal medical guidance.",
+    "Learn the listed diseases and their pathogens, basic immunology and vaccines, cancer, HIV/AIDS, and drug, alcohol and tobacco abuse. This page is not medical advice.",
 
   heroChips: [
     "Current NEET UG 2026 Unit 8 scope",
@@ -274,7 +274,7 @@ export const neetBiologyHumanHealthDisease: ChapterContent = {
       id: "disease-pathogen-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Disease-pathogen dataset",
+      heading: "Disease-pathogen table",
       columns: ["Disease", "Pathogen/source category", "Transmission relationship", "Primary affected-system cue"],
       rows: [
         ["Typhoid", "Salmonella typhi", "Contaminated food/water", "Intestinal entry, systemic spread"],

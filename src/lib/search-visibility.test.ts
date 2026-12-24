@@ -22,7 +22,9 @@ describe("internal links", () => {
 
   it("gives neighbouring pages in a section links to each other, never to itself or a hidden page", () => {
     const inbound = new Map<string, number>();
-    for (const page of allUrls().filter((r) => r.parent === "/jee/jee-advanced" && isIndexable(r))) {
+    for (const page of allUrls().filter(
+      (r) => r.parent === "/jee/jee-advanced" && isIndexable(r),
+    )) {
       const links = sectionLinks(page.url);
       expect(links).toHaveLength(6);
       for (const link of links) {
@@ -37,24 +39,48 @@ describe("internal links", () => {
   it("skips pages that are already linked", () => {
     const [first] = sectionLinks("/neet/physics/waves");
     expect(first).toBeDefined();
-    expect(sectionLinks("/neet/physics/waves", [first!.url]).map((l) => l.url)).not.toContain(first!.url);
+    expect(sectionLinks("/neet/physics/waves", [first!.url]).map((l) => l.url)).not.toContain(
+      first!.url,
+    );
   });
 });
 
 describe("student-facing copy", () => {
   const NOTES =
-    /this route owns|frozen (rank sarthi )?(url|route)|reviewer gate|INDEX_READY|REVIEW_REQUIRED|_BLOCKED"|before indexation|must not invent|information-gain asset|(this|the) page should (explain|link|display|teach)|rank sarthi (should|must)( not| never)? (display|say|turn|tell|reproduce)/i;
-  // The NEET syllabus and NCERT mapping pages still need a faculty rewrite.
-  const PENDING = new Set(["neet-syllabus-biology.ts", "neet-syllabus-chemistry.ts", "neet-syllabus-physics.ts", "neet-ncert-mapping.ts"]);
-  it("has no production notes on NDA, JEE or general information pages", () => {
-    const dir = "src/content/info";
-    const found: string[] = [];
-    for (const file of readdirSync(dir)) {
-      if (PENDING.has(file)) continue;
-      readFileSync(`${dir}/${file}`, "utf8").split("\n").forEach((line, i) => {
-        if (/^\s*"?(text|title|heading|intent|note|intro|description)"?:/.test(line) && NOTES.test(line)) found.push(`${file}:${i + 1} ${line.trim().slice(0, 120)}`);
-      });
-    }
+    /\bfrozen (rank sarthi|route|url|architecture)|\bSME\b|reviewer (gate|sign-off)|INDEX_READY|before (indexation|publication)|must not invent|information-gain|(this|the) (page|route|umbrella) (should|must|owns)\b|this route\b|rank sarthi (should|must)\b|[A-Z]{4,}_[A-Z]{4,}|\[(REAL PERSON|VERSION|DATE)\]|\bnoindex\b/;
+  // Redirected bridge pages: never rendered.
+  const RETIRED = new Set(["neet-chemistry-structure-of-atom.ts", "neet-physics-gravitation-2.ts"]);
+  it("opens every chapter with a line for the student, not an instruction to the writer", () => {
+    const dir = "src/content/chapters";
+    const found = readdirSync(dir)
+      .filter((file) => !RETIRED.has(file))
+      .filter((file) =>
+        /"?canonicalIntent"?:\s*"(Own|Teach|Serve|Provide|Preserve|Retain|Merge|Keep|Create) /.test(
+          readFileSync(`${dir}/${file}`, "utf8"),
+        ),
+      );
     expect(found).toEqual([]);
   });
+  it.each(["info", "chapters", "subjects", "syllabus"])(
+    "has no production notes in %s pages",
+    (folder) => {
+      const dir = `src/content/${folder}`;
+      const found: string[] = [];
+      for (const file of readdirSync(dir)) {
+        if (RETIRED.has(file)) continue;
+        readFileSync(`${dir}/${file}`, "utf8")
+          .split("\n")
+          .forEach((line, i) => {
+            if (
+              /^\s*"?(text|title|heading|intent|canonicalIntent|note|intro|description|caption)"?:/.test(
+                line,
+              ) &&
+              NOTES.test(line)
+            )
+              found.push(`${file}:${i + 1} ${line.trim().slice(0, 140)}`);
+          });
+      }
+      expect(found).toEqual([]);
+    },
+  );
 });

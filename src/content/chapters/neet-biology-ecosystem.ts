@@ -16,7 +16,7 @@ export const neetBiologyEcosystem: ChapterContent = {
   slug: "ecosystem",
   url: "/neet/biology/ecosystem",
   canonicalIntent:
-    "Teach the verified NEET UG 2026 Ecosystem scope: ecosystem components, productivity, decomposition, energy flow and ecological pyramids of number, biomass and energy.",
+    "Learn the NEET UG 2026 Ecosystem scope: ecosystem components, productivity, decomposition, energy flow and ecological pyramids of number, biomass and energy.",
 
   heroChips: [
     "Current NEET UG 2026 status: explicitly listed in Unit 10",
@@ -61,7 +61,7 @@ export const neetBiologyEcosystem: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "up",
-      description: "Ecology umbrella route for the current Unit 10 progression.",
+      description: "Ecology overview page for the current Unit 10 progression.",
     },
     {
       label: "NEET Biology",
@@ -169,7 +169,7 @@ export const neetBiologyEcosystem: ChapterContent = {
           type: "note",
           tone: "caution",
           children: [
-            { text: "The page must not present these five as one rigid conveyor-belt sequence. NCERT explicitly teaches that decomposition processes can operate simultaneously on detritus." },
+            { text: "Do not treat these five as one rigid conveyor-belt sequence. NCERT explicitly teaches that decomposition processes can operate simultaneously on detritus." },
           ],
         },
       ],
@@ -265,7 +265,7 @@ export const neetBiologyEcosystem: ChapterContent = {
       id: "ecosystem-components",
       slot: "concepts",
       jump: true,
-      heading: "Ecosystem component dataset",
+      heading: "Ecosystem component table",
       columns: ["Component class", "Representative role", "Main relationship"],
       rows: [
         ["Abiotic environment", "Light, water, soil, temperature, inorganic materials", "Sets physical/chemical conditions"],
@@ -279,7 +279,7 @@ export const neetBiologyEcosystem: ChapterContent = {
       id: "productivity-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Productivity dataset",
+      heading: "Productivity table",
       columns: ["Term", "Production-ready definition", "Relationship"],
       rows: [
         ["Primary production", "Organic matter/biomass produced by producers over area and time", "Source pool for ecosystem biomass"],
@@ -293,7 +293,7 @@ export const neetBiologyEcosystem: ChapterContent = {
       id: "decomposition-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Decomposition dataset",
+      heading: "Decomposition table",
       intro: "Fragmentation, leaching, catabolism, humification and mineralisation are not a compulsory single-file sequence; multiple processes can operate concurrently.",
       columns: ["Process", "What occurs", "Major agent/context", "Outcome"],
       rows: [
@@ -375,7 +375,7 @@ export const neetBiologyEcosystem: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "up",
-      description: "Ecology umbrella route for Unit 10 progression.",
+      description: "Ecology overview page for Unit 10 progression.",
     },
     {
       label: "Organisms and Populations",

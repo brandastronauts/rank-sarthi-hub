@@ -197,7 +197,7 @@ export const jeeMathematicsFunctions: ChapterContent = {
           "Trigonometry and Inverse Trigonometry apply function classification to specific families; Limits and Continuity and Calculus build on function behaviour further.",
         ],
       ],
-      note: "Official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -460,7 +460,7 @@ export const jeeMathematicsFunctions: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
-    "Official questions may be tagged only after exact source verification. Do not claim one-one or onto question frequency.",
+    "Practise with official previous papers.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: functions, algebra and calculus foundations. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",

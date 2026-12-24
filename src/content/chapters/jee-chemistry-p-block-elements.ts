@@ -234,7 +234,7 @@ export const jeeChemistryPBlockElements: ChapterContent = {
           "Coordination Compounds and Environmental Chemistry extend structure and reactivity reasoning into further contexts.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-scope-boundary",
@@ -399,7 +399,7 @@ export const jeeChemistryPBlockElements: ChapterContent = {
     {
       id: "scope-boundary-confusion",
       mistake: "Mixing p-block general trends with Periodic Table's global intent.",
-      why: [{ type: "paragraph", children: [{ text: "Periodic Table owns global periodic trends across all blocks; p-Block owns group-specific trend-to-exception and compound behaviour within its own official scope." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Periodic Table covers global periodic trends across all blocks; p-Block covers group-specific trend-to-exception and compound behaviour within its own official scope." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Keep global periodic-trend claims on Periodic Table and group-specific compound claims on this chapter." }] }],
       errorType: "decision-error",
     },
@@ -410,13 +410,13 @@ export const jeeChemistryPBlockElements: ChapterContent = {
       label: "Periodic Table",
       url: "/jee/chemistry/periodic-table",
       relation: "prerequisite",
-      description: "Owns global periodic trends that this chapter applies specifically to groups 13 to 18.",
+      description: "Covers global periodic trends that this chapter applies specifically to groups 13 to 18.",
     },
     {
       label: "Chemical Bonding",
       url: "/jee/chemistry/chemical-bonding",
       relation: "prerequisite",
-      description: "Owns general structure models used to analyse p-block compound bonding.",
+      description: "Covers general structure models used to analyse p-block compound bonding.",
     },
     {
       label: "s-Block Elements",
@@ -515,7 +515,7 @@ export const jeeChemistryPBlockElements: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and the Main-versus-Advanced compound-depth boundary is deliberately kept explicit because the two documents differ materially in scope. Baseline trend and structure treatment follows NCERT p-block syllabus and exemplar materials. Periodic Table owns global periodic trends and Chemical Bonding owns general structure models; this page owns only group-specific trend-to-exception and compound behaviour within the official scope. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and the Main-versus-Advanced compound-depth boundary is deliberately kept explicit because the two documents differ materially in scope. Baseline trend and structure treatment follows NCERT p-block syllabus and exemplar materials. Periodic Table covers global periodic trends and Chemical Bonding covers general structure models; this page covers only group-specific trend-to-exception and compound behaviour within the official scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Inorganic Chemistry educator experienced in periodic causation and condition-aware compound chemistry.",
     "Academic reviewer: postgraduate qualification in Chemistry, preferably Inorganic Chemistry, with documented main-group expertise.",

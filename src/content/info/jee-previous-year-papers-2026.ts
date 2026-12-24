@@ -40,7 +40,7 @@ export const jeePreviousYearPapers2026: InfoPageContent = {
     { label: "JEE Home", url: "/jee", relation: "up", description: "Return to the JEE hub" },
   ],
   sourceRefs: ["nta-jee-main-question-papers", "nta-jee-main-s1-final-key-2026", "nta-jee-main-s2-final-key-2026"],
-  sourceNote: "Paper access does not establish a reviewed question-level analysis dataset. External resources are linked and not rehosted.",
+  sourceNote: "We link to the official papers and have not published a question-by-question analysis.",
   contributorPolicy: [
     "Written by: JEE resource and source-verification editor",
     "Fact-checked by: Exam-process reviewer",

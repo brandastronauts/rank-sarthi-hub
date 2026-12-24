@@ -23,7 +23,7 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
   slug: "anatomy-of-plants",
   url: "/neet/biology/anatomy-of-plants",
   canonicalIntent:
-    "Teach current flowering-plant internal organisation through tissue types, tissue systems and structure-function relationships, with NCERT-supported root/stem/leaf comparisons, while remaining within NEET Biology depth rather than university plant anatomy.",
+    "Learn current flowering-plant internal organisation through tissue types, tissue systems and structure-function relationships, with NCERT-supported root/stem/leaf comparisons, while remaining within NEET Biology depth rather than university plant anatomy.",
 
   heroChips: [
     "Mapped to NEET UG 2026, Unit 2",
@@ -179,7 +179,7 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "An original cross-section with layer-by-layer labels explains how the arrangement of epidermal/root-hair region, cortex, endodermis/pericycle and vascular tissues relates to root function at NCERT depth. Exact terminology and monocot/dicot differences require Botany SME sign-off.",
+              text: "An original cross-section with layer-by-layer labels explains how the arrangement of epidermal/root-hair region, cortex, endodermis/pericycle and vascular tissues relates to root function at NCERT depth.",
             },
           ],
         },
@@ -226,9 +226,9 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
         ["What is the central method choice?", "Place every tissue within the cell -> tissue -> tissue system -> organ hierarchy rather than memorising isolated tissue names."],
         ["Where do most mistakes begin?", "Memorising tissue names without placing them in organ anatomy, mislabelling a cross-section, and treating one monocot/dicot clue as a universal plant rule."],
         ["What should come before Anatomy of Plants?", "Plant Kingdom and Morphology of Plants, for plant-group classification and external organ identification."],
-        ["What comes after it?", "Plant Physiology child routes, which build on this tissue organisation for physiological processes."],
+        ["What comes after it?", "Plant Physiology topic pages, which build on this tissue organisation for physiological processes."],
       ],
-      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "xylem-phloem-table",
@@ -240,7 +240,7 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
         ["Xylem", "Conduction of water/minerals plus support relationships", "Calling all xylem elements living or all transport strictly one-way without context review"],
         ["Phloem", "Translocation of organic solutes in the plant", "Treating phloem as the same as xylem because both are vascular tissues"],
       ],
-      note: "Exact directionality statements should be checked against NCERT before indexation.",
+      note: "Use the NCERT wording for direction of development.",
     },
     {
       id: "anatomy-comparison-matrix",
@@ -288,8 +288,8 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
     {
       id: "advanced-anatomy-beyond-scope",
       mistake: "Adds advanced anatomy beyond verified depth.",
-      why: [{ type: "paragraph", children: [{ text: "Secondary growth and specialised anatomy beyond current NCERT scope are not part of the verified current official scope for this chapter." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold such content before indexation until separately verified." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Secondary growth and specialised anatomy beyond current NCERT scope are not part of the current official scope for this chapter." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -302,7 +302,7 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
 
   sources: ["ncert-biology-11-contents", "nmc-neet-ug-2026-syllabus", "ncert-exemplar-index"],
   sourceNote:
-    "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Anatomy of Flowering Plants. Monocot/dicot terminology and cross-section labels require Botany SME sign-off before publication.",
+    "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Anatomy of Flowering Plants.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

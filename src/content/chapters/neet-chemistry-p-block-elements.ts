@@ -13,13 +13,13 @@ export const neetChemistryPBlockElements: ChapterContent = {
   "chapter": "P-Block Elements for NEET: Groups 13-18 Trends and First-Element Anomalies",
   "slug": "p-block-elements",
   "url": "/neet/chemistry/p-block-elements",
-  "canonicalIntent": "Own official Unit 10 at its verified current depth: Groups 13-18 general electronic configuration, broad physical/chemical trends and unique behaviour of the first element of each group. Exclude legacy encyclopaedic compound coverage not supported by current scope.",
+  "canonicalIntent": "Learn Unit 10: electronic configuration of Groups 13 to 18, general physical and chemical trends, and why the first element of each group behaves differently.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The current P-Block unit centres on Groups 13-18, their general valence configurations, broad property/reactivity trends and why each group's first element can be anomalous. Rank Sarthi should not inherit old compound catalogues merely because older notes included them."
+          "text": "The current P-Block unit centres on Groups 13-18, their general valence configurations, broad property/reactivity trends and why each group's first element can be anomalous."
         }
       ]
     },
@@ -209,7 +209,7 @@ export const neetChemistryPBlockElements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Closed-shell configurations explain low reactivity. Helium is 1s2; heavier noble gases can form a limited set of compounds under suitable conditions. Keep current treatment concise and source-owned."
+              "text": "Closed-shell configurations explain low reactivity. Helium is 1s2; heavier noble gases can form a limited set of compounds under suitable conditions. "
             }
           ]
         }
@@ -440,7 +440,7 @@ export const neetChemistryPBlockElements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use NCERT/current source plus SME sign-off."
+              "text": "Check the current NCERT chapter and the official syllabus."
             }
           ]
         }

@@ -56,7 +56,7 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
     {
       "id": "exam-ownership",
       "slot": "scope",
-      "heading": "Exam ownership",
+      "heading": "Exam",
       "concepts": [
         {
           "id": "exam-ownership-overview",
@@ -71,7 +71,7 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
                     "bold": true
                   },
                   {
-                    "text": " CURRENT, owns Unit 13."
+                    "text": " CURRENT, covers Unit 13."
                   }
                 ],
                 [
@@ -103,7 +103,7 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Own the Main Unit 13 scope:"
+                  "text": "Covers the Main Unit 13 scope:"
                 }
               ]
             },
@@ -536,7 +536,7 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
                 ],
                 [
                   {
-                    "text": "Practical Chemistry owns broader test/observation and titrimetric/salt-analysis scope."
+                    "text": "Practical Chemistry covers broader test/observation and titrimetric/salt-analysis scope."
                   }
                 ],
                 [
@@ -1111,7 +1111,7 @@ export const jeeChemistryPurificationCharacterisation: ChapterContent = {
     "nta-jee-main-2026-syllabus-pdf",
     "ncert-textbooks-index"
   ],
-  "sourceNote": "Official scope: JEE Main: Unit 13 Purification and Characterisation of Organic Compounds; Concept support: Separation, organic analysis and formula concepts. NCERT is concept support only; the official 2026 syllabus controls exam ownership. All sources checked 28 September 2026.",
+  "sourceNote": "Official scope: JEE Main: Unit 13 Purification and Characterisation of Organic Compounds; Concept support: Separation, organic analysis and formula concepts. NCERT is concept support only; follow the official 2026 syllabus. All sources checked 28 September 2026.",
   "pageReview": {
     "reviewerProfileId": "adarsh-kumar",
     "reviewStatus": "REVIEWER_ASSIGNED",

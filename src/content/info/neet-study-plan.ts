@@ -57,7 +57,7 @@ export const neetStudyPlan: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "A chapter leaves NOT_COVERED only after a closed-book recall pass, and reaches REVISION_READY only after a timed practice set you would be willing to repeat. Re-classifying a chapter mid-week hides the gap instead of closing it.",
+                  text: "Move a chapter out of Not covered only after you can recall it without the book. Mark it Revision ready only after a timed practice set. Do not change labels in the middle of the week, because that hides the gap.",
                 },
               ],
             },

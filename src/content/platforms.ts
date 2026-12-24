@@ -460,7 +460,7 @@ export const platforms: Record<string, PlatformData> = {
         id: "jee-main",
         name: "JEE Main",
         covers: [
-          "Official owner: National Testing Agency",
+          "Conducted by: National Testing Agency",
           "Main role: admission route for NITs, IIITs and other participating institutions, and an eligibility route for Advanced",
           "Current paper behavior: the official 2026 bulletin specifies paper-wise questions, marks and marking",
           "Preparation emphasis: coverage, accurate execution and efficient question selection",
@@ -471,7 +471,7 @@ export const platforms: Record<string, PlatformData> = {
         id: "jee-advanced",
         name: "JEE Advanced",
         covers: [
-          "Official owner: the organising IIT under the Joint Admission Board framework",
+          "Conducted by: the organising IIT under the Joint Admission Board framework",
           "Main role: admission route for IIT undergraduate programmes, subject to admission criteria",
           "Current paper behavior: the official 2026 brochure specifies two compulsory papers, with detailed marking instructions provided for the paper",
           "Preparation emphasis: concept integration, instruction reading, analytical reasoning and selective persistence",
@@ -559,7 +559,7 @@ export const platforms: Record<string, PlatformData> = {
     },
     pathway: [
       { id: "map", stage: "Map", body: "Confirm the official syllabus boundary and prerequisites." },
-      { id: "learn", stage: "Learn", body: "Build the concept architecture, not a disconnected formula list." },
+      { id: "learn", stage: "Learn", body: "Build the concept structure, not a disconnected formula list." },
       { id: "practise", stage: "Practise", body: "Move from direct application to mixed method selection." },
       {
         id: "attempt",
@@ -639,7 +639,7 @@ export const platforms: Record<string, PlatformData> = {
     accent: "neet",
     conductingBody: "National Testing Agency (NTA)",
     tagline: "NEET Preparation: Official Syllabus, NCERT Mapping and Subject Learning Paths",
-    deck: "Rank Sarthi NEET routes you from the verified official NEET syllabus into Biology, Physics and Chemistry learning pages, with NCERT-oriented mapping where it can be supported.",
+    deck: "Rank Sarthi NEET takes you from the verified official NEET syllabus into Biology, Physics and Chemistry learning pages, with NCERT-oriented mapping where it can be supported.",
     hero: {
       eyebrow: "NEET (UG) 2026 | Latest verified cycle | NEET (UG) 2027 not officially announced",
       chips: ["Official-source checked", "NCERT-oriented Biology mapping", "No invented weightage or predictions"],
@@ -652,7 +652,7 @@ export const platforms: Record<string, PlatformData> = {
         type: "paragraph",
         children: [
           {
-            text: "Rank Sarthi NEET is a preparation hub that routes students from the verified official NEET syllabus into Biology, Physics and Chemistry learning pages, with NCERT-oriented mapping where it can be supported. The latest verified cycle used on this page is NEET UG 2026.",
+            text: "Rank Sarthi NEET is a preparation hub that takes students from the verified official NEET syllabus into Biology, Physics and Chemistry learning pages, with NCERT-oriented mapping where it can be supported. The latest verified cycle used on this page is NEET UG 2026.",
           },
         ],
       },
@@ -693,7 +693,7 @@ export const platforms: Record<string, PlatformData> = {
       {
         id: "check-syllabus",
         title: "I need the official academic boundary",
-        body: "Use the official current syllabus to separate what is currently examinable from routes that exist only as site architecture.",
+        body: "Use the official syllabus to separate what can be asked in the exam from background topics.",
         links: [
           { label: "Complete NEET syllabus", url: "/neet/syllabus" },
           { label: "Biology syllabus", url: "/neet/syllabus/biology" },
@@ -702,13 +702,13 @@ export const platforms: Record<string, PlatformData> = {
       {
         id: "biology-led",
         title: "I am Biology-led and want to start learning",
-        body: "Open the Biology hub and use the current-scope route labels rather than assuming every listed route is current syllabus.",
+        body: "Open the Biology hub and check the syllabus label on each topic.",
         links: [{ label: "Biology hub", url: "/neet/biology" }],
       },
       {
         id: "ncert-relationship",
         title: "I want to understand the NCERT relationship",
-        body: "See how Rank Sarthi's mapping methodology connects the official syllabus, NCERT Biology and Rank Sarthi learning routes.",
+        body: "See how Rank Sarthi's mapping methodology connects the official syllabus, NCERT Biology and Rank Sarthi learning pages.",
         links: [{ label: "NCERT mapping methodology", url: "/neet/ncert-mapping" }],
       },
       {
@@ -726,10 +726,10 @@ export const platforms: Record<string, PlatformData> = {
       },
       {
         title: "Official syllabus",
-        body: "What is currently examinable, separated from what a registered route merely names.",
+        body: "What can be asked in the exam, separated from background topics.",
       },
       {
-        title: "Learning route",
+        title: "Learning page",
         body: "Where a student learns a concept on Rank Sarthi: the Biology, Physics or Chemistry hub and its chapters.",
       },
       {
@@ -743,7 +743,7 @@ export const platforms: Record<string, PlatformData> = {
       columns: ["What the review shows", "Category", "What to do next"],
       rows: [
         {
-          signal: "Assumes every registered route is current syllabus",
+          signal: "Assumes every topic listed is in the current syllabus",
           category: "Decision / Selection Error",
           action: "Check the Biology syllabus truth map before choosing a chapter.",
         },
@@ -771,8 +771,8 @@ export const platforms: Record<string, PlatformData> = {
     },
 
     pathwayIntro: {
-      heading: "A syllabus-to-route relationship, not a promise",
-      body: "A registered Rank Sarthi URL is an architecture commitment, not an academic claim. If a route is not explicitly listed in the current official syllabus, Rank Sarthi labels it as contextual or historical rather than implying current exam relevance.",
+      heading: "A guide to study, not a promise about questions",
+      body: "Some Rank Sarthi pages cover topics outside the current syllabus. We label these as background reading.",
     },
 
     pathway: [
@@ -793,14 +793,14 @@ export const platforms: Record<string, PlatformData> = {
       },
       {
         id: "learning-route",
-        stage: "Learning route",
+        stage: "Learning page",
         body: "Move into the Biology, Physics or Chemistry hub and choose the chapter that matches your current-scope status.",
         links: [{ label: "Biology hub", url: "/neet/biology" }],
       },
       {
         id: "ncert-mapping",
         stage: "NCERT relationship",
-        body: "Understand how Rank Sarthi connects the syllabus, NCERT Biology concepts and Rank Sarthi routes, and where exact-line claims stay hidden until evidenced.",
+        body: "Understand how the official syllabus, NCERT Biology and Rank Sarthi pages connect.",
         links: [{ label: "NCERT mapping methodology", url: "/neet/ncert-mapping" }],
       },
     ],
@@ -830,7 +830,7 @@ export const platforms: Record<string, PlatformData> = {
     faqs: [
       {
         q: "What is the latest official NEET cycle used by this page?",
-        a: "NEET UG 2026 is the latest verified completed/current cycle in this package. NTA declared the result on 16 July 2026.",
+        a: "NEET UG 2026 is the latest completed exam. NTA declared the result on 16 July 2026.",
       },
       {
         q: "Has NEET UG 2027 been officially announced?",
@@ -838,7 +838,7 @@ export const platforms: Record<string, PlatformData> = {
       },
       {
         q: "Does every Rank Sarthi Biology URL represent a current NEET syllabus chapter?",
-        a: "No. The URL registry is architecture, not syllabus proof. Biology routes are labelled as current, contextual umbrella, partial/merged or historical/not currently listed.",
+        a: "No. Each Biology page is labelled as current, overview, partial, or not currently listed.",
       },
       {
         q: "Is Rank Sarthi claiming exact NCERT-line mapping here?",
@@ -858,7 +858,7 @@ export const platforms: Record<string, PlatformData> = {
       title: "NEET Preparation: Syllabus, NCERT Mapping & Subjects | Rank Sarthi",
       description: "Navigate NEET preparation through verified official-cycle status, the current syllabus, Biology, Physics, Chemistry and NCERT-oriented learning paths.",
       ogTitle: "NEET Preparation: Official Syllabus, NCERT Mapping and Subject Learning Paths",
-      ogDescription: "Verified official-cycle status first, then syllabus, subject and NCERT-oriented learning routes.",
+      ogDescription: "Verified official-cycle status first, then syllabus, subject and NCERT-oriented learning pages.",
     },
 
     sourceStatus: "Verified against official NTA/NMC sources checked on 9 September 2026.",

@@ -170,7 +170,7 @@ export const jeeChemistryPeriodicTable: ChapterContent = {
           "s-Block, p-Block, and d- and f-Block Elements apply these trend and exception patterns to detailed group chemistry.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

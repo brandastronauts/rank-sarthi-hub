@@ -13,13 +13,13 @@ export const neetChemistryStatesOfMatter: ChapterContent = {
   "chapter": "States of Matter: Gas and Intermolecular Foundations with Current NEET UG 2026 Status",
   "slug": "states-of-matter",
   "url": "/neet/chemistry/states-of-matter",
-  "canonicalIntent": "Keep the route as contextual foundation for gas/liquid/solid ideas without mislabelling it as a current Chemistry unit.",
+  "canonicalIntent": "Learn the basics of gases, liquids and solids as background reading. This is not a separate unit in the current NEET Chemistry syllabus.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "States of Matter is not explicitly listed as a standalone Chemistry unit in the verified NEET UG 2026 syllabus. Some related ideas remain distributed elsewhere, such as physical equilibria in Chemistry Unit 6 and gas kinetic theory in Physics Unit 9. This route must remain contextual."
+          "text": "States of Matter is not explicitly listed as a standalone Chemistry unit in the verified NEET UG 2026 syllabus. Some related ideas remain distributed elsewhere, such as physical equilibria in Chemistry Unit 6 and gas kinetic theory in Physics Unit 9. This page is for background reading."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryStatesOfMatter: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_PHYSICAL_CHEMISTRY_OVERLAP). Official relationship: No standalone States of Matter unit; current Equilibrium includes physical equilibria and Physics has Kinetic Theory of Gases."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: No standalone States of Matter unit; current Equilibrium includes physical equilibria and Physics has Kinetic Theory of Gases."
         }
       ]
     }
@@ -122,12 +122,12 @@ export const neetChemistryStatesOfMatter: ChapterContent = {
           "items": [
             [
               {
-                "text": "Physical phase equilibria and Henry's law -> /neet/chemistry/equilibrium (C01)."
+                "text": "Physical phase equilibria and Henry's law -> /neet/chemistry/equilibrium."
               }
             ],
             [
               {
-                "text": "Kinetic theory of gases -> current NEET Physics, not this Chemistry route."
+                "text": "Kinetic theory of gases -> current NEET Physics, not this page."
               }
             ]
           ]
@@ -336,7 +336,7 @@ export const neetChemistryStatesOfMatter: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_PHYSICAL_CHEMISTRY_OVERLAP."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

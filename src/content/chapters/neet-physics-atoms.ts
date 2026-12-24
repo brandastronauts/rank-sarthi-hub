@@ -13,7 +13,7 @@ export const neetPhysicsAtoms: ChapterContent = {
   "chapter": "NEET Atoms: Rutherford, Bohr Model, Energy Levels and Hydrogen Spectrum",
   "slug": "atoms",
   "url": "/neet/physics/atoms",
-  "canonicalIntent": "Teach the atomic half of official Unit 18: Rutherford scattering/model, Bohr model, quantised energy levels and hydrogen spectrum, while making the model domain and limitations explicit.",
+  "canonicalIntent": "Learn the atomic half of Unit 18: Rutherford scattering/model, Bohr model, quantised energy levels and hydrogen spectrum.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -80,7 +80,7 @@ export const neetPhysicsAtoms: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The page should begin with what is observed rather than memorising the final model:"
+              "text": "Start with what is observed instead of memorising the final model:"
             }
           ]
         },
@@ -192,7 +192,7 @@ export const neetPhysicsAtoms: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The Rydberg relation for a hydrogen-like one-electron species can be written with the appropriate transition order. The page should state the order explicitly rather than relying on a memorised sign."
+              "text": "The Rydberg relation for a hydrogen-like one-electron species can be written with the appropriate transition order. State the order explicitly rather than relying on a memorised sign."
             }
           ]
         }
@@ -423,7 +423,7 @@ export const neetPhysicsAtoms: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Check NCERT and official scope before publication."
+              "text": "Check the current NCERT chapter and the official syllabus."
             }
           ]
         }

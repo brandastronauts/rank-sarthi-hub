@@ -239,7 +239,7 @@ export const jeeChemistryCoordinationCompounds: ChapterContent = {
           "Biomolecules and Chemistry in Everyday Life extend structure-to-property reasoning into further applied contexts.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -468,13 +468,13 @@ export const jeeChemistryCoordinationCompounds: ChapterContent = {
       label: "Chemical Bonding",
       url: "/jee/chemistry/chemical-bonding",
       relation: "prerequisite",
-      description: "Owns general VSEPR, hybridisation and molecular-orbital foundations used in the valence-bond picture.",
+      description: "Covers general VSEPR, hybridisation and molecular-orbital foundations used in the valence-bond picture.",
     },
     {
       label: "d- and f-Block Elements",
       url: "/jee/chemistry/d-and-f-block-elements",
       relation: "prerequisite",
-      description: "Owns elemental trends across the transition series that underlie complex formation.",
+      description: "Covers elemental trends across the transition series that underlie complex formation.",
     },
     {
       label: "Redox Reactions",
@@ -578,7 +578,7 @@ export const jeeChemistryCoordinationCompounds: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents; the reasoning, naming, geometry and field-splitting treatment follows NCERT Coordination Compounds. Chemical Bonding owns general VSEPR, hybridisation and molecular-orbital foundations; d- and f-Block owns elemental trends; this page owns only ligand-metal entities, naming, isomerism, ligand fields, spin and complex stability. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents; the reasoning, naming, geometry and field-splitting treatment follows NCERT Coordination Compounds. Chemical Bonding covers general VSEPR, hybridisation and molecular-orbital foundations; d- and f-Block covers elemental trends; this page covers only ligand-metal entities, naming, isomerism, ligand fields, spin and complex stability. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Inorganic Chemistry educator experienced in coordination-entity structure and ligand-field reasoning.",
     "Academic reviewer: postgraduate qualification in Chemistry, preferably Inorganic Chemistry, with documented coordination-chemistry expertise.",

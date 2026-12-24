@@ -19,7 +19,7 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
   slug: "reproductive-health",
   url: "/neet/biology/reproductive-health",
   canonicalIntent:
-    "Teach the academic health concept of reproductive health, STI-prevention logic, birth-control method categories, MTP and amniocentesis concepts, infertility and the named ART categories, without providing personal medical advice.",
+    "Learn reproductive health, prevention of STIs, birth-control methods, MTP and amniocentesis, infertility and the named ART methods. This page is not medical advice.",
 
   heroChips: [
     "Current NEET UG 2026 Unit 6 scope",
@@ -56,7 +56,7 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
       label: "Reproduction",
       url: "/neet/biology/reproduction",
       relation: "up",
-      description: "Unit 6 umbrella and route map.",
+      description: "Unit 6 umbrella and topic map.",
     },
   ],
 
@@ -104,7 +104,7 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
         {
           type: "note",
           tone: "caution",
-          children: [{ text: "This page must not diagnose an infection from symptoms." }],
+          children: [{ text: "If you have symptoms, see a doctor." }],
         },
       ],
     },
@@ -240,7 +240,7 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
       id: "contraception-category-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Contraception category dataset",
+      heading: "Contraception category table",
       columns: ["Category", "Primary biological point", "What not to infer"],
       rows: [
         ["Natural/behavioral", "Attempts to avoid gamete meeting without device/hormone", "Not a personalised recommendation"],
@@ -254,7 +254,7 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
       id: "art-distinction-dataset",
       slot: "concepts",
       jump: true,
-      heading: "ART distinction dataset",
+      heading: "ART distinction table",
       columns: ["Term", "What happens outside body?", "What is transferred?", "Destination/logic"],
       rows: [
         ["IVF", "Fertilisation", "Resulting embryo enters an embryo-transfer pathway", "Laboratory fertilisation"],

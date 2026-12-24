@@ -13,13 +13,13 @@ export const neetChemistryBiomolecules: ChapterContent = {
   "chapter": "NEET Chemistry Biomolecules: Carbohydrates, Proteins, Vitamins and Nucleic Acids",
   "slug": "biomolecules",
   "url": "/neet/chemistry/biomolecules",
-  "canonicalIntent": "Own the Chemistry Unit 19 intent and remain distinct from /neet/biology/biomolecules.",
+  "canonicalIntent": "Learn the chemistry of biomolecules in Unit 19: carbohydrates, proteins, enzymes, vitamins, nucleic acids and hormones.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Current Chemistry Unit 19 covers the chemical classes and relationships of carbohydrates, proteins, enzymes, vitamins, nucleic acids and a general introduction to hormones. This page should explain structures/classes and chemical relationships; the Biology Biomolecules page should own cell-biological and physiological-system context."
+          "text": "Current Chemistry Unit 19 covers the chemical classes and relationships of carbohydrates, proteins, enzymes, vitamins, nucleic acids and a general introduction to hormones. This page explains structures/classes and chemical relationships; the Biology Biomolecules page covers cell-biological and physiological-system context."
         }
       ]
     },
@@ -76,7 +76,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "This Chemistry route answers: what is the molecular class, what functional groups/bonds define it, how are units connected, and what chemical distinction matters?"
+              "text": "This page answers: what is the molecular class, which functional groups or bonds define it, how are the units connected, and which chemical differences matter?"
             }
           ]
         },
@@ -127,7 +127,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach classification by carbonyl type and degree of polymerisation. For disaccharides, focus on constituent monosaccharides and the existence of glycosidic linkage at current NCERT depth. Do not invent advanced stereochemical detail outside current scope."
+              "text": "Learn classification by carbonyl type and degree of polymerisation. For disaccharides, focus on constituent monosaccharides and the existence of glycosidic linkage at current NCERT depth. Do not invent advanced stereochemical detail outside current scope."
             }
           ]
         }
@@ -141,7 +141,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach the elementary alpha-amino-acid structure and formation of the peptide bond."
+              "text": "Learn the elementary alpha-amino-acid structure and formation of the peptide bond."
             }
           ]
         },
@@ -243,7 +243,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The official wording calls for classification and functions. Use fat-soluble vs water-soluble classification and only source-verified function summaries. Avoid dosage, deficiency treatment or personal medical advice."
+              "text": "The official wording calls for classification and functions. Use fat-soluble vs water-soluble classification and only function summaries. Avoid dosage, deficiency treatment or personal medical advice."
             }
           ]
         }
@@ -257,7 +257,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach chemical constitution of DNA/RNA at current scope: nucleotide components and polymeric relationship, plus biological functions. Hormones receive only a general introduction in Chemistry Unit 19; endocrine-system detail remains Biology Human Physiology."
+              "text": "Learn chemical constitution of DNA/RNA at current scope: nucleotide components and polymeric relationship, plus biological functions. Hormones receive only a general introduction in Chemistry Unit 19; endocrine-system detail remains Biology Human Physiology."
             }
           ]
         }
@@ -278,7 +278,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
             ],
             [
               {
-                "text": "Hydrolysis relationships may be explained conceptually only when useful and source-verified."
+                "text": "Hydrolysis relationships may be explained conceptually as NCERT presents them."
               }
             ],
             [
@@ -499,7 +499,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

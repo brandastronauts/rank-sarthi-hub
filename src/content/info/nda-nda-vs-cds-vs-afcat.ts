@@ -13,7 +13,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
   "contentStatus": "draft",
   "title": "NDA vs CDS vs AFCAT: Which Defence Entry Fits Your Stage and Qualification?",
   "eyebrow": "NDA vs CDS vs AFCAT",
-  "intent": "Compare NDA, CDS and AFCAT by exam owner, education stage, service scope and post-written selection using official UPSC and IAF sources.",
+  "intent": "Compare NDA, CDS and AFCAT by conducting body, education stage, service scope and post-written selection using official UPSC and IAF sources.",
   "answer": [
     {
       "type": "paragraph",
@@ -41,7 +41,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
       ],
       "rows": [
         [
-          "Exam owner",
+          "Conducted by",
           "UPSC",
           "UPSC",
           "Indian Air Force"
@@ -172,7 +172,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA vs CDS vs AFCAT: Eligibility, Stage & Defence Entry Comparison",
-    "description": "Compare NDA, CDS and AFCAT by exam owner, education stage, service scope and post-written selection using official UPSC and IAF sources.",
+    "description": "Compare NDA, CDS and AFCAT by conducting body, education stage, service scope and post-written selection using official UPSC and IAF sources.",
     "ogType": "article"
   }
 };

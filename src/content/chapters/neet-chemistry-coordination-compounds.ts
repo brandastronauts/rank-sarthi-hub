@@ -13,7 +13,7 @@ export const neetChemistryCoordinationCompounds: ChapterContent = {
   "chapter": "Coordination Compounds for NEET: Nomenclature, Isomerism, VBT and CFT",
   "slug": "coordination-compounds",
   "url": "/neet/chemistry/coordination-compounds",
-  "canonicalIntent": "Own official Unit 12: Werner framework, ligands/coordination number/denticity/chelation, nomenclature, isomerism, VBT, basic CFT, colour/magnetism and source-verified importance/applications.",
+  "canonicalIntent": "Learn Unit 12: Werner theory, ligands, coordination number, denticity and chelation, nomenclature, isomerism, VBT, basic CFT, colour, magnetism and applications.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -217,7 +217,7 @@ export const neetChemistryCoordinationCompounds: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Applications may include source-verified roles in qualitative analysis, extraction/metallurgy and biological systems. Avoid unsupported medical/industrial claims."
+              "text": "Applications may include roles in qualitative analysis, extraction/metallurgy and biological systems. Avoid unsupported medical/industrial claims."
             }
           ]
         }

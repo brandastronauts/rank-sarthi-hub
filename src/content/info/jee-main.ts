@@ -40,7 +40,7 @@ export const jeeMain: InfoPageContent = {
         ["Latest completed cycle", "2026"],
         ["2026 Paper 1 status", "Both sessions completed; final NTA scores and final answer keys available from NTA"],
         ["2026 Paper 2 status", "Final NTA scores and final answer keys available from NTA"],
-        ["Official owner", "National Testing Agency"],
+        ["Conducted by", "National Testing Agency"],
         ["Last verified", "24 December 2026, IST"],
       ],
       note: "These dates come from the NTA JEE (Main) 2027 Information Bulletin and replace the earlier tentative calendar. NTA can revise them, so check the official site before you travel or pay.",
@@ -76,7 +76,7 @@ export const jeeMain: InfoPageContent = {
         ["Paper 2A", "B.Arch", "Do not treat the PCM hub as a complete Paper 2A plan; aptitude and drawing requirements need their own official scope"],
         ["Paper 2B", "B.Planning", "Do not treat the PCM hub as a complete Paper 2B plan; aptitude and planning-based scope must be checked separately"],
       ],
-      note: "Rank Sarthi's present JEE academic routes are designed around Paper 1 Physics, Chemistry and Mathematics. They must not be represented as complete Paper 2A or Paper 2B preparation.",
+      note: "Rank Sarthi's JEE pages cover Paper 1 Physics, Chemistry and Mathematics. They are not complete preparation for Paper 2A or Paper 2B.",
     },
     {
       kind: "prose",
@@ -91,7 +91,7 @@ export const jeeMain: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "JEE Main and JEE Advanced are separate examinations. For Indian-national candidates in 2026, performance in JEE Main Paper 1 was one of the eligibility criteria for JEE Advanced, alongside other official conditions. The official JEE Advanced eligibility page, not a summary article, owns the detailed rule.",
+                  text: "JEE Main and JEE Advanced are separate examinations. For Indian-national candidates in 2026, performance in JEE Main Paper 1 was one of the eligibility criteria for JEE Advanced, alongside other official conditions. The official JEE Advanced eligibility page, not a summary article, covers the detailed rule.",
                 },
               ],
             },
@@ -115,11 +115,11 @@ export const jeeMain: InfoPageContent = {
     {
       kind: "prose",
       id: "learning-route",
-      heading: "Your JEE Main learning route",
+      heading: "Your JEE Main learning path",
       concepts: [
         {
           id: "learning-route-steps",
-          title: "Your JEE Main learning route",
+          title: "Your JEE Main learning path",
           body: [
             {
               type: "list",

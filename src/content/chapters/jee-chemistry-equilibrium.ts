@@ -252,7 +252,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
           "Ionic Equilibrium develops the deeper pH, buffer, hydrolysis and solubility calculations; Electrochemistry and Chemical Kinetics extend the physical-chemistry reasoning further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -285,7 +285,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
           "pH, common-ion effect, hydrolysis, solubility product and buffers",
           "Multistage ionization, water ionization, pH, common-ion effect, salt hydrolysis, solubility product and buffers are explicitly listed.",
           "Solubility product, common-ion effect, pH, buffers and salt hydrolysis are explicitly listed.",
-          "Route deep calculation practice to Ionic Equilibrium; this page covers the shared reasoning model.",
+          "For calculation practice, see Ionic Equilibrium; this page covers the shared reasoning model.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, both linked in the sources section below.",
@@ -768,7 +768,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
       label: "Ionic Equilibrium",
       url: "/jee/chemistry/ionic-equilibrium",
       relation: "related",
-      description: "Owns deep pH, buffer, hydrolysis and solubility calculation beyond this chapter's shared reasoning model.",
+      description: "Covers deep pH, buffer, hydrolysis and solubility calculation beyond this chapter's shared reasoning model.",
     },
     {
       label: "Electrochemistry",
@@ -878,7 +878,7 @@ export const jeeChemistryEquilibrium: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and reaction and formula treatment is tied to NCERT Chemistry Equilibrium. Deep ionic-equilibrium derivations are directed to the Ionic Equilibrium chapter. No chapter weightage, question frequency, trend or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and reaction and formula treatment follows NCERT Chemistry Equilibrium. Deep ionic-equilibrium derivations are directed to the Ionic Equilibrium chapter. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physical Chemistry educator experienced in chemical and ionic equilibrium.",
     "Academic reviewer: postgraduate degree in Chemistry, preferably Physical or Analytical Chemistry, or a closely related discipline with documented equilibrium expertise.",

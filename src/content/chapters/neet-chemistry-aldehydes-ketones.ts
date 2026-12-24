@@ -13,7 +13,7 @@ export const neetChemistryAldehydesKetones: ChapterContent = {
   "chapter": "NEET Aldehydes and Ketones: Carbonyl Reactivity and Named Reactions",
   "slug": "aldehydes-ketones",
   "url": "/neet/chemistry/aldehydes-ketones",
-  "canonicalIntent": "Own carbonyl-group behaviour and the explicitly named aldehyde/ketone reactions in Unit 17.",
+  "canonicalIntent": "Learn carbonyl-group behaviour and the aldehyde and ketone reactions named in Unit 17.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -499,7 +499,7 @@ export const neetChemistryAldehydesKetones: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

@@ -167,7 +167,7 @@ export const mainResources: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The NDA syllabus PDF, JEE formula sheet and NEET NCERT guide are not shown as downloads until the actual files are produced, reviewed and connected."
+                  "text": "The NDA syllabus PDF, JEE formula sheet and NEET NCERT guide are not ready yet. We will add them here when they are."
                 }
               ]
             },
@@ -175,7 +175,7 @@ export const mainResources: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "No invented file sizes, download counts, sign-up gates or email capture."
+                  "text": "You do not need to sign up or share your email."
                 }
               ]
             }
@@ -206,7 +206,7 @@ export const mainResources: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "Destinations resolve against the frozen Rank Sarthi route registry, so planned and blocked routes never appear as links.",
+  "sourceNote": "Each link opens a page that is live now.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",
@@ -217,7 +217,7 @@ export const mainResources: InfoPageContent = {
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Study Resources for JEE, NEET & NDA | Rank Sarthi",
-    "description": "Browse real Rank Sarthi JEE, NEET and NDA study routes, including verified JEE syllabus, papers, answer keys, cutoffs and exam dates.",
+    "description": "Browse real Rank Sarthi JEE, NEET and NDA study pages, including verified JEE syllabus, papers, answer keys, cutoffs and exam dates.",
     "ogType": "website"
   }
 };

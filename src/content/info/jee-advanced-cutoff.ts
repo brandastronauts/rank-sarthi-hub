@@ -70,7 +70,7 @@ export const jeeAdvancedCutoff: InfoPageContent = {
           id: "adv-cutoff-boundary-body",
           title: "Where admission ranks live instead",
           body: [
-            { type: "paragraph", children: [{ text: "An IIT programme admission opening or closing rank is a JoSAA record and only means something with its full context: year, allocation round, institute, programme, seat type or category and rank basis. That dataset is a separate admission-data system and is not ingested, so no admission rank is shown here." }] },
+            { type: "paragraph", children: [{ text: "An IIT programme admission opening or closing rank is a JoSAA record and only means something with its full context: year, allocation round, institute, programme, seat type or category and rank basis. We do not list admission ranks here. Check the JoSAA website." }] },
             { type: "note", tone: "caution", children: [{ text: "2027 criteria: not officially announced. Nothing is carried forward from 2026." }] }
           ],
         },
@@ -84,7 +84,7 @@ export const jeeAdvancedCutoff: InfoPageContent = {
     { label: "Advanced Exam Dates", url: "/jee/jee-advanced/exam-dates", relation: "related", description: "See the official result milestone" },
   ],
   faqs: [
-    { question: "Is 92 marks the cutoff to get into an IIT?", answer: [{ type: "paragraph", children: [{ text: "No. 92 aggregate marks was the 2026 Common Rank List inclusion criterion. Admission to a specific IIT programme depends on JoSAA closing ranks, which are a different dataset." }] }] },
+    { question: "Is 92 marks the cutoff to get into an IIT?", answer: [{ type: "paragraph", children: [{ text: "No. 92 aggregate marks was the 2026 Common Rank List inclusion criterion. Admission to a specific IIT programme depends on JoSAA closing ranks, which are published separately." }] }] },
     { question: "Are 2027 criteria known?", answer: [{ type: "paragraph", children: [{ text: "Not officially announced." }] }] },
   ],
   sourceRefs: ["jee-advanced-2026-result-press-release"],

@@ -19,7 +19,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The current NEET UG 2026 syllabus has one official Unit 2, Atomic Structure. Rank Sarthi also has a frozen /structure-of-atom URL, but the registry and T06 architecture provide no separate academic intent. This route therefore remains a noindex bridge/ownership record and must not duplicate the full Atomic Structure article."
+          "text": "The current NEET UG 2026 syllabus has one official Unit 2, Atomic Structure. Rank Sarthi also has a /structure-of-atom URL, but the registry and T06 architecture provide no separate academic intent."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
       "tone": "caution",
       "children": [
         {
-          "text": "Scope status: Duplicate-intent bridge record under route review, not a separate current chapter (DUPLICATE_INTENT_REVIEW_REQUIRED)."
+          "text": "Scope status:"
         }
       ]
     }
@@ -53,7 +53,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
   "syllabusMapping": {
     "unit": "Duplicate-intent bridge record under route review, not a separate current chapter",
     "topics": [
-      "Why this route exists",
+      "Why this page exists",
       "Content ownership",
       "What this page may show",
       "Search/indexation posture"
@@ -63,13 +63,13 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
   "conceptBlocks": [
     {
       "id": "structure-of-atom-c1",
-      "title": "1. Why this route exists",
+      "title": "1. Why this page exists",
       "body": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "The frozen registry contains both /atomic-structure and /structure-of-atom. They are different URLs but not different official syllabus units. NCERT-style textbook naming can make 'Structure of Atom' a familiar phrase, while the official NEET 2026 unit wording is 'Atomic Structure'."
+              "text": "The registry contains both /atomic-structure and /structure-of-atom. They are different URLs but not different official syllabus units. NCERT-style textbook naming can make 'Structure of Atom' a familiar phrase, while the official NEET 2026 unit wording is 'Atomic Structure'."
             }
           ]
         }
@@ -111,7 +111,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The route stays draft + noindex until product/SEO leadership makes the final canonical/redirect/retention decision. The content package itself does not request a route architecture change."
+              "text": "The content package itself does not request a route architecture change."
             }
           ]
         }
@@ -127,7 +127,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
           "items": [
             [
               {
-                "text": "Duplicate-Intent Evidence Card: official unit wording, both frozen URLs and the single content-owner decision shown together."
+                "text": "Duplicate-Intent Evidence Card: official unit wording, both URLs and the single content-owner decision shown together."
               }
             ],
             [
@@ -163,9 +163,9 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
   "contentStatus": "draft",
   "meta": {
     "title": "Structure of Atom for NEET: Atomic Structure Learning Path | Rank Sarthi",
-    "description": "See how the frozen Structure of Atom route maps to the single NEET Atomic Structure content owner and the next Periodicity and Bonding learning steps.",
+    "description": "See how the Structure of Atom route maps to the single NEET Atomic Structure main page and the next Periodicity and Bonding learning steps.",
     "ogTitle": "Structure of Atom for NEET: Atomic Structure Learning Path | Rank Sarthi",
-    "ogDescription": "See how the frozen Structure of Atom route maps to the single NEET Atomic Structure content owner and the next Periodicity and Bonding learning steps.",
+    "ogDescription": "See how the Structure of Atom route maps to the single NEET Atomic Structure main page and the next Periodicity and Bonding learning steps.",
     "ogType": "article"
   },
   "mistakes": [
@@ -196,7 +196,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
     },
     {
       "id": "structure-of-atom-m2",
-      "mistake": "Cannot remember which page owns depth",
+      "mistake": "Cannot remember which page covers depth",
       "why": [
         {
           "type": "paragraph",
@@ -237,7 +237,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Remove them and route to the content owner."
+              "text": "Remove them and go to the main page."
             }
           ]
         }
@@ -298,13 +298,13 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
   "workedExamples": [
     {
       "id": "structure-of-atom-w1",
-      "prompt": "A student searches 'NEET structure of atom' and reaches this frozen URL. Should Rank Sarthi create a second full article because the phrase differs from 'atomic structure'?",
+      "prompt": "A student searches 'NEET structure of atom' and reaches this URL. Should Rank Sarthi create a second full article because the phrase differs from 'atomic structure'?",
       "steps": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "Original route-ownership reasoning item: A student searches 'NEET structure of atom' and reaches this frozen URL. Should Rank Sarthi create a second full article because the phrase differs from 'atomic structure'?"
+              "text": "Should Rank Sarthi create a second full article because the phrase differs from 'atomic structure'?"
             }
           ]
         },
@@ -312,7 +312,7 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Reasoning: No. The official syllabus has one Atomic Structure unit and the frozen architecture provides no distinct academic scope for the alternate route. The useful response is a bridge to the canonical Unit 2 content owner, not a duplicate article."
+              "text": "Reasoning: No. The official syllabus has one Atomic Structure unit and the architecture provides no distinct academic scope for the alternate route. The useful response is a bridge to the canonical Unit 2 main page, not a duplicate article."
             }
           ]
         }
@@ -347,13 +347,13 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
       ]
     },
     {
-      "question": "Why keep this route at all?",
+      "question": "Why keep this page at all?",
       "answer": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "It is part of the frozen registry and can act as a transparent bridge while the final SEO architecture decision is reviewed."
+              "text": "It is part of the registry and can act as a transparent bridge while the final SEO architecture decision is reviewed."
             }
           ]
         }

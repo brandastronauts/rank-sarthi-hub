@@ -301,7 +301,7 @@ export const jeeMathematicsVectors: ChapterContent = {
         ["What should come before this chapter?", "Coordinate Geometry, for coordinate and distance reasoning."],
         ["What comes after it?", "3D Geometry extends vector direction reasoning to lines and, for Advanced scope, planes."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

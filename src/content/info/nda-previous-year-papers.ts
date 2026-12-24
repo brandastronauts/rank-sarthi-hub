@@ -205,7 +205,7 @@ export const ndaPreviousYearPapers: InfoPageContent = {
     "upsc-nda-i-2026-exam-page",
     "upsc-answer-key-index"
   ],
-  "sourceNote": "Paper access does not establish a reviewed question-level analysis dataset. External resources are linked and not rehosted.",
+  "sourceNote": "We link to the official papers and have not published a question-by-question analysis.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

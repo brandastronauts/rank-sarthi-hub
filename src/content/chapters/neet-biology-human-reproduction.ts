@@ -16,7 +16,7 @@ export const neetBiologyHumanReproduction: ChapterContent = {
   slug: "human-reproduction",
   url: "/neet/biology/human-reproduction",
   canonicalIntent:
-    "Teach human reproductive systems, gametogenesis, menstrual-cycle relationships, fertilisation, blastocyst formation, implantation, pregnancy/placenta, parturition and lactation at NEET/NCERT depth, keeping formation, release, fusion and implantation as separate events.",
+    "Learn human reproductive systems, gametogenesis, menstrual-cycle relationships, fertilisation, blastocyst formation, implantation, pregnancy/placenta, parturition and lactation at NEET/NCERT depth, keeping formation, release, fusion and implantation as separate events.",
 
   heroChips: [
     "Current NEET UG 2026 Unit 6 scope",
@@ -61,7 +61,7 @@ export const neetBiologyHumanReproduction: ChapterContent = {
       label: "Reproduction",
       url: "/neet/biology/reproduction",
       relation: "up",
-      description: "Unit 6 umbrella and route map.",
+      description: "Unit 6 umbrella and topic map.",
     },
   ],
 
@@ -200,7 +200,7 @@ export const neetBiologyHumanReproduction: ChapterContent = {
         {
           type: "note",
           tone: "caution",
-          children: [{ text: "The page must not turn textbook average timings into personal cycle interpretation." }],
+          children: [{ text: "Do not turn textbook average timings into personal cycle interpretation." }],
         },
       ],
     },
@@ -293,7 +293,7 @@ export const neetBiologyHumanReproduction: ChapterContent = {
       id: "menstrual-cycle-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Menstrual-cycle dataset",
+      heading: "Menstrual-cycle table",
       columns: ["Stage", "Ovary", "Dominant relationship", "Uterus"],
       rows: [
         ["Menstrual", "Corpus luteum has regressed", "Low ovarian support triggers shedding context", "Endometrium sheds"],

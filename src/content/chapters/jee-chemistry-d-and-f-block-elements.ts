@@ -69,7 +69,7 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
       label: "Coordination Compounds",
       url: "/jee/chemistry/coordination-compounds",
       relation: "related",
-      description: "This chapter keeps ligand-field structure and complex geometry on the Coordination Compounds route.",
+      description: "This chapter keeps ligand-field structure and complex geometry on the Coordination Compounds page.",
     },
     {
       label: "JEE Chemistry",
@@ -232,10 +232,10 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
         ],
         [
           "What comes after it?",
-          "Coordination Compounds develops ligand-field structure and complex properties; this chapter keeps that depth on its own route.",
+          "Coordination Compounds develops ligand-field structure and complex properties; this chapter keeps that depth on its own page.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -272,9 +272,9 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
         ],
         [
           "Ligand-field structure and complex geometry",
-          "Not treated in depth on this route.",
-          "Not treated in depth on this route.",
-          "This depth is owned by the Coordination Compounds chapter.",
+          "Not treated in depth on this page.",
+          "Not treated in depth on this page.",
+          "This depth is covered in the Coordination Compounds chapter.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, both linked in the sources section below.",
@@ -580,7 +580,7 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "No. Complex geometry and ligand-field depth are owned by the Coordination Compounds chapter; this page owns elemental and ionic trends, transition behaviour, contractions, and specified chromium or manganese chemistry.",
+              text: "No. Complex geometry and ligand-field depth are covered in the Coordination Compounds chapter; this page covers elemental and ionic trends, transition behaviour, contractions, and specified chromium or manganese chemistry.",
             },
           ],
         },
@@ -609,7 +609,7 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
     "ncert-chem-d-f-block",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and configuration, trend, and reaction detail is tied to NCERT The d- and f-Block Elements. Ligand-field structure and complex geometry are kept on the Coordination Compounds route. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and configuration, trend, and reaction detail follows NCERT The d- and f-Block Elements. Ligand-field structure and complex geometry are kept on the Coordination Compounds page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Inorganic Chemistry educator experienced in transition-metal trends and medium-dependent redox chemistry.",
     "Academic reviewer: postgraduate degree in Chemistry, preferably Inorganic Chemistry, or a closely related discipline with documented transition-metal expertise.",

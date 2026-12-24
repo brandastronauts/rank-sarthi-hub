@@ -78,7 +78,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
   intent: "Open a real NEET paper by examination event, then check it against the official answer key",
   chips: ["Official NTA", "Verified reference", "Source pending"],
   meta: [
-    { label: "Source owner", value: "National Testing Agency" },
+    { label: "Source", value: "National Testing Agency" },
     { label: "Local rehosting", value: "Rights review required" },
   ],
   lastVerified: "10 September 2026",
@@ -409,7 +409,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
               type: "definition",
               term: "Official Question Paper",
               children: [
-                { text: "A paper file whose owner is NTA or NEET, or a verified legacy official archive." },
+                { text: "A paper file published by NTA or NEET, or a verified legacy official archive." },
               ],
             },
             {
@@ -438,7 +438,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "No exact authority-hosted question-paper file was found for the 2021 to 2026 events in the official source stack that was searched. A downloadable coaching-site file is not promoted into an official paper simply because it can be opened. Instead, each recent event links to a copy that was individually validated for event identity, paper code, question count, duration, mark total and subject structure, with the source owner shown beside the action.",
+                  text: "We did not find question papers for 2021 to 2026 on the official websites we searched. For these years, the page links to Rank Sarthi-hosted copies, with the source shown beside each link.",
                 },
               ],
             },

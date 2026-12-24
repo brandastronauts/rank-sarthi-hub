@@ -21,7 +21,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
   slug: "molecular-basis-of-inheritance",
   url: "/neet/biology/molecular-basis-of-inheritance",
   canonicalIntent:
-    "Teach the verified molecular inheritance processes and their distinctions: genetic material, DNA/RNA structure, packaging, replication, transcription, genetic code, translation, lac-operon regulation, genome/Human Genome Project, DNA fingerprinting and protein biosynthesis.",
+    "Learn the molecular inheritance processes and their distinctions: genetic material, DNA/RNA structure, packaging, replication, transcription, genetic code, translation, lac-operon regulation, genome/Human Genome Project, DNA fingerprinting and protein biosynthesis.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 7 (Genetics and Evolution)",
@@ -124,13 +124,13 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
     {
       id: "dna-rna-structure",
       title: "2. DNA and RNA structure",
-      keyIdea: "Teach DNA and RNA through components and relationships, not advanced structural chemistry.",
+      keyIdea: "Learn DNA and RNA through components and relationships, not advanced structural chemistry.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "Teach DNA and RNA through nucleotide components, sugar difference, base sets, strand organisation at current NCERT depth, and their role in the inheritance/expression system.",
+              text: "Learn DNA and RNA through nucleotide components, sugar difference, base sets, strand organisation at current NCERT depth, and their role in the inheritance/expression system.",
             },
           ],
         },
@@ -174,7 +174,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Replication is mapped by: template DNA, new DNA strands, complementary base pairing, copying before cell division. Enzyme-level mechanistic detail beyond the verified NCERT treatment is not imported without SME review.",
+              text: "Replication is mapped by: template DNA, new DNA strands, complementary base pairing, copying before cell division.",
             },
           ],
         },
@@ -188,7 +188,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Transcription is mapped by: DNA template region to RNA product. The output is RNA, not a new DNA molecule or a polypeptide. Directionality and strand terminology should be reviewed against NCERT wording before indexation.",
+              text: "Transcription is mapped by: DNA template region to RNA product. The output is RNA, not a new DNA molecule or a polypeptide.",
             },
           ],
         },
@@ -273,7 +273,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
           "Calling transcription \"DNA copying,\" mixing codon and anticodon roles, and reading a process arrow backwards.",
         ],
       ],
-      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "dna-vs-rna",
@@ -336,7 +336,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
       id: "unverified-advanced-detail",
       mistake: "Adds advanced molecular detail (enzyme kinetics, advanced chromatin regulation) that is not source-checked.",
       why: [{ type: "paragraph", children: [{ text: "Detail beyond verified NCERT/current-syllabus depth risks being inaccurate or out of scope." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Remove or hold the detail as CONTEXTUAL / VERIFY BEFORE INDEXATION until source and SME confirmation exists." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -352,7 +352,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
       label: "Principles of Inheritance",
       url: "/neet/biology/principles-of-inheritance",
       relation: "related",
-      description: "Covers inheritance-pattern reasoning; this page owns the molecular-process depth.",
+      description: "Covers inheritance-pattern reasoning; this page covers the molecular-process depth.",
     },
     {
       label: "Evolution",
@@ -423,7 +423,7 @@ export const neetBiologyMolecularBasisOfInheritance: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "On /neet/biology/principles-of-inheritance, which owns inheritance-pattern depth. This page owns the molecular processes that underlie inheritance.",
+              text: "On /neet/biology/principles-of-inheritance, which covers inheritance-pattern depth. This page covers the molecular processes that underlie inheritance.",
             },
           ],
         },

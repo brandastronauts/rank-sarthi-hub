@@ -27,7 +27,7 @@ export const jeeAnswerKey: InfoPageContent = {
       id: "main-key-states",
       heading: "2026 key timeline by session",
       intro: "Latest completed cycle first.",
-      columns: ["Session", "Provisional key / challenge notice", "Challenge closes", "Final Paper 1 key", "Source owner"],
+      columns: ["Session", "Provisional key / challenge notice", "Challenge closes", "Final Paper 1 key", "Source"],
       rows: [
         ["Session 1", "4 Feb 2026", "6 Feb 2026, 23:50 IST", "16 Feb 2026", "National Testing Agency"],
         ["Session 2", "11 Apr 2026", "13 Apr 2026, 23:50 IST", "20 Apr 2026", "National Testing Agency"],

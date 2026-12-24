@@ -326,7 +326,7 @@ export const neetBiologyBodyFluidsCirculation: ChapterContent = {
       id: "ecg-dataset",
       jump: true,
       slot: "concepts",
-      heading: "ECG wave dataset",
+      heading: "ECG wave table",
       columns: ["Wave", "Electrical event"],
       rows: [
         ["P", "Atrial depolarisation"],
@@ -395,6 +395,6 @@ export const neetBiologyBodyFluidsCirculation: ChapterContent = {
   meta: {
     title: "NEET Body Fluids and Circulation 2026: Blood, Heart, ECG",
     description:
-      "Study NEET UG 2026 blood, lymph, heart, vessels, cardiac cycle, cardiac output, ECG and double circulation through source-verified relationship maps.",
+      "Study NEET UG 2026 blood, lymph, heart, vessels, cardiac cycle, cardiac output, ECG and double circulation through relationship maps.",
   },
 };

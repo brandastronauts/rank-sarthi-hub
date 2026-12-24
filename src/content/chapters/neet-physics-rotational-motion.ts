@@ -13,7 +13,7 @@ export const neetPhysicsRotationalMotion: ChapterContent = {
   "chapter": "NEET Rotational Motion: Torque, Angular Momentum and Moment of Inertia",
   "slug": "rotational-motion",
   "url": "/neet/physics/rotational-motion",
-  "canonicalIntent": "Teach official Unit 5 through center of mass, torque, angular momentum, moment of inertia, axis theorems, rigid-body equilibrium and fixed-axis rotational motion with exact body/axis conditions on inertia formulas.",
+  "canonicalIntent": "Learn Unit 5 through center of mass, torque, angular momentum, moment of inertia, axis theorems, rigid-body equilibrium and fixed-axis rotational motion with exact body/axis conditions on inertia formulas.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -79,7 +79,7 @@ export const neetPhysicsRotationalMotion: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "For a particle system, center of mass is the mass-weighted mean position. It provides a useful translational description of the whole system under external force. The page should distinguish center of mass from geometric center, which coincide only for appropriate symmetric uniform bodies."
+              "text": "For a particle system, center of mass is the mass-weighted mean position. It provides a useful translational description of the whole system under external force. Distinguish center of mass from geometric center, which coincide only for appropriate symmetric uniform bodies."
             }
           ]
         }

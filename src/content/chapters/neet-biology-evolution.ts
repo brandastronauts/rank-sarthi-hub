@@ -20,7 +20,7 @@ export const neetBiologyEvolution: ChapterContent = {
   slug: "evolution",
   url: "/neet/biology/evolution",
   canonicalIntent:
-    "Teach the current Evolution scope as a structured distinction among evidence, mechanism, population-level change and examples, without invented timelines or oversimplified historical narratives.",
+    "Learn the current Evolution scope as a structured distinction among evidence, mechanism, population-level change and examples.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 7 (Genetics and Evolution)",
@@ -117,7 +117,7 @@ export const neetBiologyEvolution: ChapterContent = {
         {
           type: "list",
           items: [
-            [{ text: "Paleontological: fossil record across geological context — safe focus: historical sequence and change, without invented dates." }],
+            [{ text: "Paleontological: fossil record across geological context — safe focus: historical sequence and change." }],
             [{ text: "Comparative anatomy: structural similarities/differences — safe focus: homology/analogy relationships at NCERT depth." }],
             [{ text: "Embryological: developmental comparisons — safe focus: evidence relationship, avoiding unsupported absolute claims." }],
             [{ text: "Molecular: molecular sequence/biochemical similarities — safe focus: relationship evidence, not a complete phylogenomic analysis." }],
@@ -125,7 +125,7 @@ export const neetBiologyEvolution: ChapterContent = {
         },
         {
           type: "paragraph",
-          children: [{ text: "The page should not present contested historical interpretations as if every detail has equal modern scientific status. Where NCERT uses a historical example, identify it as part of the exam-textbook framework." }],
+          children: [{ text: "Do not present contested historical interpretations as if every detail has equal modern scientific status. Where NCERT uses a historical example, identify it as part of the exam-textbook framework." }],
         },
       ],
     },
@@ -209,7 +209,7 @@ export const neetBiologyEvolution: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Hardy-Weinberg is treated as a population-genetic equilibrium reference model. The allele/genotype-frequency relationship is taught at NCERT depth, without becoming a formula drill detached from biological assumptions. If the standard equation is shown, every symbol and condition must be SME-checked before indexation.",
+              text: "Hardy-Weinberg is treated as a population-genetic equilibrium reference model. The allele/genotype-frequency relationship is taught at NCERT depth, without becoming a formula drill detached from biological assumptions.",
             },
           ],
         },
@@ -266,7 +266,7 @@ export const neetBiologyEvolution: ChapterContent = {
           "Calling evidence a mechanism, mixing mutation and recombination, and labelling every random allele-frequency change as natural selection.",
         ],
       ],
-      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "evidence-matrix-table",
@@ -327,7 +327,7 @@ export const neetBiologyEvolution: ChapterContent = {
       id: "unverified-human-evolution-timeline",
       mistake: "Adds an unverified human-evolution timeline or speculative ancestry claim.",
       why: [{ type: "paragraph", children: [{ text: "Detailed chronology beyond the verified NCERT/current-syllabus narrative risks being inaccurate." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold any such claim as CONTEXTUAL / VERIFY BEFORE INDEXATION until source/SME confirmation exists." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -355,7 +355,7 @@ export const neetBiologyEvolution: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "forward",
-      description: "Applies population and environment relationships beyond the evolutionary mechanisms owned by this page.",
+      description: "Applies population and environment relationships beyond the evolutionary mechanisms covered in this page.",
     },
     {
       label: "Organisms and Populations",

@@ -67,7 +67,7 @@ export const ndaApplicationForm: InfoPageContent = {
       "kind": "resources",
       "id": "official-pages",
       "heading": "Official destinations",
-      "intro": "Rather than keeping a stale application URL after a window closes, this page routes to the official examination pages.",
+      "intro": "Use the links here to open the official examination pages.",
       "rows": [
         {
           "id": "nda-i-2026-app",

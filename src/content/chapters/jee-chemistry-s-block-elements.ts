@@ -216,7 +216,7 @@ export const jeeChemistrySBlockElements: ChapterContent = {
           "Environmental Chemistry, which is also an Advanced-only 2026 topic.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -518,7 +518,7 @@ export const jeeChemistrySBlockElements: ChapterContent = {
     "ncert-chem-syllabus",
   ],
   sourceNote:
-    "Evidence boundary: s-Block Elements is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit; JEE Main names s-block only within periodic classification and general periodic trends. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: s-Block Elements is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit; JEE Main names s-block only within periodic classification and general periodic trends. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Inorganic Chemistry educator who teaches periodic causes before compound recall.",
     "Academic reviewer: postgraduate qualification in Inorganic Chemistry or a closely related discipline with documented main-group expertise.",

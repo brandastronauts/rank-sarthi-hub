@@ -13,7 +13,7 @@ export const neetPhysicsWorkEnergyPower: ChapterContent = {
   "chapter": "NEET Work, Energy, and Power: Work-Energy Theorem, Springs and Collisions",
   "slug": "work-energy-power",
   "url": "/neet/physics/work-energy-power",
-  "canonicalIntent": "Teach official Unit 4 with work by constant/variable forces, kinetic/potential energy, work-energy theorem, power, spring energy, mechanical-energy conservation, conservative/non-conservative forces, vertical-circle context and collisions at NEET depth.",
+  "canonicalIntent": "Learn Unit 4 with work by constant/variable forces, kinetic/potential energy, work-energy theorem, power, spring energy, mechanical-energy conservation, conservative/non-conservative forces, vertical-circle context and collisions at NEET depth.",
   "directAnswer": [
     {
       "type": "paragraph",

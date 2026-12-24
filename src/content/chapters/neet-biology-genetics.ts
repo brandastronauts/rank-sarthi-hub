@@ -25,7 +25,7 @@ export const neetBiologyGenetics: ChapterContent = {
   slug: "genetics",
   url: "/neet/biology/genetics",
   canonicalIntent:
-    "Serve as the broad genetics learning map that connects inheritance, molecular genetics and evolution without duplicating the focused depth owned by Principles of Inheritance and Molecular Basis of Inheritance.",
+    "See how inheritance, molecular genetics and evolution connect before you study each topic in detail.",
 
   heroChips: [
     "Rank Sarthi navigation umbrella, not an official syllabus chapter heading",
@@ -46,7 +46,7 @@ export const neetBiologyGenetics: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This page keeps the map broad and deliberately shallow; detailed inheritance and molecular-genetics teaching belongs to the focused child routes it links to.",
+          text: "This page keeps the map broad and deliberately shallow; detailed inheritance and molecular-genetics teaching belongs to the focused topic pages it links to.",
         },
       ],
     },
@@ -89,7 +89,7 @@ export const neetBiologyGenetics: ChapterContent = {
   ],
 
   syllabusMapping: {
-    unit: "Genetics and Evolution (Unit 7) — Rank Sarthi umbrella route",
+    unit: "Genetics and Evolution (Unit 7) — Rank Sarthi overview",
     topics: [
       "Heredity and variation",
       "Mendelian inheritance",
@@ -105,13 +105,13 @@ export const neetBiologyGenetics: ChapterContent = {
     {
       id: "genetics-as-dependency-map",
       title: "1. Treat genetics as a dependency map, not one chapter",
-      keyIdea: "This umbrella page shows which object or relationship belongs where; it does not compress every genetics chapter into one article.",
+      keyIdea: "This overview page shows which object or relationship belongs where; it does not compress every genetics chapter into one article.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "The purpose of this umbrella is to help a student see which concept belongs to which focused route, so that inheritance rules, molecular mechanisms and evolutionary reasoning are never mixed up on a question. It intentionally stays broad instead of repeating the detail already owned by the focused child pages.",
+              text: "This overview shows which concept belongs to which topic page, so that you do not mix up inheritance rules, molecular mechanisms and evolution in a question. The topic pages give the full detail.",
             },
           ],
         },
@@ -126,7 +126,7 @@ export const neetBiologyGenetics: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "A gene is a unit of hereditary information located in the genetic material. An allele is an alternative form of a gene used in inheritance reasoning. Chromosomes organise genetic material inside the cell. These concepts should be taught with NCERT-backed, SME-reviewed wording rather than isolated memorised definitions.",
+              text: "A gene is a unit of hereditary information located in the genetic material. An allele is an alternative form of a gene used in inheritance reasoning. Chromosomes organise genetic material inside the cell.",
             },
           ],
         },
@@ -141,7 +141,7 @@ export const neetBiologyGenetics: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The focused route Principles of Inheritance owns the verified current inheritance scope, including Mendelian inheritance, deviations from Mendelism, chromosome theory, sex determination, linkage/crossing over, sex-linked inheritance and the syllabus-specified disorders. Any pedigree-analysis content is treated as needing verification before it is presented as current official scope.",
+              text: "The topic page Principles of Inheritance covers the current inheritance scope, including Mendelian inheritance, deviations from Mendelism, chromosome theory, sex determination, linkage/crossing over, sex-linked inheritance and the syllabus-specified disorders. Any pedigree-analysis content is treated as needing verification before it is presented as current official scope.",
             },
           ],
         },
@@ -150,13 +150,13 @@ export const neetBiologyGenetics: ChapterContent = {
     {
       id: "layer-c-molecular-information-flow",
       title: "4. Layer C: molecular information flow",
-      keyIdea: "DNA as genetic material, replication, transcription and translation are owned in depth by Molecular Basis of Inheritance.",
+      keyIdea: "DNA as genetic material, replication, transcription and translation are covered in depth in Molecular Basis of Inheritance.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "The current official syllabus explicitly includes DNA as genetic material, DNA/RNA structure, replication, transcription, the genetic code, translation and related molecular genetics content. This umbrella only shows where those mechanisms sit in the learning graph; it does not re-teach them.",
+              text: "The current official syllabus explicitly includes DNA as genetic material, DNA/RNA structure, replication, transcription, the genetic code, translation and related molecular genetics content. This overview only shows where those mechanisms sit in the learning graph; it does not re-teach them.",
             },
           ],
         },
@@ -171,7 +171,7 @@ export const neetBiologyGenetics: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Variation links inheritance to evolutionary reasoning. The Evolution route owns the detailed evidence, mechanisms and current syllabus depth for evolution; this page only makes the dependency visible.",
+              text: "Variation links inheritance to evolutionary reasoning. The Evolution page covers the detailed evidence, mechanisms and current syllabus depth for evolution; this page only makes the dependency visible.",
             },
           ],
         },
@@ -213,7 +213,7 @@ export const neetBiologyGenetics: ChapterContent = {
     {
       id: "chapter-snapshot",
       slot: "scope",
-      heading: "What this umbrella page contains and why it matters",
+      heading: "What this overview page contains and why it matters",
       columns: ["Question", "Direct answer"],
       rows: [
         [
@@ -244,8 +244,8 @@ export const neetBiologyGenetics: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Genetics distinction matrix",
-      intro: "High-risk term pairs that are commonly confused across the genetics learning path. Definitions require SME sign-off before publication.",
-      columns: ["Term A", "Term B", "What is commonly confused", "Owner route"],
+      intro: "High-risk term pairs that are commonly confused across the genetics learning path.",
+      columns: ["Term A", "Term B", "What is commonly confused", "Go to page"],
       rows: [
         ["Gene", "Allele", "Treating a gene and one of its alternative forms as the same object.", "Principles of Inheritance"],
         ["Genotype", "Phenotype", "Confusing the genetic constitution with the observable expressed trait.", "Principles of Inheritance"],
@@ -254,7 +254,7 @@ export const neetBiologyGenetics: ChapterContent = {
         ["Transcription", "Translation", "Confusing RNA synthesis with protein synthesis from an RNA template.", "Molecular Basis of Inheritance"],
         ["Inheritance statement", "Molecular mechanism", "Applying a Mendelian ratio rule to a question that is actually testing a molecular process, or the reverse.", "Genetics umbrella"],
       ],
-      note: "Any exception or contested phrasing is marked Needs Review until SME-approved.",
+      note: "For exceptions, use the NCERT wording.",
     },
   ],
 
@@ -297,8 +297,8 @@ export const neetBiologyGenetics: ChapterContent = {
     {
       id: "unverified-exception",
       mistake: "Treating an unclear exception or contested phrasing (such as an unverified pedigree-analysis claim) as confirmed current scope.",
-      why: [{ type: "paragraph", children: [{ text: "Some inheritance-adjacent claims require SME/source confirmation before they can be presented as current official scope." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold the claim and check the official syllabus mapping and linked sources before assuming it is current scope." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Some related inheritance topics are not listed in the current syllabus." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the official syllabus before you assume it is included." }] }],
       errorType: "needs-review",
     },
   ],
@@ -308,19 +308,19 @@ export const neetBiologyGenetics: ChapterContent = {
       label: "Principles of Inheritance",
       url: "/neet/biology/principles-of-inheritance",
       relation: "forward",
-      description: "Owns the current focused Mendelian inheritance, chromosome theory and sex-linked inheritance scope.",
+      description: "Covers the current focused Mendelian inheritance, chromosome theory and sex-linked inheritance scope.",
     },
     {
       label: "Molecular Basis of Inheritance",
       url: "/neet/biology/molecular-basis-of-inheritance",
       relation: "forward",
-      description: "Owns the current focused DNA/RNA structure, replication, transcription and translation scope.",
+      description: "Covers the current focused DNA/RNA structure, replication, transcription and translation scope.",
     },
     {
       label: "Evolution",
       url: "/neet/biology/evolution",
       relation: "related",
-      description: "Owns detailed evidence and mechanisms of evolution; this page only shows the variation-to-evolution dependency.",
+      description: "Covers detailed evidence and mechanisms of evolution; this page only shows the variation-to-evolution dependency.",
     },
     {
       label: "Cell Biology",
@@ -381,13 +381,13 @@ export const neetBiologyGenetics: ChapterContent = {
     {
       question: "Where should detailed Mendelian inheritance be studied?",
       answer: [
-        { type: "paragraph", children: [{ text: "Principles of Inheritance, which owns the current focused inheritance scope in depth." }] },
+        { type: "paragraph", children: [{ text: "Principles of Inheritance, which covers the current focused inheritance scope in depth." }] },
       ],
     },
     {
       question: "Where should DNA replication, transcription and translation be studied in depth?",
       answer: [
-        { type: "paragraph", children: [{ text: "Molecular Basis of Inheritance, which owns the current focused molecular-genetics scope in depth." }] },
+        { type: "paragraph", children: [{ text: "Molecular Basis of Inheritance, which covers the current focused molecular-genetics scope in depth." }] },
       ],
     },
   ],
@@ -398,7 +398,7 @@ export const neetBiologyGenetics: ChapterContent = {
     "ncert-biology-12-contents",
   ],
   sourceNote:
-    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 7 (Genetics and Evolution), and NCERT Biology Class XII contents (Principles of Inheritance and Variation; Molecular Basis of Inheritance). This umbrella page paraphrases and maps concepts; it does not reproduce NCERT text or diagrams. Any biological claim not yet confirmed by SME review is marked Needs Review rather than presented as final.",
+    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 7 (Genetics and Evolution), and NCERT Biology Class XII contents (Principles of Inheritance and Variation; Molecular Basis of Inheritance). This overview page paraphrases and maps concepts; it does not reproduce NCERT text or diagrams.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",
@@ -412,6 +412,6 @@ export const neetBiologyGenetics: ChapterContent = {
   meta: {
     title: "NEET Genetics: Inheritance & Molecular Genetics Map | Rank Sarthi",
     description:
-      "Learn how NEET genetics connects inheritance, chromosomes, molecular genetics and evolution, with focused routes for inheritance and molecular basis.",
+      "Learn how NEET genetics connects inheritance, chromosomes, molecular genetics and evolution, with topic pages for inheritance and molecular basis.",
   },
 };

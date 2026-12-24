@@ -242,7 +242,7 @@ export const jeeChemistryChemicalKinetics: ChapterContent = {
           "Electrochemistry and Solutions extend related physical-chemistry reasoning; Surface Chemistry develops catalytic surface behaviour further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -538,7 +538,7 @@ export const jeeChemistryChemicalKinetics: ChapterContent = {
       label: "Chemical Thermodynamics",
       url: "/jee/chemistry/thermodynamics",
       relation: "related",
-      description: "Owns thermodynamic feasibility and state energy, separate from the rate at which a reaction proceeds.",
+      description: "Covers thermodynamic feasibility and state energy, separate from the rate at which a reaction proceeds.",
     },
     {
       label: "Surface Chemistry",
@@ -648,7 +648,7 @@ export const jeeChemistryChemicalKinetics: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and rate-law, integrated-form, Arrhenius, and catalysis treatment is tied to NCERT Chemistry Chemical Kinetics. Spontaneity questions remain under Thermodynamics and final-composition questions under Equilibrium. No chapter weightage, question frequency, trend or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and rate-law, integrated-form, Arrhenius, and catalysis treatment follows NCERT Chemistry Chemical Kinetics. Spontaneity questions remain under Thermodynamics and final-composition questions under Equilibrium. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physical Chemistry educator experienced in data-led rate-law and mechanism reasoning.",
     "Academic reviewer: postgraduate degree in Chemistry, preferably Physical Chemistry, Chemical Engineering, or a closely related discipline with documented kinetics expertise.",

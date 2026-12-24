@@ -11,7 +11,7 @@ export const ndaFaq: InfoPageContent = {
   "slug": "faq",
   "exam": "NDA & NA (II) 2026",
   "contentStatus": "draft",
-  "title": "NDA FAQ: brief answers with links to the canonical owner pages",
+  "title": "NDA FAQ: short answers with links to the full guides",
   "eyebrow": "NDA FAQ",
   "intent": "Short answers to common NDA questions on eligibility, SSB, physical standards and preparation, with links to the full guides.",
   "answer": [

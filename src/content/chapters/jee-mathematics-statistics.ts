@@ -317,7 +317,7 @@ export const jeeMathematicsStatistics: ChapterContent = {
         ["What should come before this chapter?", "Sequences and Series for summation notation, and Probability for random-variable distribution validity."],
         ["What comes after it?", "Calculus applies quantitative modelling further."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -342,7 +342,7 @@ export const jeeMathematicsStatistics: ChapterContent = {
       heading: "Method selector",
       columns: ["Question signal", "First model"],
       rows: [
-        ["Raw small dataset", "Direct ungrouped formulas."],
+        ["Raw small table", "Direct ungrouped formulas."],
         ["Values with frequencies", "Frequency-weighted formulas."],
         ["Continuous classes", "Class marks for mean/dispersion; cumulative-frequency logic for median; modal-class formula only when its conditions are satisfied."],
         ["Compare same mean", "Compute or compare variance/spread."],

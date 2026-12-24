@@ -13,7 +13,7 @@ export const neetChemistryChemicalKinetics: ChapterContent = {
   "chapter": "Chemical Kinetics for NEET: Rate Laws, Order and Arrhenius Equation",
   "slug": "chemical-kinetics",
   "url": "/neet/chemistry/chemical-kinetics",
-  "canonicalIntent": "Own official Unit 8 as a model-selection chapter: rate, factors affecting rate, rate law, order and molecularity, zero- and first-order integrated relations, half-life, Arrhenius equation, activation energy and qualitative collision theory at current NEET depth.",
+  "canonicalIntent": "Learn Unit 8: rate and the factors that affect it, rate law, order and molecularity, zero- and first-order relations, half-life, Arrhenius equation, activation energy and collision theory.",
   "directAnswer": [
     {
       "type": "paragraph",

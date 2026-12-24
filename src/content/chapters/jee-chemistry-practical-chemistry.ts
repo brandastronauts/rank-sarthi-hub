@@ -14,7 +14,7 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
   "chapter": "JEE Practical Chemistry: Observations, Titration, Salt Analysis and Organic Tests",
   "slug": "practical-chemistry",
   "url": "/jee/chemistry/practical-chemistry",
-  "canonicalIntent": "Create one dependable academic destination for practical Chemistry instead of scattering functional-group tests, salt analysis, titration and experimental principles across thin pages.",
+  "canonicalIntent": "Learn the principles behind functional-group tests, salt analysis, titration and common Chemistry experiments in one place.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -116,7 +116,7 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
     {
       "id": "exam-ownership",
       "slot": "scope",
-      "heading": "Exam ownership",
+      "heading": "Exam",
       "concepts": [
         {
           "id": "exam-ownership-overview",
@@ -809,7 +809,7 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach the purpose of converting covalently bound elements into detectable ionic/chemical forms where relevant, then applying a selective test. Keep nitrogen, sulphur and halogen reasoning separate. For Advanced, include nitro-group identification in its own labelled subsection rather than expanding the Main boundary."
+              "text": "Learn the purpose of converting covalently bound elements into detectable ionic/chemical forms where relevant, then applying a selective test. Keep nitrogen, sulphur and halogen reasoning separate. For Advanced, include nitro-group identification in its own labelled subsection rather than expanding the Main boundary."
             }
           ]
         },
@@ -888,7 +888,7 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Do not publish unsupervised operational quantities or unsafe procedural shortcuts."
+              "text": "Carry out experiments only in a supervised school laboratory."
             }
           ]
         }
@@ -1390,7 +1390,7 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
     "jee-advanced-syllabus",
     "ncert-textbooks-index"
   ],
-  "sourceNote": "Official scope: JEE Main: Unit 20 Principles Related to Practical Chemistry; JEE Advanced: Principles of Qualitative Analysis; Practical Organic Chemistry; Concept support: Acid-base, redox, equilibrium, organic, thermochemistry and kinetics concepts. NCERT is concept support only; the official 2026 syllabus controls exam ownership. All sources checked 28 September 2026.",
+  "sourceNote": "Official scope: JEE Main: Unit 20 Principles Related to Practical Chemistry; JEE Advanced: Principles of Qualitative Analysis; Practical Organic Chemistry; Concept support: Acid-base, redox, equilibrium, organic, thermochemistry and kinetics concepts. NCERT is concept support only; follow the official 2026 syllabus. All sources checked 28 September 2026.",
   "pageReview": {
     "reviewerProfileId": "prabhat-kumar",
     "contributorProfileIds": [

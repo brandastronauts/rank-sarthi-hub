@@ -176,7 +176,7 @@ export const jeeMathematicsSetsRelations: ChapterContent = {
           "Functions builds directly on sets and relations; Probability uses set-based reasoning further along the syllabus.",
         ],
       ],
-      note: "Official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -432,7 +432,7 @@ export const jeeMathematicsSetsRelations: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
-    "Use verified NTA or JEE Advanced questions only after matching year, paper and question. Do not show chapter frequency or PYQ totals without an audited dataset.",
+    "Use verified NTA or JEE Advanced questions only after matching year, paper and question. ",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: algebra, discrete mathematics and JEE Mathematics. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",

@@ -21,7 +21,7 @@ export const jeeMathematicsMathematicalReasoning: ChapterContent = {
   slug: "mathematical-reasoning",
   url: "/jee/mathematics/mathematical-reasoning",
   canonicalIntent:
-    "Provide a source-backed foundational and historical logic resource for mathematical statements and reasoning without presenting Mathematical Reasoning as current JEE Main or JEE Advanced 2026 examinable scope.",
+    "Learn mathematical statements and logic as background reading. This chapter is not in the JEE Main or JEE Advanced 2026 syllabus.",
 
   heroChips: [
     "Not part of the current JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus",
@@ -43,7 +43,7 @@ export const jeeMathematicsMathematicalReasoning: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "This page is retained only as a contextual, historical and foundational Mathematics resource. It must remain noindex and outside current-syllabus navigation, and must never be presented as current Main or Advanced scope.",
+          text: "This page is retained only as a contextual, historical and foundational Mathematics resource.",
         },
       ],
     },
@@ -315,7 +315,7 @@ export const jeeMathematicsMathematicalReasoning: ChapterContent = {
         ["Prove an implication", "Direct proof or contrapositive", "Contrapositive is equivalent; converse and inverse are not"],
         ["Examine a converse", "Test it separately from the original", "Do not assume equivalence to the original implication"],
         ["Negate a quantified statement", "Switch the quantifier and negate the predicate", "Domain stays declared throughout"],
-        ["Current JEE navigation", "Do not route as examinable 2026 content", "Keep contextual, noindex framing"],
+        ["Current JEE navigation", "Do not route as examinable 2026 content", "Read it for background only"],
       ],
     },
   ],
@@ -383,7 +383,7 @@ export const jeeMathematicsMathematicalReasoning: ChapterContent = {
       answer: [{ type: "paragraph", children: [{ text: "The negation of ∀x P(x) is ∃x ¬P(x): switch the quantifier to existential and negate the predicate, keeping the domain declared." }] }],
     },
     {
-      question: "Why does this page stay noindex and outside current-syllabus navigation?",
+      question: "Is this chapter in the current JEE syllabus?",
       answer: [{ type: "paragraph", children: [{ text: "Because Mathematical Reasoning is not part of the checked current JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus, this page is retained only as a contextual, historical and foundational resource." }] }],
     },
   ],

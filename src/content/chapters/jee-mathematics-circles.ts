@@ -198,7 +198,7 @@ export const jeeMathematicsCircles: ChapterContent = {
           "Conic Sections, Parabola, Ellipse and Hyperbola extend the same fixed-distance and locus reasoning to other conics.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -291,7 +291,7 @@ export const jeeMathematicsCircles: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Method selector",
-      columns: ["Condition signal", "Route"],
+      columns: ["Condition signal", "Page"],
       rows: [
         ["General equation given", "Complete the square and compute r^2 before r"],
         ["Diameter endpoints given", "Diameter formula"],

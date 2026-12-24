@@ -36,7 +36,7 @@ export const neetAnswerKey: InfoPageContent = {
   eyebrow: "Official keys",
   intent: "Open the correct official key for the exact examination event you sat",
   chips: ["Official NTA only", "Event-separated", "Provisional vs final"],
-  meta: [{ label: "Source owner", value: "National Testing Agency" }],
+  meta: [{ label: "Source", value: "National Testing Agency" }],
   lastVerified: "10 September 2026",
   answer: [
     {

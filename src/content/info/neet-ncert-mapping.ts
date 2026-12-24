@@ -63,14 +63,14 @@ export const neetNcertMapping: InfoPageContent = {
         },
         {
           id: "layer-3",
-          title: "Layer 3: Rank Sarthi learning ownership",
+          title: "Layer 3: the matching Rank Sarthi page",
           body: [
             {
               type: "paragraph",
               children: [
-                { text: "Map the academic concept to the single frozen route that owns the intent. Umbrella routes route and compare rather than duplicate focused child pages. For example, " },
+                { text: "Match the concept to one Rank Sarthi page. Overview pages help you compare topics, and topic pages go deeper. For example, " },
                 { text: "Genetics", href: "/neet/biology/genetics" },
-                { text: " is a broad learning map, while more focused child pages own deeper distinctions within it." },
+                { text: " is an overview, and its topic pages explain each part in detail." },
               ],
             },
           ],
@@ -97,8 +97,8 @@ export const neetNcertMapping: InfoPageContent = {
       heading: "Granularity levels",
       columns: ["Level", "Allowed mapping claim", "Evidence required", "Default if evidence is absent"],
       rows: [
-        ["A", "Official syllabus unit/topic to Rank Sarthi route", "Current official syllabus", "Publish after SME review"],
-        ["B", "Official syllabus topic to NCERT chapter/concept", "Official NCERT + SME review", "Publish after verification"],
+        ["A", "Official syllabus unit/topic to Rank Sarthi route", "Current official syllabus", "Published after checking"],
+        ["B", "Official syllabus topic to NCERT chapter/concept", "Official NCERT", "Publish after verification"],
         ["C", "NCERT section/heading to Rank Sarthi concept block", "Edition-controlled NCERT source", "Hold until verified"],
         ["D", "Exact page/line to PYQ/question", "Edition + rights + verified question evidence", "Hide module"],
       ],
@@ -184,7 +184,7 @@ export const neetNcertMapping: InfoPageContent = {
     { label: "NEET syllabus", url: "/neet/syllabus", relation: "prerequisite", description: "Confirm current official scope" },
     { label: "Biology syllabus", url: "/neet/syllabus/biology", relation: "prerequisite", description: "Confirm current official Biology scope" },
     { label: "NCERT important areas", url: "/neet/ncert-important-pages", relation: "related", description: "Edition-safe review utility" },
-    { label: "Biology hub", url: "/neet/biology", relation: "forward", description: "Enter Biology learning routes" },
+    { label: "Biology hub", url: "/neet/biology", relation: "forward", description: "Enter Biology learning pages" },
     { label: "Genetics", url: "/neet/biology/genetics", relation: "forward", description: "Example mapped route" },
     { label: "Human Physiology", url: "/neet/biology/human-physiology", relation: "forward", description: "Example mapped route" },
     { label: "Cell Biology", url: "/neet/biology/cell-biology", relation: "forward", description: "Example mapped route" },
@@ -207,7 +207,7 @@ export const neetNcertMapping: InfoPageContent = {
         {
           type: "paragraph",
           children: [
-            { text: "Current official syllabus, then NCERT chapter/concept, then Rank Sarthi learning route, then verified practice/evidence." },
+            { text: "Current official syllabus, then NCERT chapter/concept, then Rank Sarthi learning page, then verified practice/evidence." },
           ],
         },
       ],
@@ -246,7 +246,7 @@ export const neetNcertMapping: InfoPageContent = {
   lastVerified: "9 September 2026",
   seo: {
     title: "NEET NCERT Mapping: Syllabus to Biology Concepts | Rank Sarthi",
-    description: "See how Rank Sarthi maps the official NEET syllabus to NCERT Biology concepts and learning routes without inventing line-level coverage or page-number certainty.",
+    description: "See how the official NEET syllabus connects to NCERT Biology chapters and Rank Sarthi pages.",
     ogTitle: "How Rank Sarthi Maps the NEET Syllabus to NCERT Biology",
     ogDescription: "A methodology-first explanation of syllabus-to-NCERT-to-route mapping, with evidence gates for exact-line claims.",
     ogType: "article",

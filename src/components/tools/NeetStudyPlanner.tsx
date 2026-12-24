@@ -36,7 +36,11 @@ const STAGES: { id: Stage; label: string }[] = [
 ];
 
 const QUEUE_STATES = [
-  { id: "NOT_COVERED", label: "Not covered", note: "Never studied in this cycle. Enters the LEARN slot first." },
+  {
+    id: "NOT_COVERED",
+    label: "Not covered",
+    note: "Never studied in this cycle. Enters the LEARN slot first.",
+  },
   {
     id: "LEARNED_NOT_STABLE",
     label: "Learned, not stable",
@@ -55,22 +59,57 @@ const QUEUE_STATES = [
 ];
 
 const WEEKLY_LOOP = [
-  { id: "LEARN", label: "Learn", note: "New chapters from the NOT_COVERED queue, read against NCERT and the official syllabus." },
-  { id: "PRACTISE", label: "Practise", note: "Question sets on what you learned this week and last week." },
-  { id: "RECALL", label: "Recall", note: "Closed-book retrieval of definitions, sequences and formulas." },
-  { id: "REVIEW_ERRORS", label: "Review errors", note: "Classify each mistake yourself using the five categories below." },
-  { id: "CHECKPOINT", label: "Checkpoint", note: "Move each chapter to its new queue state before planning the next week." },
+  {
+    id: "LEARN",
+    label: "Learn",
+    note: "New chapters from the Not covered queue, read against NCERT and the official syllabus.",
+  },
+  {
+    id: "PRACTISE",
+    label: "Practise",
+    note: "Question sets on what you learned this week and last week.",
+  },
+  {
+    id: "RECALL",
+    label: "Recall",
+    note: "Closed-book retrieval of definitions, sequences and formulas.",
+  },
+  {
+    id: "REVIEW_ERRORS",
+    label: "Review errors",
+    note: "Classify each mistake yourself using the five categories below.",
+  },
+  {
+    id: "CHECKPOINT",
+    label: "Checkpoint",
+    note: "Move each chapter to its new queue state before planning the next week.",
+  },
 ];
 
 const PI_CATEGORIES = [
   { id: "knowledge-gap", label: "Knowledge Gap", note: "The concept was never learned properly." },
   { id: "recall-gap", label: "Recall Gap", note: "You knew it but could not retrieve it in time." },
-  { id: "execution-error", label: "Execution Error", note: "Correct approach, wrong calculation or misread data." },
-  { id: "decision-error", label: "Decision / Selection Error", note: "Wrong choice of method, or a question you should have skipped." },
-  { id: "needs-review", label: "Needs Review", note: "You are not yet sure which of the above it was." },
+  {
+    id: "execution-error",
+    label: "Execution Error",
+    note: "Correct approach, wrong calculation or misread data.",
+  },
+  {
+    id: "decision-error",
+    label: "Decision / Selection Error",
+    note: "Wrong choice of method, or a question you should have skipped.",
+  },
+  {
+    id: "needs-review",
+    label: "Needs Review",
+    note: "You are not yet sure which of the above it was.",
+  },
 ];
 
-const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { heading: string; points: string[] }[] }> = {
+const FRAMEWORKS: Record<
+  Horizon,
+  { title: string; rhythm: string; blocks: { heading: string; points: string[] }[] }
+> = {
   "12m": {
     title: "12-month framework",
     rhythm: "Four weekly LEARN slots, two PRACTISE slots, one RECALL slot, one CHECKPOINT.",
@@ -108,7 +147,7 @@ const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { hea
       {
         heading: "Months 1–3 — close the gaps",
         points: [
-          "Prioritise NOT_COVERED chapters; do not restart chapters already in REVISION_READY.",
+          "Prioritise Not covered chapters; do not restart chapters already in REVISION_READY.",
           "Biology first each day while retention is highest, Physics in a dedicated problem block.",
           "One weekly mixed set drawn from everything covered so far.",
         ],
@@ -124,7 +163,7 @@ const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { hea
       {
         heading: "Month 6 — revision only",
         points: [
-          "No new chapters unless a chapter is still NOT_COVERED and officially in scope.",
+          "No new chapters unless a chapter is still Not covered and officially in scope.",
           "Daily recall of formulas, reactions and biological sequences.",
           "Weekly full-syllabus retrieval checkpoint.",
         ],
@@ -138,7 +177,7 @@ const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { hea
       {
         heading: "Days 1–30 — coverage triage",
         points: [
-          "List every chapter by queue state, then work strictly down the NOT_COVERED list.",
+          "List every chapter by queue state, then work strictly down the Not covered list.",
           "Cap new learning at two chapters a day so recall keeps up.",
           "Close each day with a 20-minute recall of that day's chapters.",
         ],
@@ -169,7 +208,7 @@ const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { hea
         heading: "Weeks 1–2",
         points: [
           "Revise chapters already in LEARNED_NOT_STABLE — they convert fastest.",
-          "Do not open a chapter that is NOT_COVERED unless nothing else remains.",
+          "Do not open a chapter that is Not covered unless nothing else remains.",
           "Daily Biology NCERT reading block plus one Physics problem block.",
         ],
       },
@@ -208,9 +247,12 @@ const FRAMEWORKS: Record<Horizon, { title: string; rhythm: string; blocks: { hea
 };
 
 const COVERAGE_ADVICE: Record<Coverage, string> = {
-  early: "Coverage is the constraint. Keep LEARN slots protected and accept slower practice volume for now.",
-  partial: "Split the week between finishing NOT_COVERED chapters and stabilising the ones already learned.",
-  mostly: "Shift the balance to practice and recall; use learning slots only for the remaining gaps.",
+  early:
+    "Coverage is the constraint. Keep LEARN slots protected and accept slower practice volume for now.",
+  partial:
+    "Split the week between finishing Not covered chapters and stabilising the ones already learned.",
+  mostly:
+    "Shift the balance to practice and recall; use learning slots only for the remaining gaps.",
   "first-pass": "No fresh coverage is needed. Run retrieval and error review cycles instead.",
 };
 
@@ -262,9 +304,27 @@ export function NeetStudyPlanner() {
   return (
     <div className="mt-5 space-y-6">
       <div className="grid gap-5 rounded-xl border border-border bg-white p-5 md:grid-cols-2">
-        <Choice legend="Time horizon" options={HORIZONS} value={horizon} onChange={setHorizon} name="horizon" />
-        <Choice legend="Syllabus completion" options={COVERAGE} value={coverage} onChange={setCoverage} name="coverage" />
-        <Choice legend="Revision stage" options={STAGES} value={stage} onChange={setStage} name="stage" />
+        <Choice
+          legend="Time horizon"
+          options={HORIZONS}
+          value={horizon}
+          onChange={setHorizon}
+          name="horizon"
+        />
+        <Choice
+          legend="Syllabus completion"
+          options={COVERAGE}
+          value={coverage}
+          onChange={setCoverage}
+          name="coverage"
+        />
+        <Choice
+          legend="Revision stage"
+          options={STAGES}
+          value={stage}
+          onChange={setStage}
+          name="stage"
+        />
         <fieldset>
           <legend className="text-sm font-bold text-primary">Weak concepts (you choose)</legend>
           <div className="mt-3 flex flex-wrap gap-2">
@@ -277,7 +337,9 @@ export function NeetStudyPlanner() {
                   aria-pressed={on}
                   onClick={() => toggle(area)}
                   className={`rounded-full border px-3 py-1 text-xs font-semibold ${
-                    on ? "border-accent bg-accent/10 text-accent" : "border-border bg-ivory text-ink/80"
+                    on
+                      ? "border-accent bg-accent/10 text-accent"
+                      : "border-border bg-ivory text-ink/80"
                   }`}
                 >
                   {area}
@@ -322,12 +384,12 @@ export function NeetStudyPlanner() {
       <div className="grid gap-5 md:grid-cols-2">
         <Panel heading="Chapter queue states">
           {QUEUE_STATES.map((q) => (
-            <Row key={q.id} label={q.label} note={q.note} tag={q.id} />
+            <Row key={q.id} label={q.label} note={q.note} />
           ))}
         </Panel>
         <Panel heading="Weekly loop">
           {WEEKLY_LOOP.map((w) => (
-            <Row key={w.id} label={w.label} note={w.note} tag={w.id} />
+            <Row key={w.id} label={w.label} note={w.note} />
           ))}
         </Panel>
       </div>
@@ -387,7 +449,9 @@ function Choice<T extends string>({
           <label
             key={o.id}
             className={`cursor-pointer rounded-full border px-3 py-1 text-xs font-semibold ${
-              value === o.id ? "border-accent bg-accent/10 text-accent" : "border-border bg-ivory text-ink/80"
+              value === o.id
+                ? "border-accent bg-accent/10 text-accent"
+                : "border-border bg-ivory text-ink/80"
             }`}
           >
             <input

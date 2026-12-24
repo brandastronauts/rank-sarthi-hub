@@ -15,7 +15,7 @@ export const neetBiologyBiotechnology: ChapterContent = {
   slug: "biotechnology",
   url: "/neet/biology/biotechnology",
   canonicalIntent:
-    "Explain the NEET UG 2026 biotechnology process owner: principles and process of genetic engineering through recombinant DNA technology, from source DNA to downstream processing.",
+    "Learn the principles and process of genetic engineering for NEET UG 2026, from source DNA to downstream processing.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 9",
@@ -28,7 +28,7 @@ export const neetBiologyBiotechnology: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "Biotechnology in NEET UG 2026 includes the principles and process of genetic engineering through recombinant DNA technology. This route owns the complete process chain: isolate genetic material, cut DNA, obtain the target fragment, amplify where required, ligate into a suitable vector, introduce recombinant DNA into a competent host, select and express the construct, scale production in bioreactors and perform downstream processing.",
+          text: "Biotechnology in NEET UG 2026 includes the principles and process of genetic engineering through recombinant DNA technology. This page covers the complete process chain: isolate genetic material, cut DNA, obtain the target fragment, amplify where required, ligate into a suitable vector, introduce recombinant DNA into a competent host, select and express the construct, scale production in bioreactors and perform downstream processing.",
         },
       ],
     },
@@ -211,7 +211,7 @@ export const neetBiologyBiotechnology: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "Bioreactors allow large-volume controlled growth and production. A stirred-tank design can provide mixing/agitation, oxygen delivery where required, temperature control, pH control, foam control and sampling access. This content owns functional relationships, not engineering specifications." },
+            { text: "Bioreactors allow large-volume controlled growth and production. A stirred-tank design can provide mixing/agitation, oxygen delivery where required, temperature control, pH control, foam control and sampling access. This content covers functional relationships, not engineering specifications." },
           ],
         },
       ],
@@ -242,7 +242,7 @@ export const neetBiologyBiotechnology: ChapterContent = {
       id: "tool-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Recombinant-DNA tool dataset",
+      heading: "Recombinant-DNA tool table",
       columns: ["Tool/component", "Role", "High-risk distinction"],
       rows: [
         ["Restriction endonuclease", "Cuts DNA at recognised internal sequence", "Not ligation"],

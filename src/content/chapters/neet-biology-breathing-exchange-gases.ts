@@ -253,7 +253,7 @@ export const neetBiologyBreathingExchangeGases: ChapterContent = {
       id: "process-distinction-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Four-process distinction dataset",
+      heading: "Four-process distinction table",
       columns: ["Process", "What happens", "Main context"],
       rows: [
         ["Ventilation", "Bulk airflow into/out of lungs", "Thoracic mechanics and airways"],
@@ -266,7 +266,7 @@ export const neetBiologyBreathingExchangeGases: ChapterContent = {
       id: "gas-transport-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Gas-transport dataset",
+      heading: "Gas-transport table",
       columns: ["Gas", "Main form", "Other form(s)", "Core loading/unloading principle"],
       rows: [
         ["O2", "Haemoglobin-bound", "Dissolved fraction", "Partial pressure + local environment"],
@@ -277,7 +277,7 @@ export const neetBiologyBreathingExchangeGases: ChapterContent = {
       id: "respiratory-volume-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Respiratory-volume relationship dataset",
+      heading: "Respiratory-volume relationship table",
       columns: ["Term", "Definition/relationship"],
       rows: [
         ["TV", "Tidal volume"],

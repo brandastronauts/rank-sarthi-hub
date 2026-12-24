@@ -13,7 +13,7 @@ export const neetPhysicsLawsOfMotion: ChapterContent = {
   "chapter": "NEET Laws of Motion: Free-Body Diagrams, Friction, Momentum and Circular Dynamics",
   "slug": "laws-of-motion",
   "url": "/neet/physics/laws-of-motion",
-  "canonicalIntent": "Teach official Unit 3 through force diagrams, Newton laws, momentum/impulse, equilibrium, friction and centripetal-force applications, with explicit static-friction inequality and banked-road conditions.",
+  "canonicalIntent": "Learn Unit 3 through force diagrams, Newton laws, momentum/impulse, equilibrium, friction and centripetal-force applications, with explicit static-friction inequality and banked-road conditions.",
   "directAnswer": [
     {
       "type": "paragraph",

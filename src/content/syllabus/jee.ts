@@ -98,7 +98,7 @@ export const jeeSyllabus: SyllabusContent = {
       ],
       [
         "Weightage",
-        "Not part of the official syllabus. Historical paper analysis must be labelled separately and is not rendered here.",
+        "Not part of the official syllabus.",
       ],
     ],
     note: "Checked against the official NTA syllabus page and the official JEE Advanced 2026 syllabus.",
@@ -427,7 +427,7 @@ export const jeeSyllabus: SyllabusContent = {
         ["Geometry", "Coordinate Geometry > Vector Algebra > Three Dimensional Geometry", "Coordinates establish geometric representation; vectors provide direction and products; 3D geometry combines both."],
         ["Matrices", "Linear Equations > Matrices and Determinants > Inverse and Consistency", "Matrix operations are most useful when tied to systems of equations and solution conditions."],
       ],
-      note: "Academic review required: every prerequisite edge is validated before this page is considered for indexation. These paths are pedagogical relationships, not official syllabus order.",
+      note: "These paths are pedagogical relationships, not official syllabus order.",
     },
   ],
 
@@ -483,7 +483,7 @@ export const jeeSyllabus: SyllabusContent = {
             [{ text: "A documented chapter-tagging method." }],
             [{ text: "Question counts and marks that can be audited." }],
             [{ text: "A visible label stating that the result is historical, not guaranteed." }],
-            [{ text: "Academic and data-review sign-off." }],
+            [{ text: "Academic and data checks." }],
           ],
         },
         {

@@ -13,13 +13,13 @@ export const neetChemistryEnvironmentalChemistry: ChapterContent = {
   "chapter": "Environmental Chemistry: Foundation Concepts and Current NEET UG 2026 Status",
   "slug": "environmental-chemistry",
   "url": "/neet/chemistry/environmental-chemistry",
-  "canonicalIntent": "Preserve environmental-chemistry context while restricting current NEET claims to the explicitly named Unit 16 environmental effects.",
+  "canonicalIntent": "Learn environmental chemistry as background reading, plus the environmental effects named in the current Unit 16.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Environmental Chemistry is not explicitly listed as a standalone NEET UG 2026 Chemistry unit. Current Unit 16 does explicitly mention environmental effects of chloroform, iodoform, freons and DDT. This route should therefore be contextual, with any current claim limited to that verified overlap."
+          "text": "Environmental Chemistry is not explicitly listed as a standalone NEET UG 2026 Chemistry unit. Current Unit 16 does explicitly mention environmental effects of chloroform, iodoform, freons and DDT. This page is for background reading beyond that overlap."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryEnvironmentalChemistry: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT16_OVERLAP). Official relationship: No standalone Environmental Chemistry unit; Unit 16 includes environmental effects of chloroform, iodoform, freons and DDT."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: No standalone Environmental Chemistry unit; Unit 16 includes environmental effects of chloroform, iodoform, freons and DDT."
         }
       ]
     }
@@ -312,7 +312,7 @@ export const neetChemistryEnvironmentalChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT16_OVERLAP."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

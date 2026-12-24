@@ -229,7 +229,7 @@ export const jeePhysicsDualNatureOfMatter: ChapterContent = {
           "Atoms and Nuclei extends photon and quantum reasoning to atomic spectra and nuclear structure.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -578,7 +578,7 @@ export const jeePhysicsDualNatureOfMatter: ChapterContent = {
       label: "Modern Physics",
       url: "/jee/physics/modern-physics",
       relation: "same-unit",
-      description: "The umbrella chapter that introduces how photons and matter waves connect to atomic and nuclear models.",
+      description: "The overview chapter that introduces how photons and matter waves connect to atomic and nuclear models.",
     },
     {
       label: "Electromagnetic Waves",
@@ -618,7 +618,7 @@ export const jeePhysicsDualNatureOfMatter: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Sign conventions, the non-relativistic condition on the accelerated-particle wavelength shortcut, and the vacuum condition on photon relations are academic constraints, not weightage claims. No chapter weightage, question frequency, or forecast is asserted. Official papers may be tagged to this chapter only after academic review of photoelectric observations, Einstein's equation, threshold, stopping potential, photon energy or momentum, de Broglie wavelength, or accelerated particles; atomic spectra and nuclear binding belong to Atoms and Nuclei.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Sign conventions, the non-relativistic condition on the accelerated-particle wavelength shortcut, and the vacuum condition on photon relations are academic constraints, not weightage claims. We do not list chapter weightage or predicted questions, because no official source publishes them. Official papers may be tagged to this chapter only after academic review of photoelectric observations, Einstein's equation, threshold, stopping potential, photon energy or momentum, de Broglie wavelength, or accelerated particles; atomic spectra and nuclear binding belong to Atoms and Nuclei.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: JEE Physics educator experienced in modern Physics and evidence-led explanation.",
     "Academically reviewed by: Unassigned. Required expertise: quantum foundations at JEE level, photoelectric phenomena, and matter waves. Required qualification: postgraduate degree in Physics or a closely related discipline, with modern-Physics expertise and JEE-scope familiarity.",

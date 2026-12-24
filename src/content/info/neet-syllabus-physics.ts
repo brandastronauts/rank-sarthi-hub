@@ -11,7 +11,7 @@ export const neetSyllabusPhysics: InfoPageContent = {
   "exam": "NEET (UG)",
   "title": "NEET Physics Syllabus 2026: Official Units and Rank Sarthi Route Map",
   "eyebrow": "NEET · Syllabus · Physics",
-  "intent": "Own the official-scope truth map for NEET UG 2026 Physics, expose all 20 official units, map all 30 Rank Sarthi Physics topic pages to their official units without manufacturing weightage.",
+  "intent": "Covers the official syllabus for NEET UG 2026 Physics, with all 20 official units and the matching Rank Sarthi pages.",
   "answer": [
     {
       "type": "paragraph",
@@ -179,11 +179,11 @@ export const neetSyllabusPhysics: InfoPageContent = {
     {
       "kind": "prose",
       "id": "physics-syl-p2",
-      "heading": "Official wording is not the same as the URL registry",
+      "heading": "Official wording and our page names can differ",
       "concepts": [
         {
           "id": "physics-syl-c2",
-          "title": "Official wording is not the same as the URL registry",
+          "title": "Official wording and our page names can differ",
           "body": [
             {
               "type": "paragraph",
@@ -222,11 +222,11 @@ export const neetSyllabusPhysics: InfoPageContent = {
     {
       "kind": "prose",
       "id": "physics-syl-p4",
-      "heading": "Route classification result",
+      "heading": "How the topics match the syllabus",
       "concepts": [
         {
           "id": "physics-syl-c4",
-          "title": "Route classification result",
+          "title": "How the topics match the syllabus",
           "body": [
             {
               "type": "paragraph",
@@ -253,7 +253,7 @@ export const neetSyllabusPhysics: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The official syllabus is a scope document. This page must not attach expected question counts, chapter frequency, score promises or unofficial weightage to the official unit list. If Rank Sarthi later publishes historical analysis, it must be a separately labelled methodology-backed analysis layer."
+                  "text": "The official syllabus is a scope document. It does not give question counts or chapter weightage."
                 }
               ]
             }
@@ -264,11 +264,11 @@ export const neetSyllabusPhysics: InfoPageContent = {
     {
       "kind": "table",
       "id": "physics-route-ownership",
-      "heading": "Route ownership: every registered Physics route",
+      "heading": "All Physics topics and their syllabus units",
       "columns": [
-        "Route (under /neet/physics/)",
+        "Page",
         "Status",
-        "Ownership note"
+        "What it covers"
       ],
       "rows": [
         [
@@ -284,7 +284,7 @@ export const neetSyllabusPhysics: InfoPageContent = {
         [
           "optics",
           "Current Official Scope",
-          "Official Unit 16: Optics. Unit-level owner; focused ray/wave routes split depth."
+          "Official Unit 16: Optics. Main page for the unit; see Ray Optics and Wave Optics for detail."
         ],
         [
           "electrostatics",
@@ -319,12 +319,12 @@ export const neetSyllabusPhysics: InfoPageContent = {
         [
           "gravitation",
           "Current Official Scope",
-          "Official Unit 6: Gravitation. Canonical content owner."
+          "Official Unit 6: Gravitation. Main page for this topic."
         ],
         [
           "kinematics",
           "Current Official Scope",
-          "Official Unit 2: Kinematics. Unit-level owner with Motion in Plane carved out as a focused child."
+          "Official Unit 2: Kinematics. Main page for the unit with Motion in Plane carved out as a topic page."
         ],
         [
           "laws-​of-​motion",
@@ -344,7 +344,7 @@ export const neetSyllabusPhysics: InfoPageContent = {
         [
           "properties-​of-​matter",
           "Partial Or Merged Scope",
-          "Mechanical solids/fluids owner within official Unit 7: Properties of Solids and Liquids."
+          "Covers mechanical solids and fluids in official Unit 7: Properties of Solids and Liquids."
         ],
         [
           "kinetic-​theory",
@@ -394,7 +394,7 @@ export const neetSyllabusPhysics: InfoPageContent = {
         [
           "semiconductor-​electronics",
           "Current Official Scope",
-          "Canonical Rank Sarthi owner for official Unit 19: Electronic Devices."
+          "Main page for official Unit 19: Electronic Devices."
         ],
         [
           "units-​measurements",

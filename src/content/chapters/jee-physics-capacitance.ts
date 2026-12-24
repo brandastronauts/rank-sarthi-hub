@@ -87,7 +87,7 @@ export const jeePhysicsCapacitance: ChapterContent = {
       label: "Electrostatics",
       url: "/jee/physics/electrostatics",
       relation: "prerequisite",
-      description: "Electric field, potential, potential difference and conductors are owned there, not repeated here.",
+      description: "Electric field, potential, potential difference and conductors are covered there.",
     },
     {
       label: "JEE syllabus",
@@ -139,7 +139,7 @@ export const jeePhysicsCapacitance: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "For a fixed geometry and medium, C is a constant. Increasing the charge increases the potential difference in the same proportion, so the ratio does not change. Field and potential fundamentals used here are owned by the Electrostatics chapter and are only referenced, not re-derived.",
+              text: "For a fixed geometry and medium, C is a constant. Increasing the charge increases the potential difference in the same proportion, so the ratio does not change. Field and potential fundamentals used here are covered in the Electrostatics chapter and are only referenced, not re-derived.",
             },
           ],
         },
@@ -359,7 +359,7 @@ export const jeePhysicsCapacitance: ChapterContent = {
           "Current Electricity uses capacitor charging and discharging inside larger circuits and introduces resistive network analysis.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -970,7 +970,7 @@ export const jeePhysicsCapacitance: ChapterContent = {
       label: "Electrostatics",
       url: "/jee/physics/electrostatics",
       relation: "prerequisite",
-      description: "Electric field, potential, potential difference and conductor equilibrium owned there.",
+      description: "Electric field, potential, potential difference and conductor equilibrium are covered there.",
     },
     {
       label: "Current Electricity",
@@ -1040,7 +1040,7 @@ export const jeePhysicsCapacitance: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the current official JEE Main and JEE Advanced documents. Formula and concept explanations follow standard SI capacitance treatment. No chapter weightage, question frequency or forecast is asserted, and RC charging or discharging scope should be re-checked against the current official wording before being treated as guaranteed.",
+    "Sources: syllabus mapping follows the current official JEE Main and JEE Advanced documents. Formula and concept explanations follow standard SI capacitance treatment. We do not list chapter weightage or predicted questions, because no official source publishes them, and RC charging or discharging scope should be re-checked against the current official wording before being treated as guaranteed.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",

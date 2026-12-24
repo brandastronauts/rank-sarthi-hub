@@ -35,7 +35,7 @@ export const jeeAdvanced: InfoPageContent = {
         ["2026 organising institute", "Indian Institute of Technology Roorkee"],
         ["2026 examination", "Held on 17 May 2026"],
         ["2026 result and final keys", "Published on 1 June 2026"],
-        ["Official owner", "JEE Advanced 2027 organising institute, IIT Delhi"],
+        ["Conducted by", "JEE Advanced 2027 organising institute, IIT Delhi"],
         ["Last verified", "24 December 2026, IST"],
       ],
       note: "The 2026 organising institute and dates are historical facts. Only the 2027 details listed above are confirmed. Do not carry other 2026 dates or rules into 2027.",
@@ -129,11 +129,11 @@ export const jeeAdvanced: InfoPageContent = {
     {
       kind: "prose",
       id: "advanced-learning-route",
-      heading: "Your Advanced learning route",
+      heading: "Your Advanced learning path",
       concepts: [
         {
           id: "advanced-learning-route-body",
-          title: "Your Advanced learning route",
+          title: "Your Advanced learning path",
           body: [
             {
               type: "list",

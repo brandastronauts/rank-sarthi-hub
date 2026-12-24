@@ -150,7 +150,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter routes."
+                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter pages."
                   }
                 ],
                 [
@@ -250,7 +250,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Main Physics Syllabus 2026: 20 Official Units | Rank Sarthi",
-    "description": "See the official JEE Main 2026 Physics syllabus across 20 units, with clear scope boundaries and links to Rank Sarthi Physics learning routes.",
+    "description": "See the official JEE Main 2026 Physics syllabus across 20 units, with clear scope boundaries and links to Rank Sarthi Physics learning pages.",
     "ogType": "article"
   }
 };

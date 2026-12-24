@@ -13,7 +13,7 @@ export const neetChemistrySomeBasicConcepts: ChapterContent = {
   "chapter": "Some Basic Concepts in Chemistry for NEET: Mole Concept and Stoichiometry",
   "slug": "some-basic-concepts",
   "url": "/neet/chemistry/some-basic-concepts",
-  "canonicalIntent": "Own official Unit 1 and teach quantitative chemical language: laws of chemical combination, atomic/molecular masses, mole concept, molar mass, percentage composition, empirical/molecular formula and stoichiometry with explicit unit discipline.",
+  "canonicalIntent": "Learn Unit 1: laws of chemical combination, atomic and molecular masses, mole concept, molar mass, percentage composition, empirical and molecular formula, and stoichiometry.",
   "directAnswer": [
     {
       "type": "paragraph",

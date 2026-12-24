@@ -183,7 +183,7 @@ export const jeeMathematicsQuadraticEquations: ChapterContent = {
           "Complex Numbers extends root behaviour when D < 0; Sequences and Series and Calculus use symmetric-expression techniques further along the syllabus.",
         ],
       ],
-      note: "Official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -208,7 +208,7 @@ export const jeeMathematicsQuadraticEquations: ChapterContent = {
           "Fundamental theorem of algebra",
           "Not named as an individually explicit Main syllabus bullet.",
           "Explicitly lists the statement of the fundamental theorem of algebra.",
-          "Treat this as explicit Advanced-wording detail; do not present it as Main-scope.",
+          "Listed explicitly only in the JEE Advanced syllabus.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, linked in the sources section below.",
@@ -661,7 +661,7 @@ export const jeeMathematicsQuadraticEquations: ChapterContent = {
   ],
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
-  sourceNote: "Use exact verified sources only. Do not publish a 'most common quadratic type' claim.",
+  sourceNote: "Use exact verified sources only.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: algebra and polynomial equations. Minimum qualification: postgraduate qualification in Mathematics or equivalent.",

@@ -166,7 +166,7 @@ export const ndaMathematicsStatistics: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "Population-style variance for a finite dataset: sigma^2 = sum (x-xbar)^2 / n, with denominator chosen to match the problem definition",
+                    "text": "Population-style variance for a finite table: sigma^2 = sum (x-xbar)^2 / n, with denominator chosen to match the problem definition",
                     "code": true
                   }
                 ],

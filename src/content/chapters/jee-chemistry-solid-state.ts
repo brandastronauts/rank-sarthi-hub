@@ -55,7 +55,7 @@ export const jeeChemistrySolidState: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "This page must not be read as current JEE Main 2026 scope. Main 2026 has no Solid State Chemistry unit.",
+          text: "This topic is for JEE Advanced only. Main 2026 has no Solid State Chemistry unit.",
         },
       ],
     },
@@ -243,7 +243,7 @@ export const jeeChemistrySolidState: ChapterContent = {
           "Surface Chemistry extends structural and interface ideas developed here.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -555,7 +555,7 @@ export const jeeChemistrySolidState: ChapterContent = {
       label: "Coordination Compounds",
       url: "/jee/chemistry/coordination-compounds",
       relation: "related",
-      description: "Owns ligand-field geometry, a related but separate structural framework from periodic packing.",
+      description: "Covers ligand-field geometry, a related but separate structural framework from periodic packing.",
     },
     {
       label: "D and F Block Elements",
@@ -657,7 +657,7 @@ export const jeeChemistrySolidState: ChapterContent = {
     "ncert-chem-exemplar",
   ],
   sourceNote:
-    "Evidence boundary: this page states plainly that Solid State is absent from the current JEE Main 2026 Chemistry syllabus and present in the current JEE Advanced 2026 syllabus. Crystal-system, unit-cell, packing, radius-ratio and defect content follows NCERT curriculum and exemplar material. No chapter weightage, question frequency or forecast is asserted, and no current-Main relevance module is implied.",
+    "Sources: this page states plainly that Solid State is absent from the current JEE Main 2026 Chemistry syllabus and present in the current JEE Advanced 2026 syllabus. Crystal-system, unit-cell, packing, radius-ratio and defect content follows NCERT curriculum and exemplar material. We do not list chapter weightage or predicted questions, because no official source publishes them, and no current-Main relevance module is implied.",
   contributorPolicy: [
     "Author: a JEE Physical, Inorganic, or Materials Chemistry educator experienced in crystallography and numerical method selection.",
     "Academic reviewer: postgraduate qualification in Physical Chemistry, Inorganic Chemistry, Materials Chemistry, Crystallography, or a closely related discipline, with documented solid-state expertise.",

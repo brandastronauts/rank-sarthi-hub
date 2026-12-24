@@ -239,7 +239,7 @@ export const jeeChemistryAtomicStructure: ChapterContent = {
           "Periodic Table builds property trends on these configurations; Chemical Bonding extends single-atom orbitals into molecular orbital formation; d- and f-Block Elements apply block-specific configuration consequences.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -654,7 +654,7 @@ export const jeeChemistryAtomicStructure: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and model, relation and configuration treatment is tied to NCERT Chemistry Structure of Atom. Molecular-orbital questions are directed to Chemical Bonding. No chapter weightage, question frequency, trend or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and model, relation and configuration treatment follows NCERT Chemistry Structure of Atom. Molecular-orbital questions are directed to Chemical Bonding. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Chemistry educator experienced in atomic models, quantum numbers, and electron configurations.",
     "Academic reviewer: postgraduate degree in Chemistry or Physics with documented quantum or spectroscopic expertise and current JEE-scope familiarity.",

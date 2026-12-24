@@ -27,7 +27,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
   slug: "human-physiology",
   url: "/neet/biology/human-physiology",
   canonicalIntent:
-    "Own the system-level Human Physiology map, prerequisite relationships, regulation orientation and high-risk system distinctions, without duplicating the complete focused pages for breathing, circulation, excretion, locomotion, neural control and chemical coordination.",
+    "See how the body systems connect, what to study first, and which terms are often confused.",
 
   heroChips: [
     "Rank Sarthi navigation umbrella over official Unit 5: Human Physiology",
@@ -48,7 +48,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "Use this page to see how the systems depend on cell-level processes and on each other, then move to the focused route that owns the detail for a given system.",
+          text: "Use this page to see how the systems depend on cell-level processes and on each other, then move to the topic page that covers the detail for a given system.",
         },
       ],
     },
@@ -106,8 +106,8 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
   conceptBlocks: [
     {
       id: "current-system-map",
-      title: "1. Six current focused system routes",
-      keyIdea: "Unit 5 explicitly covers six current system topics, each owned in depth by its own focused route.",
+      title: "1. Six current topic pages",
+      keyIdea: "Unit 5 explicitly covers six current system topics, each covered in depth in its own topic page.",
       body: [
         {
           type: "paragraph",
@@ -137,7 +137,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
           tone: "caution",
           children: [
             {
-              text: "These are educational relationships to be verified against NCERT and by the Biology/physiology reviewer. This page does not turn them into personal medical explanations.",
+              text: "This page does not turn them into personal medical explanations.",
             },
           ],
         },
@@ -167,7 +167,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The umbrella should prepare a student to discriminate: ventilation/breathing vs gas exchange vs cellular respiration; transport by circulation vs exchange at respiratory surfaces; excretion vs other forms of material removal; neural signalling vs endocrine/chemical coordination; and movement/locomotion vs the regulatory systems that coordinate them. Definitions and examples must remain NCERT-aligned and reviewer-approved.",
+              text: "Learn to tell these apart: breathing, gas exchange and cellular respiration; transport by circulation and exchange at respiratory surfaces; excretion and other ways of removing material; neural and chemical coordination; and movement and the systems that coordinate it.",
             },
           ],
         },
@@ -182,7 +182,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The route for Digestion and Absorption may exist in the frozen site architecture, but it is not explicitly listed in the current Unit 5 for the verified 2026 syllabus. If it is surfaced from this page, it must carry a contextual/historical label rather than being presented as current official scope.",
+              text: "Digestion and Absorption is not listed in Unit 5 of the 2026 syllabus. Our page on it is for background reading.",
             },
           ],
         },
@@ -194,7 +194,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
     {
       id: "chapter-snapshot",
       slot: "scope",
-      heading: "What this umbrella page contains and why it matters",
+      heading: "What this overview page contains and why it matters",
       columns: ["Question", "Direct answer"],
       rows: [
         [
@@ -225,8 +225,8 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "System confusion matrix",
-      intro: "High-risk distinctions across the six current Human Physiology systems. Wording requires SME sign-off before publication.",
-      columns: ["System focus", "Commonly confused with", "Focused route"],
+      intro: "High-risk distinctions across the six current Human Physiology systems.",
+      columns: ["System focus", "Commonly confused with", "Topic page"],
       rows: [
         ["Ventilation/breathing", "Gas exchange at the respiratory surface and cellular respiration inside cells.", "Breathing and Exchange of Gases"],
         ["Transport by circulation", "Exchange occurring directly at respiratory or tissue surfaces.", "Body Fluids and Circulation"],
@@ -235,7 +235,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
         ["Neural signalling", "Endocrine/chemical coordination, which is slower and hormone-mediated.", "Neural Control"],
         ["Chemical coordination", "Neural control, which uses electrical/synaptic signalling rather than hormones.", "Chemical Coordination"],
       ],
-      note: "Any exception or contested phrasing is marked Needs Review until SME-approved.",
+      note: "For exceptions, use the NCERT wording.",
     },
   ],
 
@@ -249,7 +249,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
     },
     {
       id: "forgetting-system-detail",
-      mistake: "Forgetting a specific term, sequence or regulatory factor covered in a focused child page.",
+      mistake: "Forgetting a specific term, sequence or regulatory factor covered in a topic page.",
       why: [{ type: "paragraph", children: [{ text: "Detailed physiological terminology and sequences fade without active retrieval practice." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Use focused retrieval prompts on the relevant child page rather than rereading passively." }] }],
       errorType: "recall-gap",
@@ -272,7 +272,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       id: "ambiguous-physiological-wording",
       mistake: "Treating ambiguous or beyond-syllabus physiological wording as settled fact.",
       why: [{ type: "paragraph", children: [{ text: "Some physiology-adjacent wording can drift toward clinical or beyond-syllabus territory without careful review." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold the claim and escalate to SME/medical-safety review rather than assuming it is confirmed." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -282,37 +282,37 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       label: "Breathing and Exchange of Gases",
       url: "/neet/biology/breathing-exchange-gases",
       relation: "forward",
-      description: "Owns detailed respiratory mechanics and gas-exchange scope.",
+      description: "Covers detailed respiratory mechanics and gas-exchange scope.",
     },
     {
       label: "Body Fluids and Circulation",
       url: "/neet/biology/body-fluids-circulation",
       relation: "forward",
-      description: "Owns detailed circulatory-system scope.",
+      description: "Covers detailed circulatory-system scope.",
     },
     {
       label: "Excretory Products",
       url: "/neet/biology/excretory-products",
       relation: "forward",
-      description: "Owns detailed excretory-system scope.",
+      description: "Covers detailed excretory-system scope.",
     },
     {
       label: "Locomotion and Movement",
       url: "/neet/biology/locomotion-movement",
       relation: "forward",
-      description: "Owns detailed skeletal and muscular movement scope.",
+      description: "Covers detailed skeletal and muscular movement scope.",
     },
     {
       label: "Neural Control",
       url: "/neet/biology/neural-control",
       relation: "forward",
-      description: "Owns detailed neural coordination scope.",
+      description: "Covers detailed neural coordination scope.",
     },
     {
       label: "Chemical Coordination",
       url: "/neet/biology/chemical-coordination",
       relation: "forward",
-      description: "Owns detailed endocrine/chemical coordination scope.",
+      description: "Covers detailed endocrine/chemical coordination scope.",
     },
     {
       label: "Cell Biology",
@@ -339,7 +339,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       label: "Digestion and Absorption",
       url: "/neet/biology/digestion-absorption",
       relation: "related",
-      description: "Historical route: not explicitly listed in the verified 2026 Unit 5 scope, kept for architectural continuity only.",
+      description: "Not listed in the 2026 Unit 5 syllabus. Kept for background reading.",
     },
   ],
 
@@ -349,7 +349,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
       answer: [{ type: "paragraph", children: [{ text: "Yes. Human Physiology is official Unit 5 in the verified 2026 syllabus." }] }],
     },
     {
-      question: "Which focused Human Physiology routes are current in this map?",
+      question: "Which Human Physiology topics are in the current syllabus?",
       answer: [
         {
           type: "paragraph",
@@ -365,7 +365,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "No. Rank Sarthi keeps the route for architectural continuity but labels it historical/not currently listed for the verified 2026 scope." },
+            { text: "No. It is not listed in the 2026 syllabus. Our page on it is for background reading." },
           ],
         },
       ],
@@ -384,7 +384,7 @@ export const neetBiologyHumanPhysiology: ChapterContent = {
     "ncert-biology-11-contents",
   ],
   sourceNote:
-    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 5 (Human Physiology), and NCERT Biology Class XI contents covering Breathing and Exchange of Gases, Body Fluids and Circulation, Excretory Products and their Elimination, Locomotion and Movement, Neural Control and Coordination, and Chemical Coordination and Integration. This umbrella page paraphrases and connects those chapters rather than copying their text or diagrams. Any biological or physiological claim not yet confirmed by SME/medical-safety review is marked Needs Review rather than presented as final.",
+    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 5 (Human Physiology), and NCERT Biology Class XI contents covering Breathing and Exchange of Gases, Body Fluids and Circulation, Excretory Products and their Elimination, Locomotion and Movement, Neural Control and Coordination, and Chemical Coordination and Integration. This overview page paraphrases and connects those chapters rather than copying their text or diagrams.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

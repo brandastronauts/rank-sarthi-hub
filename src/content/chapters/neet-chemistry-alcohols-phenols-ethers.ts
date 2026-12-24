@@ -13,13 +13,13 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
   "chapter": "NEET Alcohols, Phenols and Ethers: Structure, Acidity and Reactions",
   "slug": "alcohols-phenols-ethers",
   "url": "/neet/chemistry/alcohols-phenols-ethers",
-  "canonicalIntent": "Own the alcohol/phenol/ether segment of Unit 17 without duplicating carbonyl or carboxylic-acid routes.",
+  "canonicalIntent": "Learn the alcohols, phenols and ethers part of Unit 17.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Within official Unit 17, this page owns alcohols, phenols and ethers. Current wording explicitly includes identification of primary/secondary/tertiary alcohols, alcohol dehydration, phenol acidity and electrophilic substitution including halogenation, nitration, sulphonation and Reimer-Tiemann reaction, plus ether structure."
+          "text": "Within official Unit 17, this page covers alcohols, phenols and ethers. Current wording explicitly includes identification of primary/secondary/tertiary alcohols, alcohol dehydration, phenol acidity and electrophilic substitution including halogenation, nitration, sulphonation and Reimer-Tiemann reaction, plus ether structure."
         }
       ]
     },
@@ -96,7 +96,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
       "Alcohols",
       "Phenols",
       "Ethers",
-      "Ownership boundary inside Unit 17"
+      "What this page covers in Unit 17"
     ],
     "syllabusUrl": "/neet/syllabus/chemistry"
   },
@@ -109,7 +109,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Classify alcohols by the carbon bearing -OH: primary, secondary or tertiary. Identification methods should be presented only when source-verified and within current NCERT scope; do not introduce unsafe laboratory procedure detail beyond textbook learning."
+              "text": "Classify alcohols by the carbon bearing -OH: primary, secondary or tertiary. Identification methods should be presented only when and within current NCERT scope; do not introduce unsafe laboratory procedure detail beyond textbook learning."
             }
           ]
         },
@@ -177,7 +177,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The official wording explicitly lists structure. Teach the C-O-C linkage, basic nomenclature/structural distinction and its relationship to alcohol isomers only to current scope. Do not inflate this segment into a full advanced cleavage/mechanism chapter unless the live NCERT/SME review supports it."
+              "text": "The official wording explicitly lists structure. Learn the C-O-C linkage, basic nomenclature/structural distinction and its relationship to alcohol isomers only to current scope."
             }
           ]
         }
@@ -185,7 +185,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
     },
     {
       "id": "alcohols-phenols-ethers-c4",
-      "title": "4. Ownership boundary inside Unit 17",
+      "title": "4. What this page covers in Unit 17",
       "body": [
         {
           "type": "list",
@@ -218,7 +218,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Oxygen Functional-Group Ownership Map showing the three Rank Sarthi pages that collectively cover Unit 17 and the handoff points between them."
+              "text": "Unit 17 is covered on three Rank Sarthi pages: Alcohols, Phenols and Ethers; Aldehydes and Ketones; and Carboxylic Acids."
             }
           ]
         }
@@ -278,7 +278,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
     },
     {
       "id": "alcohols-phenols-ethers-m3",
-      "mistake": "Treats ether as if it owns all oxygen-compound reactions",
+      "mistake": "Treats ether as if it covers all oxygen-compound reactions",
       "why": [
         {
           "type": "paragraph",
@@ -294,7 +294,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use the Unit 17 ownership map."
+              "text": "Check which Unit 17 page covers the reaction."
             }
           ]
         }
@@ -419,7 +419,7 @@ export const neetChemistryAlcoholsPhenolsEthers: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

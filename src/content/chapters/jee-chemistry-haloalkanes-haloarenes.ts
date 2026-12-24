@@ -220,7 +220,7 @@ export const jeeChemistryHaloalkanesHaloarenes: ChapterContent = {
           "Alcohols, Phenols and Ethers and Aldehydes and Ketones extend substitution and addition reasoning to oxygen-containing functional groups.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -251,7 +251,7 @@ export const jeeChemistryHaloalkanesHaloarenes: ChapterContent = {
         ],
         [
           "Nucleophilic aromatic substitution",
-          "Not treated in depth on this route.",
+          "Not treated in depth on this page.",
           "Explicitly listed, with the benzyne mechanism and cine substitution explicitly excluded.",
           "Do not teach the benzyne mechanism or cine substitution as current Advanced scope.",
         ],
@@ -563,7 +563,7 @@ export const jeeChemistryHaloalkanesHaloarenes: ChapterContent = {
     "ncert-chem-haloalkanes",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, including the explicit Advanced exclusion of the benzyne mechanism and cine substitution. Reaction, mechanism and condition detail is tied to NCERT Haloalkanes and Haloarenes. General nucleophile, carbocation and electron-flow concepts are kept on the Organic Basics route. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, including the explicit Advanced exclusion of the benzyne mechanism and cine substitution. Reaction, mechanism and condition detail follows NCERT Haloalkanes and Haloarenes. General nucleophile, carbocation and electron-flow concepts are kept on the Organic Basics page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Organic Chemistry educator experienced in substitution, elimination, and stereochemical reasoning.",
     "Academic reviewer: postgraduate degree in Chemistry, preferably Organic Chemistry, or a closely related discipline with documented mechanism expertise.",

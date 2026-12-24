@@ -250,7 +250,7 @@ export const jeePhysicsThermalProperties: ChapterContent = {
           "The laws and processes of thermodynamics belong to Thermodynamics. The molecular model of gas pressure and molecular speeds belongs to Kinetic Theory of Gases.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -830,7 +830,7 @@ export const jeePhysicsThermalProperties: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in thermal physics and heat transfer.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE teaching and solution-review experience, covering thermal expansion, calorimetry, conduction with thermal resistance, and radiation laws.",

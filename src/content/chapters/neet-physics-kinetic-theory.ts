@@ -13,7 +13,7 @@ export const neetPhysicsKineticTheory: ChapterContent = {
   "chapter": "NEET Kinetic Theory of Gases: RMS Speed, Equipartition and Gas Model Assumptions",
   "slug": "kinetic-theory",
   "url": "/neet/physics/kinetic-theory",
-  "canonicalIntent": "Teach official Unit 9 through perfect-gas state relation, microscopic pressure/temperature model, RMS speed, degrees of freedom, equipartition, gas heat capacities, mean free path and Avogadro constant with model assumptions visible.",
+  "canonicalIntent": "Learn Unit 9 through perfect-gas state relation, microscopic pressure/temperature model, RMS speed, degrees of freedom, equipartition, gas heat capacities, mean free path and Avogadro constant with model assumptions visible.",
   "directAnswer": [
     {
       "type": "paragraph",

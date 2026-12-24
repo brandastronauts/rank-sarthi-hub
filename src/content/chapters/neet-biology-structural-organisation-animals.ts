@@ -21,7 +21,7 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
   slug: "structural-organisation-animals",
   url: "/neet/biology/structural-organisation-animals",
   canonicalIntent:
-    "Teach verified animal-tissue structure/function and provide a source-disciplined brief account of the organism-specific morphology/anatomy required by current scope, transparently resolving the official \"insect(Frog)\" wording through the official NTA 2026 FAQ and NCERT teaching context.",
+    "Learn animal tissues and the brief animal morphology and anatomy required by the syllabus, including how to read its \"insect(Frog)\" wording.",
 
   heroChips: [
     "PARTIAL_OR_MERGED_SCOPE — frozen route classification preserved",
@@ -293,7 +293,7 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
       slot: "scope",
       heading: "Official wording vs teaching-context evidence",
       jump: true,
-      columns: ["Layer", "Source-verified evidence", "Production decision"],
+      columns: ["Layer", "NCERT evidence", "Production decision"],
       rows: [
         ["NTA syllabus", "\"an insect(Frog)\" wording", "Disclose exact source issue"],
         ["NTA 2026 FAQ", "Should read \"an insect and a frog\"", "Both organism categories are current"],
@@ -304,7 +304,7 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
     {
       id: "tissue-dataset",
       slot: "concepts",
-      heading: "Tissue dataset",
+      heading: "Tissue table",
       jump: true,
       columns: ["Family", "Production subtypes", "Structural discriminator", "Core roles", "High-risk confusion"],
       rows: [
@@ -317,7 +317,7 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
     {
       id: "organism-system-dataset",
       slot: "concepts",
-      heading: "Cockroach vs frog system dataset",
+      heading: "Cockroach vs frog system table",
       jump: true,
       columns: ["Specimen", "System", "Final production facts"],
       rows: [

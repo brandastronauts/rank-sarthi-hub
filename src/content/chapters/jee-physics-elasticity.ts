@@ -275,7 +275,7 @@ export const jeePhysicsElasticity: ChapterContent = {
           "Fluid Mechanics uses bulk modulus and pressure ideas in a fluid context, and Surface Tension develops a related but separate surface-force topic.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -811,7 +811,7 @@ export const jeePhysicsElasticity: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Poisson's ratio, compressibility, elastic potential energy and thermal stress are standard NCERT-level supporting concepts, not independently notified syllabus line items, and this page states that boundary explicitly. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Poisson's ratio, compressibility, elastic potential energy and thermal stress are standard NCERT-level supporting concepts, not independently notified syllabus line items, and this page states that boundary explicitly. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
@@ -828,6 +828,6 @@ export const jeePhysicsElasticity: ChapterContent = {
       "Official JEE Main and Advanced 2026 scope for Elasticity, stress-strain method selection, condition-aware formula cards for Young's, bulk and shear modulus, and an error diagnosis framework. No invented weightage.",
     ogTitle: "Elasticity for JEE: stress, strain and the elastic moduli as one system",
     ogDescription:
-      "Official syllabus mapping, prerequisites, concept architecture, formula conditions and error diagnosis for JEE Elasticity.",
+      "Official syllabus mapping, prerequisites, concept structure, formula conditions and error diagnosis for JEE Elasticity.",
   },
 };

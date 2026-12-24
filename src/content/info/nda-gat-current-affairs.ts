@@ -198,7 +198,7 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "coaching-only importance labels."
+                    "text": "importance labels used only by coaching centres."
                   }
                 ]
               ]

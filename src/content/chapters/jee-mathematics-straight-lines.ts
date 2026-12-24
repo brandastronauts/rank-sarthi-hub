@@ -192,7 +192,7 @@ export const jeeMathematicsStraightLines: ChapterContent = {
           "Circles and Conic Sections both build on line-distance and line-intersection reasoning.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -286,7 +286,7 @@ export const jeeMathematicsStraightLines: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Method selector",
-      columns: ["Data signal", "Route"],
+      columns: ["Data signal", "Page"],
       rows: [
         ["Vertical line", "General form"],
         ["Point and slope", "Point-slope form"],

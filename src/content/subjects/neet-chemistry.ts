@@ -13,13 +13,13 @@ export const neetChemistryHub: SubjectHubContent = {
   "exam": "NEET (UG)",
   "eyebrow": "NEET · Chemistry",
   "title": "NEET Chemistry: Physical, Inorganic and Organic Learning Paths",
-  "intent": "Create the complete Chemistry preparation/navigation hub for all 30 frozen routes, grouped into useful editorial clusters while keeping official-syllabus truth separate from Rank Sarthi navigation.",
+  "intent": "Create the complete Chemistry preparation/navigation hub for all 30 routes, grouped into useful editorial clusters while keeping official-syllabus truth separate from Rank Sarthi navigation.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Rank Sarthi Chemistry organizes the official NEET UG 2026 syllabus into practical learning routes for Physical, Inorganic and Organic Chemistry. The hub accounts for all 30 frozen Chemistry URLs, but it does not present all 30 as official syllabus units. Current routes are prioritised for learning, historical routes are visibly labelled, and duplicate intent is not allowed to create two Atomic Structure articles."
+          "text": "Rank Sarthi Chemistry organizes the official NEET UG 2026 syllabus into practical learning pages for Physical, Inorganic and Organic Chemistry. The hub accounts for all 30 Chemistry URLs, but it does not present all 30 as official syllabus units. Current routes are prioritised for learning, historical routes are visibly labelled, and duplicate intent is not allowed to create two Atomic Structure articles."
         }
       ]
     },
@@ -27,7 +27,7 @@ export const neetChemistryHub: SubjectHubContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Primary current/focused routes: Some Basic Concepts, Atomic Structure, Thermodynamics, Solutions, Equilibrium, Ionic Equilibrium, Redox Reactions, Electrochemistry and Chemical Kinetics. Structure of Atom is shown as a duplicate-intent control linked to the Atomic Structure owner. Historical dedicated routes for States of Matter, Solid State and Surface Chemistry remain separately labelled and do not inherit current-syllabus status."
+          "text": "Primary current/topic pages: Some Basic Concepts, Atomic Structure, Thermodynamics, Solutions, Equilibrium, Ionic Equilibrium, Redox Reactions, Electrochemistry and Chemical Kinetics. Structure of Atom is shown as a duplicate-intent control linked to the Atomic Structure owner. Historical dedicated routes for States of Matter, Solid State and Surface Chemistry remain separately labelled and do not inherit current-syllabus status."
         }
       ]
     },
@@ -35,7 +35,7 @@ export const neetChemistryHub: SubjectHubContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Chemical Bonding acts as the bonding foundation; Periodic Classification owns periodic trends; P-Block Elements owns current Groups 13-18 general trends; d- and f-Block Elements owns the current transition/inner-transition scope; Coordination Compounds owns the coordination unit. The old dedicated s-Block route is historical/not currently listed as a standalone unit."
+          "text": "Chemical Bonding acts as the bonding foundation; Periodic Classification covers periodic trends; P-Block Elements covers current Groups 13-18 general trends; d- and f-Block Elements covers the current transition/inner-transition scope; Coordination Compounds covers the coordination unit. The old dedicated s-Block route is historical/not currently listed as a standalone unit."
         }
       ]
     },
@@ -43,7 +43,7 @@ export const neetChemistryHub: SubjectHubContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The organic-chemistry route is a contextual umbrella for the current official Organic Chemistry units. Focused C02 routes include Hydrocarbons, Haloalkanes/Haloarenes, Alcohols/Phenols/Ethers, Aldehydes/Ketones, Carboxylic Acids, Amines and Biomolecules. Polymers, Environmental Chemistry and Chemistry in Everyday Life are retained as historical/contextual architecture only. C01 does not author those C02 pages."
+          "text": "The organic-chemistry route is a contextual umbrella for the current official Organic Chemistry units. Polymers, Environmental Chemistry and Chemistry in Everyday Life are retained as historical/contextual architecture only."
         }
       ]
     },
@@ -71,77 +71,77 @@ export const neetChemistryHub: SubjectHubContent = {
     "Draft: pending human academic review"
   ],
   "chapterMap": {
-    "heading": "All 30 registered Chemistry routes",
-    "scopeNote": "Scope labels follow the accepted route-ownership reconciliation. Current official scope means the route owns content explicit in the official NEET UG 2026 syllabus. Partial or merged official scope means the route covers part of a current unit or merges official wording. Contextual umbrella route means the route is a navigation layer, not an official heading. Not currently listed means the topic is not explicit in the current official syllabus. Duplicate-intent routes are held under route review.",
-    "contextualHeading": "Contextual / historical routes",
-    "contextualNote": "These routes are not current official NEET UG 2026 headings. They are preserved for context or route control only and must not be treated as current exam scope.",
+    "heading": "All 30 Chemistry topics",
+    "scopeNote": "Current official scope means the page covers content explicit in the official NEET UG 2026 syllabus. Partial or merged official scope means the page covers part of a current unit or merges official wording. Overview page means the page is a navigation layer, not an official heading. Not currently listed means the topic is not explicit in the current official syllabus.",
+    "contextualHeading": "Background topics",
+    "contextualNote": "These topics are not separate units in the NEET UG 2026 syllabus. Use them for background reading only.",
     "expectedCount": 30,
     "notes": [
       {
         "url": "/neet/chemistry/organic-chemistry",
-        "scope": "contextual umbrella route",
+        "scope": "overview page",
         "order": 1,
-        "note": "Units 13-19. Editorial umbrella over current Organic Chemistry units; C02 owns focused organic routes."
+        "note": "Units 13-19."
       },
       {
         "url": "/neet/chemistry/chemical-bonding",
         "scope": "current official scope",
         "order": 2,
-        "note": "Unit 3. Own the full Chemical Bonding and Molecular Structure unit despite shorter route label."
+        "note": "Unit 3. Covers the full Chemical Bonding and Molecular Structure unit despite shorter route label."
       },
       {
         "url": "/neet/chemistry/thermodynamics",
         "scope": "current official scope",
         "order": 3,
-        "note": "Unit 4. Own Chemical Thermodynamics."
+        "note": "Unit 4. Covers Chemical Thermodynamics."
       },
       {
         "url": "/neet/chemistry/equilibrium",
         "scope": "current official scope",
         "order": 4,
-        "note": "Unit 6. Broad owner for physical and chemical equilibrium plus the relationship to ionic equilibrium."
+        "note": "Unit 6. Main page for physical and chemical equilibrium plus the relationship to ionic equilibrium."
       },
       {
         "url": "/neet/chemistry/atomic-structure",
         "scope": "current official scope",
         "order": 5,
-        "note": "Unit 2. Canonical content owner for official Atomic Structure."
+        "note": "Unit 2. Main page for this topic for official Atomic Structure."
       },
       {
         "url": "/neet/chemistry/chemical-kinetics",
         "scope": "current official scope",
         "order": 6,
-        "note": "Unit 8. Own Chemical Kinetics."
+        "note": "Unit 8. Covers Chemical Kinetics."
       },
       {
         "url": "/neet/chemistry/electrochemistry",
         "scope": "partial or merged official scope",
         "order": 7,
-        "note": "Unit 7. Focused split of Redox Reactions and Electrochemistry; owns electrochemical portion only."
+        "note": "Unit 7. Topic page from Redox Reactions and Electrochemistry; covers electrochemical portion only."
       },
       {
         "url": "/neet/chemistry/coordination-compounds",
         "scope": "current official scope",
         "order": 8,
-        "note": "Unit 12. Own Co-ordination Compounds."
+        "note": "Unit 12. Covers Co-ordination Compounds."
       },
       {
         "url": "/neet/chemistry/p-block-elements",
         "scope": "current official scope",
         "order": 9,
-        "note": "Unit 10. Own the current general Group 13-18 trends scope, not encyclopaedic compound chemistry."
+        "note": "Unit 10. Covers the current general Group 13-18 trends scope, not encyclopaedic compound chemistry."
       },
       {
         "url": "/neet/chemistry/d-and-f-block-elements",
         "scope": "current official scope",
         "order": 10,
-        "note": "Unit 11. Own first-row transition trends, K2Cr2O7, KMnO4, lanthanoids and actinoids at current depth."
+        "note": "Unit 11. Covers first-row transition trends, K2Cr2O7, KMnO4, lanthanoids and actinoids at current depth."
       },
       {
         "url": "/neet/chemistry/hydrocarbons",
         "scope": "current official scope",
         "order": 11,
-        "note": "Unit 15. Current official Organic Chemistry unit; C02 content owner."
+        "note": "Unit 15. Covers Hydrocarbons."
       },
       {
         "url": "/neet/chemistry/haloalkanes-haloarenes",
@@ -153,31 +153,31 @@ export const neetChemistryHub: SubjectHubContent = {
         "url": "/neet/chemistry/alcohols-phenols-ethers",
         "scope": "partial or merged official scope",
         "order": 13,
-        "note": "Unit 17. Focused split of Organic Compounds Containing Oxygen."
+        "note": "Unit 17. Topic page from Organic Compounds Containing Oxygen."
       },
       {
         "url": "/neet/chemistry/aldehydes-ketones",
         "scope": "partial or merged official scope",
         "order": 14,
-        "note": "Unit 17. Focused split of Organic Compounds Containing Oxygen."
+        "note": "Unit 17. Topic page from Organic Compounds Containing Oxygen."
       },
       {
         "url": "/neet/chemistry/carboxylic-acids",
         "scope": "partial or merged official scope",
         "order": 15,
-        "note": "Unit 17. Focused split of Organic Compounds Containing Oxygen."
+        "note": "Unit 17. Topic page from Organic Compounds Containing Oxygen."
       },
       {
         "url": "/neet/chemistry/amines",
         "scope": "partial or merged official scope",
         "order": 16,
-        "note": "Unit 18. Focused route within Organic Compounds Containing Nitrogen; unit also includes diazonium salts."
+        "note": "Unit 18. Topic page within Organic Compounds Containing Nitrogen; unit also includes diazonium salts."
       },
       {
         "url": "/neet/chemistry/biomolecules",
         "scope": "current official scope",
         "order": 17,
-        "note": "Unit 19. Own Biomolecules; C02 content owner."
+        "note": "Unit 19. Covers Biomolecules."
       },
       {
         "url": "/neet/chemistry/polymers",
@@ -190,7 +190,7 @@ export const neetChemistryHub: SubjectHubContent = {
         "url": "/neet/chemistry/solutions",
         "scope": "current official scope",
         "order": 19,
-        "note": "Unit 5. Own Solutions."
+        "note": "Unit 5. Covers Solutions."
       },
       {
         "url": "/neet/chemistry/solid-state",
@@ -210,7 +210,7 @@ export const neetChemistryHub: SubjectHubContent = {
         "url": "/neet/chemistry/redox-reactions",
         "scope": "partial or merged official scope",
         "order": 22,
-        "note": "Unit 7. Focused split of Redox Reactions and Electrochemistry; owns oxidation/reduction and balancing."
+        "note": "Unit 7. Topic page from Redox Reactions and Electrochemistry; covers oxidation/reduction and balancing."
       },
       {
         "url": "/neet/chemistry/s-block-elements",
@@ -236,7 +236,7 @@ export const neetChemistryHub: SubjectHubContent = {
         "url": "/neet/chemistry/some-basic-concepts",
         "scope": "current official scope",
         "order": 26,
-        "note": "Unit 1. Own Some Basic Concepts in Chemistry."
+        "note": "Unit 1. Covers Some Basic Concepts in Chemistry."
       },
       {
         "url": "/neet/chemistry/ionic-equilibrium",
@@ -262,7 +262,7 @@ export const neetChemistryHub: SubjectHubContent = {
         "url": "/neet/chemistry/structure-of-atom",
         "scope": "duplicate-intent route under review",
         "order": 30,
-        "note": "Overlaps Unit 2. Frozen architecture supplies no distinct intent from Atomic Structure. No second near-identical article is authored.",
+        "note": "See Atomic Structure, Unit 2.",
         "contextual": true
       }
     ]
@@ -275,20 +275,20 @@ export const neetChemistryHub: SubjectHubContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Into Physical, Inorganic and Organic learning clusters, with separate current-scope labels for every frozen route."
+              "text": "Into Physical, Inorganic and Organic learning clusters, with separate current-scope labels for every topic."
             }
           ]
         }
       ]
     },
     {
-      "question": "Are all 30 Chemistry routes current NEET units?",
+      "question": "Are all 30 Chemistry topics in the current NEET syllabus?",
       "answer": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. They include current owners, focused splits, a contextual umbrella, historical routes and one duplicate-intent route."
+              "text": "No. Some are parts of larger units, one is an overview, and some are background topics that are no longer listed separately."
             }
           ]
         }
@@ -317,9 +317,9 @@ export const neetChemistryHub: SubjectHubContent = {
   "lastVerified": "10 September 2026",
   "seo": {
     "title": "NEET Chemistry: Physical, Inorganic & Organic Chapters | Rank Sarthi",
-    "description": "Navigate NEET Chemistry through current Physical, Inorganic and Organic learning routes, with clear syllabus-status labels across all 30 frozen Chemistry URLs.",
+    "description": "Navigate NEET Chemistry through current Physical, Inorganic and Organic learning pages, with clear syllabus-status labels across all 30 Chemistry URLs.",
     "ogTitle": "NEET Chemistry: Physical, Inorganic & Organic Chapters | Rank Sarthi",
-    "ogDescription": "Navigate NEET Chemistry through current Physical, Inorganic and Organic learning routes, with clear syllabus-status labels across all 30 frozen Chemistry URLs.",
+    "ogDescription": "Navigate NEET Chemistry through current Physical, Inorganic and Organic learning pages, with clear syllabus-status labels across all 30 Chemistry URLs.",
     "ogType": "website"
   }
 };

@@ -151,7 +151,7 @@ export const jeeMathematicsAreaUnderCurves: ChapterContent = {
           "Differential Equations continues the integral-calculus sequence with equations relating functions and derivatives.",
         ],
       ],
-      note: "Official JEE syllabus documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE syllabus documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -314,7 +314,7 @@ export const jeeMathematicsAreaUnderCurves: ChapterContent = {
       label: "Coordinate Geometry",
       url: "/jee/mathematics/coordinate-geometry",
       relation: "prerequisite",
-      description: "Intersection and order reasoning approved route; render only when its route state permits.",
+      description: "Practise finding intersections and the order of curves.",
     },
   ],
 

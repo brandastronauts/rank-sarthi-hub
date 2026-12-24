@@ -27,7 +27,7 @@ export const jeeAdvancedAnswerKey: InfoPageContent = {
       id: "adv-key-matrix",
       heading: "2026 key availability",
       intro: "Each paper carries its own provisional and final record.",
-      columns: ["Paper", "Provisional", "Final", "Source owner"],
+      columns: ["Paper", "Provisional", "Final", "Source"],
       rows: [
         ["Paper 1", "Verified official, 25 May 2026 09:40 IST", "Verified official, 1 Jun 2026 02:45 IST", "JEE Advanced organising authority"],
         ["Paper 2", "Verified official, 25 May 2026 09:40 IST", "Verified official, 1 Jun 2026 02:45 IST", "JEE Advanced organising authority"],
@@ -106,7 +106,7 @@ export const jeeAdvancedAnswerKey: InfoPageContent = {
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Advanced Answer Key 2026: Official Paper 1 & 2 Keys | Rank Sarthi",
-    description: "Open the official JEE Advanced 2026 Paper 1 and Paper 2 provisional and final answer keys, with publication state and source ownership clearly separated.",
+    description: "Open the official JEE Advanced 2026 Paper 1 and Paper 2 provisional and final answer keys.",
     ogTitle: "JEE Advanced 2026 Official Paper 1 and Paper 2 Keys",
     ogDescription: "Provisional and final records with their real publication times.",
     ogType: "article",

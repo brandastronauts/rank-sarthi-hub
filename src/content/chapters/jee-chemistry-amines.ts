@@ -66,7 +66,7 @@ export const jeeChemistryAmines: ChapterContent = {
       label: "Organic Basics",
       url: "/jee/chemistry/organic-basics",
       relation: "prerequisite",
-      description: "General basicity, resonance, and inductive effects are owned by this chapter and assumed here.",
+      description: "General basicity, resonance, and inductive effects are covered in this chapter and assumed here.",
     },
     {
       label: "Equilibrium",
@@ -247,7 +247,7 @@ export const jeeChemistryAmines: ChapterContent = {
           "Biomolecules extends amino-acid and peptide nitrogen chemistry, and Chemistry in Everyday Life applies functional-group knowledge to everyday compounds.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

@@ -18,7 +18,7 @@ export const neetBiologyEcology: ChapterContent = {
   slug: "ecology",
   url: "/neet/biology/ecology",
   canonicalIntent:
-    "Map the current NEET UG 2026 Ecology and Environment unit hierarchy and route population, ecosystem and biodiversity intent to their focused pages without duplicating them.",
+    "See how the NEET UG 2026 Ecology and Environment unit is organised, from populations and ecosystems to biodiversity.",
 
   heroChips: [
     "Contextual umbrella for NEET UG 2026 Unit 10",
@@ -31,7 +31,7 @@ export const neetBiologyEcology: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "For NEET UG 2026, the current Ecology and Environment unit progresses from organisms and populations to ecosystem processes and biodiversity conservation. This Ecology route is a conceptual map and router. It owns hierarchy and cross-level relationships, while focused depth belongs to Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
+          text: "For NEET UG 2026, the current Ecology and Environment unit progresses from organisms and populations to ecosystem processes and biodiversity conservation. This Ecology page is a conceptual map and router. It covers hierarchy and cross-level relationships, while focused depth belongs to Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
         },
       ],
     },
@@ -77,12 +77,12 @@ export const neetBiologyEcology: ChapterContent = {
     {
       id: "unit-10-route-map",
       title: "1. The current Unit 10 route runs from organisms to biodiversity",
-      keyIdea: "Ecology umbrella -> Organisms and Populations -> Ecosystem -> Biodiversity and Conservation.",
+      keyIdea: "This overview -> Organisms and Populations -> Ecosystem -> Biodiversity and Conservation.",
       body: [
         {
           type: "paragraph",
           children: [
-            { text: "The canonical current Unit 10 route map is: Ecology umbrella, then Organisms and Populations, then Ecosystem, then Biodiversity and Conservation. The two later focused routes carry their own dedicated chapter depth and are not duplicated here." },
+            { text: "The current Unit 10 topic map is: this overview, then Organisms and Populations, then Ecosystem, then Biodiversity and Conservation. The two later topic pages carry their own dedicated chapter depth and are not duplicated here." },
           ],
         },
       ],
@@ -155,20 +155,20 @@ export const neetBiologyEcology: ChapterContent = {
     },
     {
       id: "environmental-issues-boundary",
-      title: "7. Environmental Issues remains a frozen, non-current route",
+      title: "7. Environmental Issues is not in the current unit",
       body: [
         {
           type: "note",
           tone: "caution",
           children: [
-            { text: "/neet/biology/environmental-issues remains a frozen historical/not-current route for this verified NEET UG 2026 state. It is not inserted into current Unit 10 merely because older NCERT editions contain such a chapter." },
+            { text: "Environmental Issues is not part of the current Unit 10, although older NCERT editions include a chapter on it." },
           ],
         },
       ],
     },
     {
       id: "route-decision",
-      title: "8. Route selection depends on which concept the question tests",
+      title: "8. Topic selection depends on which concept the question tests",
       body: [
         {
           type: "list",
@@ -187,7 +187,7 @@ export const neetBiologyEcology: ChapterContent = {
       id: "hierarchy-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Ecological hierarchy dataset",
+      heading: "Ecological hierarchy table",
       columns: ["Level", "Definition"],
       rows: [
         ["Organism", "Individual living system"],
@@ -201,13 +201,13 @@ export const neetBiologyEcology: ChapterContent = {
       id: "route-owner-dataset",
       jump: true,
       slot: "related",
-      heading: "Route-owner dataset",
-      columns: ["Query concept", "Owner page"],
+      heading: "Which page to use",
+      columns: ["Query concept", "Go to page"],
       rows: [
         ["Population attributes/growth/interactions", "/neet/biology/organisms-populations"],
         ["Ecosystem components/productivity/decomposition/energy flow/pyramids", "/neet/biology/ecosystem"],
         ["Biodiversity patterns/loss/conservation/protected areas", "/neet/biology/biodiversity-conservation"],
-        ["Overall hierarchy and route selection", "/neet/biology/ecology"],
+        ["Overall hierarchy and topic selection", "/neet/biology/ecology"],
       ],
     },
   ],
@@ -229,15 +229,15 @@ export const neetBiologyEcology: ChapterContent = {
     },
     {
       id: "umbrella-depth-assumption",
-      mistake: "Assuming every ecology topic belongs on this umbrella page.",
+      mistake: "Assuming every ecology topic belongs on this overview page.",
       why: [{ type: "paragraph", children: [{ text: "Focused child pages, not the umbrella, own depth for populations, ecosystems and biodiversity." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Use the route-owner dataset to send a query to its focused page." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Use the topic table to find the right page." }] }],
       errorType: "decision-error",
     },
     {
       id: "environmental-issues-currency-error",
       mistake: "Assuming the older Environmental Issues chapter is current NEET UG 2026 scope.",
-      why: [{ type: "paragraph", children: [{ text: "Environmental Issues retains a frozen, non-current classification for this verified cycle." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Environmental Issues is not listed in the 2026 syllabus." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Check the current/contextual boundary note before treating Environmental Issues as current scope." }] }],
       errorType: "decision-error",
     },
@@ -287,7 +287,7 @@ export const neetBiologyEcology: ChapterContent = {
 
   faqs: [
     {
-      question: "What are the major current Ecology routes for NEET 2026?",
+      question: "What are the current Ecology topics for NEET 2026?",
       answer: [{ type: "paragraph", children: [{ text: "Organisms and Populations, Ecosystem, and Biodiversity and Conservation, with this page acting as the umbrella." }] }],
     },
     {
@@ -296,7 +296,7 @@ export const neetBiologyEcology: ChapterContent = {
     },
     {
       question: "Is Environmental Issues being treated as current Unit 10 scope here?",
-      answer: [{ type: "paragraph", children: [{ text: "No. Its frozen historical/not-current classification is preserved." }] }],
+      answer: [{ type: "paragraph", children: [{ text: "No. It is not listed in the 2026 syllabus." }] }],
     },
   ],
 
@@ -315,6 +315,6 @@ export const neetBiologyEcology: ChapterContent = {
   meta: {
     title: "NEET Ecology 2026: Organisms, Ecosystems and Biodiversity Unit Map",
     description:
-      "Navigate the current NEET UG 2026 ecology unit from organisms and populations to ecosystems and biodiversity, with clear ownership and scope boundaries.",
+      "Navigate the current NEET UG 2026 ecology unit from organisms and populations to ecosystems and biodiversity.",
   },
 };

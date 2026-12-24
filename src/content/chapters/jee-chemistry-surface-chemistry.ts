@@ -221,7 +221,7 @@ export const jeeChemistrySurfaceChemistry: ChapterContent = {
           "Environmental Chemistry builds on some surface-related applications at an elementary level.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -254,7 +254,7 @@ export const jeeChemistrySurfaceChemistry: ChapterContent = {
           "Catalysis",
           "Covered under Chemical Kinetics, not this chapter.",
           "Covered under Chemical Kinetics, not under the Surface Chemistry heading.",
-          "Route catalyst-depth questions to Chemical Kinetics.",
+          "For catalyst-depth questions, see Chemical Kinetics.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE (Advanced) 2026 syllabus, both linked in the sources section below.",
@@ -421,7 +421,7 @@ export const jeeChemistrySurfaceChemistry: ChapterContent = {
       label: "Chemical Kinetics",
       url: "/jee/chemistry/chemical-kinetics",
       relation: "related",
-      description: "Owns catalytic rate treatment, kept separate from this chapter's interfacial and colloidal reasoning.",
+      description: "Covers catalytic rate treatment, kept separate from this chapter's interfacial and colloidal reasoning.",
     },
     {
       label: "Solutions",

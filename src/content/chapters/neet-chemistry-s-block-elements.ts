@@ -13,13 +13,13 @@ export const neetChemistrySBlockElements: ChapterContent = {
   "chapter": "s-Block Elements: Periodic Foundations and Current NEET UG 2026 Status",
   "slug": "s-block-elements",
   "url": "/neet/chemistry/s-block-elements",
-  "canonicalIntent": "Preserve s-block chemistry as contextual inorganic foundation without claiming the old standalone chapter remains current.",
+  "canonicalIntent": "Learn s-block chemistry as background reading. It is no longer a separate unit in the NEET syllabus.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "A standalone s-Block Elements unit is not explicitly listed in the verified NEET UG 2026 Chemistry syllabus. Current Unit 9 names s, p, d and f blocks as part of classification and periodicity, but detailed s-block chemistry is not separately listed. Keep this route contextual."
+          "text": "A standalone s-Block Elements unit is not explicitly listed in the verified NEET UG 2026 Chemistry syllabus. Current Unit 9 names s, p, d and f blocks as part of classification and periodicity, but detailed s-block chemistry is not separately listed. This page is for background reading."
         }
       ]
     },
@@ -68,7 +68,7 @@ export const neetChemistrySBlockElements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Unit 9 explicitly includes the classification of elements into s, p, d and f blocks and periodic trends. It does not create a separate detailed s-block chemistry unit. Therefore the frozen page remains contextual."
+              "text": "Unit 9 explicitly includes the classification of elements into s, p, d and f blocks and periodic trends. It does not create a separate detailed s-block chemistry unit. Therefore the page remains contextual."
             }
           ]
         }
@@ -128,7 +128,7 @@ export const neetChemistrySBlockElements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The current examinable classification/trend intent belongs to C01's Periodic Classification route, not this page."
+              "text": "For the classification and trends that are in the current syllabus, see the Periodic Classification page."
             }
           ]
         }
@@ -336,7 +336,7 @@ export const neetChemistrySBlockElements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

@@ -328,7 +328,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
           "Classify official questions by hydrostatics, buoyancy, continuity, Bernoulli, viscosity, or terminal speed only after academic review.",
         ],
         [
-          "Route boundary",
+          "Scope boundary",
           "Surface-only problems belong to the Surface Tension child page, not this chapter.",
         ],
         [
@@ -591,7 +591,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
       fix: [
         {
           type: "paragraph",
-          children: [{ text: "Route surface-tension questions to the Surface Tension chapter instead of expanding this page's scope." }],
+          children: [{ text: "For surface-tension questions, see the Surface Tension chapter instead of expanding this page's scope." }],
         },
       ],
       errorType: "needs-review",
@@ -645,7 +645,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
       label: "Surface Tension",
       url: "/jee/physics/surface-tension",
       relation: "forward",
-      description: "Move on to surface energy, contact angle, drops, bubbles, and capillarity, owned by this dedicated child page.",
+      description: "Move on to surface energy, contact angle, drops, bubbles, and capillarity, covered on this page.",
     },
     {
       label: "Thermodynamics",
@@ -709,7 +709,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, with Poiseuille's equation explicitly excluded from Advanced viscosity scope. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, with Poiseuille's equation explicitly excluded from Advanced viscosity scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type is a JEE Physics educator experienced in mechanics and fluid-model instruction.",
     "Academically reviewed by: Unassigned. Required expertise is classical fluid mechanics, hydrostatics, ideal flow, and viscous-flow approximations, with a postgraduate degree in Physics, Mechanical Engineering, Fluid Mechanics, or a closely related discipline, and documented JEE-scope familiarity.",

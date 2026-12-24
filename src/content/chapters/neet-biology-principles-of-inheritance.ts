@@ -20,7 +20,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
   slug: "principles-of-inheritance",
   url: "/neet/biology/principles-of-inheritance",
   canonicalIntent:
-    "Own focused current-scope inheritance reasoning: heredity and variation, Mendelian inheritance, deviations from Mendelism, chromosome theory, sex determination, linkage and crossing over, sex-linked inheritance and the explicitly listed human disorders. This page does not own molecular-process depth or the broad Genetics routing role.",
+    "Learn heredity and variation, Mendelian inheritance and its deviations, chromosome theory, sex determination, linkage and crossing over, sex-linked inheritance and the listed human disorders.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 7 (Genetics and Evolution)",
@@ -42,7 +42,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "Pedigree analysis is not described as explicit current official 2026 scope. If a pedigree module is retained on this page in future, it must be labelled CONTEXTUAL / VERIFY BEFORE INDEXATION and reviewed separately.",
+          text: "Pedigree analysis is not described as explicit current official 2026 scope.",
         },
       ],
     },
@@ -253,7 +253,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
           tone: "caution",
           children: [
             {
-              text: "Pedigree analysis is not presented as current official 2026 scope. If a later editorial module uses a pedigree diagram for contextual reinforcement, it must be explicitly labelled CONTEXTUAL / VERIFY BEFORE INDEXATION and reviewed before publication.",
+              text: "Pedigree analysis is not presented as current official 2026 scope.",
             },
           ],
         },
@@ -282,10 +282,10 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
         ],
         [
           "Is pedigree analysis current official scope?",
-          "No. It is not listed in the verified 2026 Unit 7 inheritance bullet and is treated as CONTEXTUAL / VERIFY BEFORE INDEXATION if retained.",
+          "No. It is not listed in the verified 2026 Unit 7 inheritance bullet.",
         ],
       ],
-      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "genotype-phenotype-matrix-table",
@@ -328,7 +328,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
         ["Chromosome theory, sex determination", "Explicitly listed for humans, birds and honey bee", "Do not generalise the human XY pattern to every organism."],
         ["Linkage and crossing over", "Explicitly listed", "Decide whether a question is about location, gametes or recombination first."],
         ["Sex-linked haemophilia, colour blindness; thalassemia; Down, Turner, Klinefelter syndromes", "Explicitly listed", "Keep inheritance pattern separate from disorder classification."],
-        ["Pedigree analysis", "Not explicitly listed in the verified 2026 bullet", "Treated as CONTEXTUAL / VERIFY BEFORE INDEXATION if retained."],
+        ["Pedigree analysis", "Not explicitly listed in the verified 2026 bullet", "Treat it as background reading."],
       ],
       note: "Source: NEET UG 2026 syllabus, NMC UGMEB / NTA official document.",
     },
@@ -367,7 +367,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
       id: "pedigree-scope-assumption",
       mistake: "Assuming pedigree analysis is current official 2026 scope because it appears in general genetics discussion.",
       why: [{ type: "paragraph", children: [{ text: "Pedigree analysis is not explicitly listed in the verified 2026 Unit 7 inheritance bullet used for this page." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Treat any pedigree content as CONTEXTUAL / VERIFY BEFORE INDEXATION until a separate official source and SME review confirms otherwise." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Treat pedigree analysis as background reading unless the official syllabus lists it." }] }],
       errorType: "needs-review",
     },
   ],
@@ -429,7 +429,7 @@ export const neetBiologyPrinciplesOfInheritance: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "No. It is treated as CONTEXTUAL / VERIFY BEFORE INDEXATION unless a separate official-source and SME review confirms otherwise.",
+              text: "No. It is background reading unless the official syllabus lists it.",
             },
           ],
         },

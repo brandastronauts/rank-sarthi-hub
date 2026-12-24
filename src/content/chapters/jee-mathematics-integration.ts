@@ -186,7 +186,7 @@ export const jeeMathematicsIntegration: ChapterContent = {
           "Definite Integrals apply fixed limits and the Fundamental Theorem to these same antiderivative techniques.",
         ],
       ],
-      note: "Official JEE syllabus documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE syllabus documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -209,7 +209,7 @@ export const jeeMathematicsIntegration: ChapterContent = {
           "Practise method selection, not memorised outcomes.",
         ],
       ],
-      note: "Where a Main-printed simple-integral family produces a closed form not shown on this page, that closed form requires Mathematics SME sign-off before publication.",
+      note: "For other standard integrals in the JEE Main syllabus, use your NCERT textbook.",
     },
     {
       id: "prerequisite-check",
@@ -248,7 +248,7 @@ export const jeeMathematicsIntegration: ChapterContent = {
         ["Parts", "∫u dv = uv - ∫v du", "u differentiable and v an antiderivative of dv on the interval"],
         ["Partial fractions", "Decompose a rational function after denominator factorisation", "Denominator nonzero on working interval; divide first if numerator degree ≥ denominator degree"],
       ],
-      note: "The Main syllabus additionally prints families involving quadratic denominators, square-root quadratic forms and linear numerators over those forms; closed forms beyond this table require Mathematics SME sign-off before indexation.",
+      note: "The JEE Main syllabus also lists integrals with quadratic denominators, square roots of quadratics, and linear numerators over these forms. Their results are not in this table.",
     },
     {
       id: "method-selector",
@@ -392,7 +392,7 @@ export const jeeMathematicsIntegration: ChapterContent = {
 
   sources: ["nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-12-integrals", "ncert-math-exemplar"],
   sourceNote:
-    "Method classification for official Main-printed simple integral families is taught here; closed forms beyond the listed standard integrals require Mathematics SME sign-off before indexation. Use only verified official-paper provenance for worked examples. Do not publish counts or trends.",
+    "Use only verified official-paper provenance for worked examples.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: standard integrals, domain intervals, substitution validity, integration by parts, partial fractions. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",

@@ -150,7 +150,7 @@ export const jeeSyllabusChemistry: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter routes."
+                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter pages."
                   }
                 ],
                 [

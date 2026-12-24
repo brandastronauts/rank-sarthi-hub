@@ -215,7 +215,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
           "Semiconductors and Electromagnetic Waves extend the same quantization and evidence discipline to devices and radiation.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -329,7 +329,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
       slot: "practice",
       heading: "Official-paper handling",
       intro:
-        "After academic review, official questions may be tagged by Rutherford scattering, Bohr levels, hydrogen spectrum, nuclear size, mass defect, binding, fission, fusion, Advanced decay, or Advanced X-rays.",
+        "Sort your practice by topic: Rutherford scattering, Bohr levels, hydrogen spectrum, nuclear size, mass defect, binding energy, fission and fusion, plus decay and X-rays for JEE Advanced.",
       columns: ["Handling rule", "Detail"],
       rows: [
         [
@@ -673,7 +673,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
       label: "Modern Physics",
       url: "/jee/physics/modern-physics",
       relation: "related",
-      description: "Umbrella page for relationships across modern-physics chapters; this page owns the teaching depth.",
+      description: "Umbrella page for relationships across modern-physics chapters; this page covers the teaching depth.",
     },
     {
       label: "Waves",
@@ -725,7 +725,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Radioactive-decay law and X-ray treatment are labeled as Advanced scope because they are explicit there and not in this Main mapping. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Radioactive-decay law and X-ray treatment are labeled as Advanced scope because they are explicit there and not in this Main mapping. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in atomic, nuclear, and model-based instruction.",
     "Academically reviewed by: Unassigned. Required expertise: atomic Physics, nuclear Physics, spectroscopy fundamentals, and radioactive decay, with a postgraduate degree in Physics, Nuclear Physics, Atomic Physics, or a closely related discipline, and documented JEE-scope familiarity.",

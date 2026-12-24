@@ -52,7 +52,7 @@ export const neetNcertImportantPages: InfoPageContent = {
                 [{ text: "conceptually foundational to another current topic" }],
                 [{ text: "a high-confusion distinction that merits revision" }],
                 [{ text: "a diagram/table/terminology area that requires precise retrieval" }],
-                [{ text: "a section an SME has flagged for review quality, without implying question frequency" }],
+                [{ text: "a section worth extra revision, which does not mean more questions come from it" }],
               ],
             },
           ],
@@ -90,7 +90,7 @@ export const neetNcertImportantPages: InfoPageContent = {
                 [{ text: "Filter to current official scope or an explicitly allowed contextual prerequisite." }],
                 [{ text: "Identify the official NCERT book/chapter." }],
                 [{ text: "Create a paraphrased retrieval prompt or original visual." }],
-                [{ text: "Verify biological accuracy with SME." }],
+                [{ text: "Check the current NCERT chapter and the official syllabus." }],
                 [{ text: "Add an exact page only if the edition/reprint identity and pagination are stored." }],
                 [{ text: "Never convert the page into a copied NCERT repository." }],
               ],
@@ -113,7 +113,7 @@ export const neetNcertImportantPages: InfoPageContent = {
               items: [
                 [{ text: "Class XI Biology -> Cell: The Unit of Life -> organelle relationship check -> original labelled concept diagram required." }],
                 [{ text: "Class XI Biology -> Biomolecules -> terminology/comparison retrieval -> original distinction table required." }],
-                [{ text: "Class XII Biology -> Principles of Inheritance and Variation -> inheritance vocabulary and relationship check -> route to Genetics umbrella and focused child." }],
+                [{ text: "Class XII Biology -> Principles of Inheritance and Variation -> inheritance vocabulary and relationship check -> route to the Genetics overview and topic page." }],
               ],
             },
             {
@@ -130,7 +130,7 @@ export const neetNcertImportantPages: InfoPageContent = {
       id: "edition-safe-review-index",
       heading: "Edition-Safe NCERT Review Index",
       intro: "The exact-page column displays \"Not edition-verified\" until controlled data exists.",
-      columns: ["Class", "NCERT chapter", "Current syllabus unit", "Rank Sarthi route", "Review object", "Exact page available?"],
+      columns: ["Class", "NCERT chapter", "Current syllabus unit", "Rank Sarthi page", "Review object", "Exact page available?"],
       rows: [
         ["XI", "Cell: The Unit of Life", "Cell Structure and Function", "/neet/biology/cell-biology", "Organelle relationship check", "Not edition-verified"],
         ["XI", "Biomolecules", "Cell Structure and Function", "/neet/biology/cell-biology", "Terminology/comparison retrieval", "Not edition-verified"],

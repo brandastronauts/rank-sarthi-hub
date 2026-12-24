@@ -13,7 +13,7 @@ export const neetChemistryAtomicStructure: ChapterContent = {
   "chapter": "Atomic Structure for NEET: Bohr Model, Quantum Numbers and Orbitals",
   "slug": "atomic-structure",
   "url": "/neet/chemistry/atomic-structure",
-  "canonicalIntent": "Own official Unit 2 as the canonical Rank Sarthi content route: electromagnetic/quantum foundations at Chemistry depth, Bohr model, de Broglie relation, uncertainty principle, quantum numbers, orbitals, electronic configuration and the stability of half/full subshell arrangements.",
+  "canonicalIntent": "Learn Unit 2: electromagnetic and quantum foundations, Bohr model, de Broglie relation, uncertainty principle, quantum numbers, orbitals, electronic configuration and the stability of half-filled and filled subshells.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -406,7 +406,7 @@ export const neetChemistryAtomicStructure: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use NCERT/SME verification rather than inventing an exception rule."
+              "text": "Learn the exceptions given in NCERT instead of making up a rule."
             }
           ]
         }

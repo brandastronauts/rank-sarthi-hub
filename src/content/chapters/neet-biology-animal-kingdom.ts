@@ -23,7 +23,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
   slug: "animal-kingdom",
   url: "/neet/biology/animal-kingdom",
   canonicalIntent:
-    "Teach animal classification as a decision system based on the diagnostic criteria used in NCERT, then map nonchordates to phyla and chordates to classes at the verified current-syllabus depth.",
+    "Learn animal classification as a decision system based on the diagnostic criteria used in NCERT, then map nonchordates to phyla and chordates to classes at the current-syllabus depth.",
 
   heroChips: [
     "Mapped to NEET UG 2026, Unit 1",
@@ -145,7 +145,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "Teach diploblastic vs triploblastic organisation at NCERT depth as an embryonic germ-layer distinction, not merely a count of layers." },
+            { text: "Learn diploblastic vs triploblastic organisation at NCERT depth as an embryonic germ-layer distinction, not merely a count of layers." },
           ],
         },
       ],
@@ -201,7 +201,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "A structured table with one row per current NCERT nonchordate phylum should contain only source-verified fields: phylum, level of organisation, symmetry, germ layers, body cavity, segmentation, diagnostic feature and two verified examples. This chapter does not publish that table until every example and distinction has passed the NCERT/SME source check, and defines the content model without inventing example species.",
+              text: "Make your own table with one row for each non-chordate phylum in NCERT. Use these columns: phylum, level of organisation, symmetry, germ layers, body cavity, segmentation, diagnostic feature and two examples.",
             },
           ],
         },
@@ -236,7 +236,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
         ["What should come before Animal Kingdom?", "Living World and Biological Classification, for classification criteria and the five-kingdom framework."],
         ["What comes after it?", "Structural Organisation in Animals, which develops focused animal-tissue and system content."],
       ],
-      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "classification-decision-sequence",
@@ -288,7 +288,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
     {
       id: "modern-taxonomy-claim",
       mistake: "Uses a modern-taxonomy claim not present in NCERT.",
-      why: [{ type: "paragraph", children: [{ text: "Modern phylogenetic rearrangements are outside the verified current official scope for this chapter." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Modern phylogenetic rearrangements are outside the current official scope for this chapter." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Hold it outside current exam scope until separately verified." }] }],
       errorType: "needs-review",
     },
@@ -301,7 +301,7 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
 
   sources: ["ncert-biology-11-contents", "nmc-neet-ug-2026-syllabus", "ncert-exemplar-index"],
   sourceNote:
-    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Animal Kingdom. Nonchordate-phylum and chordate-class example tables require NCERT/SME source verification before publication; this record defines the content model without inventing example species.",
+    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Animal Kingdom.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

@@ -55,7 +55,7 @@ export const jeeMathematicsApplicationOfDerivatives: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "Tangents/normals and approximation are not separately named in the current Main Unit 7 wording. Approximation is also not separately named in the Advanced 2026 wording, so it is not promoted here as an explicit current-scope bullet.",
+          text: "Tangents/normals and approximation are not separately named in the current Main Unit 7 wording.",
         },
       ],
     },
@@ -239,7 +239,7 @@ export const jeeMathematicsApplicationOfDerivatives: ChapterContent = {
           "Integration reverses the differentiation process used throughout this chapter.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -264,13 +264,13 @@ export const jeeMathematicsApplicationOfDerivatives: ChapterContent = {
           "Tangents, normals and mean value theorems",
           "Not separately named in the current Main Unit 7 wording.",
           "Explicitly includes tangents and normals, derivatives of order two, Rolle's theorem and Lagrange's mean value theorem.",
-          "Treat as Advanced-explicit; do not present as an explicit Main Unit 7 bullet.",
+          "Listed explicitly only in the JEE Advanced syllabus.",
         ],
         [
           "Approximation",
           "Not separately named in the current Main Unit 7 wording.",
           "Not separately named in the Advanced 2026 wording.",
-          "Do not present approximation as explicit 2026 scope without source support.",
+          "Approximation is not listed explicitly in the 2026 syllabus.",
         ],
       ],
       note: "JEE Main 2026 and JEE Advanced 2026 are independent authorities.",
@@ -509,7 +509,7 @@ export const jeeMathematicsApplicationOfDerivatives: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits"],
   sourceNote:
-    "Rate-of-change, monotonicity, maxima/minima, tangent/normal, Rolle's theorem and Lagrange's mean value theorem conditions must be checked against source before publication. Do not publish counts or trends.",
+    "Check the conditions before you use a result, especially for monotonicity, maxima and minima, Rolle's theorem and Lagrange's mean value theorem.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: derivative-based rate, monotonicity and extremum tests, tangent/normal conditions, Rolle's theorem and Lagrange's mean value theorem hypotheses. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",

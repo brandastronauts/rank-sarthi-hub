@@ -13,7 +13,7 @@ export const neetPhysicsAlternatingCurrent: ChapterContent = {
   "chapter": "NEET Alternating Current: RMS, Reactance, LCR, Resonance and Transformer",
   "slug": "alternating-current",
   "url": "/neet/physics/alternating-current",
-  "canonicalIntent": "Own the AC half of Unit 14, including sinusoidal AC, peak/RMS values, reactance, impedance, series LCR, resonance, AC power, wattless current, AC generator and transformer. Every formula must state sinusoidal steady-state/ideal assumptions where required.",
+  "canonicalIntent": "Learn the AC part of Unit 14: sinusoidal AC, peak and RMS values, reactance, impedance, series LCR, resonance, AC power, wattless current, AC generator and transformer.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@ export const neetPhysicsAlternatingCurrent: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Focused owner of the alternating-current portion of NEET UG 2026 Physics Unit 14",
+    "unit": "Covers the alternating-current portion of NEET UG 2026 Physics Unit 14",
     "topics": [
       "AC is time-varying, not simply \"current that changes\"",
       "RMS with waveform condition",

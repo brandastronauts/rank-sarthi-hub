@@ -191,7 +191,7 @@ export const neetBiologyLocomotionMovement: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "Major synovial forms at NCERT depth are ball-and-socket, hinge, pivot, gliding and saddle joints. Teach the relationship between joint form and permitted movement rather than isolated names." },
+            { text: "Major synovial forms at NCERT depth are ball-and-socket, hinge, pivot, gliding and saddle joints. Learn the relationship between joint form and permitted movement rather than isolated names." },
           ],
         },
       ],
@@ -310,6 +310,6 @@ export const neetBiologyLocomotionMovement: ChapterContent = {
   meta: {
     title: "NEET Locomotion and Movement 2026: Muscle Contraction and Joints",
     description:
-      "Learn NEET UG 2026 movement types, skeletal muscle, sarcomeres, actin-myosin contraction, skeleton and joint classes through source-verified maps.",
+      "Learn NEET UG 2026 movement types, skeletal muscle, sarcomeres, actin-myosin contraction, skeleton and joint classes through maps.",
   },
 };

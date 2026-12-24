@@ -473,7 +473,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
           "Electric current",
           "Electric current, drift velocity, mobility and their relation with current are explicitly listed.",
           "Electric current is explicitly listed.",
-          "Teach conventional current and microscopic carrier motion, but do not claim that every supporting microscopic term is separately named by Advanced.",
+          "Learn conventional current and microscopic carrier motion, but do not claim that every supporting microscopic term is separately named by Advanced.",
         ],
         [
           "Current density",
@@ -485,7 +485,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
           "Ohm's law and characteristics",
           "Ohm's law, resistance and I-V characteristics of Ohmic and non-Ohmic conductors are explicitly listed.",
           "Ohm's law is explicitly listed.",
-          "Teach proportionality conditions, graph interpretation and the difference between V = IR and verified Ohmic behaviour.",
+          "Learn proportionality conditions, graph interpretation and the difference between V = IR and verified Ohmic behaviour.",
         ],
         [
           "Material response",
@@ -497,7 +497,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
           "Resistor networks",
           "Series and parallel combinations of resistors are explicitly listed.",
           "Series and parallel arrangements of resistances are explicitly listed.",
-          "Teach topology and node identity before formulas.",
+          "Learn topology and node identity before formulas.",
         ],
         [
           "Electrical energy and power",
@@ -515,7 +515,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
           "General circuits",
           "Kirchhoff's laws and applications are explicitly listed.",
           "Kirchhoff's laws and simple applications are explicitly listed.",
-          "Teach sign discipline and independent-equation selection.",
+          "Learn sign discipline and independent-equation selection.",
         ],
         [
           "Bridges",
@@ -754,7 +754,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
           "Fresh question that changes the surface detail but preserves the same underlying decision",
         ],
       ],
-      note: "This page does not assert a verified count of Current Electricity questions because no approved paper-level topic-tagging dataset was supplied.",
+      note: "We do not give a count of Current Electricity questions, because we have not published a checked analysis of past papers.",
     },
   ],
 
@@ -1105,7 +1105,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
                 [{ text: "Exact official papers and sessions included" }],
                 [{ text: "Paper-level source links" }],
                 [{ text: "A documented rule for multi-concept circuit questions" }],
-                [{ text: "Topic-tagging and reviewer method" }],
+                [{ text: "How to sort practice questions" }],
                 [{ text: "Counts and denominators" }],
                 [{ text: "Year and session boundaries" }],
                 [{ text: "Handling of cancelled or revised questions" }],
@@ -2073,7 +2073,7 @@ export const jeePhysicsCurrentElectricity: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Concept, formula and circuit explanations are checked against NCERT Class 12 Physics Part I, Chapter 3 and standard SI conventions. No chapter weightage, question frequency or forecast is asserted, and no paper-level topic-tagging dataset has been approved.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Concept, formula and circuit explanations are checked against NCERT Class 12 Physics Part I, Chapter 3 and standard SI conventions. We do not list chapter weightage or predicted questions, because no official source publishes them, and no paper-level topic-tagging dataset has been approved.",
   contributorPolicy: [
     "Author: a physics education writer able to explain carrier-level and network-level models without mixing notation or oversimplifying circuit behaviour.",
     "Academic reviewer: postgraduate qualification in Physics, Electrical Engineering or a closely related discipline, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",

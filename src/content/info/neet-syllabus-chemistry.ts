@@ -11,13 +11,13 @@ export const neetSyllabusChemistry: InfoPageContent = {
   "exam": "NEET (UG)",
   "title": "NEET Chemistry Syllabus 2026: Official 20 Units and Rank Sarthi Route Map",
   "eyebrow": "NEET · Syllabus · Chemistry",
-  "intent": "Provide the official NEET UG 2026 Chemistry unit structure first, then map all 30 frozen Rank Sarthi Chemistry topic routes to current, split/merged, umbrella, historical, or duplicate-intent states. This page is the academic truth controller for Chemistry route labels.",
+  "intent": "See the 20 official NEET UG 2026 Chemistry units and find the matching Rank Sarthi page for each topic.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The official NEET UG 2026 Chemistry syllabus contains 20 units across Physical, Inorganic and Organic Chemistry. Rank Sarthi has 30 Chemistry topic URLs for navigation and learning, but they are not the official 20-unit list. This page marks 13 routes as current official-scope owners, 8 as split/merged current-scope routes, 1 as a contextual umbrella, 7 as historical/not currently listed, and 1 as duplicate-intent review required."
+          "text": "The official NEET UG 2026 Chemistry syllabus contains 20 units across Physical, Inorganic and Organic Chemistry. Rank Sarthi covers them through its own topic pages, so the names do not always match. The table below shows which pages match the current syllabus and which are only background reading."
         }
       ]
     }
@@ -42,7 +42,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The official list is the 20-unit baseline in Section B of this package. Units 1-8 are Physical Chemistry, Units 9-12 are Inorganic Chemistry, Units 13-20 cover Organic Chemistry and practical chemistry. Rank Sarthi should reproduce the official unit wording faithfully enough to preserve scope, while explanations around the list remain original."
+                  "text": "The official syllabus has 20 units. Units 1 to 8 are Physical Chemistry, Units 9 to 12 are Inorganic Chemistry, and Units 13 to 20 cover Organic Chemistry and practical chemistry."
                 }
               ]
             }
@@ -53,17 +53,17 @@ export const neetSyllabusChemistry: InfoPageContent = {
     {
       "kind": "prose",
       "id": "chemistry-syl-p2",
-      "heading": "Route status is not a popularity label",
+      "heading": "The status does not show how popular a topic is",
       "concepts": [
         {
           "id": "chemistry-syl-c2",
-          "title": "Route status is not a popularity label",
+          "title": "The status does not show how popular a topic is",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "CURRENT_OFFICIAL_SCOPE means the route is a suitable owner for a current official unit or topic. PARTIAL_OR_MERGED_SCOPE means the frozen URL owns a focused portion of a broader official unit or uses an editorial/NCERT name different from the official unit heading. HISTORICAL_OR_NOT_CURRENTLY_LISTED means the route remains frozen in architecture but must not inherit current-syllabus language. DUPLICATE_INTENT_REVIEW_REQUIRED means the route has no defensible separate academic intent yet."
+                  "text": "Current Official Scope means the topic is a unit or topic in the current syllabus. Partial Or Merged Scope means the page covers part of a larger official unit, or uses a different name from the official heading. Historical Or Not Currently Listed means the topic is not a separate unit in the current syllabus, so use it for background reading."
                 }
               ]
             }
@@ -74,17 +74,17 @@ export const neetSyllabusChemistry: InfoPageContent = {
     {
       "kind": "prose",
       "id": "chemistry-syl-p3",
-      "heading": "High-risk historical routes",
+      "heading": "Topics no longer listed separately",
       "concepts": [
         {
           "id": "chemistry-syl-c3",
-          "title": "High-risk historical routes",
+          "title": "Topics no longer listed separately",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The following dedicated chapter routes are not official 2026 Chemistry units: Solid State, Surface Chemistry, s-Block Elements, States of Matter, Environmental Chemistry, Chemistry in Everyday Life, and Polymers. Some concepts from an old chapter may still appear inside another current unit or practical chemistry. That does not restore the old chapter as a current official unit."
+                  "text": "The following dedicated chapter pages are not official 2026 Chemistry units: Solid State, Surface Chemistry, s-Block Elements, States of Matter, Environmental Chemistry, Chemistry in Everyday Life, and Polymers. Some concepts from an old chapter may still appear inside another current unit or practical chemistry. That does not restore the old chapter as a current official unit."
                 }
               ]
             }
@@ -105,7 +105,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Unit 7 is split editorially into Redox Reactions and Electrochemistry. Unit 6 is split between the broad Equilibrium owner and the focused Ionic Equilibrium child. Unit 17 is split across Alcohols/Phenols/Ethers, Aldehydes/Ketones and Carboxylic Acids. Unit 18 is represented by Amines but the official unit also includes diazonium salts, so the route must preserve that boundary when C02 authors it."
+                  "text": "On Rank Sarthi, Unit 7 is split into Redox Reactions and Electrochemistry. Unit 6 is split between the Equilibrium and Ionic Equilibrium pages. Unit 17 is split across Alcohols/Phenols/Ethers, Aldehydes/Ketones and Carboxylic Acids."
                 }
               ]
             }
@@ -116,79 +116,79 @@ export const neetSyllabusChemistry: InfoPageContent = {
     {
       "kind": "table",
       "id": "chemistry-route-ownership",
-      "heading": "Route ownership: every registered Chemistry route",
+      "heading": "All Chemistry topics and their syllabus units",
       "columns": [
-        "Route (under /neet/chemistry/)",
+        "Page",
         "Status",
         "Official 2026 relationship",
-        "Ownership boundary"
+        "What it covers"
       ],
       "rows": [
         [
           "organic-​chemistry",
           "Contextual Umbrella",
           "Units 13-19",
-          "Editorial umbrella over current Organic Chemistry units; C02 owns focused organic routes."
+          "Overview of the current Organic Chemistry units."
         ],
         [
           "chemical-​bonding",
           "Current Official Scope",
           "Unit 3",
-          "Own the full Chemical Bonding and Molecular Structure unit despite shorter route label."
+          "Covers the full Chemical Bonding and Molecular Structure unit despite shorter route label."
         ],
         [
           "thermodynamics",
           "Current Official Scope",
           "Unit 4",
-          "Own Chemical Thermodynamics."
+          "Covers Chemical Thermodynamics."
         ],
         [
           "equilibrium",
           "Current Official Scope",
           "Unit 6",
-          "Broad owner for physical and chemical equilibrium plus the relationship to ionic equilibrium."
+          "Main page for physical and chemical equilibrium plus the relationship to ionic equilibrium."
         ],
         [
           "atomic-​structure",
           "Current Official Scope",
           "Unit 2",
-          "Canonical content owner for official Atomic Structure."
+          "Main page for this topic for official Atomic Structure."
         ],
         [
           "chemical-​kinetics",
           "Current Official Scope",
           "Unit 8",
-          "Own Chemical Kinetics."
+          "Covers Chemical Kinetics."
         ],
         [
           "electrochemistry",
           "Partial Or Merged Scope",
           "Unit 7",
-          "Focused split of Redox Reactions and Electrochemistry; owns electrochemical portion only."
+          "Topic page from Redox Reactions and Electrochemistry; covers electrochemical portion only."
         ],
         [
           "coordination-​compounds",
           "Current Official Scope",
           "Unit 12",
-          "Own Co-ordination Compounds."
+          "Covers Co-ordination Compounds."
         ],
         [
           "p-​block-​elements",
           "Current Official Scope",
           "Unit 10",
-          "Own the current general Group 13-18 trends scope, not encyclopaedic compound chemistry."
+          "Covers the current general Group 13-18 trends scope, not encyclopaedic compound chemistry."
         ],
         [
           "d-​and-​f-​block-​elements",
           "Current Official Scope",
           "Unit 11",
-          "Own first-row transition trends, K2Cr2O7, KMnO4, lanthanoids and actinoids at current depth."
+          "Covers first-row transition trends, K2Cr2O7, KMnO4, lanthanoids and actinoids at current depth."
         ],
         [
           "hydrocarbons",
           "Current Official Scope",
           "Unit 15",
-          "Current official Organic Chemistry unit; C02 content owner."
+          "Current official Organic Chemistry unit."
         ],
         [
           "haloalkanes-​haloarenes",
@@ -200,31 +200,31 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "alcohols-​phenols-​ethers",
           "Partial Or Merged Scope",
           "Unit 17",
-          "Focused split of Organic Compounds Containing Oxygen."
+          "Topic page from Organic Compounds Containing Oxygen."
         ],
         [
           "aldehydes-​ketones",
           "Partial Or Merged Scope",
           "Unit 17",
-          "Focused split of Organic Compounds Containing Oxygen."
+          "Topic page from Organic Compounds Containing Oxygen."
         ],
         [
           "carboxylic-​acids",
           "Partial Or Merged Scope",
           "Unit 17",
-          "Focused split of Organic Compounds Containing Oxygen."
+          "Topic page from Organic Compounds Containing Oxygen."
         ],
         [
           "amines",
           "Partial Or Merged Scope",
           "Unit 18",
-          "Focused route within Organic Compounds Containing Nitrogen; unit also includes diazonium salts."
+          "Topic page within Organic Compounds Containing Nitrogen; unit also includes diazonium salts."
         ],
         [
           "biomolecules",
           "Current Official Scope",
           "Unit 19",
-          "Own Biomolecules; C02 content owner."
+          "Covers Biomolecules."
         ],
         [
           "polymers",
@@ -236,7 +236,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "solutions",
           "Current Official Scope",
           "Unit 5",
-          "Own Solutions."
+          "Covers Solutions."
         ],
         [
           "solid-​state",
@@ -254,7 +254,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "redox-​reactions",
           "Partial Or Merged Scope",
           "Unit 7",
-          "Focused split of Redox Reactions and Electrochemistry; owns oxidation/reduction and balancing."
+          "Topic page from Redox Reactions and Electrochemistry; covers oxidation/reduction and balancing."
         ],
         [
           "s-​block-​elements",
@@ -278,7 +278,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "some-​basic-​concepts",
           "Current Official Scope",
           "Unit 1",
-          "Own Some Basic Concepts in Chemistry."
+          "Covers Some Basic Concepts in Chemistry."
         ],
         [
           "ionic-​equilibrium",
@@ -300,9 +300,9 @@ export const neetSyllabusChemistry: InfoPageContent = {
         ],
         [
           "structure-​of-​atom",
-          "Duplicate Intent Review Required",
+          "See Atomic Structure",
           "Overlaps Unit 2",
-          "Frozen architecture supplies no distinct intent from Atomic Structure. No second near-identical article is authored."
+          "See Atomic Structure."
         ]
       ],
       "note": "Statuses are editorial classifications against the official 2026 syllabus, not replacements for official wording."
@@ -329,7 +329,7 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Rank Sarthi has 30 frozen topic routes for navigation; the official syllabus has 20 units."
+              "text": "No. Rank Sarthi has 30 topic pages, and the official syllabus has 20 units."
             }
           ]
         }
@@ -342,14 +342,14 @@ export const neetSyllabusChemistry: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. The frozen route is preserved but the dedicated unit is not listed in the official 2026 Chemistry syllabus."
+              "text": "No. The page is preserved but the dedicated unit is not listed in the official 2026 Chemistry syllabus."
             }
           ]
         }
       ]
     },
     {
-      "question": "Why are Redox Reactions and Electrochemistry separate routes?",
+      "question": "Why are Redox Reactions and Electrochemistry separate pages?",
       "answer": [
         {
           "type": "paragraph",
@@ -378,10 +378,10 @@ export const neetSyllabusChemistry: InfoPageContent = {
   ],
   "lastVerified": "10 September 2026",
   "seo": {
-    "title": "NEET Chemistry Syllabus 2026: 20 Official Units & Route Map | Rank Sarthi",
-    "description": "View the official 20-unit NEET UG 2026 Chemistry syllabus and see how all 30 Rank Sarthi Chemistry routes map to current, split, historical or duplicate-intent states.",
-    "ogTitle": "NEET Chemistry Syllabus 2026: 20 Official Units & Route Map | Rank Sarthi",
-    "ogDescription": "View the official 20-unit NEET UG 2026 Chemistry syllabus and see how all 30 Rank Sarthi Chemistry routes map to current, split, historical or duplicate-intent states.",
+    "title": "NEET Chemistry Syllabus 2026: 20 Official Units & Topics | Rank Sarthi",
+    "description": "View the official 20-unit NEET UG 2026 Chemistry syllabus and find the matching Rank Sarthi page for each topic.",
+    "ogTitle": "NEET Chemistry Syllabus 2026: 20 Official Units & Topics | Rank Sarthi",
+    "ogDescription": "View the official 20-unit NEET UG 2026 Chemistry syllabus and find the matching Rank Sarthi page for each topic.",
     "ogType": "website"
   }
 };

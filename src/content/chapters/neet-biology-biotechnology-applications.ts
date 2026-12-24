@@ -214,7 +214,7 @@ export const neetBiologyBiotechnologyApplications: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "Current NCERT discusses molecular diagnosis using techniques such as PCR and ELISA, but the verified NEET UG 2026 Unit 9 list does not explicitly name molecular diagnosis. It may appear only as NCERT supporting context and is not promoted as a separate current-core section here." },
+            { text: "Current NCERT discusses molecular diagnosis using techniques such as PCR and ELISA, but the verified NEET UG 2026 Unit 9 list does not explicitly name molecular diagnosis." },
           ],
         },
       ],
@@ -226,8 +226,8 @@ export const neetBiologyBiotechnologyApplications: ChapterContent = {
       id: "application-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Application dataset: principle, example and boundary",
-      columns: ["Application", "Biological principle", "NCERT example / current owner", "Safety/context boundary"],
+      heading: "Application table: principle, example and boundary",
+      columns: ["Application", "Biological principle", "NCERT example / where to study it", "Safety/context boundary"],
       rows: [
         ["Recombinant insulin", "Recombinant gene expression in microbial host", "Human insulin chains expressed in E. coli", "No diabetes treatment guidance"],
         ["Vaccine production", "Recombinant biological production", "Official current topic", "No individual vaccine advice"],
@@ -298,7 +298,7 @@ export const neetBiologyBiotechnologyApplications: ChapterContent = {
       label: "Biotechnology",
       url: "/neet/biology/biotechnology",
       relation: "up",
-      description: "Owns the recombinant-DNA tools and process pipeline applied on this page.",
+      description: "Covers the recombinant-DNA tools and process pipeline applied on this page.",
     },
     {
       label: "Molecular Basis of Inheritance",
@@ -340,7 +340,7 @@ export const neetBiologyBiotechnologyApplications: ChapterContent = {
     },
     {
       question: "Is molecular diagnosis an explicit NEET UG 2026 Unit 9 bullet?",
-      answer: [{ type: "paragraph", children: [{ text: "It is NCERT context but is not separately named in the verified current Unit 9 wording, so this page does not promote it as a standalone current-core topic." }] }],
+      answer: [{ type: "paragraph", children: [{ text: "It is NCERT context but is not separately named in the current Unit 9 wording, so this page does not promote it as a standalone current-core topic." }] }],
     },
   ],
 

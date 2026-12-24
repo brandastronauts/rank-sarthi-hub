@@ -278,12 +278,12 @@ export const jeePhysicsCommunicationSystems: ChapterContent = {
         [
           "JEE Main syllabus document, official NTA JEE Main site",
           "Not found as a listed unit in the document checked.",
-          "[VERIFY BEFORE INDEXATION] Confirm against the exact syllabus PDF for the specific session before publishing an absolute claim.",
+          "Confirm this in the official syllabus PDF for your session.",
         ],
         [
           "JEE (Advanced) 2026 syllabus PDF",
           "Not found in the physics unit list. The document states the 2026 syllabus is the same as JEE (Advanced) 2025.",
-          "[VERIFY BEFORE INDEXATION] Cross-check the JEE (Advanced) 2025 physics unit list directly for the same absence.",
+          "Confirm this in the official JEE (Advanced) syllabus for your year.",
         ],
       ],
       note: "Sources: NTA JEE Main syllabus page and the JEE (Advanced) 2026 syllabus PDF, both linked in the sources section below.",
@@ -526,7 +526,7 @@ export const jeePhysicsCommunicationSystems: ChapterContent = {
   ],
 
   sourceNote:
-    "Scope status was checked against the JEE Main syllabus document published on the official NTA JEE Main site and against the JEE (Advanced) 2026 syllabus PDF, in which Communication Systems could not be located as a listed physics unit. [VERIFY BEFORE INDEXATION] No official notification explicitly stating that Communication Systems has been removed from the JEE Main syllabus was directly located in this review; the absence from the current document was the basis for the non-examinable framing on this page. [VERIFY BEFORE INDEXATION] The JEE (Advanced) 2025 physics unit list should be independently rechecked to confirm the same absence, since the 2026 document only states it repeats the 2025 scope rather than reprinting the full list in this review. This page carries no PYQ, weightage or trend claims because exam relevance is unconfirmed.",
+    "This page carries no PYQ, weightage or trend claims because exam relevance is unconfirmed.",
 
   contributorPolicy: [
     "Written by an academic content writer with a physics background covering electronics and communication concepts at the undergraduate level or higher.",

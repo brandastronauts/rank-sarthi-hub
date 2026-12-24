@@ -223,7 +223,7 @@ export const jeeMathematicsDifferentiation: ChapterContent = {
           "Application of Derivatives uses differentiation results for monotonicity, extrema and rates; Integration reverses the differentiation process.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -501,7 +501,7 @@ export const jeeMathematicsDifferentiation: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits", "ncert-math-exemplar-12-inverse-trig"],
   sourceNote:
-    "Standard derivative domains, chain/quotient conditions, inverse-trig derivatives, the differentiability-continuity implication and implicit differentiation must be checked against source before publication. Do not publish counts or trends.",
+    "Check the domain and conditions for standard derivatives, the chain and quotient rules, inverse trigonometric derivatives and implicit differentiation.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: derivative definition, all standard derivative domains, chain/quotient conditions, inverse-trig derivatives, differentiability-continuity implication and implicit differentiation. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",

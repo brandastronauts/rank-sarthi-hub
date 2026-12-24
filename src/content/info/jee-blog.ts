@@ -171,7 +171,7 @@ export const jeeBlog: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "Destinations are resolved against the frozen Rank Sarthi route registry; blocked and planned routes are omitted automatically.",
+  "sourceNote": "Each link opens a page that is live now.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

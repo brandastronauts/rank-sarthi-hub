@@ -129,7 +129,7 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
     "upsc-nda-i-2026-qp-mathematics",
     "upsc-nda-i-2026-qp-gat"
   ],
-  "sourceNote": "This child route reads the shared NDA question-paper registry filtered to NDA-I-2026. No second inventory is maintained.",
+  "sourceNote": "This page lists only the NDA I 2026 papers.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",
@@ -138,9 +138,9 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA I 2026 Question Papers - Official UPSC PDFs | Rank Sarthi",
-    "description": "Open the official UPSC NDA I 2026 Mathematics and General Ability Test question papers, with source ownership visible on every row.",
+    "description": "Open the official UPSC NDA I 2026 Mathematics and General Ability Test question papers.",
     "ogTitle": "NDA I 2026 Question Papers - Official UPSC PDFs",
-    "ogDescription": "Open the official UPSC NDA I 2026 Mathematics and General Ability Test question papers, with source ownership visible on every row.",
+    "ogDescription": "Open the official UPSC NDA I 2026 Mathematics and General Ability Test question papers.",
     "ogType": "article"
   }
 };

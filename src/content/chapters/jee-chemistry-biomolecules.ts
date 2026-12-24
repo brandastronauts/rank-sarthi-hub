@@ -201,7 +201,7 @@ export const jeeChemistryBiomolecules: ChapterContent = {
     },
     {
       id: "evidence-boundary",
-      title: "6. Hold the evidence boundary against biological or nutritional drift",
+      title: "6. Keep to the chemistry of biomolecules",
       keyIdea: "Do not add nutrition claims, disease advice, or detailed molecular biology simply because it is scientifically related.",
       body: [
         {
@@ -244,7 +244,7 @@ export const jeeChemistryBiomolecules: ChapterContent = {
           "Chemistry in Everyday Life applies functional-group knowledge further, and Polymers is a related but separate Advanced-only large-molecule topic.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -434,7 +434,7 @@ export const jeeChemistryBiomolecules: ChapterContent = {
     {
       id: "nutrition-drift",
       mistake: "Turning this chapter into a nutrition or medical article.",
-      why: [{ type: "paragraph", children: [{ text: "This is a Chemistry page; nutrition and health guidance are outside its evidence boundary." }] }],
+      why: [{ type: "paragraph", children: [{ text: "This is a Chemistry page. It does not give nutrition or health advice." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Keep every explanation anchored to chemical structure, linkage, and syllabus-listed transformation." }] }],
       errorType: "decision-error",
     },

@@ -13,13 +13,13 @@ export const neetChemistryEquilibrium: ChapterContent = {
   "chapter": "Equilibrium for NEET: Kc, Kp, Reaction Quotient and Le Chatelier Principle",
   "slug": "equilibrium",
   "url": "/neet/chemistry/equilibrium",
-  "canonicalIntent": "Own the complete official Unit 6 architecture: physical and chemical equilibrium, law-of-mass-action expressions, Kc/Kp relationships, reaction quotient, Gibbs relationship, Le Chatelier principle and the bridge to the focused Ionic Equilibrium child route.",
+  "canonicalIntent": "Learn Unit 6: physical and chemical equilibrium, law of mass action, Kc and Kp, reaction quotient, Gibbs relationship and Le Chatelier principle, before you move to Ionic Equilibrium.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Equilibrium is dynamic: forward and reverse processes continue while macroscopic composition remains constant under fixed conditions. Write the balanced reaction first, construct the appropriate equilibrium expression, compare Q with K to infer direction, and use Le Chatelier reasoning only after identifying which variable is externally changed. Ionic Equilibrium is part of this official unit but its detailed pH/buffer/Ksp calculations live on the focused child page."
+          "text": "Equilibrium is dynamic: forward and reverse processes continue while macroscopic composition remains constant under fixed conditions. Write the balanced reaction first, construct the appropriate equilibrium expression, compare Q with K to infer direction, and use Le Chatelier reasoning only after identifying which variable is externally changed. Ionic Equilibrium is part of this official unit but its detailed pH/buffer/Ksp calculations live on the topic page."
         }
       ]
     },

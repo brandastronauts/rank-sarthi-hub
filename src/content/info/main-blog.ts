@@ -161,7 +161,7 @@ export const mainBlog: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "Destinations resolve against the frozen Rank Sarthi route registry, so planned and blocked routes never appear as links.",
+  "sourceNote": "Each link opens a page that is live now.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

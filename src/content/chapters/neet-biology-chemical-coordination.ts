@@ -263,14 +263,14 @@ export const neetBiologyChemicalCoordination: ChapterContent = {
         ["Pancreatic alpha", "Glucagon", "Raises blood glucose availability", "Opposite insulin direction"],
         ["Pancreatic beta", "Insulin", "Lowers elevated blood glucose", "No diabetes treatment"],
         ["Testis", "Androgens/testosterone", "Male reproductive/secondary-sex-character relationships", "Gonadal endocrine role"],
-        ["Ovary", "Estrogens, progesterone", "Female reproductive/uterine relationships", "Deeper reproduction owned elsewhere"],
+        ["Ovary", "Estrogens, progesterone", "Female reproductive/uterine relationships", "Reproduction is covered in detail on its own page"],
       ],
     },
     {
       id: "disorder-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Listed disorder dataset",
+      heading: "Listed disorder table",
       columns: ["Disorder", "NCERT-level endocrine relationship", "Safety boundary"],
       rows: [
         ["Pituitary dwarfism", "Childhood GH hyposecretion", "No personal growth assessment"],

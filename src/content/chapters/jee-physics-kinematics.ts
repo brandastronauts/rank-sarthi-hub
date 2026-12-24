@@ -251,7 +251,7 @@ export const jeePhysicsKinematics: ChapterContent = {
           "Laws of Motion adds force as the cause of acceleration, and Rotational Motion extends the same graph and component logic to angular quantities.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -1536,7 +1536,7 @@ export const jeePhysicsKinematics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in mechanics foundations, motion graphs and vectors.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Kinematics teaching and solution-review experience, covering reference frames, graph calculus, constant-acceleration conditions, projectiles, relative motion and circular kinematics.",

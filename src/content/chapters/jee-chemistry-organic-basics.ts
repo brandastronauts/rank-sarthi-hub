@@ -244,7 +244,7 @@ export const jeeChemistryOrganicBasics: ChapterContent = {
           "Hydrocarbons and Haloalkanes and Haloarenes apply this reasoning to compound-specific preparations, mechanisms and products.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -320,7 +320,7 @@ export const jeeChemistryOrganicBasics: ChapterContent = {
         ["Nucleophile or electrophile", "Identify the donated or accepted electron pair", "Charge alone does not define all cases"],
         ["Bond cleavage", "Decide where the bonding pair goes", "Homolysis or heterolysis?"],
         ["Isomer count", "Fix molecular formula and connectivity first", "Structural, geometrical, or stereochemical relation?"],
-        ["Product question", "Route to the owned reaction chapter", "Reagent and conditions must be visible"],
+        ["Product question", "Go to the matching reaction chapter", "Reagent and conditions must be visible"],
       ],
     },
     {
@@ -430,7 +430,7 @@ export const jeeChemistryOrganicBasics: ChapterContent = {
       id: "product-without-reagent",
       mistake: "Predicting a reaction product without a stated reagent or condition.",
       why: [{ type: "paragraph", children: [{ text: "Product and pathway selection require the reagent, solvent, temperature and substrate to be known." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route the question to the owned reaction chapter once reagent and conditions are visible." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Take the question to the matching reaction chapter once reagent and conditions are visible." }] }],
       errorType: "needs-review",
     },
   ],

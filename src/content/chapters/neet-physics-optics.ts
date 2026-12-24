@@ -13,13 +13,13 @@ export const neetPhysicsOptics: ChapterContent = {
   "chapter": "NEET Optics: Ray and Wave Optics Learning Map",
   "slug": "optics",
   "url": "/neet/physics/optics",
-  "canonicalIntent": "Own Unit 16 as a current official umbrella while preventing cannibalisation between /ray-optics and /wave-optics. This page compares the models, routes the learner to the correct child and shows only summary-level equations.",
+  "canonicalIntent": "See how Unit 16 is organised, compare ray and wave models, and choose Ray Optics or Wave Optics for the question.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Optics is official NEET UG 2026 Unit 16 and contains both geometrical/ray optics and wave optics. Rank Sarthi uses this route as the unit-level map: Ray Optics owns mirrors, refraction, lenses, TIR, prism and optical instruments; Wave Optics owns Huygens, interference, YDSE, diffraction and polarisation."
+          "text": "Optics is official NEET UG 2026 Unit 16 and contains both geometrical/ray optics and wave optics. Rank Sarthi uses this page as the unit-level map: Ray Optics covers mirrors, refraction, lenses, TIR, prism and optical instruments; Wave Optics covers Huygens, interference, YDSE, diffraction and polarisation."
         }
       ]
     },
@@ -56,7 +56,7 @@ export const neetPhysicsOptics: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Exact Unit 16 owner at umbrella/navigation level",
+    "unit": "Overview of Unit 16",
     "topics": [
       "Model selection is the information gain",
       "Ray branch",
@@ -75,7 +75,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The umbrella should answer one question quickly: \"Which optics model should I use?\""
+              "text": "This overview answers one question quickly: \"Which optics model should I use?\""
             }
           ]
         },
@@ -97,7 +97,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The ray branch includes reflection from spherical mirrors, refraction at plane/spherical surfaces, lens formula/lens maker, TIR, magnification, power/combination of lenses, prism and microscope/telescope. The child route owns signs and derivations."
+              "text": "The ray branch includes reflection from spherical mirrors, refraction at plane/spherical surfaces, lens formula/lens maker, TIR, magnification, power/combination of lenses, prism and microscope/telescope. The topic page covers signs and derivations."
             }
           ]
         }
@@ -111,7 +111,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The wave branch includes Huygens principle, reflection/refraction through Huygens reasoning, interference, YDSE/fringe width, coherent sources, single-slit diffraction/central maximum and polarisation/Brewster law. The child route owns approximation conditions."
+              "text": "The wave branch includes Huygens principle, reflection/refraction through Huygens reasoning, interference, YDSE/fringe width, coherent sources, single-slit diffraction/central maximum and polarisation/Brewster law. The topic page covers approximation conditions."
             }
           ]
         }
@@ -139,7 +139,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "This umbrella should not reproduce every formula/example from both children. A concise comparison plus a concept graph and route selector is the correct information architecture."
+              "text": "Use this overview to choose the right model, then open Ray Optics or Wave Optics for formulas and examples."
             }
           ]
         }
@@ -160,7 +160,7 @@ export const neetPhysicsOptics: ChapterContent = {
             ],
             [
               {
-                "text": "Unit 16 ownership graph showing Optics umbrella -> Ray Optics + Wave Optics."
+                "text": "Unit 16 is covered in two parts: Ray Optics and Wave Optics."
               }
             ],
             [
@@ -207,8 +207,8 @@ export const neetPhysicsOptics: ChapterContent = {
       "expression": "n = c/v",
       "meaning": "Refractive index",
       "variables": [],
-      "useWhen": "Shared ray-optics foundation; child owns detailed refraction.",
-      "accessibleText": "Refractive index: n = c/v. Shared ray-optics foundation; child owns detailed refraction."
+      "useWhen": "Shared ray-optics foundation; see the topic page for detailed refraction.",
+      "accessibleText": "Refractive index: n = c/v. Shared ray-optics foundation; see the topic page for detailed refraction."
     },
     {
       "id": "optics-f2",
@@ -223,8 +223,8 @@ export const neetPhysicsOptics: ChapterContent = {
       "expression": "beta = lambda D/d",
       "meaning": "YDSE fringe width",
       "variables": [],
-      "useWhen": "Summary only; Wave Optics owns small-angle/far-screen conditions.",
-      "accessibleText": "YDSE fringe width: beta = lambda D/d. Summary only; Wave Optics owns small-angle/far-screen conditions."
+      "useWhen": "Summary only; Wave Optics covers small-angle/far-screen conditions.",
+      "accessibleText": "YDSE fringe width: beta = lambda D/d. Summary only; Wave Optics covers small-angle/far-screen conditions."
     },
     {
       "id": "optics-f4",
@@ -279,7 +279,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Route to geometrical optics."
+              "text": "Go to geometrical optics."
             }
           ]
         }
@@ -304,7 +304,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Replace with comparison/route map."
+              "text": "Replace with comparison/topic map."
             }
           ]
         }
@@ -370,7 +370,7 @@ export const neetPhysicsOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Reasoning/calculation: a ray-only image-construction model cannot explain the spreading pattern; route to single-slit diffraction."
+              "text": "Reasoning/calculation: a ray-only image-construction model cannot explain the spreading pattern; go to single-slit diffraction."
             }
           ]
         },

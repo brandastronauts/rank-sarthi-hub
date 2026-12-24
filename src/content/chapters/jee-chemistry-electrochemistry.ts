@@ -108,7 +108,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Write oxidation and reduction half-reactions and balance the number of electrons transferred before mapping anode, cathode, electron path, ionic path and salt bridge or separator role. Redox Reactions owns oxidation-number balancing itself; this chapter owns its electrical measurement and conversion context.",
+              text: "Write oxidation and reduction half-reactions and balance the number of electrons transferred before mapping anode, cathode, electron path, ionic path and salt bridge or separator role. Redox Reactions covers oxidation-number balancing itself; this chapter covers its electrical measurement and conversion context.",
             },
           ],
         },
@@ -153,7 +153,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Electrical work performed by a reversible cell links to the reaction Gibbs-energy change through the electron number and Faraday constant. Thermodynamics owns the general Gibbs criteria; Electrochemistry owns its electrical measurement.",
+              text: "Electrical work performed by a reversible cell links to the reaction Gibbs-energy change through the electron number and Faraday constant. Thermodynamics covers the general Gibbs criteria; Electrochemistry covers its electrical measurement.",
             },
           ],
         },
@@ -218,7 +218,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
           "d- and f-Block Elements and Chemical Kinetics extend redox and rate reasoning into further contexts.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -232,7 +232,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
         [
           "Redox and conduction basics",
           "Oxidation-reduction concepts, oxidation numbers and balancing; metallic and electrolytic conduction are explicitly listed.",
-          "Electrochemical cells and reactions are explicitly listed; balancing itself is owned by Redox Reactions.",
+          "Electrochemical cells and reactions are explicitly listed; balancing itself is covered in Redox Reactions.",
           "Confirm the balanced reaction and electron count before any cell or potential calculation.",
         ],
         [
@@ -251,7 +251,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
           "Devices and corrosion",
           "Dry cell, lead accumulator and fuel cells are explicitly listed.",
           "Primary and secondary batteries, fuel cells and corrosion are explicitly listed.",
-          "Treat every device or corrosion claim as needing exact chemistry and operating context before publication.",
+          "For any cell or corrosion question, write the exact reactions and conditions first.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, both linked in the sources section below.",
@@ -507,19 +507,19 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
       label: "Redox Reactions",
       url: "/jee/chemistry/redox-reactions",
       relation: "prerequisite",
-      description: "Owns oxidation-number balancing used to write the half-reactions for any cell.",
+      description: "Covers oxidation-number balancing used to write the half-reactions for any cell.",
     },
     {
       label: "Equilibrium",
       url: "/jee/chemistry/equilibrium",
       relation: "prerequisite",
-      description: "Owns Q and K, used inside the Nernst equation.",
+      description: "Covers Q and K, used inside the Nernst equation.",
     },
     {
       label: "Chemical Thermodynamics",
       url: "/jee/chemistry/thermodynamics",
       relation: "related",
-      description: "Owns the general Gibbs-energy criteria that this chapter converts into electrical measurement.",
+      description: "Covers the general Gibbs-energy criteria that this chapter converts into electrical measurement.",
     },
     {
       label: "Solutions",
@@ -617,7 +617,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
     "jee-advanced-paper-archive",
   ],
   sourceNote:
-    "Evidence boundary: syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents; the reasoning and relation set follows NCERT Electrochemistry. Redox balancing itself belongs to Redox Reactions, Q and K belong to Equilibrium, and general Gibbs criteria belong to Chemical Thermodynamics; this page owns only their electrical measurement and conversion context. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents; the reasoning and relation set follows NCERT Electrochemistry. Redox balancing itself belongs to Redox Reactions, Q and K belong to Equilibrium, and general Gibbs criteria belong to Chemical Thermodynamics; this page covers only their electrical measurement and conversion context. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physical Chemistry educator experienced in electrochemical cells and ionic conductance.",
     "Academic reviewer: postgraduate qualification in Chemistry, preferably Physical or Analytical Chemistry, Electrochemistry, or Chemical Engineering, with documented expertise.",

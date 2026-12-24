@@ -284,7 +284,7 @@ export const jeeMathematicsMatricesDeterminants: ChapterContent = {
           "Vectors and 3D Geometry extend array-based and determinant-based reasoning further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -523,7 +523,7 @@ export const jeeMathematicsMatricesDeterminants: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims. Keep the triangle-area application, elementary transformations and special matrix types labelled with the correct paper-specific scope. Do not publish counts or trends.",
+    "Check the official JEE Main and JEE Advanced syllabus. The triangle-area application, elementary transformations and special matrix types are listed differently in the two exams.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: linear algebra foundations, determinants and JEE Mathematics. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",

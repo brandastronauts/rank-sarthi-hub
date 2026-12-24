@@ -13,7 +13,7 @@ export const neetChemistryHydrocarbons: ChapterContent = {
   "chapter": "NEET Hydrocarbons: Alkanes, Alkenes, Alkynes and Aromatic Hydrocarbons",
   "slug": "hydrocarbons",
   "url": "/neet/chemistry/hydrocarbons",
-  "canonicalIntent": "Own verified Unit 15 hydrocarbon scope with preparation, properties and reaction logic at NEET depth.",
+  "canonicalIntent": "Learn the hydrocarbons in Unit 15: preparation, properties and reactions at NEET depth.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -225,7 +225,7 @@ export const neetChemistryHydrocarbons: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Polymerisation is explicitly named in Unit 15, but this does not make the separate /polymers route a current standalone syllabus unit."
+              "text": "Polymerisation is named in Unit 15, but Polymers is not a separate unit in the current syllabus."
             }
           ]
         }
@@ -239,7 +239,7 @@ export const neetChemistryHydrocarbons: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach terminal-alkyne acidity as a relative property related to hybridisation, at NEET depth. Cover addition of H2, X2, H2O and HX only with correct conditions. For hydration, avoid presenting a single generic product without specifying substrate/conditions because enol formation and tautomerisation determine the observed carbonyl product."
+              "text": "Learn terminal-alkyne acidity as a relative property related to hybridisation, at NEET depth. Cover addition of H2, X2, H2O and HX only with correct conditions. For hydration, avoid presenting a single generic product without specifying substrate/conditions because enol formation and tautomerisation determine the observed carbonyl product."
             }
           ]
         },
@@ -449,7 +449,7 @@ export const neetChemistryHydrocarbons: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Check resonance/inductive rationale with SME."
+              "text": "Compare the resonance and inductive effects before you decide."
             }
           ]
         }
@@ -519,7 +519,7 @@ export const neetChemistryHydrocarbons: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

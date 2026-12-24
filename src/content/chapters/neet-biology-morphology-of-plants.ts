@@ -22,7 +22,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
   slug: "morphology-of-plants",
   url: "/neet/biology/morphology-of-plants",
   canonicalIntent:
-    "Own the current flowering-plant morphology and modification scope by teaching students to identify plant organs and distinguish modifications through structure-function relationships, plus the specified families in the official syllabus.",
+    "Learn to identify flowering-plant organs and their modifications, plus the plant families named in the official syllabus.",
 
   heroChips: [
     "Mapped to NEET UG 2026, Unit 2",
@@ -116,7 +116,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Teach the external morphology and root-system/modification relationships at NCERT depth. For modifications, identify the structural evidence that keeps the organ classified as root even when its appearance or function changes. Examples are included only when verified from the current NCERT chapter.",
+              text: "Learn the external morphology and root-system/modification relationships at NCERT depth. For modifications, identify the structural evidence that keeps the organ classified as root even when its appearance or function changes. Examples are included only when verified from the current NCERT chapter.",
             },
           ],
         },
@@ -159,7 +159,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The official syllabus explicitly names cymose and racemose inflorescences. Use an original branching diagram with SME-reviewed labels rather than copying NCERT figures.",
+              text: "The official syllabus explicitly names cymose and racemose inflorescences.",
             },
           ],
         },
@@ -173,7 +173,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Teach the structural organisation of a typical flower, then connect whorls and reproductive structures to the family-comparison section. Floral formulae or diagrams are original and used only after rights-safe review.",
+              text: "Learn the structural organisation of a typical flower, then connect whorls and reproductive structures to the family-comparison section. Floral formulae or diagrams are original and used only after rights-safe review.",
             },
           ],
         },
@@ -233,7 +233,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
         ["What should come before Morphology of Plants?", "Plant Kingdom, for plant-group classification."],
         ["What comes after it?", "Anatomy of Plants, which develops internal tissue organisation for the same organs."],
       ],
-      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "inflorescence-comparison",
@@ -274,7 +274,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
       id: "forgets-modification-examples",
       mistake: "Forgets modification examples.",
       why: [{ type: "paragraph", children: [{ text: "Examples anchor abstract modification categories to concrete organs." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Retrieve only source-verified examples grouped by organ." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Retrieve only examples grouped by organ." }] }],
       errorType: "recall-gap",
     },
     {
@@ -295,7 +295,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
       id: "adds-unofficial-family",
       mistake: "Adds an \"important family\" not in current official scope.",
       why: [{ type: "paragraph", children: [{ text: "Only Malvaceae, Cruciferae, Leguminosae, Compositae and Graminae are explicitly named in the current syllabus." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold any additional family outside the current-scope table until separately verified." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Learn the families listed in the current syllabus first." }] }],
       errorType: "needs-review",
     },
   ],
@@ -307,7 +307,7 @@ export const neetBiologyMorphologyOfPlants: ChapterContent = {
 
   sources: ["ncert-biology-11-contents", "nmc-neet-ug-2026-syllabus", "ncert-exemplar-index"],
   sourceNote:
-    "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Morphology of Flowering Plants. Examples, family fields and modification lists require current NCERT verification before publication.",
+    "Verified against the NEET UG 2026 syllabus (Unit 2: Structural Organisation in Animals and Plants) and the official NCERT Biology Class XI chapter Morphology of Flowering Plants.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

@@ -42,7 +42,7 @@ export const ndaMathematicsCalculus: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Owned by the "
+                  "text": "Covers the "
                 },
                 {
                   "text": "Differential Calculus",
@@ -56,7 +56,7 @@ export const ndaMathematicsCalculus: InfoPageContent = {
                   "code": true
                 },
                 {
-                  "text": ", and differential equations are owned by "
+                  "text": ", and differential equations are covered in "
                 },
                 {
                   "text": "/nda/mathematics/differential-equations",

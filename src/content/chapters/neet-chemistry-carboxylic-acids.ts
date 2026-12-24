@@ -13,13 +13,13 @@ export const neetChemistryCarboxylicAcids: ChapterContent = {
   "chapter": "NEET Carboxylic Acids: Acidity and Factors Affecting Acid Strength",
   "slug": "carboxylic-acids",
   "url": "/neet/chemistry/carboxylic-acids",
-  "canonicalIntent": "Own the carboxylic-acid segment of Unit 17, especially acidic strength and substituent effects, without inventing a larger reaction syllabus than the official wording.",
+  "canonicalIntent": "Learn the carboxylic acids part of Unit 17, especially acidic strength and the effect of substituents.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "For the 2026 syllabus, the explicitly named carboxylic-acid focus inside Unit 17 is acidic strength and the factors affecting it. This page should build that reasoning from conjugate-base stability and electronic effects, while keeping only the preparation/properties context needed for a coherent current-scope lesson."
+          "text": "For the 2026 syllabus, the explicitly named carboxylic-acid focus inside Unit 17 is acidic strength and the factors affecting it. This page builds that reasoning from conjugate-base stability and electronic effects, while keeping only the preparation/properties context needed for a coherent current-scope lesson."
         }
       ]
     },
@@ -195,7 +195,7 @@ export const neetChemistryCarboxylicAcids: ChapterContent = {
             ],
             [
               {
-                "text": "Any additional preparation/reaction equation must be checked against the current NCERT-visible scope before publication."
+                "text": "For other preparations and reactions, follow the current NCERT chapter."
               }
             ]
           ]
@@ -311,7 +311,7 @@ export const neetChemistryCarboxylicAcids: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Keep to verified current NCERT/syllabus scope."
+              "text": "Keep to current NCERT/syllabus scope."
             }
           ]
         }
@@ -411,7 +411,7 @@ export const neetChemistryCarboxylicAcids: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

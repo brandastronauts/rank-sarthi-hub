@@ -15,7 +15,7 @@ export const neetBiologyBiomolecules: ChapterContent = {
   slug: "biomolecules",
   url: "/neet/biology/biomolecules",
   canonicalIntent:
-    "Own focused NEET Biology depth for the current Unit 3 biomolecule and enzyme scope, connecting molecular structure categories to biological roles without drifting into Chemistry-level or university-level biochemistry.",
+    "Study the biomolecules and enzymes in Unit 3 and connect molecular structure to biological roles.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 3 (Cell Structure and Function)",
@@ -82,7 +82,7 @@ export const neetBiologyBiomolecules: ChapterContent = {
     {
       id: "nucleic-acids",
       title: "5. Nucleic acids",
-      body: [{ type: "paragraph", children: [{ text: "Nucleotides are connected to DNA and RNA; detailed replication, transcription and translation are handed off to Molecular Basis of Inheritance. This page owns the molecular-category relationship, not the full gene-expression process." }] }],
+      body: [{ type: "paragraph", children: [{ text: "Nucleotides are connected to DNA and RNA; detailed replication, transcription and translation are handed off to Molecular Basis of Inheritance. This page covers the molecular-category relationship, not the full gene-expression process." }] }],
     },
     {
       id: "enzymes",
@@ -112,7 +112,7 @@ export const neetBiologyBiomolecules: ChapterContent = {
         ["What is the central method choice?", "Identify the category first, then check its specific building-unit relationship rather than applying one universal polymer template."],
         ["Where do most mistakes begin?", "Treating all biomolecules as identical polymers, and forgetting enzyme/substrate/product terminology."],
       ],
-      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "building-unit-matrix",
@@ -147,14 +147,14 @@ export const neetBiologyBiomolecules: ChapterContent = {
     { id: "enzyme-terminology-forgotten", mistake: "Forgets enzyme/substrate/product terminology.", why: [{ type: "paragraph", children: [{ text: "The enzyme-substrate-product relationship is a core retrieval item for this chapter." }] }], fix: [{ type: "paragraph", children: [{ text: "Blind-retrieve the relationship sequence before checking the answer." }] }], errorType: "recall-gap" },
     { id: "structure-function-table-misread", mistake: "Misreads a structure/function table.", why: [{ type: "paragraph", children: [{ text: "Category and role are easy to swap when a table is read quickly." }] }], fix: [{ type: "paragraph", children: [{ text: "Identify category first, then role." }] }], errorType: "execution-error" },
     { id: "chemistry-depth-mechanism", mistake: "Uses Chemistry-depth mechanism for a Biology-scope item.", why: [{ type: "paragraph", children: [{ text: "The official Unit 3 boundary is NCERT-level structure and function, not advanced organic-chemistry mechanism." }] }], fix: [{ type: "paragraph", children: [{ text: "Return to the official Unit 3 boundary before answering." }] }], errorType: "decision-error" },
-    { id: "unverified-biochemical-claim", mistake: "Is unsure whether an advanced biochemical claim is current scope.", why: [{ type: "paragraph", children: [{ text: "Detailed metabolic pathways and advanced enzyme kinetics are not confirmed as current NEET Unit 3 scope here." }] }], fix: [{ type: "paragraph", children: [{ text: "Hold the claim as CONTEXTUAL / VERIFY BEFORE INDEXATION." }] }], errorType: "needs-review" },
+    { id: "unverified-biochemical-claim", mistake: "Is unsure whether an advanced biochemical claim is current scope.", why: [{ type: "paragraph", children: [{ text: "Detailed metabolic pathways and advanced enzyme kinetics are not confirmed as current NEET Unit 3 scope here." }] }], fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }], errorType: "needs-review" },
   ],
 
   relatedChapters: [
     { label: "Cell Biology", url: "/neet/biology/cell-biology", relation: "prerequisite", description: "Cell-level context in which biomolecules function." },
     { label: "Genetics", url: "/neet/biology/genetics", relation: "forward", description: "Nucleic-acid categories connect forward into inheritance and molecular genetics." },
     { label: "Principles of Inheritance", url: "/neet/biology/principles-of-inheritance", relation: "forward", description: "Builds on nucleic-acid structure toward inheritance patterns." },
-    { label: "Molecular Basis of Inheritance", url: "/neet/biology/molecular-basis-of-inheritance", relation: "forward", description: "Owns the full gene-expression process built on nucleic-acid structure taught here." },
+    { label: "Molecular Basis of Inheritance", url: "/neet/biology/molecular-basis-of-inheritance", relation: "forward", description: "Covers the full gene-expression process built on nucleic-acid structure taught here." },
   ],
 
   links: [
@@ -165,11 +165,11 @@ export const neetBiologyBiomolecules: ChapterContent = {
   faqs: [
     { question: "What biomolecules are explicitly in NEET UG 2026 Biology?", answer: [{ type: "paragraph", children: [{ text: "The Unit 3 syllabus explicitly includes proteins, carbohydrates, lipids and nucleic acids, plus enzyme types, properties, action, classification and nomenclature." }] }] },
     { question: "Are lipids polymers in exactly the same sense as proteins and nucleic acids?", answer: [{ type: "paragraph", children: [{ text: "No. Lipids are not forced into a simple repeating-monomer polymer model on this page." }] }] },
-    { question: "Where should replication and translation be studied?", answer: [{ type: "paragraph", children: [{ text: "On /neet/biology/molecular-basis-of-inheritance, which owns molecular-information processes." }] }] },
+    { question: "Where should replication and translation be studied?", answer: [{ type: "paragraph", children: [{ text: "On /neet/biology/molecular-basis-of-inheritance, which covers molecular-information processes." }] }] },
   ],
 
   sources: ["nmc-neet-ug-2026-syllabus", "nta-neet-documents", "ncert-biology-11-contents", "ncert-exemplar-index"],
-  sourceNote: "Frozen N01 Cell Biology scope and handoff was also reviewed for the Unit 3 relationship.",
+  sourceNote: "See also the Cell Biology overview for Unit 3.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

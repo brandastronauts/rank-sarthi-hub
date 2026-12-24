@@ -222,7 +222,7 @@ export const jeeMathematicsLimitsContinuity: ChapterContent = {
           "Differentiation builds directly on the limit definition of the derivative.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -247,7 +247,7 @@ export const jeeMathematicsLimitsContinuity: ChapterContent = {
           "Intermediate value property",
           "Not explicitly named.",
           "Explicitly included for continuous functions on closed intervals.",
-          "Do not present as explicit Main 2026 scope.",
+          "Not listed explicitly in the JEE Main 2026 syllabus.",
         ],
       ],
       note: "JEE Main 2026 and JEE Advanced 2026 are independent authorities.",
@@ -765,7 +765,7 @@ export const jeeMathematicsLimitsContinuity: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits"],
   sourceNote:
-    "Radian-based trig limits, quotient denominator conditions, one-sided existence and L'Hospital hypotheses must be checked against source before publication. Do not publish counts or trends.",
+    "Check the conditions: radians for trigonometric limits, a non-zero denominator, both one-sided limits, and the requirements for L'Hospital's rule.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: standard limits, radian conditions, quotient denominators, one-sided existence, continuity, L'Hospital hypotheses, intermediate value property statement and official scope labels. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",

@@ -53,7 +53,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "The official JEE Main 2026 Chemistry syllabus does not list States of Matter as a unit. This page must not be read as current Main scope.",
+          text: "The official JEE Main 2026 Chemistry syllabus does not list States of Matter as a unit. The topic is for JEE Advanced.",
         },
       ],
     },
@@ -206,7 +206,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Once a problem is identified as gas-law or kinetic-theory depth, this chapter hands off to Gaseous State, which owns the equation-level treatment of that model.",
+              text: "Once a problem is identified as gas-law or kinetic-theory depth, this chapter hands off to Gaseous State, which covers the equation-level treatment of that model.",
             },
           ],
         },
@@ -242,7 +242,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
           "Gaseous State develops equation-level gas-law and kinetic-theory depth; Thermodynamics connects state properties to energy relations.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -428,7 +428,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
       label: "Gaseous State",
       url: "/jee/chemistry/gaseous-state",
       relation: "forward",
-      description: "Owns equation-level gas-law and kinetic-theory depth once the model is selected here.",
+      description: "Covers equation-level gas-law and kinetic-theory depth once the model is selected here.",
     },
     {
       label: "Thermodynamics",
@@ -536,7 +536,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
     "ncert-chem-exemplar",
   ],
   sourceNote:
-    "Evidence boundary: this page states plainly that no named States of Matter unit appears in the current JEE Main 2026 Chemistry syllabus, and that the current JEE Advanced 2026 syllabus explicitly includes gases, liquids and intermolecular-interaction scope. Any official Main item testing an overlapping concept is tagged to its own current unit, not treated as States of Matter scope. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: this page states plainly that no named States of Matter unit appears in the current JEE Main 2026 Chemistry syllabus, and that the current JEE Advanced 2026 syllabus explicitly includes gases, liquids and intermolecular-interaction scope. Any official Main item testing an overlapping concept is tagged to its own current unit, not treated as States of Matter scope. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physical Chemistry educator who teaches particle models and intermolecular forces.",
     "Academic reviewer: postgraduate qualification in Physical Chemistry, Chemical Physics, or a closely related discipline, with documented subject expertise in molecular thermodynamics and fluid properties.",

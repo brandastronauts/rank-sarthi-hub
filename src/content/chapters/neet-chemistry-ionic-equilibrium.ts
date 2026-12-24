@@ -13,13 +13,13 @@ export const neetChemistryIonicEquilibrium: ChapterContent = {
   "chapter": "Ionic Equilibrium for NEET: pH, Buffers, Hydrolysis and Ksp",
   "slug": "ionic-equilibrium",
   "url": "/neet/chemistry/ionic-equilibrium",
-  "canonicalIntent": "Own the focused ionic part of official Unit 6: acid-base models, ionisation constants, pH, buffers, salt hydrolysis, common-ion effect and solubility product, with every approximation condition made explicit.",
+  "canonicalIntent": "Learn the ionic part of Unit 6: acid-base models, ionisation constants, pH, buffers, salt hydrolysis, common-ion effect and solubility product, with the conditions for each approximation.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Ionic Equilibrium is a focused child of official Unit 6. Write the balanced ionisation or dissolution equilibrium first, identify the correct constant, and test approximations before using them. Kw is temperature dependent; the familiar pH + pOH = 14 is the 25 C dilute-solution form, not a universal identity at all temperatures."
+          "text": "Ionic Equilibrium is a topic page of official Unit 6. Write the balanced ionisation or dissolution equilibrium first, identify the correct constant, and test approximations before using them. Kw is temperature dependent; the familiar pH + pOH = 14 is the 25 C dilute-solution form, not a universal identity at all temperatures."
         }
       ]
     },

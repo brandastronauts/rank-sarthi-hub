@@ -185,7 +185,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
     },
     {
       id: "evidence-boundary",
-      title: "7. Do not publish unsourced current data",
+      title: "7. Use dated official sources for current data",
       body: [
         {
           type: "paragraph",
@@ -227,7 +227,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
           "Polymers, which continues the applied Chemistry path.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -395,7 +395,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
       id: "health-advice-overreach",
       mistake: "Giving health, legal, or current air-quality advice from a timeless chapter page.",
       why: [{ type: "paragraph", children: [{ text: "This page teaches syllabus chemistry, not current regulatory or health guidance, which requires a dated authoritative source." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route any current-data or health question to an authoritative, dated source outside this chapter." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Take any current-data or health question to an authoritative, dated source outside this chapter." }] }],
       errorType: "needs-review",
     },
     {
@@ -532,7 +532,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
     "ncert-chem-syllabus",
   ],
   sourceNote:
-    "Evidence boundary: Environmental Chemistry is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. No current concentration, health-threshold, regulatory or ranking claim is published, and no chapter weightage, question frequency or forecast is asserted.",
+    "Sources: Environmental Chemistry is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. No current concentration, health-threshold, regulatory or ranking claim is published, and we do not list chapter weightage or predicted questions.",
   contributorPolicy: [
     "Author: a JEE Chemistry educator experienced in environmental reaction pathways and applied Chemistry.",
     "Academic reviewer: postgraduate qualification in Environmental Chemistry, Chemistry, or Environmental Science with substantial Chemistry training, or a closely related discipline.",

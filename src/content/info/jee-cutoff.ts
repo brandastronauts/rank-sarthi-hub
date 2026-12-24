@@ -65,7 +65,7 @@ export const jeeCutoff: InfoPageContent = {
       rows: [
         ["Was I above the Main threshold used for Advanced shortlisting?", "JEE Main Advanced-eligibility NTA Score threshold", "NTA result notice — shown on this page"],
         ["Was I inside a JEE Advanced rank list?", "JEE Advanced rank-list qualifying criteria", "JEE Advanced organising authority — see the Advanced cutoff page"],
-        ["What rank closed a particular institute and programme?", "Admission opening and closing rank by year, round, institute, programme, seat type and category", "JoSAA and CSAB — a separate dataset, not ingested"],
+        ["What rank closed a particular institute and programme?", "Admission opening and closing rank by year, round, institute, programme, seat type and category", "JoSAA and CSAB — admission ranks not listed here"],
       ],
       note: "Never compare an NTA Score threshold directly with an admission closing rank. They answer different questions.",
       jump: true,
@@ -79,7 +79,7 @@ export const jeeCutoff: InfoPageContent = {
           id: "main-cutoff-boundary-body",
           title: "Why admission ranks are not on this page",
           body: [
-            { type: "paragraph", children: [{ text: "A JoSAA or CSAB closing rank is meaningful only with its full filter context: year, allocation round, institute, programme, seat type or category and rank basis. That dataset is not ingested, so no number from it appears here, labelled or unlabelled." }] },
+            { type: "paragraph", children: [{ text: "A JoSAA or CSAB closing rank is meaningful only with its full filter context: year, allocation round, institute, programme, seat type or category and rank basis. We do not list closing ranks here. Check the JoSAA and CSAB websites." }] },
             { type: "note", tone: "caution", children: [{ text: "2027 threshold: not officially announced. No prediction is published in its place." }] }
           ],
         },

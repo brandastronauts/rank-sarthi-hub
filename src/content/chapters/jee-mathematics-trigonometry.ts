@@ -337,7 +337,7 @@ export const jeeMathematicsTrigonometry: ChapterContent = {
           "Inverse Trigonometry restricts these functions to principal branches; Limits and Continuity and Calculus use trigonometric behaviour further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -356,7 +356,7 @@ export const jeeMathematicsTrigonometry: ChapterContent = {
           "Addition, subtraction and multiple-angle formulae",
           "Not separately enumerated as standalone Unit 14 bullets.",
           "Explicitly listed.",
-          "Teach these formulas but do not claim a standalone Main bullet for them.",
+          "Learn these formulas. They are not listed as a separate topic in the JEE Main syllabus.",
         ],
         [
           "General solutions of trigonometric equations",
@@ -561,7 +561,7 @@ export const jeeMathematicsTrigonometry: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims and verified NCERT exemplar material for supporting mathematics. No frequency, weightage or expected-question claim is published.",
+    "Check the official JEE Main and JEE Advanced syllabus and verified NCERT exemplar material for supporting mathematics. No frequency, weightage or expected-question claim is published.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: JEE Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: Algebra and Trigonometry. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",

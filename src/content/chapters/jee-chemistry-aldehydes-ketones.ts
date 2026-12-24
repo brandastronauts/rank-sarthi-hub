@@ -246,7 +246,7 @@ export const jeeChemistryAldehydesKetones: ChapterContent = {
           "Carboxylic Acids extends carbonyl oxidation-state reasoning into carboxyl acidity and derivative chemistry.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

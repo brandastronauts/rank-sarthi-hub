@@ -17,7 +17,7 @@ export const neetCutoff: InfoPageContent = {
   intent: "Check whether a score clears the official qualifying threshold for a category",
   chips: ["Qualifying cutoff only", "Official NTA", "2024 to 2026"],
   meta: [
-    { label: "Source owner", value: "National Testing Agency" },
+    { label: "Source", value: "National Testing Agency" },
     { label: "Excluded", value: "Admission closing ranks" },
   ],
   lastVerified: "10 September 2026",

@@ -33,7 +33,7 @@ export const jeeChemistryHub: SubjectHubContent = {
       children: [
         { text: "Direct answer: ", bold: true },
         {
-          text: "JEE Chemistry connects four kinds of work: quantify matter and energy, explain structure and periodicity, predict electron-driven transformations, and interpret practical evidence. Verify your target in the Chemistry syllabus, then use the 30-route map below. Advanced-only routes are clearly labelled and should not be presented as current Main 2026 units.",
+          text: "JEE Chemistry connects four kinds of work: quantify matter and energy, explain structure and periodicity, predict electron-driven transformations, and interpret practical evidence. Verify your target in the Chemistry syllabus, then use the 30-topic map below. Advanced-only topics are clearly labelled and should not be presented as current Main 2026 units.",
         },
       ],
     },
@@ -64,8 +64,8 @@ export const jeeChemistryHub: SubjectHubContent = {
 
   architecture: {
     id: "concept-architecture",
-    heading: "Chemistry concept architecture",
-    columns: ["Reasoning layer", "Key question", "Connected route path"],
+    heading: "How Chemistry topics connect",
+    columns: ["Reasoning layer", "Key question", "Connected pages"],
     rows: [
       [
         "Amount",
@@ -98,9 +98,9 @@ export const jeeChemistryHub: SubjectHubContent = {
   },
 
   chapterMap: {
-    heading: "All approved Chemistry chapter routes",
+    heading: "All Chemistry chapters",
     scopeNote:
-      "Scope labels: Both indicates verified presence in current Main and Advanced scope. Advanced indicates explicit Advanced scope without a separate current Main 2026 unit. A focused route may represent part of a broader official unit. These are scope labels, not importance claims. JEE Main's Principles Related to Practical Chemistry is covered on the Chemistry syllabus page because the approved registry contains no dedicated child route.",
+      "Both means the topic is in the JEE Main and JEE Advanced syllabus. Advanced means it is listed for JEE Advanced but has no separate unit in JEE Main 2026. The labels do not show importance. Principles Related to Practical Chemistry (JEE Main) is covered on the Chemistry syllabus page.",
     expectedCount: 30,
     notes: [
       {
@@ -263,13 +263,13 @@ export const jeeChemistryHub: SubjectHubContent = {
         url: "/jee/chemistry/ionic-equilibrium",
         scope: "Both",
         order: 27,
-        note: "Focused route for acids, bases, pH, buffers, hydrolysis, common ion effect, and solubility.",
+        note: "Topic page on acids, bases, pH, buffers, hydrolysis, common ion effect, and solubility.",
       },
       {
         url: "/jee/chemistry/gaseous-state",
         scope: "Advanced",
         order: 28,
-        note: "Focused route within the explicit Advanced States of Matter topic.",
+        note: "Topic page within the explicit Advanced States of Matter topic.",
       },
       {
         url: "/jee/chemistry/environmental-chemistry",
@@ -341,7 +341,7 @@ export const jeeChemistryHub: SubjectHubContent = {
       ],
     },
     {
-      question: "Why are some hub routes labelled Advanced?",
+      question: "Why are some chapters labelled Advanced?",
       answer: [
         {
           type: "paragraph",
@@ -354,13 +354,13 @@ export const jeeChemistryHub: SubjectHubContent = {
       ],
     },
     {
-      question: "Are all official Main Chemistry units separate registry pages?",
+      question: "Does every official JEE Main Chemistry unit have its own page?",
       answer: [
         {
           type: "paragraph",
           children: [
             {
-              text: "No. The registry groups some official scope into broader routes, and Practical Chemistry has no dedicated approved child route. The syllabus page remains the controlling coverage map.",
+              text: "No. Some units are grouped together, and Practical Chemistry does not have its own page. The syllabus page shows the full coverage.",
             },
           ],
         },
@@ -373,7 +373,7 @@ export const jeeChemistryHub: SubjectHubContent = {
           type: "paragraph",
           children: [
             {
-              text: "It is intentionally absent because no approved historical dataset and method is supplied.",
+              text: "We leave it out because we have not published a reliable analysis of past papers.",
             },
           ],
         },

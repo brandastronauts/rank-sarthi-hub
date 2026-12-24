@@ -13,7 +13,7 @@ export const neetChemistryPeriodicClassification: ChapterContent = {
   "chapter": "Periodic Classification for NEET: Trends, Exceptions and Electronic Structure",
   "slug": "periodic-classification",
   "url": "/neet/chemistry/periodic-classification",
-  "canonicalIntent": "Own official Unit 9 through electronic-structure reasoning: periodic classification, s/p/d/f block context, atomic/ionic radii, ionisation enthalpy, electron-gain enthalpy, valence/oxidation-state tendencies and chemical reactivity with source-verified exceptions.",
+  "canonicalIntent": "Learn Unit 9: periodic classification, s, p, d and f blocks, atomic and ionic radii, ionisation enthalpy, electron-gain enthalpy, valence, oxidation states and chemical reactivity.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -165,7 +165,7 @@ export const neetChemistryPeriodicClassification: ChapterContent = {
             ],
             [
               {
-                "text": "Block-to-Property Bridge: routes general periodic logic into P-Block and d/f-Block without duplicating their group chemistry."
+                "text": "Block-to-Property Bridge: connects general periodic logic to P-Block and d/f-Block without duplicating their group chemistry."
               }
             ]
           ]

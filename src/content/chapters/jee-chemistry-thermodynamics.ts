@@ -174,7 +174,7 @@ export const jeeChemistryThermodynamics: ChapterContent = {
           "Equilibrium develops composition and reaction-quotient response, and Electrochemistry links Gibbs energy to cell potential.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -451,7 +451,7 @@ export const jeeChemistryThermodynamics: ChapterContent = {
       id: "spontaneous-means-fast",
       mistake: "Saying a spontaneous reaction must be fast.",
       why: [{ type: "paragraph", children: [{ text: "Thermodynamics addresses favourability of a change, not the rate at which it proceeds; rate is governed by kinetics." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Keep spontaneity and rate as separate questions, and route rate questions to Chemical Kinetics." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Keep spontaneity and rate as separate questions, and take rate questions to Chemical Kinetics." }] }],
       errorType: "decision-error",
     },
     {

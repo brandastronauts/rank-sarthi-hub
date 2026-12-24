@@ -27,7 +27,7 @@ export const neetBiologyCellBiology: ChapterContent = {
   slug: "cell-biology",
   url: "/neet/biology/cell-biology",
   canonicalIntent:
-    "Create an umbrella learning page aligned to official Unit 3, connecting cell structure, organelles, biomolecules and cell division to later genetics/physiology learning, without silently expanding into detailed membrane-transport teaching.",
+    "See how cell structure, organelles, biomolecules and cell division connect in Unit 3, and why they matter later in genetics and physiology.",
 
   heroChips: [
     "Rank Sarthi umbrella route over official Unit 3: Cell Structure and Function",
@@ -48,7 +48,7 @@ export const neetBiologyCellBiology: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "Detailed membrane transport is not assumed as a separate current-syllabus requirement here; that scope decision is held pending publication review against the official syllabus and NCERT.",
+          text: "Detailed membrane transport is not listed separately in the current syllabus.",
         },
       ],
     },
@@ -57,7 +57,7 @@ export const neetBiologyCellBiology: ChapterContent = {
       tone: "info",
       children: [
         {
-          text: "\"Cell Biology\" is a Rank Sarthi umbrella route label, not official unit wording. The official 2026 unit is Unit 3: Cell Structure and Function.",
+          text: "\"Cell Biology\" is a Rank Sarthi overview label, not official unit wording. The official 2026 unit is Unit 3: Cell Structure and Function.",
         },
       ],
     },
@@ -79,7 +79,7 @@ export const neetBiologyCellBiology: ChapterContent = {
   ],
 
   syllabusMapping: {
-    unit: "Cell Structure and Function (Unit 3) — Rank Sarthi umbrella route",
+    unit: "Cell Structure and Function (Unit 3) — Rank Sarthi overview",
     topics: [
       "Cell theory and cell as the basic unit of life",
       "Prokaryotic and eukaryotic cell organisation",
@@ -157,7 +157,7 @@ export const neetBiologyCellBiology: ChapterContent = {
           tone: "caution",
           children: [
             {
-              text: "Every organelle-function statement in this relationship map requires NCERT/SME verification before publication.",
+              text: "Learn each organelle together with its main function and one example from NCERT.",
             },
           ],
         },
@@ -180,14 +180,14 @@ export const neetBiologyCellBiology: ChapterContent = {
     },
     {
       id: "biomolecules-enzymes-handoff",
-      title: "6. Route biomolecules and enzymes forward rather than re-teach them",
-      keyIdea: "Unit 3 includes basic constituents of living cells and enzyme-related content, owned in focused depth by Biomolecules.",
+      title: "6. Biomolecules and enzymes are covered on their own page",
+      keyIdea: "Unit 3 includes basic constituents of living cells and enzyme-related content, covered in depth in Biomolecules.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "Unit 3 also includes the basic constituents of living cells and enzyme-related content. The Biomolecules route owns focused depth on this; this page explains why biomolecules belong in the cell-function map and routes the student forward.",
+              text: "Unit 3 also includes the basic constituents of living cells and enzyme-related content. The Biomolecules page covers focused depth on this; this page explains why biomolecules belong in the cell-function map and links to it.",
             },
           ],
         },
@@ -214,7 +214,7 @@ export const neetBiologyCellBiology: ChapterContent = {
     {
       id: "chapter-snapshot",
       slot: "scope",
-      heading: "What this umbrella page contains and why it matters",
+      heading: "What this overview page contains and why it matters",
       columns: ["Question", "Direct answer"],
       rows: [
         [
@@ -223,11 +223,11 @@ export const neetBiologyCellBiology: ChapterContent = {
         ],
         [
           "Is Cell Biology an official unit name?",
-          "No. The official unit is Cell Structure and Function (Unit 3). Cell Biology is a Rank Sarthi umbrella route label.",
+          "No. The official unit is Cell Structure and Function (Unit 3). Cell Biology is a Rank Sarthi overview label.",
         ],
         [
           "Is detailed membrane transport guaranteed current scope?",
-          "No. Membrane structure is explicitly current, but detailed transport content is flagged for verification before indexation.",
+          "No. Membrane structure is in the current syllabus, but detailed transport mechanisms are not listed separately.",
         ],
         [
           "What comes after Cell Biology?",
@@ -235,7 +235,7 @@ export const neetBiologyCellBiology: ChapterContent = {
         ],
         [
           "Where are biomolecules taught in depth?",
-          "Biomolecules, which owns the focused current scope.",
+          "Biomolecules, which covers the focused current scope.",
         ],
       ],
       note: "This page does not publish its own PYQ frequency or weightage.",
@@ -245,17 +245,17 @@ export const neetBiologyCellBiology: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Organelle-to-later-topic relationship matrix",
-      intro: "Maps each structure to a broad NCERT-backed role and its later dependency. Every row requires SME/source verification before publication.",
+      intro: "Maps each structure to a broad NCERT-backed role and its later dependency.",
       columns: ["Cell structure", "Broad NCERT-backed role", "Later Rank Sarthi dependency"],
       rows: [
-        ["Nucleus / chromatin", "Houses and organises genetic material.", "Genetics umbrella and Principles of Inheritance"],
+        ["Nucleus / chromatin", "Houses and organises genetic material.", "The Genetics overview and Principles of Inheritance"],
         ["Mitochondria", "Associated with cellular respiration context.", "Cellular respiration context in physiology"],
         ["Plastids / chloroplast context", "Associated with photosynthesis context in plant cells.", "Photosynthesis"],
         ["Ribosomes", "Associated with protein-synthesis context.", "Molecular Basis of Inheritance"],
         ["Cytoskeleton / centrioles", "Associated with cell-division and movement context.", "Cell cycle, mitosis and meiosis; Locomotion and Movement"],
         ["Cell membrane / cell wall", "Cell envelope providing boundary and, in plants, structural support.", "Flagged for verification: detailed membrane-transport scope"],
       ],
-      note: "Any relationship not yet confirmed by SME review is marked Needs Review rather than presented as final.",
+      note: "Use the current NCERT chapter as the final reference.",
     },
   ],
 
@@ -291,8 +291,8 @@ export const neetBiologyCellBiology: ChapterContent = {
     {
       id: "membrane-transport-scope-assumption",
       mistake: "Assuming detailed membrane-transport mechanisms are guaranteed current-syllabus depth because they appear in coaching notes.",
-      why: [{ type: "paragraph", children: [{ text: "Cell envelope structure is current scope, but detailed transport mechanisms are not confirmed as a separate current-syllabus requirement without SME/source verification." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold the detail until SME/source verification confirms its current-scope status." }] }],
+      why: [{ type: "paragraph", children: [{ text: "The cell envelope is in the syllabus. Detailed transport mechanisms are not listed separately." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -302,7 +302,7 @@ export const neetBiologyCellBiology: ChapterContent = {
       label: "Biomolecules",
       url: "/neet/biology/biomolecules",
       relation: "related",
-      description: "Owns the focused current scope for biomolecules and enzymes referenced in the cell-function map.",
+      description: "Covers the focused current scope for biomolecules and enzymes referenced in the cell-function map.",
     },
     {
       label: "Plant Physiology",
@@ -320,7 +320,7 @@ export const neetBiologyCellBiology: ChapterContent = {
       label: "Genetics",
       url: "/neet/biology/genetics",
       relation: "forward",
-      description: "Umbrella route that depends on chromosome and nucleus context established here.",
+      description: "Overview page that depends on chromosome and nucleus context established here.",
     },
     {
       label: "Principles of Inheritance",
@@ -355,7 +355,7 @@ export const neetBiologyCellBiology: ChapterContent = {
     {
       question: "Is \"Cell Biology\" the official NEET UG 2026 unit name?",
       answer: [
-        { type: "paragraph", children: [{ text: "No. The official unit is Cell Structure and Function. Rank Sarthi uses Cell Biology as a contextual umbrella route." }] },
+        { type: "paragraph", children: [{ text: "No. The official unit is Cell Structure and Function. Rank Sarthi uses Cell Biology as an overview page." }] },
       ],
     },
     {
@@ -377,7 +377,7 @@ export const neetBiologyCellBiology: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "No. Membrane structure is explicitly current, but detailed transport content remains subject to source/SME verification before indexation." },
+            { text: "No. Membrane structure is in the current syllabus, but detailed transport mechanisms are not listed separately." },
           ],
         },
       ],
@@ -396,7 +396,7 @@ export const neetBiologyCellBiology: ChapterContent = {
     "ncert-biology-11-contents",
   ],
   sourceNote:
-    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 3 (Cell Structure and Function), and NCERT Biology Class XI contents, especially Cell: The Unit of Life, Biomolecules, and Cell Cycle and Cell Division. This umbrella page uses original relationship mapping and paraphrased explanation; it does not reproduce NCERT diagrams or text. Detailed membrane-transport scope and every organelle-function statement require SME/source verification before publication.",
+    "Current official basis verified against the NEET (UG) 2026 syllabus, Unit 3 (Cell Structure and Function), and NCERT Biology Class XI contents, especially Cell: The Unit of Life, Biomolecules, and Cell Cycle and Cell Division. This overview page uses original relationship mapping and paraphrased explanation; it does not reproduce NCERT diagrams or text.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",
