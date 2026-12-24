@@ -1,9 +1,8 @@
 import type { InfoPageContent } from "../types";
 
 /**
- * Transcribed from the accepted Rank Sarthi Final JEE + Main Buildable
- * Production Package (production date 13 September 2026). Data only: no
- * page-specific component, CSS or schema change.
+ * Original topic page: method table, three solved problems and practice with
+ * answers. Topic list follows the official JEE (Advanced) 2026 syllabus PDF.
  */
 export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
   "url": "/jee/jee-advanced/organic-chemistry-advanced",
@@ -11,15 +10,15 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
   "slug": "jee-advanced/organic-chemistry-advanced",
   "exam": "JEE Advanced 2026",
   "contentStatus": "draft",
-  "title": "Organic Chemistry for JEE Advanced: Reasoning and Method Selection",
+  "title": "Organic Chemistry for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
-  "intent": "Work through Organic Chemistry at JEE Advanced depth: official scope, method selection, conditions and verification.",
+  "intent": "Choose the right method for Organic Chemistry questions, follow three solved problems and test yourself.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "JEE Advanced Organic Chemistry tests how you choose a method, not only whether you know the formula. The syllabus covers advanced organic reasoning across structure, stereochemistry, electronic effects, intermediates and reaction classes within the official syllabus."
+          "text": "Organic chemistry in JEE Advanced rewards students who follow electrons, not students who memorise the longest reaction list. For each step, ask what the intermediate is, whether a more stable one is close by, and what the reagent does under those conditions."
         }
       ]
     },
@@ -27,14 +26,14 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Use this page to practise recognising the model, checking when a result applies and verifying your answer. If the basics are not secure yet, start with the Organic Basics chapter linked below."
+          "text": "The solved problems cover a rearrangement, finding a structure from test results, and planning the order of steps in a synthesis."
         }
       ]
     }
   ],
   "chips": [
-    "Official-syllabus scope",
-    "Academic review pending"
+    "Official 2026 syllabus scope",
+    "3 solved problems"
   ],
   "meta": [
     {
@@ -45,58 +44,49 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
   "blocks": [
     {
       "kind": "prose",
-      "id": "official-syllabus-boundary",
+      "id": "syllabus",
       "heading": "What the official syllabus covers",
       "concepts": [
         {
-          "id": "official-syllabus-boundary-intro",
-          "title": "What the official syllabus covers",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Advanced organic reasoning across structure, stereochemistry, electronic effects, intermediates and reaction classes within the official syllabus."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Scope comes from the official JEE (Advanced) syllabus. JEE Main has its own syllabus, covered on the JEE Main pages."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "advanced-reasoning-workflow",
-      "heading": "Advanced reasoning workflow",
-      "concepts": [
-        {
-          "id": "advanced-reasoning-workflow-intro",
-          "title": "Advanced reasoning workflow",
+          "id": "syllabus-list",
+          "title": "Organic Chemistry topics in the 2026 syllabus",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "Start from substrate structure, functional group, reagent role, medium, and likely intermediate."
+                    "text": "Electronic effects, acidity, basicity, aromaticity and reactive intermediates"
                   }
                 ],
                 [
                   {
-                    "text": "Compare competing substitution, addition, elimination, rearrangement, aromatic, carbonyl, and organometallic pathways."
+                    "text": "Stereoisomers with up to two stereocentres"
                   }
                 ],
                 [
                   {
-                    "text": "Use electronic and steric effects to justify product selection rather than memorising isolated reactions."
+                    "text": "Alkanes, alkenes, alkynes and benzene"
+                  }
+                ],
+                [
+                  {
+                    "text": "Alkyl halides, alcohols, ethers and phenols"
+                  }
+                ],
+                [
+                  {
+                    "text": "Aldehydes, ketones, carboxylic acids and amines"
+                  }
+                ],
+                [
+                  {
+                    "text": "Carbohydrates, amino acids, nucleic acids and polymers"
+                  }
+                ],
+                [
+                  {
+                    "text": "Detection of elements and functional groups"
                   }
                 ]
               ]
@@ -106,47 +96,60 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
       ]
     },
     {
-      "kind": "prose",
-      "id": "core-relationships",
-      "heading": "Core relationships and representations",
-      "concepts": [
-        {
-          "id": "core-relationships-intro",
-          "title": "Core relationships and representations",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Resonance/inductive/hyperconjugative effects are reasoning tools, not standalone score claims"
-                  }
-                ],
-                [
-                  {
-                    "text": "Reaction conditions and stereochemical consequences must be stated when they control the pathway"
-                  }
-                ]
-              ]
-            }
-          ]
-        }
+      "kind": "table",
+      "id": "choose-method",
+      "heading": "Which method fits the question?",
+      "columns": [
+        "What you see",
+        "What to do",
+        "Check first"
+      ],
+      "rows": [
+        [
+          "A carbocation forms",
+          "Look for a hydride or alkyl shift to a more stable cation",
+          "The step goes through a free carbocation, such as SN1, E1 or acid addition"
+        ],
+        [
+          "Substitution or elimination",
+          "Compare substrate, base strength, solvent and temperature",
+          "Strong bulky bases and heat favour elimination"
+        ],
+        [
+          "Molecular formula with test results",
+          "Find the degree of unsaturation, then the functional group",
+          "Each test must fit the final structure"
+        ],
+        [
+          "Two groups on a benzene ring",
+          "Decide which group must be there first to direct the second",
+          "Friedel-Crafts reactions fail on strongly deactivated rings"
+        ],
+        [
+          "Order of acidity",
+          "Compare the stability of the conjugate bases",
+          "Resonance usually matters more than the inductive effect"
+        ]
       ]
     },
     {
       "kind": "prose",
-      "id": "practice-design",
-      "heading": "How to practise",
+      "id": "solved-problems",
+      "heading": "Three solved problems",
       "concepts": [
         {
-          "id": "practice-design-intro",
-          "title": "How to practise",
+          "id": "solved-1",
+          "title": "1. A rearrangement",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Use a four-stage progression:"
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "Predict the main product when 3-methylbutan-2-ol reacts with concentrated HBr."
                 }
               ]
             },
@@ -155,26 +158,145 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
               "items": [
                 [
                   {
-                    "text": "Model recognition: identify the governing object, variables, assumptions and admissible domain."
+                    "text": "Acid protonates the –OH group and water leaves. This gives a secondary carbocation at C2."
                   }
                 ],
                 [
                   {
-                    "text": "Condition handling: state the conditions under which a formula, theorem, reaction path or conservation law is valid."
+                    "text": "The neighbouring C3 carries a hydrogen and two alkyl groups. A hydride shift from C3 to C2 gives a tertiary carbocation."
                   }
                 ],
                 [
                   {
-                    "text": "Multi-concept integration: combine two or more ideas only when the problem structure requires it."
+                    "text": "Br⁻ attacks the tertiary carbon."
                   }
                 ],
                 [
                   {
-                    "text": "Verification: test units, signs, limiting cases, geometry, chemical plausibility or mathematical domain before accepting the result."
+                    "text": "The main product is 2-bromo-2-methylbutane."
                   }
                 ]
               ],
               "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "Without the shift you would write 2-bromo-3-methylbutane. Check for a shift every time a carbocation has a more substituted neighbour."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solved-2",
+          "title": "2. Finding a structure from tests",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "Compound A, C₈H₈O, gives an orange precipitate with 2,4-DNP and a yellow precipitate with I₂/NaOH, but does not react with Tollens’ reagent. Reducing A gives B. Heating B with acid gives C, C₈H₈. Identify A, B and C."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Degree of unsaturation = (2 × 8 + 2 − 8)/2 = 5. A benzene ring uses 4 and a C=O uses 1."
+                  }
+                ],
+                [
+                  {
+                    "text": "2,4-DNP shows a carbonyl group. No Tollens’ reaction means it is a ketone."
+                  }
+                ],
+                [
+                  {
+                    "text": "The iodoform test shows a CH₃CO– group. So A is acetophenone, C₆H₅COCH₃."
+                  }
+                ],
+                [
+                  {
+                    "text": "B is 1-phenylethanol and C is styrene, C₆H₅CH=CH₂."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "B also gives a positive iodoform test, because it has a CH₃CH(OH)– group. This is a common follow-up question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solved-3",
+          "title": "3. Order of steps in a synthesis",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "Starting from toluene, how would you make (a) 3-nitrobenzoic acid, (b) 4-nitrobenzoic acid?"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "The –CH₃ group directs to ortho and para positions. The –COOH group directs to meta."
+                  }
+                ],
+                [
+                  {
+                    "text": "(a) Oxidise first with KMnO₄ to get benzoic acid. Then nitrate to put –NO₂ at the meta position."
+                  }
+                ],
+                [
+                  {
+                    "text": "(b) Nitrate first to get ortho- and para-nitrotoluene, and separate the para isomer. Then oxidise –CH₃ to –COOH."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "The reagents are the same in both routes. Only the order changes, and that decides the product."
+                }
+              ]
             }
           ]
         }
@@ -182,34 +304,34 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
     },
     {
       "kind": "prose",
-      "id": "conceptual-traps",
-      "heading": "Common mistakes to avoid",
+      "id": "mistakes",
+      "heading": "Mistakes that cost marks",
       "concepts": [
         {
-          "id": "conceptual-traps-intro",
-          "title": "Common mistakes to avoid",
+          "id": "mistakes-list",
+          "title": "Common mistakes in Organic Chemistry",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "Applying a familiar formula outside its conditions."
+                    "text": "Using Markovnikov’s rule for HBr in the presence of peroxide. The effect works for HBr, not for HCl or HI."
                   }
                 ],
                 [
                   {
-                    "text": "Treating a memorised pattern as proof of method."
+                    "text": "Trying SN2 on a tertiary halide."
                   }
                 ],
                 [
                   {
-                    "text": "Ignoring a hidden constraint, domain restriction, sign convention, reagent condition or geometry."
+                    "text": "Running Friedel-Crafts alkylation on nitrobenzene or aniline."
                   }
                 ],
                 [
                   {
-                    "text": "Using an answer from an official paper as a substitute for the reasoning that leads to it."
+                    "text": "Forgetting that SN2 inverts the configuration, while SN1 gives mostly a racemic mixture."
                   }
                 ]
               ]
@@ -219,33 +341,38 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
       ]
     },
     {
-      "kind": "prose",
-      "id": "paper-practice-rule",
-      "heading": "Practise with official papers",
-      "concepts": [
-        {
-          "id": "paper-practice-rule-intro",
-          "title": "Practise with official papers",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Practise Organic Chemistry inside complete official JEE Advanced papers, where you must first recognise which chapter a question belongs to. The official papers are linked below."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "The official syllabus does not give chapter weightage, so we do not list expected question counts here."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "kind": "table",
+      "id": "practice",
+      "heading": "Practice questions with answers",
+      "intro": "Solve each question on paper before you read the answer.",
+      "columns": [
+        "Question",
+        "Answer",
+        "Key step"
+      ],
+      "rows": [
+        [
+          "Arrange in decreasing acidity: phenol, ethanol, acetic acid, 4-nitrophenol.",
+          "Acetic acid > 4-nitrophenol > phenol > ethanol",
+          "Compare how well each anion spreads its charge"
+        ],
+        [
+          "(R)-2-bromooctane reacts with NaOH by SN2. Name the product.",
+          "(S)-octan-2-ol",
+          "Inversion, with the same priority order of groups"
+        ],
+        [
+          "What forms when a mixture of benzaldehyde and formaldehyde is heated with concentrated NaOH?",
+          "Benzyl alcohol and sodium formate",
+          "Crossed Cannizzaro; formaldehyde is oxidised"
+        ],
+        [
+          "How would you distinguish aniline from N-methylaniline?",
+          "Carbylamine test",
+          "Only the primary amine gives the foul-smelling isocyanide"
+        ]
+      ],
+      "note": "These are original Rank Sarthi practice questions, not questions from an official paper."
     }
   ],
   "relatedLinks": [
@@ -273,13 +400,18 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
       "label": "JEE Chemistry: Hydrocarbons",
       "url": "/jee/chemistry/hydrocarbons",
       "relation": "related"
+    },
+    {
+      "label": "Coordination Chemistry for JEE Advanced",
+      "url": "/jee/jee-advanced/coordination-chemistry-advanced",
+      "relation": "related"
     }
   ],
   "sourceRefs": [
     "jee-advanced-syllabus",
     "jee-advanced-paper-archive"
   ],
-  "sourceNote": "Scope comes only from the official JEE (Advanced) syllabus and paper archive.",
+  "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",
@@ -287,10 +419,38 @@ export const jeeAdvancedOrganicChemistryAdvanced: InfoPageContent = {
     "Sources checked: visible",
     "Reviewer requirement: JEE Advanced subject faculty"
   ],
-  "lastVerified": "13 September 2026",
+  "lastVerified": "24 December 2026",
   "seo": {
-    "title": "Organic Chemistry JEE Advanced: Concepts & Practice | Rank Sarthi",
-    "description": "Build deeper JEE Advanced organic chemistry reasoning with condition handling, method selection, multi-concept modelling and clear official-syllabus boundaries.",
+    "title": "Organic Chemistry for JEE Advanced: Solved Problems",
+    "description": "Follow the electrons: a rearrangement, a structure from test results and a synthesis order, solved for JEE Advanced with practice answers.",
     "ogType": "article"
-  }
+  },
+  "faqs": [
+    {
+      "question": "Do I need to memorise every named reaction?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Learn the reactions named in the syllabus, with reagent, conditions and product. Then group them by mechanism. Aldol, Cannizzaro and nucleophilic addition are easier to remember when you see what each reagent does to the carbonyl group."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I choose between SN1, SN2, E1 and E2?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Look at the carbon first. Primary usually means SN2 and tertiary rules it out. Then look at the reagent: a strong base favours E2, and a weak nucleophile in a polar protic solvent favours SN1 with some E1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 };

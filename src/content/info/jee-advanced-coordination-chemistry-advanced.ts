@@ -1,9 +1,8 @@
 import type { InfoPageContent } from "../types";
 
 /**
- * Transcribed from the accepted Rank Sarthi Final JEE + Main Buildable
- * Production Package (production date 13 September 2026). Data only: no
- * page-specific component, CSS or schema change.
+ * Original topic page: method table, three solved problems and practice with
+ * answers. Topic list follows the official JEE (Advanced) 2026 syllabus PDF.
  */
 export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
   "url": "/jee/jee-advanced/coordination-chemistry-advanced",
@@ -11,15 +10,15 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
   "slug": "jee-advanced/coordination-chemistry-advanced",
   "exam": "JEE Advanced 2026",
   "contentStatus": "draft",
-  "title": "Coordination Chemistry for JEE Advanced: Reasoning and Method Selection",
+  "title": "Coordination Chemistry for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
-  "intent": "Work through Coordination Chemistry at JEE Advanced depth: official scope, method selection, conditions and verification.",
+  "intent": "Choose the right method for Coordination Chemistry questions, follow three solved problems and test yourself.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "JEE Advanced Coordination Chemistry tests how you choose a method, not only whether you know the formula. The syllabus covers coordination chemistry: nomenclature, isomerism, bonding models, crystal-field splitting, magnetic/colour reasoning, stability and applications within official scope."
+          "text": "Almost every JEE Advanced question on complexes starts with the same three steps: oxidation state of the metal, number of d electrons, and whether the ligand is strong or weak. Magnetism, hybridisation and colour follow from those."
         }
       ]
     },
@@ -27,14 +26,14 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Use this page to practise recognising the model, checking when a result applies and verifying your answer. If the basics are not secure yet, start with the Coordination Compounds chapter linked below."
+          "text": "The solved problems use this chain to compare two iron complexes, find a formula from a silver nitrate test, and turn an absorption wavelength into a splitting energy."
         }
       ]
     }
   ],
   "chips": [
-    "Official-syllabus scope",
-    "Academic review pending"
+    "Official 2026 syllabus scope",
+    "3 solved problems"
   ],
   "meta": [
     {
@@ -45,58 +44,44 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
   "blocks": [
     {
       "kind": "prose",
-      "id": "official-syllabus-boundary",
+      "id": "syllabus",
       "heading": "What the official syllabus covers",
       "concepts": [
         {
-          "id": "official-syllabus-boundary-intro",
-          "title": "What the official syllabus covers",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Coordination chemistry: nomenclature, isomerism, bonding models, crystal-field splitting, magnetic/colour reasoning, stability and applications within official scope."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Scope comes from the official JEE (Advanced) syllabus. JEE Main has its own syllabus, covered on the JEE Main pages."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "advanced-reasoning-workflow",
-      "heading": "Advanced reasoning workflow",
-      "concepts": [
-        {
-          "id": "advanced-reasoning-workflow-intro",
-          "title": "Advanced reasoning workflow",
+          "id": "syllabus-list",
+          "title": "Coordination Chemistry topics in the 2026 syllabus",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "Determine oxidation state, d-electron count, coordination number, and geometry before predicting properties."
+                    "text": "Werner’s theory and nomenclature"
                   }
                 ],
                 [
                   {
-                    "text": "Keep VBT and CFT assumptions distinct."
+                    "text": "Cis-trans and ionisation isomerism"
                   }
                 ],
                 [
                   {
-                    "text": "Treat colour and magnetism as consequences of the electronic model and ligand field, not memorised labels."
+                    "text": "Linear, tetrahedral, square planar and octahedral geometry with hybridisation"
+                  }
+                ],
+                [
+                  {
+                    "text": "Valence bond theory and crystal field theory"
+                  }
+                ],
+                [
+                  {
+                    "text": "Spin-only magnetism, colour and the spectrochemical series"
+                  }
+                ],
+                [
+                  {
+                    "text": "Stability, applications and metal carbonyls"
                   }
                 ]
               ]
@@ -106,47 +91,60 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
       ]
     },
     {
-      "kind": "prose",
-      "id": "core-relationships",
-      "heading": "Core relationships and representations",
-      "concepts": [
-        {
-          "id": "core-relationships-intro",
-          "title": "Core relationships and representations",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Spin-only magnetic moment μ = √(n(n+2)) BM when the model is applicable"
-                  }
-                ],
-                [
-                  {
-                    "text": "Use octahedral/tetrahedral splitting qualitatively with the correct electron count"
-                  }
-                ]
-              ]
-            }
-          ]
-        }
+      "kind": "table",
+      "id": "choose-method",
+      "heading": "Which method fits the question?",
+      "columns": [
+        "What you see",
+        "What to do",
+        "Check first"
+      ],
+      "rows": [
+        [
+          "Magnetic moment is asked",
+          "Oxidation state → dⁿ → strong or weak field → unpaired electrons",
+          "μ = √(n(n + 2)) counts spin only"
+        ],
+        [
+          "Formula from precipitation data",
+          "Ions outside the bracket react; ligands inside do not",
+          "Coordination number is usually 6 for Co(III) and Cr(III)"
+        ],
+        [
+          "Four ligands around the metal",
+          "Decide between tetrahedral and square planar",
+          "Strong field d⁸ is usually square planar; so is Pt(II)"
+        ],
+        [
+          "Colour or wavelength is given",
+          "Δ = hc/λ for the light absorbed",
+          "The colour you see is complementary to the one absorbed"
+        ],
+        [
+          "Isomers are asked",
+          "Count cis-trans, then swap ions in and out of the bracket",
+          "Swapping must keep the overall formula the same"
+        ]
       ]
     },
     {
       "kind": "prose",
-      "id": "practice-design",
-      "heading": "How to practise",
+      "id": "solved-problems",
+      "heading": "Three solved problems",
       "concepts": [
         {
-          "id": "practice-design-intro",
-          "title": "How to practise",
+          "id": "solved-1",
+          "title": "1. Two iron(III) complexes",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Use a four-stage progression:"
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "Compare [Fe(CN)₆]³⁻ and [FeF₆]³⁻ for unpaired electrons, magnetic moment and hybridisation."
                 }
               ]
             },
@@ -155,26 +153,145 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
               "items": [
                 [
                   {
-                    "text": "Model recognition: identify the governing object, variables, assumptions and admissible domain."
+                    "text": "In both, iron is +3, so it is d⁵."
                   }
                 ],
                 [
                   {
-                    "text": "Condition handling: state the conditions under which a formula, theorem, reaction path or conservation law is valid."
+                    "text": "CN⁻ is a strong field ligand. The electrons pair up as t₂g⁵, leaving 1 unpaired electron. μ = √3 = 1.73 BM and the hybridisation is d²sp³ (inner orbital)."
                   }
                 ],
                 [
                   {
-                    "text": "Multi-concept integration: combine two or more ideas only when the problem structure requires it."
-                  }
-                ],
-                [
-                  {
-                    "text": "Verification: test units, signs, limiting cases, geometry, chemical plausibility or mathematical domain before accepting the result."
+                    "text": "F⁻ is a weak field ligand. The arrangement is t₂g³e_g², with 5 unpaired electrons. μ = √35 = 5.92 BM and the hybridisation is sp³d² (outer orbital)."
                   }
                 ]
               ],
               "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "The metal ion is the same in both. The ligand alone changes the magnetic moment. An inner orbital complex is not always diamagnetic, as the first one shows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solved-2",
+          "title": "2. Formula from a silver nitrate test",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "CoCl₃·4NH₃ gives only 1 mole of AgCl per mole with excess AgNO₃. Write its formula and count its geometrical isomers."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "One chloride is outside the bracket, so two chlorides are ligands."
+                  }
+                ],
+                [
+                  {
+                    "text": "The formula is [Co(NH₃)₄Cl₂]Cl."
+                  }
+                ],
+                [
+                  {
+                    "text": "Coordination number: 4 + 2 = 6, as expected for cobalt(III)."
+                  }
+                ],
+                [
+                  {
+                    "text": "An octahedral MA₄B₂ complex has 2 geometrical isomers, cis and trans."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "Its name is tetraamminedichloridocobalt(III) chloride. Ligands go in alphabetical order, and the prefixes tetra and di are ignored when you order them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solved-3",
+          "title": "3. Splitting energy from colour",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "[Ti(H₂O)₆]³⁺ absorbs most strongly near 498 nm. Find Δₒ in kJ/mol and the crystal field stabilisation energy."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Δₒ = N_A hc/λ = 0.1196 J m mol⁻¹ ÷ (498 × 10⁻⁹ m)."
+                  }
+                ],
+                [
+                  {
+                    "text": "Δₒ ≈ 2.40 × 10⁵ J/mol = 240 kJ/mol."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ti³⁺ is d¹, so the electron is in t₂g and the CFSE is −0.4Δₒ."
+                  }
+                ],
+                [
+                  {
+                    "text": "CFSE ≈ −96 kJ/mol."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "The ion absorbs blue-green light and looks purple. Ti⁴⁺ is d⁰, so it has no d–d transition and its compounds are often colourless."
+                }
+              ]
             }
           ]
         }
@@ -182,34 +299,34 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
     },
     {
       "kind": "prose",
-      "id": "conceptual-traps",
-      "heading": "Common mistakes to avoid",
+      "id": "mistakes",
+      "heading": "Mistakes that cost marks",
       "concepts": [
         {
-          "id": "conceptual-traps-intro",
-          "title": "Common mistakes to avoid",
+          "id": "mistakes-list",
+          "title": "Common mistakes in Coordination Chemistry",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "Applying a familiar formula outside its conditions."
+                    "text": "Treating the charge on the complex as the oxidation state of the metal."
                   }
                 ],
                 [
                   {
-                    "text": "Treating a memorised pattern as proof of method."
+                    "text": "Using strong field pairing for tetrahedral complexes. Δₜ is only about 4/9 of Δₒ, so they are almost always high spin."
                   }
                 ],
                 [
                   {
-                    "text": "Ignoring a hidden constraint, domain restriction, sign convention, reagent condition or geometry."
+                    "text": "Counting chloride ligands as free chloride in a precipitation test."
                   }
                 ],
                 [
                   {
-                    "text": "Using an answer from an official paper as a substitute for the reasoning that leads to it."
+                    "text": "Naming the metal in an anionic complex without the -ate ending."
                   }
                 ]
               ]
@@ -219,33 +336,38 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
       ]
     },
     {
-      "kind": "prose",
-      "id": "paper-practice-rule",
-      "heading": "Practise with official papers",
-      "concepts": [
-        {
-          "id": "paper-practice-rule-intro",
-          "title": "Practise with official papers",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Practise Coordination Chemistry inside complete official JEE Advanced papers, where you must first recognise which chapter a question belongs to. The official papers are linked below."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "The official syllabus does not give chapter weightage, so we do not list expected question counts here."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "kind": "table",
+      "id": "practice",
+      "heading": "Practice questions with answers",
+      "intro": "Solve each question on paper before you read the answer.",
+      "columns": [
+        "Question",
+        "Answer",
+        "Key step"
+      ],
+      "rows": [
+        [
+          "Find the unpaired electrons in [Ni(CN)₄]²⁻ and [NiCl₄]²⁻.",
+          "0 and 2",
+          "Square planar strong field d⁸; tetrahedral weak field d⁸"
+        ],
+        [
+          "Which has the higher magnetic moment, [Co(NH₃)₆]³⁺ or [CoF₆]³⁻?",
+          "[CoF₆]³⁻, 4.90 BM",
+          "4 unpaired electrons against 0"
+        ],
+        [
+          "What are the oxidation state, hybridisation and magnetism of Ni(CO)₄?",
+          "0, sp³, diamagnetic",
+          "The 4s electrons move into 3d, giving 3d¹⁰"
+        ],
+        [
+          "Write a test that separates [Co(NH₃)₅Br]SO₄ from [Co(NH₃)₅SO₄]Br.",
+          "BaCl₂ gives a white precipitate only with the first",
+          "They are ionisation isomers, so only one has free SO₄²⁻"
+        ]
+      ],
+      "note": "These are original Rank Sarthi practice questions, not questions from an official paper."
     }
   ],
   "relatedLinks": [
@@ -268,13 +390,18 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
       "label": "JEE Chemistry: Coordination Compounds",
       "url": "/jee/chemistry/coordination-compounds",
       "relation": "related"
+    },
+    {
+      "label": "Organic Chemistry for JEE Advanced",
+      "url": "/jee/jee-advanced/organic-chemistry-advanced",
+      "relation": "related"
     }
   ],
   "sourceRefs": [
     "jee-advanced-syllabus",
     "jee-advanced-paper-archive"
   ],
-  "sourceNote": "Scope comes only from the official JEE (Advanced) syllabus and paper archive.",
+  "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",
@@ -282,10 +409,38 @@ export const jeeAdvancedCoordinationChemistryAdvanced: InfoPageContent = {
     "Sources checked: visible",
     "Reviewer requirement: JEE Advanced subject faculty"
   ],
-  "lastVerified": "13 September 2026",
+  "lastVerified": "24 December 2026",
   "seo": {
-    "title": "Coordination Chemistry JEE Advanced: Concepts & Practice | Rank Sarthi",
-    "description": "Build deeper JEE Advanced coordination chemistry reasoning with condition handling, method selection, multi-concept modelling and clear official-syllabus boundaries.",
+    "title": "Coordination Chemistry for JEE Advanced: Solved Problems",
+    "description": "Go from oxidation state to magnetism, formula and colour. Three solved JEE Advanced problems on complexes, with practice answers.",
     "ogType": "article"
-  }
+  },
+  "faqs": [
+    {
+      "question": "How do I know if a ligand is strong or weak?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Learn the main order of the spectrochemical series: I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO. Then check the metal too, because a higher oxidation state gives a larger splitting. H₂O is weak with Fe³⁺, but [Co(H₂O)₆]³⁺ is low spin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Is valence bond theory enough?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It explains shape and magnetism, but not colour or the size of the splitting. The syllabus lists both valence bond theory and crystal field theory, so prepare both."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 };
