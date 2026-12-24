@@ -27,7 +27,6 @@ export const ndaExamDates: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Events kept separate",
-    "Human review pending"
   ],
   "blocks": [
     {

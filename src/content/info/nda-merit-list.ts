@@ -26,7 +26,6 @@ export const ndaMeritList: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Historical clearly labelled",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored merit state",

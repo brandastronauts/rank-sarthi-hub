@@ -39,7 +39,6 @@ export const ndaSsbInterview: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

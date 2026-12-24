@@ -166,9 +166,9 @@ export const neetNcertImportantPages: InfoPageContent = {
     { label: "NEET hub", url: "/neet", relation: "up", description: "Return to the NEET hub" },
     { label: "Biology syllabus", url: "/neet/syllabus/biology", relation: "prerequisite", description: "Confirm current official Biology scope" },
     { label: "NCERT mapping methodology", url: "/neet/ncert-mapping", relation: "prerequisite", description: "Understand the mapping model" },
-    { label: "Cell Biology", url: "/neet/biology/cell-biology", relation: "related", description: "Example review area" },
-    { label: "Genetics", url: "/neet/biology/genetics", relation: "related", description: "Example review area" },
-    { label: "Human Physiology", url: "/neet/biology/human-physiology", relation: "related", description: "Example review area" },
+    { label: "Cell Biology", url: "/neet/biology/cell-biology", relation: "related", description: "Chapter to revise" },
+    { label: "Genetics", url: "/neet/biology/genetics", relation: "related", description: "Chapter to revise" },
+    { label: "Human Physiology", url: "/neet/biology/human-physiology", relation: "related", description: "Chapter to revise" },
   ],
   faqs: [
     {

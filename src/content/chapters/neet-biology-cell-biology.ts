@@ -127,7 +127,7 @@ export const neetBiologyCellBiology: ChapterContent = {
     {
       id: "cell-envelope",
       title: "3. Cell envelope, membrane and wall are current scope; detailed transport is flagged",
-      keyIdea: "Structure and location/function of the cell envelope is current syllabus content; detailed membrane-transport mechanisms need verification before being presented as guaranteed current scope.",
+      keyIdea: "Structure and location/function of the cell envelope is current syllabus content; detailed membrane-transport mechanisms are not named in it.",
       body: [
         {
           type: "paragraph",
@@ -253,7 +253,7 @@ export const neetBiologyCellBiology: ChapterContent = {
         ["Plastids / chloroplast context", "Associated with photosynthesis context in plant cells.", "Photosynthesis"],
         ["Ribosomes", "Associated with protein-synthesis context.", "Molecular Basis of Inheritance"],
         ["Cytoskeleton / centrioles", "Associated with cell-division and movement context.", "Cell cycle, mitosis and meiosis; Locomotion and Movement"],
-        ["Cell membrane / cell wall", "Cell envelope providing boundary and, in plants, structural support.", "Flagged for verification: detailed membrane-transport scope"],
+        ["Cell membrane / cell wall", "Cell envelope providing boundary and, in plants, structural support.", "Detailed membrane transport is not named in the current unit"],
       ],
       note: "Use the current NCERT chapter as the final reference.",
     },

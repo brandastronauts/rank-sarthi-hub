@@ -319,7 +319,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
         [
           "Needs Review",
           "Nuclear mass data, emitted products, or X-ray model scope is ambiguous.",
-          "Escalate the source data and setup for academic review.",
+          "Show the data and setup to your teacher.",
         ],
       ],
     },
@@ -711,7 +711,7 @@ export const jeePhysicsAtomsAndNuclei: ChapterContent = {
       label: "Previous Year Papers",
       url: "/jee/previous-year-papers",
       relation: "related",
-      description: "Connect model selection with reviewed official problems, tagged only after academic review.",
+      description: "Practise choosing the model on official questions.",
     },
   ],
 

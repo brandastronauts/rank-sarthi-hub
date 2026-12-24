@@ -368,7 +368,7 @@ export const jeeMathematicsDifferentialEquations: ChapterContent = {
 
   sources: ["nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-12-differential-equations"],
   sourceNote:
-    "Use exact source verification for worked examples; do not infer how often separable or linear equations appear. Preserve the Main/Advanced formation-scope boundary on every mention.",
+    "Scope follows the official JEE Main and JEE Advanced syllabus documents. JEE Main and JEE Advanced word the formation of differential equations differently, so check the syllabus of your exam.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Calculus/Differential Equations educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: order/degree definition, formation boundary, separable zero-solution preservation, homogeneous substitution, integrating factor conditions. Minimum qualification: postgraduate degree in Mathematics, Applied Mathematics or equivalent.",

@@ -111,7 +111,7 @@ export const neetBlog: InfoPageContent = {
         { url: "/neet/study-plan", label: "NEET study plan builder", type: "Tool", description: "Rule-based framework for your time horizon and revision stage." },
         { url: "/neet/score-calculator", label: "NEET score calculator", type: "Tool", description: "Official +4 / −1 marks calculation out of 720." },
       ],
-      note: "Paper analysis, mock tests, the weakness finder and rank prediction are not published yet and are deliberately not linked here.",
+      note: "This list covers the guides that are available now.",
     },
   ],
   relatedLinks: [

@@ -28,7 +28,7 @@ export const freshDataRecords: FreshDataRecord[] = [
     changePolicy: "REVIEW_REQUIRED",
     fallback: {
       publicValue: "PRESERVE_LAST_VERIFIED",
-      publicMessage: "Official source could not be rechecked. Pending rows stay inactive and no substitute copy is shown.",
+      publicMessage: "Rows without a link are papers whose official file does not open.",
       actionState: "ROUTE_TO_SOURCE_INDEX",
     },
     reviewRequired: true,

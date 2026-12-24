@@ -370,7 +370,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
         [
           "Needs Review",
           "Rolling state, contact force, or impact model is not justified",
-          "Escalate the assumption and diagram for academic review",
+          "Show the assumption and diagram to your teacher",
         ],
       ],
     },
@@ -379,12 +379,12 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
       slot: "practice",
       heading: "Official-paper handling",
       intro:
-        "Tag official questions only after review for torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision content.",
+        "Sort official questions by torque, moment of inertia, rolling, equilibrium, angular momentum or rigid-body collision.",
       columns: ["Rule", "Detail"],
       rows: [
         [
           "Scope check before tagging",
-          "A question is tagged to this chapter only after academic review confirms it tests torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision reasoning.",
+          "A question belongs to this chapter if it tests torque, moment of inertia, rolling, equilibrium, angular momentum or rigid-body collisions.",
         ],
         [
           "What this page covers",
@@ -796,7 +796,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Official questions are tagged to this chapter only after academic review for torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision content, and centre-of-mass-only questions are kept on the dedicated Center of Mass page.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator with strong rigid-body and mechanics teaching experience.",
     "Academic reviewer: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented JEE Physics teaching expertise, covering classical mechanics, rigid-body dynamics, rolling, equilibrium, and collisions.",

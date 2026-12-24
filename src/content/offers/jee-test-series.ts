@@ -108,14 +108,14 @@ function emptyPartTests(trackId: string): PartTestRecord[] {
 
 export const jeeTestSeriesPartTestSyllabus: PartTestSyllabusData = {
   statusMessage:
-    "Detailed JEE Main Part-Test syllabus is awaiting final academic confirmation.",
+    "The detailed JEE Main Part-Test syllabus will be announced here.",
   tracks: [
     {
       id: "jee-main",
       label: "JEE Main Part Tests",
       tests: emptyPartTests("jee-main"),
       statusMessage:
-        "Detailed JEE Main Part-Test syllabus is awaiting final academic confirmation.",
+        "The detailed JEE Main Part-Test syllabus will be announced here.",
     },
     {
       id: "jee-advanced",

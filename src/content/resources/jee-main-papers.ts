@@ -14,14 +14,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 1",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -31,14 +31,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 2",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -48,14 +48,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 1",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -65,14 +65,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 2",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -82,14 +82,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 1",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -99,14 +99,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 2",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -116,14 +116,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 1",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -133,14 +133,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 2",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -150,14 +150,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 1",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -167,14 +167,14 @@ const rowsByYearAndSession = {
           eventDate: "Session 1 Shift 2",
           cells: [
             { label: "Question paper", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official final answer key." }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official final answer key." }
             ] },
             { label: "Official answer key", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260216459398513.pdf", owner: "National Testing Agency", detail: "Published 16 Feb 2026 · session-level PDF carries this date and shift" },
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602041670681672.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 4 Feb 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -193,7 +193,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -210,7 +210,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -227,7 +227,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -244,7 +244,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -261,7 +261,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -278,7 +278,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -295,7 +295,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -312,7 +312,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -329,7 +329,7 @@ const rowsByYearAndSession = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604111807208741.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Challenge notice published 11 Apr 2026" }
             ] },
             { label: "Analysis", actions: [
-              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }
+              { provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }
             ] },
           ],
         },
@@ -342,12 +342,12 @@ const rowsByYearAndSession = {
     eventLabel: "22 Jan 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -355,12 +355,12 @@ const rowsByYearAndSession = {
     eventLabel: "22 Jan 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -368,12 +368,12 @@ const rowsByYearAndSession = {
     eventLabel: "23 Jan 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -381,12 +381,12 @@ const rowsByYearAndSession = {
     eventLabel: "23 Jan 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -394,12 +394,12 @@ const rowsByYearAndSession = {
     eventLabel: "24 Jan 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -407,12 +407,12 @@ const rowsByYearAndSession = {
     eventLabel: "24 Jan 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -420,12 +420,12 @@ const rowsByYearAndSession = {
     eventLabel: "28 Jan 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -433,12 +433,12 @@ const rowsByYearAndSession = {
     eventLabel: "28 Jan 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -446,12 +446,12 @@ const rowsByYearAndSession = {
     eventLabel: "29 Jan 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -459,12 +459,12 @@ const rowsByYearAndSession = {
     eventLabel: "29 Jan 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 1 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025021039.pdf", owner: "National Testing Agency", detail: "Session 1 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/2025020474.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 1 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   }
     ] satisfies ResourceRow[],
@@ -474,12 +474,12 @@ const rowsByYearAndSession = {
     eventLabel: "2 Apr 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -487,12 +487,12 @@ const rowsByYearAndSession = {
     eventLabel: "2 Apr 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -500,12 +500,12 @@ const rowsByYearAndSession = {
     eventLabel: "5 Apr 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -513,12 +513,12 @@ const rowsByYearAndSession = {
     eventLabel: "5 Apr 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -526,12 +526,12 @@ const rowsByYearAndSession = {
     eventLabel: "4 Apr 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -539,12 +539,12 @@ const rowsByYearAndSession = {
     eventLabel: "4 Apr 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", detail: "Official schedule verifies the date, shift and Paper 1 identity; no verified complete paper destination is active." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -552,12 +552,12 @@ const rowsByYearAndSession = {
     eventLabel: "6 Apr 2025 · Shift 1 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 1",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -565,12 +565,12 @@ const rowsByYearAndSession = {
     eventLabel: "6 Apr 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   },
   {
@@ -578,12 +578,12 @@ const rowsByYearAndSession = {
     eventLabel: "8 Apr 2025 · Shift 2 · Paper 1 B.E./B.Tech",
     eventDate: "Session 2 Shift 2",
     cells: [
-      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper source verification pending", badge: "Source pending", cta: "Paper source verification pending", owner: "National Testing Agency (event identity only)", trustNote: "No exact public authority-hosted paper PDF was activated. A coaching or memory-based reconstruction is never substituted here.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
+      { label: "Question paper", actions: [{ provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "National Testing Agency (event identity only)", trustNote: "NTA has not made this shift’s paper available as a public PDF. We link only to official copies.", detail: "Date and shift identity verified from the official NTA schedule and final answer key." }] },
       { label: "Official answer key", actions: [
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Final Answer Key", badge: "Official NTA", cta: "View Official Answer Key", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf", owner: "National Testing Agency", detail: "Session 2 final Paper 1 key" },
           { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Provisional Key / Challenge Notice", badge: "Official NTA notice", cta: "View Official Notice", href: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041144.pdf", owner: "National Testing Agency", trustNote: "The challenge notice is not itself a direct answer-key PDF.", detail: "Session 2 provisional-key challenge notice" },
         ] },
-      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis pending reviewed ingestion", detail: "We have not published a question-by-question analysis for this paper." }] },
+      { label: "Analysis", actions: [{ provenance: "NOT_AVAILABLE", label: "Rank Sarthi analysis", cta: "Analysis not available", detail: "We have not published a question-by-question analysis for this paper." }] },
     ],
   }
     ] satisfies ResourceRow[],

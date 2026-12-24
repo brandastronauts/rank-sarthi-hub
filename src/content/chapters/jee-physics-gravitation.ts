@@ -322,7 +322,7 @@ export const jeePhysicsGravitation: ChapterContent = {
         [
           "Needs Review",
           "Uses an unstated Earth-density model or ambiguous orbit condition",
-          "Escalate the assumption for academic review",
+          "Ask your teacher about the assumption",
         ],
       ],
     },
@@ -335,7 +335,7 @@ export const jeePhysicsGravitation: ChapterContent = {
       rows: [
         [
           "How are official questions used here?",
-          "Official questions may be classified by field, potential, g variation, circular orbit, Kepler relation, geostationary condition, or escape only after academic review.",
+          "Sort official questions by field, potential, g variation, circular orbit, Kepler relation, geostationary condition or escape.",
         ],
         [
           "What is published about a linked question?",

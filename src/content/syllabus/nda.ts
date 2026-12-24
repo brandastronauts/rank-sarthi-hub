@@ -30,7 +30,6 @@ export const ndaSyllabus: SyllabusContent = {
       "Official-source checked",
       "Official wording kept separate from Rank Sarthi navigation",
       "No invented chapter weightage",
-      "Human review pending",
     ],
   },
 

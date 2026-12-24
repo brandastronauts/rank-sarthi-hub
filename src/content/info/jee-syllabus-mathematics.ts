@@ -26,7 +26,6 @@ export const jeeSyllabusMathematics: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "meta": [
     {

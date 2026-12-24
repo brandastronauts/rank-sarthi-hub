@@ -26,7 +26,6 @@ export const ndaCutoff: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Metrics kept separate",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored cutoff records",

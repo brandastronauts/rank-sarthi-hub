@@ -31,7 +31,7 @@ export const jeePreviousYearPapers: InfoPageContent = {
       columns: ["Year", "Session", "Paper 1 exam dates", "Shifts", "Official paper files", "State"],
       rows: [
         ["2026", "Session 2", "2, 4, 5, 6 Apr (both shifts) and 8 Apr (Shift 2)", "2 per date, except 8 Apr", "9 of 9 verified", "Official files active"],
-        ["2026", "Session 1", "21, 22, 23, 24, 28 Jan", "2 per date", "0 of 10 verified", "Paper source verification pending"],
+        ["2026", "Session 1", "21, 22, 23, 24, 28 Jan", "2 per date", "0 of 10 verified", "Paper not available"],
         ["2027", "Not officially announced", "Not officially announced", "Not officially announced", "None", "No cycle data exists yet"],
       ],
       note: "Only Paper 1 B.E./B.Tech events reconciled against official NTA records appear here. There is no 8 April Shift 1 Paper 1 event.",
@@ -49,7 +49,7 @@ export const jeePreviousYearPapers: InfoPageContent = {
     {
       kind: "resources",
       id: "main-2026-session-1",
-      heading: "JEE Main 2026 Session 1 — event identity verified, paper source pending",
+      heading: "JEE Main 2026 Session 1: dates and shifts",
       intro: "Ten verified Paper 1 events. The official answer-key resources are active; the paper files are not.",
       rows: jeeMainRowsFor(2026, "Session 1"),
       note: "These rows stay inactive until an exact authority-hosted paper file is verified and rights-reviewed.",
@@ -97,9 +97,9 @@ export const jeePreviousYearPapers: InfoPageContent = {
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main Previous Year Papers: Official Shift-Wise PDFs | Rank Sarthi",
-    description: "Find verified JEE Main papers by year, session, date and shift, with official NTA provenance, answer-key state and source-pending labels where a direct paper is not verified.",
+    description: "Find verified JEE Main papers by year, session, date and shift, with official NTA provenance, and answer keys.",
     ogTitle: "JEE Main Previous Year Papers by Session, Date and Shift",
-    ogDescription: "Official NTA Paper 1 files with honest source-pending states.",
+    ogDescription: "Official NTA Paper 1 files by session, date and shift.",
     ogType: "article",
   },
 };

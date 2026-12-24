@@ -118,7 +118,7 @@ export const neetBiologyAnatomyOfPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The broad distinction is between actively dividing meristematic tissues and differentiated permanent tissues at NCERT depth. Meristem types, positions and functions should be added through an original table only after textbook verification.",
+              text: "The broad distinction is between actively dividing meristematic tissues and differentiated permanent tissues at NCERT depth. Learn the types, positions and functions of meristems from your NCERT textbook.",
             },
           ],
         },

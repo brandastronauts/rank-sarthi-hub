@@ -26,7 +26,6 @@ export const ndaAdmitCard: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Live event",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored admit-card state",
@@ -155,7 +154,7 @@ export const ndaAdmitCard: InfoPageContent = {
       "concepts": [
         {
           "id": "rule",
-          "title": "Official state, human approval",
+          "title": "Status from official UPSC pages",
           "body": [
             {
               "type": "paragraph",

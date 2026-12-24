@@ -618,7 +618,7 @@ export const jeePhysicsDualNatureOfMatter: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Sign conventions, the non-relativistic condition on the accelerated-particle wavelength shortcut, and the vacuum condition on photon relations are academic constraints, not weightage claims. We do not list chapter weightage or predicted questions, because no official source publishes them. Official papers may be tagged to this chapter only after academic review of photoelectric observations, Einstein's equation, threshold, stopping potential, photon energy or momentum, de Broglie wavelength, or accelerated particles; atomic spectra and nuclear binding belong to Atoms and Nuclei.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Sign conventions, the non-relativistic condition on the accelerated-particle wavelength shortcut, and the vacuum condition on photon relations are academic constraints, not weightage claims. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: JEE Physics educator experienced in modern Physics and evidence-led explanation.",
     "Academically reviewed by: Unassigned. Required expertise: quantum foundations at JEE level, photoelectric phenomena, and matter waves. Required qualification: postgraduate degree in Physics or a closely related discipline, with modern-Physics expertise and JEE-scope familiarity.",

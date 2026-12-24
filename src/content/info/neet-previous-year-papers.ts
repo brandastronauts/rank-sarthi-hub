@@ -16,9 +16,9 @@ import { withHostedPaper } from "../resources/pyq-manifest";
 function sourcePending(detail: string): ResourceAction {
   return {
     provenance: "SOURCE_NOT_VERIFIED",
-    label: "Paper source verification pending",
-    badge: "Source pending",
-    cta: "Paper source verification pending",
+    label: "Paper not available",
+    badge: "Not available",
+    cta: "Paper not available",
     owner: "National Testing Agency (event identity only)",
     trustNote: "No official NTA-hosted paper is verified for this event. A coaching or third-party copy is never substituted here.",
     detail,
@@ -40,8 +40,8 @@ function officialKey(detail: string, href: string): ResourceAction {
 const ANALYSIS_PENDING: ResourceAction = {
   provenance: "NOT_AVAILABLE",
   label: "Rank Sarthi analysis",
-  cta: "Analysis pending",
-  detail: "Detailed paper analysis pending verified paper ingestion.",
+  cta: "Analysis not available",
+  detail: "We link to the official papers. A question-by-question analysis is not part of this page.",
 };
 
 const paperCol = (actions: ResourceAction[]) => ({ label: "Question paper", actions });
@@ -76,7 +76,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
   title: "NEET Previous Year Question Papers: Verified Official Source Archive",
   eyebrow: "Resource library",
   intent: "Open a real NEET paper by examination event, then check it against the official answer key",
-  chips: ["Official NTA", "Verified reference", "Source pending"],
+  chips: ["Official NTA", "Verified reference", "Not available"],
   meta: [
     { label: "Source", value: "National Testing Agency" },
     { label: "Local rehosting", value: "Rights review required" },
@@ -96,7 +96,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
       tone: "caution",
       children: [
         {
-          text: "Official Question Paper means the file is hosted by NTA or the official NEET archive. A Rank Sarthi-hosted Question Paper is a copy hosted by Rank Sarthi, not by NTA. Where no paper is available, the event shows Paper source verification pending.",
+          text: "Official Question Paper means the file is hosted by NTA or the official NEET archive. A Rank Sarthi-hosted Question Paper is a copy hosted by Rank Sarthi, not by NTA. Where no paper is available, the event shows “Paper not available”.",
         },
       ],
     },
@@ -210,7 +210,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
               {
                 provenance: "SOURCE_NOT_VERIFIED",
                 label: "Final key",
-                badge: "Source pending",
+                badge: "Not available",
                 detail: "The previously verified official destination is currently unavailable.",
               },
             ]),
@@ -243,9 +243,9 @@ export const neetPreviousYearPapers: InfoPageContent = {
             paperCol([
               {
                 provenance: "SOURCE_NOT_VERIFIED",
-                label: "Paper source verification pending",
-                badge: "Source pending",
-                detail: "No paper resource has passed source verification for this event.",
+                label: "Paper not available",
+                badge: "Not available",
+                detail: "No official paper file is available for this event.",
               },
             ]),
             keyCol([
@@ -312,7 +312,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
               {
                 provenance: "SOURCE_NOT_VERIFIED",
                 label: "Official final key",
-                badge: "Source pending",
+                badge: "Not available",
                 detail:
                   "The NTA notice-board archive confirms a 2020 final key, but no exact direct file was retained as a verified action.",
               },
@@ -385,8 +385,8 @@ export const neetPreviousYearPapers: InfoPageContent = {
           "View Official Paper",
         ],
         [
-          "Paper source verification pending",
-          "No resource has passed source verification for this event.",
+          "Paper not available",
+          "No official file is available for this event.",
           "No link is shown",
         ],
         [
@@ -515,7 +515,7 @@ export const neetPreviousYearPapers: InfoPageContent = {
           type: "paragraph",
           children: [
             {
-              text: "No paper resource for that separate examination event passed source verification, so the row stays at paper source verification pending and shows no link. The official final answer key for that event is available.",
+              text: "No official paper file is available for that separate examination, so the row shows no link. The official final answer key for that event is available.",
             },
           ],
         },

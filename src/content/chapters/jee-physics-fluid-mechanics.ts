@@ -312,7 +312,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
         [
           "Needs Review",
           "Flow path, loss, or low-Reynolds assumption is unclear.",
-          "Escalate the physical model for academic review.",
+          "Ask your teacher about the physical model.",
         ],
       ],
     },
@@ -325,7 +325,7 @@ export const jeePhysicsFluidMechanics: ChapterContent = {
       rows: [
         [
           "Classification requires review",
-          "Classify official questions by hydrostatics, buoyancy, continuity, Bernoulli, viscosity, or terminal speed only after academic review.",
+          "Sort official questions by hydrostatics, buoyancy, continuity, Bernoulli, viscosity or terminal speed.",
         ],
         [
           "Scope boundary",

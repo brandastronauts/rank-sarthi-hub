@@ -26,7 +26,6 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

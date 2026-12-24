@@ -182,7 +182,7 @@ export const neetBiologyPlantKingdom: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Flowering-plant morphology and anatomy are clearly current in Unit 2. Therefore this chapter does not add an \u201CAngiosperms are another current Plant Kingdom classification group\u201D block as official Unit 1 scope without separate verification. Flowering-plant structure is routed to Morphology of Plants and Anatomy of Plants.",
+              text: "Flowering-plant morphology and anatomy are clearly current in Unit 2. Therefore this chapter does not add an \u201CAngiosperms are another current Plant Kingdom classification group\u201D block as official Unit 1 scope. Flowering-plant structure is routed to Morphology of Plants and Anatomy of Plants.",
             },
           ],
         },

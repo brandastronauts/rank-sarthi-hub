@@ -54,7 +54,7 @@ export function chapterMapEntries(content: SubjectHubContent): ChapterMapEntry[]
       return {
         url: record.url,
         name: record.name,
-        scope: note?.scope ?? "Scope pending review",
+        scope: note?.scope ?? "Open the chapter for its scope",
         note: note?.note ?? "",
         contextual: note?.contextual ?? false,
         live: record.buildStatus === "built",

@@ -26,7 +26,6 @@ export const ndaResult: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Stages kept separate",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored result state",

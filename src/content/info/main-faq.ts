@@ -178,7 +178,7 @@ export const mainFaq: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use the JEE previous-year papers and answer-key pages. Source-pending paper rows stay clearly labelled rather than being substituted with unverified copies."
+              "text": "Use the JEE previous-year papers and answer-key pages. We link only to official papers. If an official file is not available, the page says so."
             }
           ]
         }

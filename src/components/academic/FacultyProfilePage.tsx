@@ -125,8 +125,7 @@ export function FacultyProfilePage({ profile }: { profile: AcademicProfile }) {
             ))}
           </ul>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            {profile.name} contributes to Rank Sarthi&rsquo;s {profile.subject} academic work. Review attribution is shown on an
-            individual page only after that specific content version has been reviewed.
+            {profile.name} contributes to Rank Sarthi&rsquo;s {profile.subject} academic work.
           </p>
         </section>
       ) : null}

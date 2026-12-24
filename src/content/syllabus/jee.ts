@@ -491,7 +491,7 @@ export const jeeSyllabus: SyllabusContent = {
           tone: "caution",
           children: [
             {
-              text: "A weightage view will appear on this page only when every condition above exists and has been reviewed.",
+              text: "No official source gives chapter weightage, so this page does not list any.",
             },
           ],
         },

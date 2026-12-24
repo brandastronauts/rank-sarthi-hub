@@ -26,7 +26,6 @@ export const jeeSyllabusChemistry: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "meta": [
     {

@@ -517,7 +517,7 @@ export const jeeChemistryEnvironmentalChemistry: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "No. Weightage, trend percentages, question-count forecasts and current concentration, regulation or health data are deliberately not published on this page.",
+              text: "No. Weightage, trend percentages, question-count forecasts and current concentration, regulation or health data are not given in any official source, so we do not list them.",
             },
           ],
         },

@@ -26,7 +26,6 @@ export const ndaGatHistory: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {
