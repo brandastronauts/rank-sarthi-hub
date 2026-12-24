@@ -35,7 +35,6 @@ export const neetPhysicsKinematics: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -176,13 +175,6 @@ export const neetPhysicsKinematics: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Kinematics: Motion, Graphs & Equations | Rank Sarthi",
     "description": "Learn NEET Kinematics with motion graphs, velocity, acceleration and constant-acceleration equations, including validity conditions and sign checks.",

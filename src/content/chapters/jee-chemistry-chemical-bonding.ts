@@ -421,14 +421,6 @@ export const jeeChemistryChemicalBonding: ChapterContent = {
   ],
   sourceNote:
     "Scope claims are verified against the current NTA JEE Main and JEE Advanced syllabus documents. Model descriptions and the worked reasoning follow NCERT Chemical Bonding and Molecular Structure. Official-paper archives are linked for provenance only; no counts, weightage or frequency are asserted.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Chemistry educator experienced in molecular structure and model-based explanation.",
-    "Academically reviewed by: unassigned. Required specialization: quantum chemistry, molecular structure, bonding models and current JEE scope.",
-    "Minimum relevant qualification: postgraduate degree in Chemistry, preferably Physical or Inorganic Chemistry, or a closely related discipline with documented expertise.",
-    "A real reviewer must be linked to a centralized verified contributor profile before any Person schema is emitted.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Chemical Bonding for JEE: Lewis, VSEPR, Hybridisation, MO",

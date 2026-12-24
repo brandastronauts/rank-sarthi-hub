@@ -495,12 +495,6 @@ export const jeeChemistryGaseousState: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-basic-concepts", "nist-codata-gas-constant", "jee-advanced-paper-archive"],
   sourceNote:
     "Gaseous State is not a named JEE Main 2026 Chemistry unit; it is covered as a merged focus within JEE Advanced 2026 States of Matter: Gases and Liquids. NCERT resources support gas laws, kinetic theory, mixtures, diffusion, and real-gas models. NIST CODATA supports the molar gas constant value. Official Advanced paper archives are cited for provenance only; no frequency, marks, or trend claims are made from them.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type is a JEE Physical Chemistry educator experienced in gas models, kinetic theory, and unit-safe numericals.",
-    "Academically reviewed by: unassigned. Reviewer specialization: molecular thermodynamics, statistical interpretation of gas speeds, real-gas equations, and current Advanced scope, holding a postgraduate degree in Physical Chemistry, Chemical Physics, or a closely related discipline.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Gaseous State for JEE Advanced 2026: Gas Laws and KTG",

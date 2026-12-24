@@ -480,13 +480,6 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf"],
   sourceNote:
     "Coordinate representation, distance, section, slope and locus scope is verified against the official JEE Main 2026 and JEE Advanced 2026 syllabi only. Exact provenance only; no frequency or importance inference.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Mathematics education editor with Analytic Geometry background.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics, or equivalent.",
-    "Review scope: coordinate definitions, section weighting, locus equivalence, model selector and cannibalisation boundary against the focused child pages.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Coordinate Geometry for JEE 2026: Locus and Model Selection",

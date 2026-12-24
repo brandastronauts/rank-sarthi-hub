@@ -13,7 +13,6 @@ export const neetNcertMapping: InfoPageContent = {
   platform: "neet",
   slug: "ncert-mapping",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "How Rank Sarthi Maps the NEET Syllabus to NCERT Biology",
   eyebrow: "NCERT Mapping",
   intent: "Explain the syllabus-to-NCERT-to-route mapping methodology and its evidence boundaries",
@@ -237,12 +236,6 @@ export const neetNcertMapping: InfoPageContent = {
   ],
   sourceRefs: ["nmc-neet-ug-2026-syllabus", "ncert-biology-11-contents", "ncert-biology-12-contents"],
   sourceNote: "Methodology is aligned to the verified NEET UG 2026 syllabus and current official NCERT Biology publications. No 2027 mapping is claimed.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: not yet recorded",
-    "Sources checked: 9 September 2026",
-  ],
   lastVerified: "9 September 2026",
   seo: {
     title: "NEET NCERT Mapping: Syllabus to Biology Concepts | Rank Sarthi",

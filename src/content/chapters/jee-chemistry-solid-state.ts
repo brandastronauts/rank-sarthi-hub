@@ -658,15 +658,7 @@ export const jeeChemistrySolidState: ChapterContent = {
   ],
   sourceNote:
     "Sources: this page states plainly that Solid State is absent from the current JEE Main 2026 Chemistry syllabus and present in the current JEE Advanced 2026 syllabus. Crystal-system, unit-cell, packing, radius-ratio and defect content follows NCERT curriculum and exemplar material. We do not list chapter weightage or predicted questions, because no official source publishes them, and no current-Main relevance module is implied.",
-  contributorPolicy: [
-    "Author: a JEE Physical, Inorganic, or Materials Chemistry educator experienced in crystallography and numerical method selection.",
-    "Academic reviewer: postgraduate qualification in Physical Chemistry, Inorganic Chemistry, Materials Chemistry, Crystallography, or a closely related discipline, with documented solid-state expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies every crystal-system relation, ownership fraction, Z, coordination number, radius equation, packing result, radius-ratio interval and defect statement separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer", "advanced-only-not-main"],
 
   meta: {
     title: "Solid State for JEE Advanced 2026: Unit Cells, Packing and Defects",

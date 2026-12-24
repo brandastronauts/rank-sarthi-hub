@@ -613,13 +613,6 @@ export const jeeChemistryPolymers: ChapterContent = {
   sources: ["jee-advanced-syllabus", "nta-jee-syllabus", "ncert-chem-exemplar", "jee-advanced-paper-archive"],
   sourceNote:
     "Use only official Advanced papers for current-scope paper examples.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Advanced Organic and Polymer Chemistry educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: polymer classification, named-polymer monomer mapping, and current JEE Advanced scope. Minimum qualification: postgraduate degree in Chemistry, preferably with polymer or macromolecular chemistry exposure.",
-    "Review scope: Main-absence statement, every monomer and classification record, repeat-unit derivation, biodegradability claims, links, metadata, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Polymers for JEE Advanced 2026: Scope and Monomers",

@@ -10,7 +10,6 @@ export const ndaMathematicsTrigonometry: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/trigonometry",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Trigonometry: Identities, Angles, Heights and Distances",
   "eyebrow": "Trigonometry",
   "intent": "Learn the NDA-specific Trigonometry scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -454,11 +453,6 @@ export const ndaMathematicsTrigonometry: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Trigonometry 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

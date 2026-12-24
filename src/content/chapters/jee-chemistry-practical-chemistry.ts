@@ -1400,7 +1400,6 @@ export const jeeChemistryPracticalChemistry: ChapterContent = {
     "contentVersion": "2026-09-28"
   },
   "updated": "28 September 2026",
-  "contentStatus": "draft",
   "meta": {
     "title": "JEE Practical Chemistry 2026: Tests, Titration & Qualitative Analysis | Rank Sarthi",
     "description": "Master JEE Main practical Chemistry and JEE Advanced qualitative/practical organic scope through observations, inference, titration logic, salt analysis, preparations and experiment reasoning.",

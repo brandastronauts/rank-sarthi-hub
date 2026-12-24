@@ -350,13 +350,6 @@ export const jeeMathematicsBinomialTheorem: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-11-binomial"],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: combinatorics and algebra.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: positive-index boundary, coefficient-index conditions, middle-term formulas, coefficient identities and scope control against generalized expansion.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Binomial Theorem for JEE 2026: General and Middle Terms",

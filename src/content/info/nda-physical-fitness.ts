@@ -10,7 +10,6 @@ export const ndaPhysicalFitness: InfoPageContent = {
   "platform": "nda",
   "slug": "physical-fitness",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA physical fitness: prepare for academy training without confusing fitness with medical eligibility",
   "eyebrow": "Physical Fitness",
   "intent": "Use official NDA joining guidance to build running, bodyweight, swimming and general conditioning without confusing fitness with medical eligibility.",
@@ -381,16 +380,6 @@ export const ndaPhysicalFitness: InfoPageContent = {
     "nda-official-site"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Qualified appropriate medical/physical reviewer",
-    "Evidence Required: Official NDA joining-instruction conditioning guidance, clearly separated from medical eligibility; progressive training safety review.",
-    "Current Evidence State: Official NDA joining-instruction guidance located; reviewer unassigned.",
-    "Publication Blocker: Medical/physical reviewer sign-off and latest joining-instruction recheck.",
-    "Refresh Trigger: When NDA joining instructions change; otherwise annual review."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Physical Fitness: Safe Pre-Academy Conditioning | Rank Sarthi",

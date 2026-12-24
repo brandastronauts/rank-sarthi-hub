@@ -333,13 +333,6 @@ export const neetBiologyChemicalCoordination: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official Unit 5 wording and current NCERT Chemical Coordination and Integration and Biology Class XI Unit V contents. The thymus and selected heart/kidney/GI hormone-producing tissues remain NCERT-contextual support, not separate current-core modules, because the verified 2026 syllabus explicitly enumerates eight gland categories. Listed disorders are educational only; no diagnosis, hormone replacement or treatment guidance is provided.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Chemical Coordination 2026: Glands, Hormones and Disorders",
     description:

@@ -527,14 +527,6 @@ export const jeeChemistryThermodynamics: ChapterContent = {
   ],
   sourceNote:
     "Scope claims are verified against the current NTA JEE Main and JEE Advanced syllabus documents. Sign convention, laws, enthalpy, entropy and Gibbs-energy treatment follow NCERT Thermodynamics. The gas constant value follows NIST CODATA. Official-paper archives are linked for provenance only; no counts, weightage or frequency are asserted.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Physical Chemistry educator experienced in thermodynamic reasoning.",
-    "Academically reviewed by: unassigned. Required specialization: physical chemistry, thermodynamics and current JEE scope.",
-    "Minimum relevant qualification: postgraduate degree in Chemistry, preferably Physical Chemistry, or a closely related discipline with documented expertise.",
-    "A real reviewer must be linked to a centralized verified contributor profile before any Person schema is emitted.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Chemical Thermodynamics for JEE: Enthalpy, Entropy, Gibbs",

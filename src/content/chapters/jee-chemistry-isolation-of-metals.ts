@@ -1093,7 +1093,6 @@ export const jeeChemistryIsolationOfMetals: ChapterContent = {
     "contentVersion": "2026-09-28"
   },
   "updated": "28 September 2026",
-  "contentStatus": "draft",
   "meta": {
     "title": "JEE Advanced Isolation of Metals 2026: Extraction & Refining | Rank Sarthi",
     "description": "Learn JEE Advanced Isolation of Metals through ore concentration, thermodynamic and electrochemical extraction, cyanide-process principles, refining and method-selection reasoning.",

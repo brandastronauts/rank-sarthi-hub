@@ -492,14 +492,6 @@ export const jeeChemistryOrganicBasics: ChapterContent = {
   ],
   sourceNote:
     "Scope claims are verified against the current NTA JEE Main and JEE Advanced syllabus documents. Reaction mechanisms, effect definitions and worked reasoning follow NCERT Organic Chemistry: Some Basic Principles and Techniques. Official-paper archives are linked for provenance only; no counts, weightage or frequency are asserted.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Organic Chemistry educator experienced in structure-mechanism reasoning and stereochemical boundaries.",
-    "Academically reviewed by: unassigned. Required specialization: physical organic chemistry, mechanisms, acidity-basicity, nomenclature and current JEE scope.",
-    "Minimum relevant qualification: postgraduate degree in Chemistry with Organic Chemistry specialization, or a closely related discipline with documented expertise.",
-    "A real reviewer must be linked to a centralized verified contributor profile before any Person schema is emitted.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Organic Chemistry Basics for JEE: Effects and Mechanisms",

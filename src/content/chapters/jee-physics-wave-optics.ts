@@ -879,15 +879,7 @@ export const jeePhysicsWaveOptics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Where the two official documents differ in listed scope, the difference is stated explicitly rather than merged.",
-  contributorPolicy: [
-    "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
-    "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
-    "Independent checker: a physics educator or subject editor who verifies equations, geometry, assumptions, SI units, worked reasoning and mobile rendering separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Wave Optics for JEE Physics: Official Scope, Method and Formulas",

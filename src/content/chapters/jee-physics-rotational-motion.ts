@@ -797,15 +797,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator with strong rigid-body and mechanics teaching experience.",
-    "Academic reviewer: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented JEE Physics teaching expertise, covering classical mechanics, rigid-body dynamics, rolling, equilibrium, and collisions.",
-    "Independent checker: verifies axes, vector signs, moments of inertia, theorem conditions, rolling assumptions, the worked result, route ownership, links, metadata, and schema-content parity.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Rotational Motion for JEE: Torque, Inertia, Rolling Methods",

@@ -10,7 +10,6 @@ export const toolsAccuracyCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "accuracy-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Exam Accuracy Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Convert a mock-test attempt into accuracy, attempt rate and error rate",

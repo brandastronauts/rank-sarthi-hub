@@ -43,7 +43,6 @@ export const richTextSchema = z.array(
 
 /* ---------------- shared ---------------- */
 
-export const contentStatusSchema = z.enum(["scaffold", "draft", "verified"]);
 export const confidenceSchema = z.enum(["high", "medium", "low"]);
 export const sourceTypeSchema = z.enum(["official", "official-pdf", "first-party", "textbook", "news"]);
 export const rightsStatusSchema = z.enum(["public-official", "licensed", "internal-only", "unverified"]);
@@ -212,7 +211,6 @@ export const chapterContentSchema = z.object({
   links: z.array(linkContractSchema).optional(),
   sources: z.array(z.string()),
   sourceNote: z.string().optional(),
-  contributorPolicy: z.array(z.string()).optional(),
   reviewerId: z.string().optional(),
   authorId: z.string().optional(),
   pageReview: z
@@ -225,8 +223,6 @@ export const chapterContentSchema = z.object({
     })
     .optional(),
   updated: z.string().optional(),
-  contentFlags: z.array(z.string()).optional(),
-  contentStatus: contentStatusSchema,
   meta: pageMetaSchema,
 });
 
@@ -280,7 +276,6 @@ export const syllabusContentSchema = z.object({
   exam: z.string(),
   platform: z.enum(["jee", "neet", "nda"]),
   title: z.string(),
-  contentStatus: contentStatusSchema,
   intro: richTextSchema,
   officialSource: z.object({
     id: z.string(),
@@ -348,9 +343,4 @@ export function parseChapterContent(input: unknown): ChapterContentInput {
 
 export function parseSyllabusContent(input: unknown): SyllabusContentInput {
   return syllabusContentSchema.parse(input);
-}
-
-/** Indexation gate: only verified content may ever be marked index. */
-export function mayIndex(contentStatus: z.infer<typeof contentStatusSchema>): boolean {
-  return contentStatus === "verified";
 }

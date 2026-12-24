@@ -10,7 +10,6 @@ export const jeePreviousYearPapers2025: InfoPageContent = {
   eyebrow: "Paper 1 resource finder",
   intent: "Browse JEE Main 2025 Paper 1 resources by session, date and shift",
   chips: ["Session 1", "Session 2", "Rank Sarthi-hosted papers"],
-  contentStatus: "draft",
   answer: [{ type: "paragraph", children: [{ text: "All 19 JEE Main 2025 Paper 1 shift papers are available: 10 in Session 1 and nine in Session 2. They are Rank Sarthi-hosted paper copies, not NTA-hosted files. Official final Paper 1 answer keys from NTA are linked for both sessions." }] }],
   blocks: [
     {
@@ -48,11 +47,6 @@ export const jeePreviousYearPapers2025: InfoPageContent = {
     "nta-jee-main-s2-final-key-2025",
   ],
   sourceNote: "We link to the official papers and have not published a question-by-question analysis.",
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main 2025 Question Papers: Session & Shift Resources | Rank Sarthi",

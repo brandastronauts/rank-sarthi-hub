@@ -503,11 +503,6 @@ export const jeeChemistryRedoxReactions: ChapterContent = {
   ],
   sourceNote:
     "An official question record identifies exam, year, paper or session, question identifier, reaction medium, tested operation, and official URL. Advanced questions are tagged to the General Topics redox-calculation scope. No published count or trend is asserted.",
-  contributorPolicy: [
-    "Contributor fields remain unassigned until a centralized, visible, verified profile is linked.",
-  ],
-
-  contentStatus: "draft",
   meta: {
     title: "Redox Reactions for JEE 2026: Oxidation Numbers and Balancing",
     description:

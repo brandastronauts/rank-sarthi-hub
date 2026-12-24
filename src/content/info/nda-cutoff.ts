@@ -9,7 +9,6 @@ export const ndaCutoff: InfoPageContent = {
   "platform": "nda",
   "slug": "cutoff",
   "exam": "NDA & NA",
-  "contentStatus": "draft",
   "title": "NDA Cutoff: Official UPSC Written and Final Marks",
   "eyebrow": "Official marks records",
   "intent": "Check official NDA qualifying and final-stage marks without mixing written cutoff, final merit or service outcomes.",
@@ -228,11 +227,6 @@ export const ndaCutoff: InfoPageContent = {
     "upsc-nda-i-2025-cutoff"
   ],
   "sourceNote": "Every figure on this page comes from an official UPSC document with its own publication date.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Cutoff Marks - Official UPSC Records | Rank Sarthi",

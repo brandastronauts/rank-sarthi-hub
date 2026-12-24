@@ -10,7 +10,6 @@ export const ndaFaq: InfoPageContent = {
   "platform": "nda",
   "slug": "faq",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA FAQ: short answers with links to the full guides",
   "eyebrow": "NDA FAQ",
   "intent": "Short answers to common NDA questions on eligibility, SSB, physical standards and preparation, with links to the full guides.",
@@ -425,16 +424,6 @@ export const ndaFaq: InfoPageContent = {
     "sainik-schools-society"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: NDA official-source editor; upstream SMEs for inherited high-risk answers",
-    "Evidence Required: Brief answers sourced to canonical owner routes and current official sources; no FAQPage schema promise.",
-    "Current Evidence State: Source-backed answer set drafted; reviewer unassigned.",
-    "Publication Blocker: Official-source editorial review plus upstream high-risk gate inheritance.",
-    "Refresh Trigger: When any linked canonical answer changes."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA FAQ 2026: SSB, Standards, Girls, CPSS & More | Rank Sarthi",

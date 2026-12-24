@@ -564,15 +564,7 @@ export const jeeChemistryHaloalkanesHaloarenes: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, including the explicit Advanced exclusion of the benzyne mechanism and cine substitution. Reaction, mechanism and condition detail follows NCERT Haloalkanes and Haloarenes. General nucleophile, carbocation and electron-flow concepts are kept on the Organic Basics page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Organic Chemistry educator experienced in substitution, elimination, and stereochemical reasoning.",
-    "Academic reviewer: postgraduate degree in Chemistry, preferably Organic Chemistry, or a closely related discipline with documented mechanism expertise.",
-    "Independent checker: an organic chemistry educator or subject editor who verifies every pathway condition, solvent claim, and stereochemical consequence separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Haloalkanes and Haloarenes for JEE: Choose the Right Substitution Model",

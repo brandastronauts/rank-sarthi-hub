@@ -10,7 +10,6 @@ export const ndaSyllabusMathematics: InfoPageContent = {
   "platform": "nda",
   "slug": "syllabus/mathematics",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Mathematics Syllabus 2026: Official Topic Scope",
   "eyebrow": "Maths Syllabus",
   "intent": "Check the official NDA Mathematics syllabus covering algebra, matrices, trigonometry, geometry, calculus, vectors, statistics and probability.",
@@ -190,13 +189,6 @@ export const ndaSyllabusMathematics: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA Mathematics faculty",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Mathematics Syllabus 2026: Official Maths Topics",

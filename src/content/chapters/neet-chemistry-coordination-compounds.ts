@@ -35,7 +35,6 @@ export const neetChemistryCoordinationCompounds: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -265,13 +264,6 @@ export const neetChemistryCoordinationCompounds: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Coordination Compounds for NEET: Nomenclature, VBT & CFT | Rank Sarthi",
     "description": "Learn NEET Coordination Compounds with oxidation state, ligands, coordination number, nomenclature, isomerism, VBT, basic CFT and magnetic reasoning.",

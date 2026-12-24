@@ -30,7 +30,6 @@ export const jeeAnalysis: InfoPageContent = {
       ],
     },
   ],
-  contentStatus: "draft",
   freshness: {
     heading: "Analysis status",
     recordIds: ["jee-2026-rank-sarthi-analysis-status"],
@@ -147,11 +146,6 @@ export const jeeAnalysis: InfoPageContent = {
   ],
   sourceRefs: ["nta-jee-main-question-papers", "nta-jee-main-final-key-s2-p1-2026", "jee-advanced-home-2026", "jee-advanced-paper-archive"],
   sourceNote: "Official papers and answer keys come from NTA and the JEE Advanced website.",
-  contributorPolicy: [
-    "Written by: JEE assessment editor",
-    "Academically reviewed by: Subject-specialist reviewers before any derived analysis appears",
-    "Sources checked: NTA question-paper and final-key records; official JEE Advanced papers and final keys",
-  ],
   lastVerified: "24 December 2026",
   seo: {
     title: "JEE Paper Analysis: How to Analyse Your Attempt",

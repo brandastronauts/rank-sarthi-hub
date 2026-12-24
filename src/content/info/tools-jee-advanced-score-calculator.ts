@@ -10,7 +10,6 @@ export const toolsJeeAdvancedScoreCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "jee-advanced-score-calculator",
   "exam": "JEE Advanced",
-  "contentStatus": "draft",
   "title": "JEE Advanced Score Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Enter your paper's printed marking rules section by section and get the combined score",

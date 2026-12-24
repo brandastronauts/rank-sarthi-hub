@@ -313,14 +313,6 @@ export const neetBiologyReproductiveHealth: ChapterContent = {
   sourceNote:
     "Aligned to current NCERT Reproductive Health (https://ncert.nic.in/textbook/pdf/lebo103.pdf) and the exact NEET UG 2026 Unit 6 topic list. Current law, drug regimens and clinical decision-making are not derived from textbook wording and are outside this page's scope.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Reproductive Health 2026: Contraception, MTP, IVF, ZIFT, GIFT",
     description:

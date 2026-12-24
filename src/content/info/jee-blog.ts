@@ -10,7 +10,6 @@ export const jeeBlog: InfoPageContent = {
   "platform": "jee",
   "slug": "blog",
   "exam": "JEE",
-  "contentStatus": "draft",
   "title": "JEE Preparation Resources and Exam Updates",
   "eyebrow": "JEE hub",
   "intent": "Find the right Rank Sarthi JEE exam, syllabus, subject and resource destination.",
@@ -171,13 +170,6 @@ export const jeeBlog: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE editorial owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Preparation Resources and Exam Updates | Rank Sarthi",

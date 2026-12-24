@@ -11,7 +11,6 @@ export const neetStudyPlan: InfoPageContent = {
   platform: "neet",
   slug: "study-plan",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Study Plan: Rule-Based Preparation Framework",
   eyebrow: "Preparation roadmap",
   intent: "Build a workable NEET plan from your own time horizon, coverage and revision stage",
@@ -131,11 +130,6 @@ export const neetStudyPlan: InfoPageContent = {
         },
       ],
     },
-  ],
-  contributorPolicy: [
-    "Plan owner: UNASSIGNED",
-    "Academic reviewer: UNASSIGNED",
-    "Frameworks describe study process only; they never promise a score, rank or admission outcome.",
   ],
   seo: {
     title: "NEET Study Plan: 12-Month to 7-Day Frameworks | Rank Sarthi",

@@ -64,11 +64,9 @@ export const neetChemistryHub: SubjectHubContent = {
       ]
     }
   ],
-  "contentStatus": "draft",
   "chips": [
     "13 current official scope routes",
-    "30 registered Chemistry routes reconciled",
-    "Draft: pending human academic review"
+    "30 registered Chemistry routes reconciled"
   ],
   "chapterMap": {
     "heading": "All 30 Chemistry topics",

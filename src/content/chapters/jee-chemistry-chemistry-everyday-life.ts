@@ -537,15 +537,7 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
   ],
   sourceNote:
     "Sources: Chemistry in Everyday Life is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. This page is syllabus-level chemistry only; it contains no dosage, treatment or personal medical advice, and we do not list chapter weightage or predicted questions.",
-  contributorPolicy: [
-    "Author: a JEE Organic or Applied Chemistry educator experienced in structure-interaction explanations and safety-bounded teaching.",
-    "Academic reviewer: postgraduate qualification in Medicinal Chemistry, Pharmaceutical Chemistry, Organic Chemistry, or a closely related discipline; the cleansing module may additionally be reviewed by a Physical or Colloid Chemist.",
-    "Independent checker: a chemistry educator or subject editor who verifies classifications, explicit exclusion of structures, and the medical-safety wording separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer", "medical-safety-boundary"],
 
   meta: {
     title: "Chemistry in Everyday Life for JEE Advanced 2026",

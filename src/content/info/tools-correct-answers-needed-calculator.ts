@@ -10,7 +10,6 @@ export const toolsCorrectAnswersNeededCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "correct-answers-needed-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Correct Answers Needed Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Work out how many of your planned attempts must be correct to hit a target",

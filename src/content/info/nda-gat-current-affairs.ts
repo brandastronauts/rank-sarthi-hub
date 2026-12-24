@@ -10,7 +10,6 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/current-affairs",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Current Affairs: What to Cover and How to Revise",
   "eyebrow": "Current Affairs",
   "intent": "Prepare GAT current affairs using the official UPSC scope, authoritative sources and a weekly revision system.",
@@ -353,11 +352,6 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
     "upsc-nda-i-2026-notification",
     "pib-releases",
     "rbi-official"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

@@ -10,7 +10,6 @@ export const ndaGatPolity: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/polity",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Polity: Constitution, Administration and Panchayati Raj",
   "eyebrow": "Polity",
   "intent": "Study the polity topics actually supported by the official GAT syllabus, without expanding into a Civil Services course.",
@@ -193,11 +192,6 @@ export const ndaGatPolity: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

@@ -9,7 +9,6 @@ export const mainFaq: InfoPageContent = {
   "platform": "main",
   "slug": "faq",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Rank Sarthi FAQ",
   "eyebrow": "FAQ",
   "intent": "Find quick answers about Rank Sarthi, JEE, NEET, NDA, academic resources, test preparation, tools and how the platform works.",
@@ -216,13 +215,6 @@ export const mainFaq: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: brand and editorial owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Rank Sarthi FAQ: JEE, NEET, NDA, Resources & Method",

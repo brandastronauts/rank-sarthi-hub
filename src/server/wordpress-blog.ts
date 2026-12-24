@@ -436,10 +436,6 @@ function normalisePost(post: WpPost, hierarchy: Map<number, WpCategory>): BlogAr
     ...(updatedAt && updatedAt !== publishedAt ? { updatedAt } : {}),
     author,
     reviewer,
-    reviewStatus: (() => {
-      const v = readMeta(post, "review_status");
-      return v === "REVIEW_PENDING" || v === "REVIEWED" ? v : "UNASSIGNED";
-    })(),
     sources: readSourcesMeta(post),
     relatedArticleSlugs: readStringArrayMeta(post, "related_article_slugs"),
     relatedInternalRoutes,

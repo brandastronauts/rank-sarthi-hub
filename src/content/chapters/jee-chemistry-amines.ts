@@ -589,13 +589,6 @@ export const jeeChemistryAmines: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-amines", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Store amine class, medium, lone-pair model, reagent, temperature, observation, carbon count, product, official question identity, and source. Selected official questions do not establish frequency or weightage.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Organic Chemistry educator experienced in nitrogen-functional-group and diazonium chemistry.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: amine basicity, solution effects, named amine preparations, qualitative tests, aromatic diazonium chemistry, and current JEE scope. Minimum qualification: postgraduate degree in Chemistry, preferably Organic Chemistry, or a closely related discipline with documented nitrogen-organic expertise.",
-    "Review scope: every basicity comparison, medium, preparation, carbon-count change, test boundary, diazotisation temperature, named reaction, product, link, metadata field, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Amines for JEE: Basicity, Tests and Diazonium Logic",

@@ -10,7 +10,6 @@ export const jeeSyllabusMathematics: InfoPageContent = {
   "platform": "jee",
   "slug": "syllabus/mathematics",
   "exam": "JEE Main 2026",
-  "contentStatus": "verified",
   "title": "JEE Main Mathematics Syllabus 2026",
   "eyebrow": "Official syllabus",
   "intent": "See the official JEE Main 2026 Mathematics syllabus unit map with clear scope boundaries.",
@@ -215,13 +214,6 @@ export const jeeSyllabusMathematics: InfoPageContent = {
     "nta-jee-main-2026-syllabus-pdf"
   ],
   "sourceNote": "The official NTA JEE (Main) 2026 syllabus document is the only authority for this unit map. Rank Sarthi commentary is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: JEE Mathematics faculty"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Main Mathematics Syllabus 2026: 14 Units | Rank Sarthi",

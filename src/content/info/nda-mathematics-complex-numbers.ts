@@ -10,7 +10,6 @@ export const ndaMathematicsComplexNumbers: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/complex-numbers",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Complex Numbers: Form, Modulus, Argument and Roots",
   "eyebrow": "Complex Numbers",
   "intent": "Learn the NDA-specific Complex Numbers scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -447,11 +446,6 @@ export const ndaMathematicsComplexNumbers: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Complex Numbers 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

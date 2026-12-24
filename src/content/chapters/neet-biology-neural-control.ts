@@ -327,13 +327,6 @@ export const neetBiologyNeuralControl: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official Unit 5 wording and current NCERT Neural Control and Coordination and Biology Class XI Unit V contents. Eye, ear, dedicated sensory reception and reflex as a separate module are recorded as contextual, not explicit current scope, and are not rendered as current-core modules on this page.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Neural Control 2026: Neuron, CNS, PNS and Nerve Impulse",
     description:

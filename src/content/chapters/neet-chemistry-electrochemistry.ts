@@ -35,7 +35,6 @@ export const neetChemistryElectrochemistry: ChapterContent = {
   ],
   "heroChips": [
     "Focused part of a larger current official unit",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -208,13 +207,6 @@ export const neetChemistryElectrochemistry: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Electrochemistry for NEET: Nernst, Cells & Conductivity | Rank Sarthi",
     "description": "Learn NEET Electrochemistry with cell potential, Nernst equation, conductivity, molar conductivity, Gibbs energy, equilibrium and named-cell reactions.",

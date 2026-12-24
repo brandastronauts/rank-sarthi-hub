@@ -362,15 +362,6 @@ export const neetBiologyMicrobesHumanWelfare: ChapterContent = {
   sourceNote:
     "NCERT Microbes in Human Welfare: https://ncert.nic.in/textbook/pdf/lebo108.pdf. NCERT Exemplar index: https://ncert.nic.in/exemplar-problems.php?ln=en",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Microbes in Human Welfare 2026: Microbe, Process, Product",
     description:

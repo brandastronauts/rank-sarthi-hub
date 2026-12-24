@@ -9,7 +9,6 @@ export const ndaMeritList: InfoPageContent = {
   "platform": "nda",
   "slug": "merit-list",
   "exam": "NDA & NA",
-  "contentStatus": "draft",
   "title": "NDA Merit List: Official UPSC Final Result Status",
   "eyebrow": "Merit status",
   "intent": "Check current NDA merit-list status and the difference between written results, final order of merit and medical or service outcomes.",
@@ -192,11 +191,6 @@ export const ndaMeritList: InfoPageContent = {
     "upsc-nda-ii-2025-final-result"
   ],
   "sourceNote": "Historical official documents stay accessible with an explicit Historical label.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Merit List - Official Final Result & Order of Merit | Rank Sarthi",

@@ -10,7 +10,6 @@ export const toolsJeeMainScoreCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "jee-main-score-calculator",
   "exam": "JEE Main",
-  "contentStatus": "draft",
   "title": "JEE Main Score Calculator 2026",
   "eyebrow": "Interactive tool",
   "intent": "Turn your JEE Main Paper 1 answer counts into raw marks out of 300",

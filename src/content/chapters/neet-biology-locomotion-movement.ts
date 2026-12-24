@@ -300,13 +300,6 @@ export const neetBiologyLocomotionMovement: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official syllabus and current NCERT Locomotion and Movement and Biology Class XI Unit V contents. Listed disorders are represented at educational, syllabus-bound depth only; no exercise, injury, supplement or treatment guidance is provided.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Locomotion and Movement 2026: Muscle Contraction and Joints",
     description:

@@ -374,13 +374,6 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
   sourceNote:
     "Checked against the NMC/NTA NEET UG 2026 syllabus for non-inclusion, and against NCERT Class XI Exemplar Digestion and Absorption teaching material as the historical/contextual foundation source: https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXI/biology/keep416.pdf. SATHEE mirror used only where direct NCERT retrieval was difficult: https://sathee.iitk.ac.in/ncert-books/ncert-books-theory/class-11/nbt-bio-11/bio-11-chapter-16-digestion-and-absorption/. This page does not interpret digestive symptoms, recommend diets, prescribe treatment, suggest supplements or diagnose digestive disorders.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "Biology Foundation: Digestion and Absorption | Current NEET 2026 Status",
     description:

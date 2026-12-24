@@ -567,13 +567,6 @@ export const jeeMathematicsComplexNumbers: ChapterContent = {
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus. Polar form, principal argument, triangle-inequality equality case and cube roots of unity are listed differently in the two exams.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: complex analysis foundations, algebra and JEE Mathematics. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: modulus and conjugate identities, zero restrictions, argument conventions, polar representation, triangle-inequality equality case, cube roots of unity, official Main/Advanced boundary and worked example.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Complex Numbers for JEE 2026: Modulus, Argument and Argand Plane",

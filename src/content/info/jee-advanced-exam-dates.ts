@@ -15,7 +15,6 @@ export const jeeAdvancedExamDates: InfoPageContent = {
   eyebrow: "Official timeline",
   intent: "See the official Advanced cycle milestones without Main session semantics",
   chips: ["Official JEE Advanced", "Single exam day", "No inferred 2027 dates"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "JEE Advanced 2027 is on Sunday, 23 May 2027, organised by IIT Delhi. JEE Advanced 2026 was organised by IIT Roorkee and held on 17 May 2026, with Paper 1 from 09:00 to 12:00 IST and Paper 2 from 14:30 to 17:30 IST. The 2027 registration dates and paper timings had not been published when the official site was checked on 24 December 2026." }] },
     { type: "note", tone: "source", children: [{ text: "Advanced has no Session 1, Session 2, Shift 1 or Shift 2. Those belong to JEE Main only." }] },
@@ -87,13 +86,6 @@ export const jeeAdvancedExamDates: InfoPageContent = {
     { question: "When is JEE Advanced 2027?", answer: [{ type: "paragraph", children: [{ text: "Sunday, 23 May 2027. IIT Delhi is the organising institute." }] }] },
   ],
   sourceRefs: ["jee-advanced-press-release-2027", "jee-advanced-eligibility-2027", "jee-advanced-important-dates-2026", "jee-advanced-home-2026"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "24 December 2026",
   seo: {
     title: "JEE Advanced 2027 Exam Date: 23 May 2027 | Rank Sarthi",

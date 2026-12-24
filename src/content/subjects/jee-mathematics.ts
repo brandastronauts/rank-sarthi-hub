@@ -22,7 +22,6 @@ export const jeeMathematicsHub: SubjectHubContent = {
   title: "JEE Mathematics: Complete Chapter Map and Learning Paths",
   intent:
     "Browse every approved JEE Mathematics chapter route, understand representation and method dependencies, and choose the next learning or repair action.",
-  contentStatus: "draft",
   chips: ["JEE Main 2026", "JEE Advanced 2026", "30 chapter routes"],
   answer: [
     {

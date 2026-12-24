@@ -22,7 +22,6 @@ export const neetSyllabusPhysics: InfoPageContent = {
       ]
     }
   ],
-  "contentStatus": "verified",
   "chips": [
     "Official NEET UG 2026 Physics units",
     "30 Physics topic pages mapped",
@@ -481,12 +480,6 @@ export const neetSyllabusPhysics: InfoPageContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
   "lastVerified": "10 September 2026",
   "seo": {
     "title": "NEET Physics Syllabus 2026: 20 Official Units & Topic Map | Rank Sarthi",

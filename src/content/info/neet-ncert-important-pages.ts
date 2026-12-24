@@ -13,7 +13,6 @@ export const neetNcertImportantPages: InfoPageContent = {
   platform: "neet",
   slug: "ncert-important-pages",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "Important NCERT Biology Areas for NEET: Chapters, Concepts, Diagrams and Terminology",
   eyebrow: "NCERT Important Areas",
   intent: "Review NEET Biology through edition-safe NCERT anchors instead of unverifiable universal page numbers",
@@ -207,12 +206,6 @@ export const neetNcertImportantPages: InfoPageContent = {
   ],
   sourceRefs: ["ncert-biology-11-contents", "ncert-biology-12-contents", "ncert-exemplar-index", "nmc-neet-ug-2026-syllabus"],
   sourceNote: "Current official Biology syllabus is used only to filter scope. Exact page-number data remains hidden until edition-controlled evidence exists.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: not yet recorded",
-    "Sources checked: 9 September 2026",
-  ],
   lastVerified: "9 September 2026",
   seo: {
     title: "Important NCERT Biology Areas for NEET, Without Fake Page Numbers",

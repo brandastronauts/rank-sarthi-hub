@@ -9,7 +9,6 @@ export const mainHowItWorks: InfoPageContent = {
   "platform": "main",
   "slug": "how-it-works",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "How Rank Sarthi Works: From Attempt Evidence to the Next Priority",
   "eyebrow": "Methodology",
   "intent": "See how Preparation Intelligence turns one attempt into a prioritised repair plan.",
@@ -228,13 +227,6 @@ export const mainHowItWorks: InfoPageContent = {
     }
   ],
   "sourceNote": "Each link opens a page that is live now.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: PI methodology owner"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "How Rank Sarthi Works: Preparation Intelligence Method | Rank Sarthi",

@@ -204,7 +204,6 @@ export function infoPageRecipe(
           title: content.title,
           intent: content.intent,
           answer: content.answer,
-          contentStatus: content.contentStatus,
           chips: publicMastheadChips(content.url, content.chips),
           meta: publicMastheadMeta(content.url, [
             { label: "Exam", value: content.exam },
@@ -266,11 +265,10 @@ export function infoPageRecipe(
           heading: `Checked against official ${content.exam} sources`,
           sources: content.sourceRefs ?? [],
           note: content.sourceNote,
-          contributorPolicy: content.contributorPolicy,
           pageReview: undefined,
           updated: content.lastVerified,
         },
-        when: !!content.sourceRefs?.length || !!content.contributorPolicy?.length || !!content.pageReview,
+        when: !!content.sourceRefs?.length || !!content.pageReview,
       },
     ] as BlockSlot[],
   };

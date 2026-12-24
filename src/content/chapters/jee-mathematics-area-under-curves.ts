@@ -340,13 +340,6 @@ export const jeeMathematicsAreaUnderCurves: ChapterContent = {
   sources: ["nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-12-integrals"],
   sourceNote:
     "Use exact paper and question provenance only for worked examples. No 'common area type' or historical frequency claim is made.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator with coordinate-geometry competence.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: intersection logic, sign/area distinction, vertical/horizontal setup. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: intersection logic, sign/area distinction, vertical/horizontal setup, splitting and official simple-curve scope.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Area Under Curves for JEE 2026: Area Between Curves",

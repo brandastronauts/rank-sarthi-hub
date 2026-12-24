@@ -618,15 +618,7 @@ export const jeeChemistryElectrochemistry: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents; the reasoning and relation set follows NCERT Electrochemistry. Redox balancing itself belongs to Redox Reactions, Q and K belong to Equilibrium, and general Gibbs criteria belong to Chemical Thermodynamics; this page covers only their electrical measurement and conversion context. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physical Chemistry educator experienced in electrochemical cells and ionic conductance.",
-    "Academic reviewer: postgraduate qualification in Chemistry, preferably Physical or Analytical Chemistry, Electrochemistry, or Chemical Engineering, with documented expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies half-reactions, signs, Nernst conditions, conductivity units and device claims separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Electrochemistry for JEE: Cells, Nernst Equation, Conductivity",

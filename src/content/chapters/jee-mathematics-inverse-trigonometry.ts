@@ -461,13 +461,6 @@ export const jeeMathematicsInverseTrigonometry: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar-12-inverse-trig"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus and the NCERT Class XII inverse trigonometric functions exemplar for principal-value branch treatment. No frequency, weightage or expected-question claim is published.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Algebra and Trigonometry. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: all six principal branches, domain/range notation, nested inverse identities, cotangent convention, derivative bridge and official scope labels.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Inverse Trigonometry for JEE 2026: Principal Value Branches",

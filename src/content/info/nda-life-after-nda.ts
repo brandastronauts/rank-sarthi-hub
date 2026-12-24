@@ -10,7 +10,6 @@ export const ndaLifeAfterNda: InfoPageContent = {
   "platform": "nda",
   "slug": "life-after-nda",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "Life after NDA: training progression, service pathways and what preference does not guarantee",
   "eyebrow": "Life After NDA",
   "intent": "Understand training progression after NDA for Army, Navy and Air Force, with preference and allocation caveats from official sources.",
@@ -272,16 +271,6 @@ export const ndaLifeAfterNda: InfoPageContent = {
     "indian-navy-calendar-2025"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Defence-career / official-source reviewer",
-    "Evidence Required: Current UPSC training pathway plus official service training sources; no unverified salary or branch-promise claims.",
-    "Current Evidence State: Official UPSC and IAF training sources located; reviewer unassigned.",
-    "Publication Blocker: Defence-career / official-source review.",
-    "Refresh Trigger: Every NDA notification cycle and material training/career pathway change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "Life After NDA: Training & Service Pathways | Rank Sarthi",

@@ -698,13 +698,6 @@ export const jeeMathematicsVectors: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: Vector Geometry, Linear Algebra and Analytic Geometry.",
-    "Minimum: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: zero-vector caveats, dot and cross product conditions, projection denominators, triple-product identities and current-scope boundary.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Vectors for JEE 2026: Dot Product, Cross Product and Geometry",

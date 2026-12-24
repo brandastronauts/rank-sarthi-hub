@@ -432,13 +432,6 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
   sourceNote:
     "Verified against the NMC/NTA NEET UG 2026 syllabus Unit 10 and current NCERT Class XII Biodiversity and Conservation content. Dynamic counts from older editions are intentionally omitted. NCERT chapter access: https://ncert.nic.in/textbook/pdf/lebo113.pdf. SATHEE mirror used only where direct NCERT retrieval was difficult: https://sathee.iitk.ac.in/ncert-books/ncert-books-theory/class-12/nbt-bio-12/bio-12-chapter-15-biodiversity-and-conservation/.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Biodiversity and Conservation 2026: Patterns, Loss and Conservation",
     description:

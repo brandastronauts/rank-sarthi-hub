@@ -10,7 +10,6 @@ export const ndaNdaExam: InfoPageContent = {
   "platform": "nda",
   "slug": "nda-exam",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Exam 2026: NDA II Current Cycle, Pattern, Eligibility, Syllabus and Selection",
   "eyebrow": "NDA Exam Overview",
   "intent": "Check the current NDA II 2026 exam date, written pattern, eligibility, syllabus, negative marking and selection stages using official UPSC sources.",
@@ -221,13 +220,6 @@ export const ndaNdaExam: InfoPageContent = {
     "upsc-exam-highlights"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Reviewer requirement: NDA written-exam SME",
-    "Sources checked: visible"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Exam 2026: NDA II Pattern, Eligibility, Syllabus & Selection | Rank Sarthi",

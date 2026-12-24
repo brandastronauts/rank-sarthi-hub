@@ -35,7 +35,6 @@ export const neetChemistryEquilibrium: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -228,13 +227,6 @@ export const neetChemistryEquilibrium: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Equilibrium for NEET: Kc, Kp & Le Chatelier | Rank Sarthi",
     "description": "Learn NEET Equilibrium with dynamic equilibrium, Kc, Kp, reaction quotient, Q vs K, Gibbs relation, Le Chatelier principle and ionic-equilibrium routing.",

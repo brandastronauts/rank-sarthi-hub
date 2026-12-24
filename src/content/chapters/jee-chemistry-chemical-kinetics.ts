@@ -649,15 +649,7 @@ export const jeeChemistryChemicalKinetics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and rate-law, integrated-form, Arrhenius, and catalysis treatment follows NCERT Chemistry Chemical Kinetics. Spontaneity questions remain under Thermodynamics and final-composition questions under Equilibrium. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physical Chemistry educator experienced in data-led rate-law and mechanism reasoning.",
-    "Academic reviewer: postgraduate degree in Chemistry, preferably Physical Chemistry, Chemical Engineering, or a closely related discipline with documented kinetics expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies order evidence, integrated-law conditions, units, and Arrhenius signs separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Chemical Kinetics for JEE: Rate Laws, Order, Arrhenius",

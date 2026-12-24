@@ -579,15 +579,7 @@ export const jeeChemistryCoordinationCompounds: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents; the reasoning, naming, geometry and field-splitting treatment follows NCERT Coordination Compounds. Chemical Bonding covers general VSEPR, hybridisation and molecular-orbital foundations; d- and f-Block covers elemental trends; this page covers only ligand-metal entities, naming, isomerism, ligand fields, spin and complex stability. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Inorganic Chemistry educator experienced in coordination-entity structure and ligand-field reasoning.",
-    "Academic reviewer: postgraduate qualification in Chemistry, preferably Inorganic Chemistry, with documented coordination-chemistry expertise.",
-    "Independent checker: a chemistry educator or subject editor who verifies charge balance, naming, geometry and magnetic-moment claims separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Coordination Compounds for JEE: Naming, CFT, Magnetism",

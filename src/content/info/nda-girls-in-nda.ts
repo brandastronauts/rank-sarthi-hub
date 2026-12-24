@@ -10,7 +10,6 @@ export const ndaGirlsInNda: InfoPageContent = {
   "platform": "nda",
   "slug": "girls-in-nda",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "Girls in NDA: eligibility, training and what female candidates should verify",
   "eyebrow": "Girls in NDA",
   "intent": "Current-source guide for female NDA candidates covering eligibility, selection, training context, medical-source distinctions and common questions.",
@@ -335,16 +334,6 @@ export const ndaGirlsInNda: InfoPageContent = {
     "iaf-nda-training"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: Current-source reviewer + suitable defence subject reviewer",
-    "Evidence Required: Current UPSC notification for female eligibility/vacancies and service-specific education/medical rules; official service sources for training context.",
-    "Current Evidence State: Current UPSC and IAF official sources located; no candidate stories used; reviewer unassigned.",
-    "Publication Blocker: Current-source and subject review before indexation.",
-    "Refresh Trigger: Every NDA notification cycle and any service-entry policy change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "Girls in NDA 2026: Eligibility, Training & Standards | Rank Sarthi",

@@ -10,7 +10,6 @@ export const ndaGatBiology: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/biology",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Biology Topics for GAT General Science",
   "eyebrow": "Biology",
   "intent": "Study the biology-related General Science topics: cells and tissues, reproduction, the human body, epidemics, food and balanced diet.",
@@ -171,11 +170,6 @@ export const ndaGatBiology: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

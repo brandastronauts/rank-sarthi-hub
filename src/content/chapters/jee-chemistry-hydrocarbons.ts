@@ -550,15 +550,7 @@ export const jeeChemistryHydrocarbons: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and reaction, mechanism and condition detail follows NCERT Hydrocarbons. Electron effects and intermediate stability are kept on the Organic Basics page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Organic Chemistry educator experienced in reaction-mechanism teaching.",
-    "Academic reviewer: postgraduate degree in Chemistry, preferably Organic Chemistry, or a closely related discipline with documented organic-reaction expertise.",
-    "Independent checker: an organic chemistry educator or subject editor who verifies every reagent, condition, mechanism statement and product separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Hydrocarbons for JEE: Classify First, Then Predict the Pathway",

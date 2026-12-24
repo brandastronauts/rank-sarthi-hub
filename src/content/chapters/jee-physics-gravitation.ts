@@ -669,17 +669,7 @@ export const jeePhysicsGravitation: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in gravitation, energy methods, and orbital mechanics.",
-    "Academically reviewed by: Unassigned. Required expertise: classical mechanics and Newtonian gravitation. Required qualification: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented JEE Physics teaching expertise.",
-    "Last reviewed: pending completion of academic review.",
-    "Sources checked: NTA JEE Main syllabus, JEE Advanced syllabus, NCERT Gravitation, and official paper archives.",
-    "Review scope: potential signs, radius definitions, orbit conditions, the depth-model caveat, formulas, worked reasoning, links, metadata, and schema-content parity.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Gravitation for JEE: Field, Potential, Orbits, Escape",

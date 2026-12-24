@@ -655,15 +655,7 @@ export const jeeChemistryAtomicStructure: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and model, relation and configuration treatment follows NCERT Chemistry Structure of Atom. Molecular-orbital questions are directed to Chemical Bonding. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Chemistry educator experienced in atomic models, quantum numbers, and electron configurations.",
-    "Academic reviewer: postgraduate degree in Chemistry or Physics with documented quantum or spectroscopic expertise and current JEE-scope familiarity.",
-    "Independent checker: a chemistry educator or subject editor who verifies species limits, energy signs, and configuration claims separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Atomic Structure for JEE: Bohr, Orbitals, Quantum Numbers",

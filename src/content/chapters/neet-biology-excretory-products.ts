@@ -343,13 +343,6 @@ export const neetBiologyExcretoryProducts: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official syllabus and current NCERT Excretory Products and their Elimination and Biology Class XI Unit V contents. Renal disorders, dialysis and diabetes insipidus are represented at educational, syllabus-bound depth only; no diagnosis, drug or treatment guidance is provided.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Excretory Products 2026: Nephron, ADH, RAAS, ANF",
     description:

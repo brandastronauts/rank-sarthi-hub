@@ -341,14 +341,6 @@ export const neetBiologyHumanHealthDisease: ChapterContent = {
   sourceNote:
     "Aligned primarily to current NCERT Human Health and Disease (https://ncert.nic.in/textbook/pdf/lebo107.pdf). Dengue and chikungunya are explicitly present in the NEET UG 2026 syllabus; Government of India vector-borne-disease sources (https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&lid=3710&linkid=535 and https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&lid=3686&sublinkid=5899) are used only to support the vector relationship, without adding treatment content.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Human Health and Disease 2026: Pathogens, Immunity, HIV, Cancer",
     description:

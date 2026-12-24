@@ -35,7 +35,6 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
   ],
   "heroChips": [
     "Duplicate-intent bridge record under route review, not a separate current chapter",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -154,13 +153,6 @@ export const neetChemistryStructureOfAtom: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Structure of Atom for NEET: Atomic Structure Learning Path | Rank Sarthi",
     "description": "See how the Structure of Atom route maps to the single NEET Atomic Structure main page and the next Periodicity and Bonding learning steps.",

@@ -10,7 +10,6 @@ export const ndaSsbInterview: InfoPageContent = {
   "platform": "nda",
   "slug": "ssb-interview",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "SSB Interview for NDA: understand the process, then prepare without scripting yourself",
   "eyebrow": "SSB Interview Guide",
   "intent": "Understand NDA SSB stages, OIR, PPDT, psychology tests, group tasks and interview preparation without scripted answers or secret scoring claims.",
@@ -589,16 +588,6 @@ export const ndaSsbInterview: InfoPageContent = {
     "iaf-afsb-testing"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Author: UNASSIGNED",
-    "Reviewer: UNASSIGNED",
-    "Last Reviewed: pending human review",
-    "Reviewer Type: SSB / defence-selection SME",
-    "Evidence Required: Current official SSB/AFSB stage descriptions; current NDA II 2026 notification; human review of all candidate-facing interpretation.",
-    "Current Evidence State: Primary official process sources located; reviewer unassigned.",
-    "Publication Blocker: Human SSB / defence-selection review and rendered-page QA.",
-    "Refresh Trigger: Annual review and any material official SSB/AFSB process change."
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "SSB Interview for NDA: Stages & Ethical Preparation | Rank Sarthi",

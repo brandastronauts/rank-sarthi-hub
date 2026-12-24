@@ -18,7 +18,6 @@ export const jeePhysicsHub: SubjectHubContent = {
   title: "JEE Physics: Complete Chapter Map and Learning Paths",
   intent:
     "Browse every approved JEE Physics chapter route, understand how chapters connect, and choose the next learning or repair action.",
-  contentStatus: "draft",
   chips: ["JEE Main 2026", "JEE Advanced 2026", "20 official Main units"],
   answer: [
     {

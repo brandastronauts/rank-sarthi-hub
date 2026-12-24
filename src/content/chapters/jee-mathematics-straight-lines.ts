@@ -416,13 +416,6 @@ export const jeeMathematicsStraightLines: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf"],
   sourceNote:
     "Line-form, angle and distance scope is verified against the official JEE Main 2026 and JEE Advanced 2026 syllabi only. Exact provenance only; no frequency claims.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Mathematics education editor with Analytic Geometry background.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics, or equivalent.",
-    "Review scope: vertical-line cases, line forms, angle denominators, point-line distance and the Main versus Advanced scope split.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Straight Lines for JEE 2026: Slope, Angle and Distance",

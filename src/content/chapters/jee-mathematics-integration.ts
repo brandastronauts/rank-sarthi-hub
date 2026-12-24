@@ -393,13 +393,6 @@ export const jeeMathematicsIntegration: ChapterContent = {
   sources: ["nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-12-integrals", "ncert-math-exemplar"],
   sourceNote:
     "Use only verified official-paper provenance for worked examples.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: standard integrals, domain intervals, substitution validity, integration by parts, partial fractions. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: all standard integrals, domain intervals, substitution validity, parts identity, partial fractions, official Main printed family treatment and +C.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Integration for JEE 2026: Substitution, Parts and Partial Fractions",

@@ -22,7 +22,6 @@ export const neetSyllabusChemistry: InfoPageContent = {
       ]
     }
   ],
-  "contentStatus": "verified",
   "chips": [
     "Official NEET UG 2026 Chemistry units",
     "30 registered Chemistry routes reconciled",
@@ -370,12 +369,6 @@ export const neetSyllabusChemistry: InfoPageContent = {
     "nta-neet-portal"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
   "lastVerified": "10 September 2026",
   "seo": {
     "title": "NEET Chemistry Syllabus 2026: 20 Official Units & Topics | Rank Sarthi",

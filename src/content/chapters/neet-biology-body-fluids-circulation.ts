@@ -385,13 +385,6 @@ export const neetBiologyBodyFluidsCirculation: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "ncert-biology-11-contents"],
   sourceNote:
     "Verified against the NTA NEET UG 2026 official syllabus and current NCERT Body Fluids and Circulation and Biology Class XI Unit V contents. Blood groups, coagulation and circulatory disorders are represented at educational, syllabus-bound depth only; no transfusion, anticoagulation or treatment guidance is provided.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-  contentStatus: "draft",
   meta: {
     title: "NEET Body Fluids and Circulation 2026: Blood, Heart, ECG",
     description:

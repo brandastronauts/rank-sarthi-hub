@@ -425,13 +425,6 @@ export const jeeMathematicsStatistics: ChapterContent = {
     "ncert-math-exemplar",
   ],
   sourceNote: "Official syllabus scope verified against NTA JEE Main 2026 and JEE Advanced 2026 documents. No weightage, frequency or PYQ-count claim is made.",
-  contributorPolicy: [
-    "Reviewer specialisation: statistics, probability and JEE Mathematics.",
-    "Minimum: postgraduate Mathematics, Statistics, Applied Mathematics or equivalent.",
-    "Review scope: grouped/ungrouped denominator convention, class-mark usage, median-class and mode-class validity, and random-variable mean/variance linkage.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Statistics for JEE 2026: Mean, Variance and Standard Deviation",

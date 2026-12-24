@@ -418,12 +418,6 @@ export const jeeChemistryPeriodicTable: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-periodicity", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Scope verified against the current JEE Main 2026 and JEE Advanced 2026 syllabus documents. NCERT Classification and Periodicity resources support the modern law, table, configurations, trends, and exceptions. Official-paper archives are cited for provenance only; no frequency, marks, or trend claims are made from them.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type is a JEE Inorganic Chemistry educator experienced in electronic-structure explanations of periodicity.",
-    "Academically reviewed by: unassigned. Reviewer specialization: atomic periodicity, main-group and transition-element trends, and current Main and Advanced scope, holding a postgraduate degree in Inorganic Chemistry, Physical Chemistry, or a closely related discipline.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Periodic Table for JEE 2026: Trends, Causes and Exceptions",

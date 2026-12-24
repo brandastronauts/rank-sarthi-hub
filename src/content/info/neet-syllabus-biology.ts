@@ -18,7 +18,6 @@ export const neetSyllabusBiology: InfoPageContent = {
   platform: "neet",
   slug: "biology",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Biology Syllabus 2026: Official Units and Rank Sarthi Route Status",
   eyebrow: "NEET · Syllabus · Biology",
   intent:
@@ -248,12 +247,6 @@ export const neetSyllabusBiology: InfoPageContent = {
     },
   ],
   sourceRefs: ["nmc-neet-ug-2026-syllabus", "nta-neet-2026-bulletin", "ncert-biology-11-contents", "ncert-biology-12-contents"],
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Biology SME review is mandatory before publication.",
-    "A reviewer should specifically recheck the three historical/not-current labels and the partial/merged structural-organisation route against the live official syllabus at publication time.",
-  ],
   lastVerified: "9 September 2026",
   seo: {
     title: "NEET Biology Syllabus 2026: Official Units & Topics | Rank Sarthi",

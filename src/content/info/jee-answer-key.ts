@@ -15,7 +15,6 @@ export const jeeAnswerKey: InfoPageContent = {
   eyebrow: "Official answer keys",
   intent: "Open the correct official key without confusing session, provisional and final states",
   chips: ["Official NTA", "Provisional vs final separated", "No guessed PDF links"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "Official final Paper 1 answer keys are verified for both JEE Main 2026 sessions: 16 February 2026 for Session 1 and 20 April 2026 for Session 2. The provisional stage is represented through the official NTA challenge notices of 4 February and 11 April 2026 rather than a claimed direct key PDF." }] },
     { type: "note", tone: "source", children: [{ text: "A recorded response sheet and an answer-key challenge notice are not final answer keys. Each is labelled for what it is." }] },
@@ -105,13 +104,6 @@ export const jeeAnswerKey: InfoPageContent = {
     { question: "When is the 2027 key published?", answer: [{ type: "paragraph", children: [{ text: "Not officially announced. No 2027 answer-key date exists on the official channel checked on 11 September 2026, and none is estimated here." }] }] },
   ],
   sourceRefs: ["nta-jee-main-s1-final-key-2026", "nta-jee-main-s1-prov-notice-2026", "nta-jee-main-s2-final-key-2026", "nta-jee-main-s2-prov-notice-2026"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main Answer Key 2026: Official Session 1 & 2 Keys | Rank Sarthi",

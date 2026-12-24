@@ -414,12 +414,6 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "nmc-neet-ug-2026-syllabus", "ncert-biology-11-contents", "ncert-exemplar-index"],
   sourceNote:
     "Paraphrased from the current NCERT Structural Organisation in Animals chapter (Class XI) and NCERT Exemplar Biology Class XI Chapter 7. The official NEET UG 2026 syllabus wording \"an insect(Frog)\" is disclosed as printed and resolved using the official NTA 2026 FAQ statement that it should be read as \"an insect and a frog\". Cockroach is used as the NCERT teaching-context insect specimen because NCERT Exemplar Chapter 7 explicitly assesses cockroach. No NCERT diagram is reproduced.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
 
   faqs: [
     {
@@ -453,8 +447,6 @@ export const neetBiologyStructuralOrganisationAnimals: ChapterContent = {
       answer: [{ type: "paragraph", children: [{ text: "Epithelial, connective, muscular and neural." }] }],
     },
   ],
-
-  contentStatus: "draft",
   meta: {
     title: "NEET Structural Organisation in Animals 2026: Tissues, Cockroach, Frog",
     description:

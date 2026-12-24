@@ -12,7 +12,6 @@ export const neetBlog: InfoPageContent = {
   platform: "neet",
   slug: "blog",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Blog and Resource Hub",
   eyebrow: "Editorial hub",
   intent: "Find the right NEET resource on Rank Sarthi without hunting through the menu",
@@ -125,11 +124,6 @@ export const neetBlog: InfoPageContent = {
     { label: "NEET Chemistry chapters", url: "/neet/chemistry", relation: "related" },
     { label: "NEET score calculator", url: "/neet/score-calculator", relation: "related" },
     { label: "NEET study plan", url: "/neet/study-plan", relation: "related" },
-  ],
-  contributorPolicy: [
-    "Editorial owner: UNASSIGNED",
-    "Hub reviewer: UNASSIGNED",
-    "Every card must point at a built Rank Sarthi route; no external or invented destinations.",
   ],
   seo: {
     title: "NEET Blog and Resource Hub | Rank Sarthi",

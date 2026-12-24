@@ -10,7 +10,6 @@ export const ndaGatGeneralScience: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/general-science",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA General Science Syllabus and Study Guide",
   "eyebrow": "General Science",
   "intent": "Cover GAT General Science at the correct UPSC depth, from living systems and the human body to food, the solar system and eminent scientists.",
@@ -223,11 +222,6 @@ export const ndaGatGeneralScience: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {

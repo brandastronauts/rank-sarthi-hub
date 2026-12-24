@@ -17,7 +17,6 @@ export const jeeChemistryHub: SubjectHubContent = {
   title: "JEE Chemistry: Complete Chapter Map and Learning Paths",
   intent:
     "Browse every approved JEE Chemistry chapter route and choose a learning path based on quantitative, structural, reaction, and evidence relationships.",
-  contentStatus: "draft",
   chips: ["JEE Main 2026", "JEE Advanced 2026", "30 chapter routes"],
   answer: [
     {

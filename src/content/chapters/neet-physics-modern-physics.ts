@@ -35,7 +35,6 @@ export const neetPhysicsModernPhysics: ChapterContent = {
   ],
   "heroChips": [
     "Rank Sarthi learning umbrella, not an official standalone unit",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -322,13 +321,6 @@ export const neetPhysicsModernPhysics: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Modern Physics Overview: Dual Nature, Atoms, Nuclei & Devices | Rank Sarthi",
     "description": "Map NEET modern-physics intent to the official 2026 units for dual nature, atoms and nuclei, and electronic devices, then open the matching topic page.",

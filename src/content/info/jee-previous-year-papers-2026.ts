@@ -10,7 +10,6 @@ export const jeePreviousYearPapers2026: InfoPageContent = {
   eyebrow: "Paper 1 resource finder",
   intent: "Browse JEE Main 2026 Paper 1 resources by session, date and shift",
   chips: ["Session 1", "Session 2", "Source-verified states"],
-  contentStatus: "draft",
   answer: [{ type: "paragraph", children: [{ text: "JEE Main 2026 Paper 1 has 19 verified examination events. Session 1 contains 10 verified date-and-shift identities whose papers are not available as public files. Session 2 contains nine verified official NTA question-paper files. Official final answer-key companion data exists for both sessions." }] }],
   blocks: [
     {
@@ -41,11 +40,6 @@ export const jeePreviousYearPapers2026: InfoPageContent = {
   ],
   sourceRefs: ["nta-jee-main-question-papers", "nta-jee-main-s1-final-key-2026", "nta-jee-main-s2-final-key-2026"],
   sourceNote: "We link to the official papers and have not published a question-by-question analysis.",
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Main 2026 Question Papers: Session & Shift Resources | Rank Sarthi",

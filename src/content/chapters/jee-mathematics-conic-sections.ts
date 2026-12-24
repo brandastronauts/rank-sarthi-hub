@@ -429,13 +429,6 @@ export const jeeMathematicsConicSections: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf"],
   sourceNote:
     "Standard-form, eccentricity and routing scope is verified against the official JEE Main 2026 and JEE Advanced 2026 syllabi only. Main standard-form scope is not inflated with Advanced focal or tangent detail. Exact provenance only.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Mathematics education editor with Analytic Geometry background.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics, or equivalent.",
-    "Review scope: focus/directrix concept, eccentricity ranges, standard-form selector and the umbrella-versus-child boundary.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Conic Sections for JEE 2026: Parabola, Ellipse, Hyperbola",

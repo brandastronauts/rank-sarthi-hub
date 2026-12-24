@@ -15,7 +15,6 @@ export const jeeAdvancedAnswerKey: InfoPageContent = {
   eyebrow: "Official answer keys",
   intent: "Open the correct official Advanced key without mixing paper or stage",
   chips: ["Official JEE Advanced", "Paper 1 and Paper 2 separate", "Provisional vs final"],
-  contentStatus: "draft",
   answer: [
     { type: "paragraph", children: [{ text: "Official JEE Advanced 2026 provisional and final answer keys exist separately for Paper 1 and Paper 2. The provisional files were posted on the official homepage on 25 May 2026 at 09:40 IST and the final files on 1 June 2026 at 02:45 IST." }] },
     { type: "note", tone: "source", children: [{ text: "The official important-dates page scheduled both releases for 10:00 IST. The scheduled time and the actual posting time are both recorded rather than one replacing the other." }] },
@@ -96,13 +95,6 @@ export const jeeAdvancedAnswerKey: InfoPageContent = {
     { question: "Is there a 2027 key?", answer: [{ type: "paragraph", children: [{ text: "Not officially announced." }] }] },
   ],
   sourceRefs: ["jee-advanced-2026-provisional-keys", "jee-advanced-2026-final-keys"],
-  contributorPolicy: [
-    "Written by: JEE resource and source-verification editor",
-    "Fact-checked by: Exam-process reviewer and Freshness Editor",
-    "Review scope: event identity, provenance tier, CTA state, authority ownership and cycle labelling",
-    "Rights: external official files are linked, never rehosted; local hosting stays RIGHTS_REVIEW_REQUIRED",
-    "Contributor names are not published until the named reviewer is assigned",
-  ],
   lastVerified: "11 September 2026",
   seo: {
     title: "JEE Advanced Answer Key 2026: Official Paper 1 & 2 Keys | Rank Sarthi",

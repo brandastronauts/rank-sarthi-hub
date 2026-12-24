@@ -1,6 +1,6 @@
 import { RichText } from "@/components/content/RichText";
 import { publicLabels } from "@/lib/public-copy";
-import type { ContentStatus, RichText as RichTextNodes } from "@/content/types";
+import type { RichText as RichTextNodes } from "@/content/types";
 
 /**
  * B34 — Document masthead + answer-first block.
@@ -17,7 +17,6 @@ export function DocumentMasthead({
   title,
   intent,
   answer,
-  contentStatus,
   meta,
   chips,
 }: {
@@ -26,11 +25,9 @@ export function DocumentMasthead({
   title: string;
   intent?: string;
   answer?: RichTextNodes;
-  contentStatus?: ContentStatus;
   meta?: { label: string; value: string }[];
   chips?: string[];
 }) {
-  void contentStatus;
   const publicChips = publicLabels(chips);
   return (
     <header id={id} className="scroll-mt-28">

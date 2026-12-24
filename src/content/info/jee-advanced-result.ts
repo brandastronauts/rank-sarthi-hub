@@ -10,7 +10,6 @@ export const jeeAdvancedResult: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/result",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "draft",
   "title": "JEE Advanced Result 2026: Official Status and Qualifying Summary",
   "eyebrow": "Official result status",
   "intent": "Check the official JEE Advanced 2026 result status and qualifying totals from the official release.",
@@ -160,13 +159,6 @@ export const jeeAdvancedResult: InfoPageContent = {
     "jee-advanced-home-2026"
   ],
   "sourceNote": "Every figure on this page comes from the official JEE (Advanced) 2026 result release.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: exam-process reviewer"
-  ],
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Advanced Result 2026: Official Result Summary | Rank Sarthi",

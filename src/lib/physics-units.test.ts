@@ -36,7 +36,7 @@ describe("official 2026 Physics units", () => {
   it("JEE Experimental Skills indexable; NEET held noindex pending faculty review", () => {
     expect(isIndexable(getUrl("/jee/physics/experimental-skills"))).toBe(true);
     expect(isIndexable(getUrl("/neet/physics/experimental-skills"))).toBe(false);
-    expect(getUrl("/neet/physics/experimental-skills")?.internalStatus).toBe("FACULTY_REVIEW_PENDING");
+    expect(getUrl("/neet/physics/experimental-skills")?.internalStatus).toBe("HELD");
     expect(getUrl("/neet/physics/experimental-skills")?.buildStatus).toBe("built");
   });
   it("split pages name their official unit", () => {

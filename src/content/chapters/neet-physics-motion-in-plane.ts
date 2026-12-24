@@ -35,7 +35,6 @@ export const neetPhysicsMotionInPlane: ChapterContent = {
   ],
   "heroChips": [
     "Focused part of a larger current official unit",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -186,13 +185,6 @@ export const neetPhysicsMotionInPlane: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Motion in Plane: Vectors & Projectile Motion | Rank Sarthi",
     "description": "Study NEET Motion in Plane with vectors, relative velocity, projectile formulas, circular motion and explicit validity conditions.",

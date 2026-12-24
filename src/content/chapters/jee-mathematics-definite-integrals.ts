@@ -366,13 +366,6 @@ export const jeeMathematicsDefiniteIntegrals: ChapterContent = {
   sources: ["nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar-12-integrals"],
   sourceNote:
     "Use only verified official-paper provenance for worked examples. Definite-integral properties are not converted into frequency or weightage claims.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Fundamental Theorem assumptions, orientation identities, symmetry conditions, interval splitting. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: FTC assumptions, orientation identities, symmetry conditions, interval splitting, no-+C rule and Main/Advanced scope.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Definite Integrals for JEE 2026: FTC, Properties and Symmetry",

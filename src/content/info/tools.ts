@@ -10,7 +10,6 @@ export const mainTools: InfoPageContent = {
   "platform": "main",
   "slug": "tools",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Free JEE, NEET & NDA Calculators & Study Tools",
   "eyebrow": "Free tools",
   "intent": "Open every free Rank Sarthi calculator for marks, accuracy, targets and study planning",

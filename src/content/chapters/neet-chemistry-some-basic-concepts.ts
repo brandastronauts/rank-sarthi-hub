@@ -35,7 +35,6 @@ export const neetChemistrySomeBasicConcepts: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -189,13 +188,6 @@ export const neetChemistrySomeBasicConcepts: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Some Basic Concepts for NEET: Mole Concept & Stoichiometry | Rank Sarthi",
     "description": "Learn NEET Unit 1 with mole concept, molar mass, percentage composition, empirical formula, stoichiometry, limiting reagent and unit-safe calculations.",

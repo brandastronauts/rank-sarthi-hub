@@ -10,7 +10,6 @@ export const ndaScoreCalculator: InfoPageContent = {
   "platform": "nda",
   "slug": "score-calculator",
   "exam": "NDA (UPSC)",
-  "contentStatus": "draft",
   "title": "NDA Score Calculator: Mathematics & GAT Written Marks",
   "eyebrow": "Interactive tool",
   "intent": "Calculate the NDA written-examination score for Mathematics and GAT",

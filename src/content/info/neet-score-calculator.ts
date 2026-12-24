@@ -11,7 +11,6 @@ export const neetScoreCalculator: InfoPageContent = {
   platform: "neet",
   slug: "score-calculator",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Score Calculator 2026",
   eyebrow: "Interactive tool",
   intent: "Convert your answer counts into an official NEET marks total out of 720",
@@ -161,11 +160,6 @@ export const neetScoreCalculator: InfoPageContent = {
         },
       ],
     },
-  ],
-  contributorPolicy: [
-    "Tool owner: UNASSIGNED",
-    "Formula reviewer: UNASSIGNED",
-    "The marking rule is implemented exactly as officially published; no house scoring variant is added.",
   ],
   seo: {
     title: "NEET Score Calculator 2026: Calculate Marks Out of 720 | Rank Sarthi",

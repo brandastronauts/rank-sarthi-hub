@@ -136,11 +136,9 @@ export const neetPhysicsHub: SubjectHubContent = {
       ]
     }
   ],
-  "contentStatus": "draft",
   "chips": [
     "20 official NEET UG 2026 units",
-    "30 Physics topic pages",
-    "Draft: pending human academic review"
+    "30 Physics topic pages"
   ],
   "chapterMap": {
     "heading": "Supporting topic guides and study guides",

@@ -9,7 +9,6 @@ export const ndaResult: InfoPageContent = {
   "platform": "nda",
   "slug": "result",
   "exam": "NDA & NA",
-  "contentStatus": "draft",
   "title": "NDA Result 2026: NDA I Written Result and NDA II Status",
   "eyebrow": "Result status",
   "intent": "Check verified UPSC result status separately for NDA I and NDA II 2026.",
@@ -236,11 +235,6 @@ export const ndaResult: InfoPageContent = {
     "upsc-final-result-archives"
   ],
   "sourceNote": "Result documents are linked from UPSC and are not rehosted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Result 2026 - Official UPSC Result Status | Rank Sarthi",

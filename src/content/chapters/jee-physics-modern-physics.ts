@@ -759,15 +759,7 @@ export const jeePhysicsModernPhysics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator or academic content specialist experienced in quantum, atomic and nuclear Physics.",
-    "Academic reviewer: postgraduate qualification in Physics or equivalent research or engineering qualification, with documented Modern Physics teaching and assessment experience, covering the photoelectric effect, matter waves, Bohr model limits, spectra, nuclear binding, radioactive decay, X-rays and JEE scope distinctions.",
-    "Independent checker: verifies official scope, umbrella-to-child boundaries, unit conventions, model conditions, radioactive-decay and X-ray distinctions, worked reasoning and internal links.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Modern Physics Overview for JEE: Dual Nature, Atoms and Nuclei",

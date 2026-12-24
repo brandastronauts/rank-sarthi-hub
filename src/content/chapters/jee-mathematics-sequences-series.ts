@@ -569,13 +569,6 @@ export const jeeMathematicsSequencesSeries: ChapterContent = {
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus. Infinite geometric series and the explicit sums of naturals, squares and cubes are listed differently in the two exams.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Mathematics education editor.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: algebra, sequences, series and inequalities. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",
-    "Review scope: finite/infinite distinction, GP convergence, AM-GM positivity and equality, mean-insertion conditions, Advanced-only scope labels and all formulas.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Sequences and Series for JEE 2026: AP, GP and Infinite GP",

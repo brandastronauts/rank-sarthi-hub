@@ -766,13 +766,6 @@ export const jeeMathematicsLimitsContinuity: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-math-exemplar-11-limits"],
   sourceNote:
     "Check the conditions: radians for trigonometric limits, a non-zero denominator, both one-sided limits, and the requirements for L'Hospital's rule.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: Calculus/Mathematical Analysis educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: standard limits, radian conditions, quotient denominators, one-sided existence, continuity, L'Hospital hypotheses, intermediate value property statement and official scope labels. Minimum qualification: postgraduate degree in Mathematics or Applied Mathematics.",
-    "Review scope: standard limits, radian conditions, quotient denominators, one-sided existence, continuity, L'Hospital hypotheses, IVP statement, links, metadata, and schema-content match.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Limits and Continuity for JEE 2026: Methods and Conditions",

@@ -368,12 +368,6 @@ export const neetBiologyPhotosynthesis: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "nmc-neet-ug-2026-syllabus", "ncert-biology-11-contents"],
   sourceNote:
     "Paraphrased from the current NCERT Photosynthesis in Higher Plants chapter (Class XI). Relationships among photosystems, proton gradient, Calvin cycle, photorespiration, C4 pathway and limiting factors are retained without copying NCERT diagrams or long passages. University-level kinetics, detailed carbon-metabolism extensions and unsupported ATP/NADPH shortcut numbers are excluded unless separately approved.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
 
   faqs: [
     {
@@ -398,8 +392,6 @@ export const neetBiologyPhotosynthesis: ChapterContent = {
       answer: [{ type: "paragraph", children: [{ text: "RuBisCO acting as an oxygenase and oxygenating RuBP." }] }],
     },
   ],
-
-  contentStatus: "draft",
   meta: {
     title: "NEET Photosynthesis 2026: Light Reactions, C3, C4, Photorespiration",
     description:

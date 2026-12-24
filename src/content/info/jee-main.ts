@@ -11,7 +11,6 @@ export const jeeMain: InfoPageContent = {
   platform: "jee",
   slug: "jee-main",
   exam: "JEE Main",
-  contentStatus: "draft",
   title: "JEE Main: Official Status, Subjects and Preparation Routes",
   eyebrow: "JEE Main",
   intent: "Understand JEE Main, verify the present cycle and choose the correct preparation route",
@@ -233,12 +232,6 @@ export const jeeMain: InfoPageContent = {
     },
   ],
   sourceRefs: ["nta-jee-main-bulletin-2027", "nta-jee-main-syllabus-2027", "nta-jee-main-home", "nta-jee-main-bulletin-2026", "nta-jee-main-documents", "nta-jee-main-public-notices"],
-  contributorPolicy: [
-    "Written by: Exam information editor with demonstrated JEE process knowledge",
-    "Fact-checked by: Freshness Editor or Exam Process Reviewer",
-    "Minimum qualification: Graduate-level qualification plus documented editorial experience with official Indian entrance-exam notices; legal or policy claims require escalation to a senior process reviewer",
-    "Review scope: NTA ownership, paper purposes, cycle labelling, Main-to-Advanced wording, source links, date status and internal routing",
-  ],
   lastVerified: "24 December 2026",
   seo: {
     title: "JEE Main 2027: Exam Dates, Syllabus and Preparation Routes",

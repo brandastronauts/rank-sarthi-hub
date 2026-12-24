@@ -35,7 +35,6 @@ export const neetPhysicsGravitation2: ChapterContent = {
   ],
   "heroChips": [
     "Duplicate-intent bridge record under route review, not a separate current chapter",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -156,13 +155,6 @@ export const neetPhysicsGravitation2: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "Gravitation 2 Route Review | Rank Sarthi",
     "description": "This route does not create a second NEET Gravitation chapter. Use the canonical Gravitation page for current Unit 6 learning content.",

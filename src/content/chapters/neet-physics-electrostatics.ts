@@ -35,7 +35,6 @@ export const neetPhysicsElectrostatics: ChapterContent = {
   ],
   "heroChips": [
     "Current official NEET UG 2026 scope",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -199,13 +198,6 @@ export const neetPhysicsElectrostatics: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Electrostatics: Field, Gauss Law, Potential & Capacitance | Rank Sarthi",
     "description": "Learn current NEET 2026 Electrostatics through electric fields, dipoles, Gauss law, potential, dielectrics, capacitors and condition-aware formulas.",

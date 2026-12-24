@@ -913,15 +913,7 @@ export const jeePhysicsThermodynamics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator or academic content specialist experienced in Thermal Physics and thermodynamic problem solving.",
-    "Academic reviewer: postgraduate qualification in Physics, Mechanical Engineering, or a closely relevant discipline, with documented JEE Thermal Physics teaching and assessment experience, covering system boundaries, sign conventions, ideal-gas processes, first and second laws, cycles, Carnot limits, and Main versus Advanced scope.",
-    "Independent checker: a physics educator or subject editor who verifies equations, sign conventions, process assumptions, SI units, worked reasoning and mobile rendering separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "7 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Physics Thermodynamics for JEE: Laws, Processes and Formulas",

@@ -558,13 +558,6 @@ export const jeeChemistryAldehydesKetones: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-carbonyl-acids", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
     "Scope statements are drawn only from the current JEE Main 2026 and JEE Advanced 2026 syllabus documents and NCERT Aldehydes, Ketones and Carboxylic Acids. No weightage, frequency, or PYQ-count claim is made from official paper archives; they are cited for provenance handling only.",
-  contributorPolicy: [
-    "Author: unassigned. Ideal author type is a JEE Organic Chemistry educator experienced in carbonyl and enolate reasoning.",
-    "Academic reviewer: unassigned. Required specialisation is carbonyl chemistry, nucleophilic addition, enolate chemistry, organic redox, named reactions and qualitative tests, with a postgraduate degree in Chemistry or a closely related discipline.",
-    "Every reviewer must eventually link to a centralized, visible, verified contributor profile.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Aldehydes and Ketones for JEE: Carbonyl and Alpha-Carbon Reactions",

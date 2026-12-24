@@ -7,8 +7,7 @@ import type { PageReview } from "@/content/types";
  * B37 — Author / reviewer / sources box.
  * Renders only resolvable sources and only VERIFIED real people. When no
  * verified reviewer exists the reviewer line is omitted entirely — the page
- * never asserts human review that has not happened. Internal governance lines
- * (UNASSIGNED writers, pending-review notes) are filtered out of public copy.
+ * never asserts human review that has not happened.
  */
 export function SourcesBox({
   id = "sources",
@@ -18,7 +17,6 @@ export function SourcesBox({
   updated,
   heading = "Sources and provenance",
   note,
-  contributorPolicy: _contributorPolicy = [],
   pageReview,
 }: {
   id?: string;
@@ -28,7 +26,6 @@ export function SourcesBox({
   updated?: string;
   heading?: string;
   note?: string;
-  contributorPolicy?: string[];
   pageReview?: PageReview;
 }) {
   const refs = sources.map(getSource).filter(Boolean);

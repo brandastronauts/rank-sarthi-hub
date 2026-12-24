@@ -10,7 +10,6 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
   "platform": "nda",
   "slug": "mathematics/matrices-determinants",
   "exam": "NDA & NA (II) 2026",
-  "contentStatus": "draft",
   "title": "NDA Matrices and Determinants: Operations, Inverse and Linear Equations",
   "eyebrow": "Matrices Determinants",
   "intent": "Learn the NDA-specific Matrices Determinants scope, formulas, conditions, worked reasoning, common errors and question approach.",
@@ -430,11 +429,6 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
     "upsc-previous-question-papers"
   ],
   "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
-  ],
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Matrices Determinants 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",

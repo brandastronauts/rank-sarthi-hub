@@ -1063,7 +1063,6 @@ export const jeeChemistryHydrogen: ChapterContent = {
     "contentVersion": "2026-09-28"
   },
   "updated": "28 September 2026",
-  "contentStatus": "draft",
   "meta": {
     "title": "JEE Advanced Hydrogen 2026: Hydrides, Water, H₂O₂ & Fuel | Rank Sarthi",
     "description": "Study the JEE Advanced Hydrogen chapter: periodic position, isotopes, H₂, hydrides, water and heavy water, hydrogen peroxide, reactions, structures and hydrogen as fuel.",

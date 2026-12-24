@@ -171,16 +171,6 @@ export const neetBiologyBiomolecules: ChapterContent = {
   sources: ["nmc-neet-ug-2026-syllabus", "nta-neet-documents", "ncert-biology-11-contents", "ncert-exemplar-index"],
   sourceNote: "See also the Cell Biology overview for Unit 3.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Biology, Biochemistry or Molecular Biology specialist with NEET/medical-entrance academic experience.",
-    "Last reviewed: pending human review",
-    "Sources checked: visible source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Biomolecules: Proteins, Carbs, Lipids & Enzymes",
     description:

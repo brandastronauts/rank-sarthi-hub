@@ -35,7 +35,6 @@ export const neetPhysicsMechanics: ChapterContent = {
   ],
   "heroChips": [
     "Rank Sarthi learning umbrella, not an official standalone unit",
-    "Draft: pending human academic review",
     "No weightage, question counts or trend claims"
   ],
   "prerequisites": [
@@ -254,13 +253,6 @@ export const neetPhysicsMechanics: ChapterContent = {
     "nmc-neet-ug-2026-syllabus"
   ],
   "sourceNote": "Official scope is taken from the NEET (UG) 2026 syllabus and official NTA documents; concept structure follows current NCERT contents. No performance, weightage or question-frequency data is asserted.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible"
-  ],
-  "contentStatus": "draft",
   "meta": {
     "title": "NEET Mechanics Overview: Concept Map & Study Order | Rank Sarthi",
     "description": "Use a NEET mechanics concept map to choose the right route for motion, forces, energy, rotation, gravitation and mechanical properties.",

@@ -11,7 +11,6 @@ export const neetCutoff: InfoPageContent = {
   platform: "neet",
   slug: "cutoff",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Cutoff: Official Qualifying Percentile and Marks by Category",
   eyebrow: "Official thresholds",
   intent: "Check whether a score clears the official qualifying threshold for a category",
@@ -202,13 +201,6 @@ export const neetCutoff: InfoPageContent = {
   sourceRefs: ["neet-key-data-points", "neet-2026-result-press-release", "neet-official-home"],
   sourceNote:
     "All qualifying cutoff values come from the official NTA key-data document and the official result press release. Admission closing ranks are excluded by policy.",
-  contributorPolicy: [
-    "Prepared by: UNASSIGNED",
-    "Verified against official source",
-    "Last checked: 2026-09-10",
-    "Last verified: 2026-09-10",
-    "Exam process reviewer required before indexation.",
-  ],
   seo: {
     title: "NEET Cutoff: Official Qualifying Percentile and Marks by Category | Rank Sarthi",
     description:

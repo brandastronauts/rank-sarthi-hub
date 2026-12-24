@@ -360,12 +360,6 @@ export const neetBiologyRespirationInPlants: ChapterContent = {
   sources: ["nta-neet-2026-bulletin", "nmc-neet-ug-2026-syllabus", "ncert-biology-11-contents"],
   sourceNote:
     "Aligned to the current NCERT Respiration in Plants chapter (Class XI) for process order, location, theoretical balance-sheet caveat, amphibolic interpretation and respiratory quotient. The 38-ATP figure is retained only with the textbook-model assumptions stated explicitly. University-level shuttle chemistry, respiratory-chain subunit detail and any unconditional ATP-yield claim are excluded.",
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
 
   faqs: [
     {
@@ -391,8 +385,6 @@ export const neetBiologyRespirationInPlants: ChapterContent = {
       ],
     },
   ],
-
-  contentStatus: "draft",
   meta: {
     title: "NEET Respiration in Plants 2026: Glycolysis, TCA, ETS, RQ",
     description:

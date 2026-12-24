@@ -64,7 +64,6 @@ export function chapterRecipe(
           title: content.chapter,
           intent: content.canonicalIntent,
           answer: content.directAnswer,
-          contentStatus: content.contentStatus,
           meta: publicMastheadMeta(content.url, [
             { label: "Subject", value: content.subject },
             officialUnitLabel(content.url)
@@ -200,7 +199,6 @@ export function chapterRecipe(
           authorId: content.authorId,
           updated: content.updated,
           note: content.sourceNote,
-          contributorPolicy: content.contributorPolicy ?? [],
           pageReview: content.pageReview,
         },
       },

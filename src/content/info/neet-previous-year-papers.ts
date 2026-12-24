@@ -72,7 +72,6 @@ export const neetPreviousYearPapers: InfoPageContent = {
   platform: "neet",
   slug: "previous-year-papers",
   exam: "NEET (UG)",
-  contentStatus: "draft",
   title: "NEET Previous Year Question Papers: Verified Official Source Archive",
   eyebrow: "Resource library",
   intent: "Open a real NEET paper by examination event, then check it against the official answer key",
@@ -546,13 +545,6 @@ export const neetPreviousYearPapers: InfoPageContent = {
   ],
   sourceNote:
     "Question-paper provenance is taken only from the National Testing Agency and the official NEET archive. Education portals are never used as the provenance authority for a paper.",
-  contributorPolicy: [
-    "Prepared by: UNASSIGNED",
-    "Verified against official source",
-    "Last checked: 2026-09-10",
-    "Last verified: 2026-09-10",
-    "Source and rights reviewer required before indexation.",
-  ],
   seo: {
     title: "NEET Previous Year Question Papers: Official Source Archive | Rank Sarthi",
     description:

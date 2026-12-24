@@ -417,13 +417,6 @@ export const jeeMathematicsParabola: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus and official archives for paper examples.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Analytic Geometry educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry SME, postgraduate Mathematics or Applied Mathematics or equivalent.",
-    "Review scope: orientation signs, e=1, a>0 condition, tangent point membership, and Main versus Advanced scope split.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Parabola for JEE 2026: Focus, Directrix and Tangents",

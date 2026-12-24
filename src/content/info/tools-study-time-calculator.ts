@@ -10,7 +10,6 @@ export const toolsStudyTimeCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "study-time-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Study Time Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Count the study hours that actually exist between today and your exam",

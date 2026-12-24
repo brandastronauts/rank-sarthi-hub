@@ -44,7 +44,7 @@ export interface UrlRecord {
   /** Retired duplicate: permanently redirect to this registry path. */
   redirectTo?: string;
   /** Internal-only status note; never rendered publicly. */
-  internalStatus?: "FACULTY_REVIEW_PENDING";
+  internalStatus?: "HELD";
 }
 
 /* ------------------------------------------------------------------ */
@@ -367,8 +367,6 @@ export interface SyllabusHierarchy {
 
 export interface SyllabusContent {
   exam: string;
-  /** Structure-only until the Content Engine supplies verified topics. */
-  contentStatus: ContentStatus;
   /** Editorial interpretation blocks — never a substitute for the syllabus. */
   interpretation?: { id: string; title: string; body: RichText }[];
   platform: Exclude<Platform, "main">;
@@ -510,12 +508,6 @@ export interface PriorityRecord {
   lastVerified?: string;
 }
 
-/**
- * Content lifecycle, separate from buildStatus and indexation.
- * "scaffold" = structure only, "draft" = Content Engine copy under review,
- * "verified" = passed the unique-content and source gate.
- */
-export type ContentStatus = "scaffold" | "draft" | "verified";
 
 export interface FaqItem {
   question: string;
@@ -601,8 +593,6 @@ export interface ChapterContent {
   sources: string[];
   /** Evidence boundary shown with the source list. */
   sourceNote?: string;
-  /** Contributor requirements shown as policy, never as named people. */
-  contributorPolicy?: string[];
   reviewerId?: string;
   authorId?: string;
   pageReview?: PageReview;
@@ -612,10 +602,6 @@ export interface ChapterContent {
   priority?: PriorityRecord[];
   /** Extra internal links beyond prerequisites/related. */
   links?: LinkContract[];
-  /** Optional block toggles the Content Engine may set per chapter. */
-  contentFlags?: string[];
-  /** Gates indexation: only "verified" chapters may be marked index. */
-  contentStatus: ContentStatus;
   meta: PageMeta;
 }
 
@@ -663,7 +649,6 @@ export interface SubjectHubContent {
   eyebrow?: string;
   intent?: string;
   answer: RichText;
-  contentStatus: ContentStatus;
   chips?: string[];
   /** Task-routing table (B25). Destinations are labels, never dead links. */
   taskTable?: SyllabusTable;
@@ -979,7 +964,6 @@ export interface InfoPageContent {
   eyebrow?: string;
   intent?: string;
   answer: RichText;
-  contentStatus: ContentStatus;
   chips?: string[];
   meta?: { label: string; value: string }[];
   /** FreshnessWatch panel (B45). Ids must exist and be approved. */
@@ -990,7 +974,6 @@ export interface InfoPageContent {
   faqs?: FaqItem[];
   sourceRefs?: string[];
   sourceNote?: string;
-  contributorPolicy?: string[];
   pageReview?: PageReview;
   lastVerified?: string;
   seo?: PageMeta;

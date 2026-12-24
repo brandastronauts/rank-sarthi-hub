@@ -303,15 +303,6 @@ export const neetBiologyEcology: ChapterContent = {
   sources: ["nmc-neet-ug-2026-syllabus", "ncert-biology-12-contents"],
   sourceNote: "NCERT Organisms and Populations: https://ncert.nic.in/textbook/pdf/lebo111.pdf",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible in page source register",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Ecology 2026: Organisms, Ecosystems and Biodiversity Unit Map",
     description:

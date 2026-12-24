@@ -647,15 +647,7 @@ export const jeePhysicsAlternatingCurrent: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Flux-change and Lenz-law depth is covered in Electromagnetic Induction.",
-  contributorPolicy: [
-    "Author: a JEE Physics educator or academic content specialist experienced in AC circuit analysis, phasors and electrical machines.",
-    "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Alternating Current teaching and solution-review experience, covering RMS values, reactance, series LCR resonance, power factor, and transformer behaviour.",
-    "Independent checker: verifies official mapping, phase convention consistency, sinusoidal-condition statements, formula conditions and internal links.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Alternating Current for JEE: RMS, Impedance, Resonance",

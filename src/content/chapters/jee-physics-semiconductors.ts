@@ -661,17 +661,7 @@ export const jeePhysicsSemiconductors: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and the current Advanced syllabus does not explicitly list semiconductors or electronic devices, so no Advanced mapping is claimed. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in semiconductor devices, circuits, and logic.",
-    "Academically reviewed by: Unassigned. Required expertise: solid-state or semiconductor Physics, basic electronic devices, rectifier circuits, and digital logic. Required qualification: postgraduate degree in Physics, Electronics, Electrical Engineering, or a closely related discipline, with device and JEE-scope expertise.",
-    "Last reviewed: pending completed academic review.",
-    "Sources checked: NTA JEE Main syllabus, JEE Advanced syllabus for explicit-scope comparison, NCERT Semiconductor Electronics, and official Main paper sources.",
-    "Independent checker: verifies Main-only labeling, carrier neutrality, bias direction, diode-model assumptions, device distinctions, Zener conditions, truth tables, links, metadata, and schema parity.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Electronic Devices for JEE Main: Diodes, Semiconductors, Logic",

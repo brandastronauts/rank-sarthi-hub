@@ -10,7 +10,6 @@ export const toolsTargetScoreCalculator: InfoPageContent = {
   "platform": "main",
   "slug": "target-score-calculator",
   "exam": "Rank Sarthi",
-  "contentStatus": "draft",
   "title": "Target Score Calculator",
   "eyebrow": "Interactive tool",
   "intent": "Find the correct and wrong answer combinations that reach a marks target",

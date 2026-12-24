@@ -596,18 +596,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
   sourceNote:
     "Scope claims are verified against the current NTA JEE Main syllabus and the current JEE Advanced syllabus. NCERT Physics XI and XII provide the baseline academic treatment used to verify formula meaning and standard conditions. Official paper archives are the only paper sources used. No weightage, frequency, trend, or prediction claim is made from any competitor material or from paper archives.",
 
-  contributorPolicy: [
-    "Written by: Unassigned. Ideal author type: JEE Physics educator skilled in oscillations, graphs, and misconception diagnosis.",
-    "Academically reviewed by: Unassigned. Required expertise: classical mechanics, oscillations, small-oscillation approximations, and resonance. Required qualification: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented oscillations and JEE teaching expertise.",
-    "Last reviewed: pending completed academic review.",
-    "Sources checked: NTA JEE Main syllabus, JEE Advanced syllabus, NCERT Oscillations, and official paper archives.",
-    "Review scope: SHM definition, phase signs, energy relations, spring and pendulum assumptions, Advanced extensions, worked reasoning, links, metadata, and schema parity.",
-    "The assigned reviewer must be linked to a verified contributor profile before indexation. No Person schema is emitted before verification.",
-  ],
-
   updated: "8 September 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   faqs: [
     {

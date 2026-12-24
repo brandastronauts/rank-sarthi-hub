@@ -430,13 +430,6 @@ export const jeeMathematicsEllipse: ChapterContent = {
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
     "Check the official JEE Main and JEE Advanced syllabus and official archives for paper examples.",
-  contributorPolicy: [
-    "Written by: unassigned. Ideal author type: JEE Analytic Geometry educator.",
-    "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry SME, postgraduate Mathematics or Applied Mathematics or equivalent.",
-    "Review scope: axis notation, focal relation, eccentricity range, directrices, latus rectum, tangent/normal and orientation.",
-  ],
-
-  contentStatus: "draft",
 
   meta: {
     title: "Ellipse for JEE 2026: Foci, Eccentricity and Tangents",

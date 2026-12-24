@@ -303,14 +303,6 @@ export const neetBiologyAnimalKingdom: ChapterContent = {
   sourceNote:
     "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Animal Kingdom.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Preferred reviewer: postgraduate Zoology or Life Sciences specialist with animal-classification competence.",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Animal Kingdom: Phyla, Chordates & Classification | Rank Sarthi",
     description:

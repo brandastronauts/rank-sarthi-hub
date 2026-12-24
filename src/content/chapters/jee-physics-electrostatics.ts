@@ -1908,15 +1908,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
   ],
   sourceNote:
     "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Formula and concept explanations are checked against NCERT Class 12 Physics Part I and standard SI electrostatics. We do not list chapter weightage or predicted questions, because no official source publishes them.",
-  contributorPolicy: [
-    "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
-    "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
-    "Independent checker: a physics educator or subject editor who verifies equations, vector directions, assumptions, SI units, worked reasoning and mobile rendering separately from the author.",
-    "No contributor is named on this page until their identity and qualification are verified, so no author, reviewer or rating is displayed yet.",
-  ],
   updated: "27 August 2026",
-  contentStatus: "draft",
-  contentFlags: ["weightage-suppressed", "trend-suppressed", "no-verified-reviewer"],
 
   meta: {
     title: "Electrostatics for JEE Physics: Official Scope, Method and Formulas",

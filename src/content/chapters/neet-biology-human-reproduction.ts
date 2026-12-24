@@ -354,14 +354,6 @@ export const neetBiologyHumanReproduction: ChapterContent = {
   sourceNote:
     "Aligned to the current NCERT Human Reproduction chapter (https://ncert.nic.in/textbook/pdf/lebo102.pdf) and the verified NEET UG 2026 Unit 6 wording. Long textbook wording and diagrams are not reproduced.",
 
-  contributorPolicy: [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-  ],
-
-  contentStatus: "draft",
-
   meta: {
     title: "NEET Human Reproduction 2026: Gametogenesis, Cycle and Implantation",
     description:

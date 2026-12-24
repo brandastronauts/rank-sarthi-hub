@@ -10,7 +10,6 @@ export const jeeAdvancedEligibility: InfoPageContent = {
   "platform": "jee",
   "slug": "jee-advanced/eligibility",
   "exam": "JEE Advanced 2026",
-  "contentStatus": "draft",
   "title": "JEE Advanced Eligibility 2026: Five Official Criteria",
   "eyebrow": "Official eligibility",
   "intent": "Check all five official JEE Advanced 2026 eligibility criteria before assuming you can appear.",
@@ -205,13 +204,6 @@ export const jeeAdvancedEligibility: InfoPageContent = {
     "jee-advanced-home-2026"
   ],
   "sourceNote": "The official JEE (Advanced) 2026 eligibility page is the authority for every criterion here.",
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review",
-    "Sources checked: visible",
-    "Reviewer requirement: exam-process reviewer"
-  ],
   "lastVerified": "24 December 2026",
   "seo": {
     "title": "JEE Advanced Eligibility 2026: Criteria, Age & Attempts | Rank Sarthi",

@@ -10,7 +10,6 @@ export const ndaGatGeography: InfoPageContent = {
   "platform": "nda",
   "slug": "gat/geography",
   "exam": "NDA & NA GAT",
-  "contentStatus": "draft",
   "title": "NDA Geography Syllabus and Preparation Guide for GAT",
   "eyebrow": "Geography",
   "intent": "Prepare GAT Geography using the official UPSC scope: Earth, atmosphere, oceans, physical geography and regional geography of India.",
@@ -275,11 +274,6 @@ export const ndaGatGeography: InfoPageContent = {
   "sourceRefs": [
     "upsc-nda-i-2026-notification",
     "ncert-textbooks-index"
-  ],
-  "contributorPolicy": [
-    "Written by: UNASSIGNED",
-    "Academically reviewed by: UNASSIGNED",
-    "Last reviewed: pending human review"
   ],
   "lastVerified": "12 September 2026",
   "seo": {
