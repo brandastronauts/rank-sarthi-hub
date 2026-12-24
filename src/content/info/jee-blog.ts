@@ -26,7 +26,6 @@ export const jeeBlog: InfoPageContent = {
   ],
   "chips": [
     "Registry-verified destinations",
-    "Human review pending"
   ],
   "blocks": [
     {

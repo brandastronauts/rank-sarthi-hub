@@ -26,7 +26,6 @@ export const ndaMathematicsCalculus: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

@@ -168,7 +168,7 @@ export const neetBiologyLivingWorld: ChapterContent = {
   faqs: [
     { question: "Is taxonomy in the NEET UG 2026 Biology syllabus?", answer: [{ type: "paragraph", children: [{ text: "Yes. Unit 1 explicitly lists taxonomy and systematics, species, taxonomical hierarchy and binomial nomenclature." }] }] },
     { question: "Are taxonomy and nomenclature the same?", answer: [{ type: "paragraph", children: [{ text: "No. Nomenclature is the naming system, while taxonomy covers identification, naming and classification relationships at textbook depth." }] }] },
-    { question: "Are taxonomic aids explicitly listed in NEET UG 2026 Unit 1?", answer: [{ type: "paragraph", children: [{ text: "Not in the verified official Unit 1 bullet used for this page. If retained for NCERT context, they require a contextual verification label." }] }] },
+    { question: "Are taxonomic aids explicitly listed in NEET UG 2026 Unit 1?", answer: [{ type: "paragraph", children: [{ text: "Not in the verified official Unit 1 bullet used for this page. Treat them as background reading from NCERT." }] }] },
   ],
 
   sources: ["nmc-neet-ug-2026-syllabus", "nta-neet-documents", "ncert-biology-11-contents", "ncert-exemplar-index"],

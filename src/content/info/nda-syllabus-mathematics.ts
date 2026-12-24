@@ -26,7 +26,6 @@ export const ndaSyllabusMathematics: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

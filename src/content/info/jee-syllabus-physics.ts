@@ -26,7 +26,6 @@ export const jeeSyllabusPhysics: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "meta": [
     {

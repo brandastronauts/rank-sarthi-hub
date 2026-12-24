@@ -260,7 +260,7 @@ export const neetChemistryHub: SubjectHubContent = {
       },
       {
         "url": "/neet/chemistry/structure-of-atom",
-        "scope": "duplicate-intent route under review",
+        "scope": "covered under Atomic Structure",
         "order": 30,
         "note": "See Atomic Structure, Unit 2.",
         "contextual": true

@@ -153,7 +153,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Protista is taught as the NCERT exam grouping of primarily unicellular eukaryotes. Major NCERT groups are distinguished only after example and source verification.",
+              text: "Protista is taught as the NCERT exam grouping of primarily unicellular eukaryotes. Learn the major groups with their NCERT examples.",
             },
           ],
         },

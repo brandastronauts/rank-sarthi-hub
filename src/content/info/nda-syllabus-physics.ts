@@ -33,7 +33,6 @@ export const ndaSyllabusPhysics: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

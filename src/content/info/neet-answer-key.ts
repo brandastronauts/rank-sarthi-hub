@@ -152,7 +152,7 @@ export const neetAnswerKey: InfoPageContent = {
                 {
                   provenance: "SOURCE_NOT_VERIFIED",
                   label: "Final key",
-                  badge: "Source pending",
+                  badge: "Not available",
                   detail: "The previously verified official destination is currently unavailable.",
                 },
               ],
@@ -207,7 +207,7 @@ export const neetAnswerKey: InfoPageContent = {
                 {
                   provenance: "SOURCE_NOT_VERIFIED",
                   label: "Official index only",
-                  badge: "Source pending",
+                  badge: "Not available",
                   detail:
                     "The NTA notice-board archive confirms a 2020 final key, but no exact direct file was retained as a verified action.",
                 },

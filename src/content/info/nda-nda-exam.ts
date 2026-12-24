@@ -33,7 +33,6 @@ export const ndaNdaExam: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

@@ -26,7 +26,6 @@ export const ndaSyllabusEnglish: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

@@ -359,7 +359,7 @@ export const jeeChemistryChemicalBonding: ChapterContent = {
       id: "d-orbital-overuse",
       mistake: "Using d-orbital hybridisation language as a universal modern explanation for every hypervalent bond.",
       why: [{ type: "paragraph", children: [{ text: "Hypervalent bonding explanations are debated and model-dependent; treating d-orbital hybridisation as a settled universal explanation overstates the model's scope." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route hypervalency and competing bonding explanations to academic review rather than asserting a single model as final." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Learn the NCERT explanation of hypervalency first, and remember that other bonding models also exist." }] }],
       errorType: "needs-review",
     },
   ],

@@ -278,7 +278,7 @@ export const jeePhysicsUnitsAndMeasurements: ChapterContent = {
         [
           "Needs Review",
           "Instrument diagram or reporting convention is ambiguous",
-          "Send the full setup and proposed reading for academic review",
+          "Show the full setup and your reading to your teacher",
         ],
       ],
     },
@@ -291,7 +291,7 @@ export const jeePhysicsUnitsAndMeasurements: ChapterContent = {
       rows: [
         [
           "Which questions can be tagged to this chapter?",
-          "Official questions can be tagged by unit conversion, dimensional analysis, significant figures, limiting error, Vernier callipers, screw gauge, or experiment-linked measurement, only after academic verification.",
+          "Sort official questions by unit conversion, dimensional analysis, significant figures, limiting error, Vernier callipers, screw gauge or experiment-linked measurement.",
         ],
         [
           "What must be preserved when a question is rendered?",

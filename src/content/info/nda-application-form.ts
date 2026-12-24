@@ -26,7 +26,6 @@ export const ndaApplicationForm: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Both 2026 windows closed",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored application state",

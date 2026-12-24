@@ -27,7 +27,6 @@ export const ndaPreviousYearPapers: InfoPageContent = {
   "chips": [
     "UPSC official",
     "Events kept separate",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored paper availability",

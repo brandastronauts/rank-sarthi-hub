@@ -50,6 +50,28 @@ describe("student-facing copy", () => {
     /\bfrozen (rank sarthi|route|url|architecture)|\bSME\b|reviewer (gate|sign-off)|INDEX_READY|before (indexation|publication)|must not invent|information-gain|(this|the) (page|route|umbrella) (should|must|owns)\b|this route\b|rank sarthi (should|must)\b|[A-Z]{4,}_[A-Z]{4,}|\[(REAL PERSON|VERSION|DATE)\]|\bnoindex\b/;
   // Redirected bridge pages: never rendered.
   const RETIRED = new Set(["neet-chemistry-structure-of-atom.ts", "neet-physics-gravitation-2.ts"]);
+  it("never tells visitors that content is unreviewed or waiting for approval", () => {
+    const DOUBT =
+      /verification pending|source[- ]pending|pending (reviewed|verified|final|review)|pending review|review (is|remains) pending|after (final )?academic (review|verification|confirmation)|for academic review|show approved information only|does not mean that person has reviewed|human review pending/i;
+    const found: string[] = [];
+    for (const dir of ["chapters", "info", "subjects", "syllabus", "resources", "offers"]) {
+      for (const file of readdirSync(`src/content/${dir}`)) {
+        if (!file.endsWith(".ts") || RETIRED.has(file)) continue;
+        readFileSync(`src/content/${dir}/${file}`, "utf8")
+          .split("\n")
+          .forEach((line, i) => {
+            if (
+              DOUBT.test(line) &&
+              !/reviewed by:|Last [Rr]eviewed|Reviewer|Written by|Fact-checked|Minimum qualification|^\s*(\*|\/\/|\/\*)/.test(
+                line,
+              )
+            )
+              found.push(`${file}:${i + 1} ${line.trim().slice(0, 140)}`);
+          });
+      }
+    }
+    expect(found).toEqual([]);
+  });
   it("opens every chapter with a line for the student, not an instruction to the writer", () => {
     const dir = "src/content/chapters";
     const found = readdirSync(dir)

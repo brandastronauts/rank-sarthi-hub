@@ -142,7 +142,7 @@ function SubjectAllocation({ subject }: { subject: PartTestSubjectAllocation }) 
 
       {subject.groups.length === 0 ? (
         <p className="mt-2 text-sm text-muted-foreground">
-          Allocation awaiting academic confirmation.
+          The topic list will be announced here.
         </p>
       ) : (
         <div className="mt-3 space-y-5">

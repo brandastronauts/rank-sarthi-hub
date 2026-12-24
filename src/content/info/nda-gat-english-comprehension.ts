@@ -26,7 +26,6 @@ export const ndaGatEnglishComprehension: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

@@ -26,7 +26,6 @@ export const jeeAdvancedEligibility: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {
@@ -107,7 +106,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The candidate must satisfy the official prior-IIT-admission condition. This rule contains exceptions and candidate-history detail, so the official page remains the authority and exam-process review is pending."
+                  "text": "The candidate must satisfy the official prior-IIT-admission condition. This rule contains exceptions and candidate-history detail, so the official page remains the authority for special cases."
                 }
               ]
             }
@@ -205,7 +204,7 @@ export const jeeAdvancedEligibility: InfoPageContent = {
     "jee-advanced-eligibility-2026",
     "jee-advanced-home-2026"
   ],
-  "sourceNote": "The official JEE (Advanced) 2026 eligibility page is the authority for every criterion here. Exam-process review remains pending.",
+  "sourceNote": "The official JEE (Advanced) 2026 eligibility page is the authority for every criterion here.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

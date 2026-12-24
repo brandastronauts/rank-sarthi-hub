@@ -351,7 +351,7 @@ export const jeePhysicsWorkEnergyPower: ChapterContent = {
         [
           "Needs Review",
           "Assumes a contact, friction state, or collision classification not established by the prompt",
-          "Send the assumption and complete solution for academic review.",
+          "Show the assumption and your complete solution to your teacher.",
         ],
       ],
       note: "Only Knowledge Gap, Recall Gap, Execution Error, Decision / Selection Error, and Needs Review are used as primary labels.",

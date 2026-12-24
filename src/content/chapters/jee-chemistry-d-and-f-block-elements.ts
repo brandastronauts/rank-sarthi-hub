@@ -593,7 +593,7 @@ export const jeeChemistryDAndFBlockElements: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "No. Weightage, frequency, trend percentages and question-count forecasts are deliberately not published on this page.",
+              text: "No. Weightage, frequency, trend percentages and question-count forecasts are not given in any official source, so we do not list them.",
             },
           ],
         },

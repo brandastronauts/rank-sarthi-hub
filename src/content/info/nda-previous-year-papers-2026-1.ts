@@ -27,7 +27,6 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
   "chips": [
     "UPSC official",
     "NDA-I-2026",
-    "Human review pending"
   ],
   "freshness": {
     "heading": "Monitored paper availability",

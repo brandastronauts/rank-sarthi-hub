@@ -19,7 +19,7 @@ export const jeePreviousYearPapers2025: InfoPageContent = {
       heading: "JEE Main 2025 Session 1 — Rank Sarthi-hosted papers",
       intro: "Choose the exact date and shift, then open the Rank Sarthi-hosted paper and its separate official NTA answer key.",
       rows: jeeMainRowsFor(2025, "Session 1"),
-      note: "Analysis remains pending until reviewed question-level ingestion is complete.",
+      note: "We link to the official papers here. A question-by-question analysis is not part of this page.",
       jump: true,
     },
     {
@@ -28,7 +28,7 @@ export const jeePreviousYearPapers2025: InfoPageContent = {
       heading: "JEE Main 2025 Session 2 — Rank Sarthi-hosted papers",
       intro: "Choose the exact date and shift, then open the Rank Sarthi-hosted paper and its separate official NTA answer key.",
       rows: jeeMainRowsFor(2025, "Session 2"),
-      note: "Analysis remains pending until reviewed question-level ingestion is complete.",
+      note: "We link to the official papers here. A question-by-question analysis is not part of this page.",
       jump: true,
     },
   ],

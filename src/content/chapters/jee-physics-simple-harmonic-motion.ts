@@ -330,7 +330,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
         ["Recall Gap", "Model chosen correctly, but the period relation or energy expression is unavailable", "Retrieve each relation with its variables, units and validity condition"],
         ["Execution Error", "Correct model, but phase, radians, amplitude origin or algebra is mishandled", "Rework the same problem with the phase and origin written out explicitly"],
         ["Decision / Selection Error", "Uses the time equation when an energy relation answers the question, or applies the small-angle pendulum result outside its range", "Mark the question signal in the method selector before calculating"],
-        ["Needs Review", "Assumes a damping, driving or spring-arrangement condition the prompt never established", "Send the assumption and the full solution for academic review"],
+        ["Needs Review", "Assumes a damping, driving or spring-arrangement condition the prompt never established", "Show the assumption and your full solution to your teacher"],
       ],
       note: "Exactly one primary label per attempt. Contributing factors may be recorded separately.",
     },
@@ -339,11 +339,11 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
       jump: true,
       slot: "practice",
       heading: "Official-paper handling",
-      intro: "Practice with official papers only, and treat chapter tagging as a reviewed classification rather than an automatic one.",
+      intro: "Practice with official papers only, and sort them by the model each question tests.",
       columns: ["Step", "What to do"],
       rows: [
         ["Source", "Use the official JEE Main question papers and the official JEE Advanced archive only"],
-        ["Tagging", "Attach a question to this chapter only after academic review confirms the model actually tested"],
+        ["Tagging", "Sort a question into this chapter by the model it tests, not by a keyword"],
         ["Filters", "Practise by type: identifying SHM, spring systems, pendulums, energy, and damped or driven motion"],
         ["Held back", "No counts, frequency claims, trend charts, predicted weightage or expected-question numbers are published"],
       ],
@@ -594,7 +594,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Scope claims are verified against the current NTA JEE Main syllabus and the current JEE Advanced syllabus. NCERT Physics XI and XII provide the baseline academic treatment used to verify formula meaning and standard conditions. Official paper archives are the only paper sources used, and a question may be tagged to this chapter only after academic review. No weightage, frequency, trend, or prediction claim is made from any competitor material or from paper archives.",
+    "Scope claims are verified against the current NTA JEE Main syllabus and the current JEE Advanced syllabus. NCERT Physics XI and XII provide the baseline academic treatment used to verify formula meaning and standard conditions. Official paper archives are the only paper sources used. No weightage, frequency, trend, or prediction claim is made from any competitor material or from paper archives.",
 
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: JEE Physics educator skilled in oscillations, graphs, and misconception diagnosis.",

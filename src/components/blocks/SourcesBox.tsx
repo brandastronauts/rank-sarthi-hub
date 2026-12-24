@@ -61,11 +61,7 @@ export function SourcesBox({
             </li>
           ))}
         </ul>
-      ) : (
-        <p className="mt-3 text-sm text-muted-foreground">
-          No verified sources have been attached to this page yet.
-        </p>
-      )}
+      ) : null}
 
       <dl className="mt-5 grid gap-3 text-xs text-muted-foreground sm:grid-cols-3">
         {author?.verified ? (

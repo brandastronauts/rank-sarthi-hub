@@ -17,7 +17,7 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
   chips: ["Official JEE Advanced", "Paper 1 and Paper 2 separate", "2007 to 2026"],
   contentStatus: "draft",
   answer: [
-    { type: "paragraph", children: [{ text: "The official JEE Advanced archive exposes past question papers from 2007 through 2025, and the official 2026 site exposes Paper 1 and Paper 2 in both English and Hindi. Three archive files could not be verified directly and are shown as pending rather than replaced with a third-party copy." }] },
+    { type: "paragraph", children: [{ text: "The official JEE Advanced archive exposes past question papers from 2007 through 2025, and the official 2026 site exposes Paper 1 and Paper 2 in both English and Hindi. Three archive files do not open, so they have no link here." }] },
     { type: "note", tone: "source", children: [{ text: "JEE Advanced has its own owning authority. An Advanced paper is never labelled as an NTA document." }] },
   ],
   freshness: { heading: "Official archive status", recordIds: ["jee-advanced-2026-paper-archive"], note: "Event-triggered on a current-cycle release, with monthly archive integrity checks." },
@@ -33,7 +33,7 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
         ["2019 to 2025", "Paper 1 and Paper 2", "English and Hindi", "Verified, except 2022 Paper 1 Hindi and 2022 Paper 2 Hindi"],
         ["2007 to 2018", "Paper 1 and Paper 2", "As published in the archive", "Verified, except 2017 Paper 2"],
       ],
-      note: "Pending rows stay visible and inactive so the gap is honest rather than hidden.",
+      note: "Rows without a link are papers whose official file does not open.",
       jump: true,
     },
     {
@@ -111,11 +111,11 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
           cells: [
             { label: "Paper 1", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Official Question Paper", badge: "Official JEE Advanced", cta: "View Official Paper", href: "https://jeeadv.ac.in/past_qps/2022_1_English.pdf", owner: "JEE Advanced organising authority", detail: "English" },
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Source verification pending", badge: "Source pending", cta: "Source verification pending", owner: "JEE Advanced organising authority", trustNote: "Direct-file verification returned an error. No third-party copy is substituted.", detail: "Hindi" }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "JEE Advanced organising authority", trustNote: "The official file does not open. We link only to official copies.", detail: "Hindi" }
             ] },
             { label: "Paper 2", actions: [
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Official Question Paper", badge: "Official JEE Advanced", cta: "View Official Paper", href: "https://jeeadv.ac.in/past_qps/2022_2_English.pdf", owner: "JEE Advanced organising authority", detail: "English" },
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Source verification pending", badge: "Source pending", cta: "Source verification pending", owner: "JEE Advanced organising authority", trustNote: "Direct-file verification returned an error. No third-party copy is substituted.", detail: "Hindi" }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "JEE Advanced organising authority", trustNote: "The official file does not open. We link only to official copies.", detail: "Hindi" }
             ] },
           ],
         },
@@ -186,7 +186,7 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
               { provenance: "OFFICIAL_AUTHORITY_COPY", label: "Official Question Paper", badge: "Official JEE Advanced", cta: "View Official Paper", href: "https://jeeadv.ac.in/past_qps/2017_1.pdf", owner: "JEE Advanced organising authority", detail: "Language as published in the official archive" }
             ] },
             { label: "Paper 2", actions: [
-              { provenance: "SOURCE_NOT_VERIFIED", label: "Source verification pending", badge: "Source pending", cta: "Source verification pending", owner: "JEE Advanced organising authority", trustNote: "Direct-file verification returned an error. No third-party copy is substituted.", detail: "Language as published in the official archive" }
+              { provenance: "SOURCE_NOT_VERIFIED", label: "Paper not available", badge: "Not available", cta: "Paper not available", owner: "JEE Advanced organising authority", trustNote: "The official file does not open. We link only to official copies.", detail: "Language as published in the official archive" }
             ] },
           ],
         },
@@ -347,7 +347,7 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
     { label: "JEE Main Papers", url: "/jee/previous-year-papers", relation: "related", description: "Main Paper 1 resources are kept separate" },
   ],
   faqs: [
-    { question: "Why are three files not clickable?", answer: [{ type: "paragraph", children: [{ text: "Direct-file verification failed for 2017 Paper 2, 2022 Paper 1 Hindi and 2022 Paper 2 Hindi. They stay pending because substituting a third-party copy would break the provenance rule." }] }] },
+    { question: "Why are three files not clickable?", answer: [{ type: "paragraph", children: [{ text: "The official files for 2017 Paper 2, 2022 Paper 1 Hindi and 2022 Paper 2 Hindi do not open. We link only to official copies, so these three have no link." }] }] },
     { question: "Are these NTA papers?", answer: [{ type: "paragraph", children: [{ text: "No. JEE Advanced is conducted by its own organising authority, and these files are hosted on the official JEE Advanced channel." }] }] },
   ],
   sourceRefs: ["jee-advanced-paper-archive", "jee-advanced-2026-papers"],

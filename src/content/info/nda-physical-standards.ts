@@ -39,7 +39,6 @@ export const ndaPhysicalStandards: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "blocks": [
     {

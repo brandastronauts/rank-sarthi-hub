@@ -21,19 +21,9 @@ export const mainAbout: InfoPageContent = {
           "text": "Rank Sarthi is an exam-preparation platform organised around JEE, NEET and NDA learning pages, verified exam resources and a Preparation Intelligence method that turns attempt evidence into a prioritised improvement plan."
         }
       ]
-    },
-    {
-      "type": "note",
-      "tone": "caution",
-      "children": [
-        {
-          "text": "Faculty profiles show approved information only. A faculty profile does not mean that person has reviewed a particular page."
-        }
-      ]
     }
   ],
   "chips": [
-    "Human review pending"
   ],
   "blocks": [
     {
@@ -249,7 +239,7 @@ export const mainAbout: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "This page establishes brand purpose, methodology, academic-team profiles and trust rules. It does not publish evidence-pending qualifications, employment histories, awards, ranks, patents, outcomes or contact details.",
+  "sourceNote": "This page establishes brand purpose, methodology, academic-team profiles and trust rules.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

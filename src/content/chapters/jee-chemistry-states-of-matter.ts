@@ -521,7 +521,7 @@ export const jeeChemistryStatesOfMatter: ChapterContent = {
         {
           type: "paragraph",
           children: [
-            { text: "No. Weightage, trend percentages and question-count forecasts are deliberately not published on this page." },
+            { text: "No. Weightage, trend percentages and question-count forecasts are not given in any official source, so we do not list them." },
           ],
         },
       ],

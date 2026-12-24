@@ -11,15 +11,15 @@ export const jeePreviousYearPapers2026: InfoPageContent = {
   intent: "Browse JEE Main 2026 Paper 1 resources by session, date and shift",
   chips: ["Session 1", "Session 2", "Source-verified states"],
   contentStatus: "draft",
-  answer: [{ type: "paragraph", children: [{ text: "JEE Main 2026 Paper 1 has 19 verified examination events. Session 1 contains 10 verified date-and-shift identities whose public paper files remain source-pending. Session 2 contains nine verified official NTA question-paper files. Official final answer-key companion data exists for both sessions. Detailed Rank Sarthi paper analysis remains blocked until reviewed question-level ingestion is complete." }] }],
+  answer: [{ type: "paragraph", children: [{ text: "JEE Main 2026 Paper 1 has 19 verified examination events. Session 1 contains 10 verified date-and-shift identities whose papers are not available as public files. Session 2 contains nine verified official NTA question-paper files. Official final answer-key companion data exists for both sessions." }] }],
   blocks: [
     {
       kind: "resources",
       id: "main-2026-session-1",
-      heading: "JEE Main 2026 Session 1 — event identity verified, paper source pending",
+      heading: "JEE Main 2026 Session 1: dates and shifts",
       intro: "Choose the exact date and shift, then open the available paper and its separate official answer-key record.",
       rows: jeeMainRowsFor(2026, "Session 1"),
-      note: "Analysis remains pending until reviewed question-level ingestion is complete.",
+      note: "We link to the official papers here. A question-by-question analysis is not part of this page.",
       jump: true,
     },
     {
@@ -28,7 +28,7 @@ export const jeePreviousYearPapers2026: InfoPageContent = {
       heading: "JEE Main 2026 Session 2 — official Paper 1 papers",
       intro: "Choose the exact date and shift, then open the available paper and its separate official answer-key record.",
       rows: jeeMainRowsFor(2026, "Session 2"),
-      note: "Analysis remains pending until reviewed question-level ingestion is complete.",
+      note: "We link to the official papers here. A question-by-question analysis is not part of this page.",
       jump: true,
     },
   ],

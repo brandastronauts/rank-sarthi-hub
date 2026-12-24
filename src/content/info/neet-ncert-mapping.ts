@@ -98,7 +98,7 @@ export const neetNcertMapping: InfoPageContent = {
       columns: ["Level", "Allowed mapping claim", "Evidence required", "Default if evidence is absent"],
       rows: [
         ["A", "Official syllabus unit/topic to Rank Sarthi route", "Current official syllabus", "Published after checking"],
-        ["B", "Official syllabus topic to NCERT chapter/concept", "Official NCERT", "Publish after verification"],
+        ["B", "Official syllabus topic to NCERT chapter/concept", "Official NCERT", "Published after checking"],
         ["C", "NCERT section/heading to Rank Sarthi concept block", "Edition-controlled NCERT source", "Hold until verified"],
         ["D", "Exact page/line to PYQ/question", "Edition + rights + verified question evidence", "Hide module"],
       ],

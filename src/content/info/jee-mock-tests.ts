@@ -145,7 +145,7 @@ export const jeeMockTests: InfoPageContent = {
         ["JEE Main", "10 full-syllabus tests"],
         ["JEE Advanced", "5 full-syllabus tests"],
       ],
-      note: "Full-syllabus test details will be updated after final academic confirmation. Schedule, dates, question counts, marks and durations are not published yet.",
+      note: "The schedule, dates, question counts, marks and durations of the full-syllabus tests will be announced here.",
     },
 
     {

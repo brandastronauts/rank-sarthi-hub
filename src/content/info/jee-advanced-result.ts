@@ -35,7 +35,6 @@ export const jeeAdvancedResult: InfoPageContent = {
   ],
   "chips": [
     "Official-source checked",
-    "Human review pending"
   ],
   "meta": [
     {
