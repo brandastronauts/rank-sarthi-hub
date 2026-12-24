@@ -18,7 +18,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
   slug: "biodiversity-conservation",
   url: "/neet/biology/biodiversity-conservation",
   canonicalIntent:
-    "Teach the verified NEET UG 2026 Biodiversity and Conservation scope: levels and patterns of biodiversity, loss, extinction, and in situ vs ex situ conservation, without stale protected-area or species-count claims.",
+    "Learn the NEET UG 2026 Biodiversity and Conservation scope: levels and patterns of biodiversity, loss, extinction, and in situ vs ex situ conservation.",
 
   heroChips: [
     "Current NEET UG 2026 status: explicitly listed in Unit 10",
@@ -63,7 +63,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "up",
-      description: "Ecology umbrella route for the current Unit 10 progression.",
+      description: "Ecology overview page for the current Unit 10 progression.",
     },
   ],
 
@@ -96,7 +96,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
         {
           type: "note",
           tone: "caution",
-          children: [{ text: "The page should not reduce biodiversity to only a species count." }],
+          children: [{ text: "Do not reduce biodiversity to only a species count." }],
         },
       ],
     },
@@ -161,7 +161,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
         {
           type: "note",
           tone: "caution",
-          children: [{ text: "The page should not invent monetary valuations or current market statistics." }],
+          children: [{ text: "You do not need to learn monetary values for biodiversity." }],
         },
       ],
     },
@@ -198,7 +198,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
           tone: "caution",
           children: [
             {
-              text: "The page must not publish dynamic endangered-species totals without a dated authoritative source, and must not imply that one static book gives a permanently current global inventory.",
+              text: "Numbers of threatened species change over time, so use a dated, official source instead of an old textbook figure.",
             },
           ],
         },
@@ -273,7 +273,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
       id: "biodiversity-level-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Biodiversity-level dataset",
+      heading: "Biodiversity-level table",
       columns: ["Level", "Unit of variation", "Example type"],
       rows: [
         ["Genetic diversity", "Genes/alleles within a species or populations", "Variation within a biological species"],
@@ -285,7 +285,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
       id: "biodiversity-loss-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Biodiversity-loss dataset",
+      heading: "Biodiversity-loss table",
       columns: ["Cause", "Biological mechanism", "High-risk confusion"],
       rows: [
         ["Habitat loss and fragmentation", "Removes habitat and isolates populations", "Fragmentation is not merely a smaller total area; connectivity also changes"],
@@ -357,7 +357,7 @@ export const neetBiologyBiodiversityConservation: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "up",
-      description: "Ecology umbrella route for Unit 10 progression.",
+      description: "Ecology overview page for Unit 10 progression.",
     },
     {
       label: "Ecosystem",

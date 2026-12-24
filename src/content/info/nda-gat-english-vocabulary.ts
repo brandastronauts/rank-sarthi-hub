@@ -137,7 +137,7 @@ export const ndaGatEnglishVocabulary: InfoPageContent = {
     {
       "kind": "prose",
       "id": "quality",
-      "heading": "Quality rule",
+      "heading": "Avoid word lists that promise repeats",
       "concepts": [
         {
           "id": "q",
@@ -147,7 +147,7 @@ export const ndaGatEnglishVocabulary: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Enormous scraped lists, unsupported “most repeated NDA words” and claimed frequency are not published unless a reviewed question-level dataset later supports such analysis."
+                  "text": "Very long lists and claims about the most repeated NDA words are rarely backed by evidence. Learn words in context and revise them."
                 }
               ]
             }

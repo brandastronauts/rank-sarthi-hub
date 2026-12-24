@@ -13,7 +13,7 @@ export const neetChemistryDAndFBlockElements: ChapterContent = {
   "chapter": "d- and f-Block Elements for NEET: Trends, Magnetism, Dichromate and Permanganate",
   "slug": "d-and-f-block-elements",
   "url": "/neet/chemistry/d-and-f-block-elements",
-  "canonicalIntent": "Own official Unit 11: first-row transition electronic configurations and trends, colour/magnetism/complex formation/catalysis/interstitial compounds/alloys, preparation/properties of K2Cr2O7 and KMnO4, plus lanthanoid/actinoid concepts including contraction and oxidation states.",
+  "canonicalIntent": "Learn Unit 11: first-row transition electronic configurations and trends, colour/magnetism/complex formation/catalysis/interstitial compounds/alloys, preparation/properties of K2Cr2O7 and KMnO4, plus lanthanoid/actinoid concepts including contraction and oxidation states.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryDAndFBlockElements: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }

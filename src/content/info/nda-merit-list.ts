@@ -105,7 +105,7 @@ export const ndaMeritList: InfoPageContent = {
       "kind": "resources",
       "id": "historical",
       "heading": "Historical official reference",
-      "intro": "Historical records are shown with an explicit Historical label and never presented as a current-cycle list.",
+      "intro": "Earlier records are labelled Historical so they are not mistaken for the current cycle.",
       "rows": [
         {
           "id": "nda-ii-2025-final",
@@ -145,7 +145,7 @@ export const ndaMeritList: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "When UPSC publishes a 2026 final result, the new source is flagged for human verification and registry entry before anything on this page changes."
+                  "text": "We will update this page after UPSC publishes the 2026 final result."
                 }
               ]
             }

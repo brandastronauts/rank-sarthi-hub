@@ -54,7 +54,7 @@ export const jeeChemistryPolymers: ChapterContent = {
       tone: "caution",
       children: [
         {
-          text: "This page must not carry generic Main plus Advanced wording. The Main 2026 Chemistry list moves from Biomolecules to Practical Chemistry without a Polymers unit. Recheck this boundary every cycle.",
+          text: "The Main 2026 Chemistry list moves from Biomolecules to Practical Chemistry without a Polymers unit. Recheck this boundary every cycle.",
         },
       ],
     },
@@ -210,7 +210,7 @@ export const jeeChemistryPolymers: ChapterContent = {
     {
       id: "property-application",
       title: "6. Connect application to a verified structural feature",
-      keyIdea: "Connect use to a verified structural feature without inventing industrial performance data.",
+      keyIdea: "Connect use to a verified structural feature where the source supports it.",
       body: [
         {
           type: "paragraph",
@@ -267,7 +267,7 @@ export const jeeChemistryPolymers: ChapterContent = {
           "Chemistry in Everyday Life applies functional-group and material knowledge further; Biomolecules is a related but separate large-molecule class.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -369,7 +369,7 @@ export const jeeChemistryPolymers: ChapterContent = {
           "Natural rubber",
           "Isoprene-derived cis-1,4-polyisoprene in the standard treatment",
           "Natural addition polymer",
-          "Configuration and repeat-unit drawing require reviewer sign-off",
+          "Learn the configuration and the repeat-unit drawing",
         ],
         [
           "Nylon-6,6",
@@ -393,7 +393,7 @@ export const jeeChemistryPolymers: ChapterContent = {
           "PHBV",
           "3-hydroxybutanoic acid and 3-hydroxypentanoic acid derived units",
           "Biodegradable copolyester",
-          "Monomer names and repeat-unit representation require source sign-off",
+          "Learn the monomer names and the repeat unit",
         ],
       ],
       note: "Source: NCERT Chemistry exemplar resources, N7; official syllabus scope, O2.",
@@ -612,7 +612,7 @@ export const jeeChemistryPolymers: ChapterContent = {
 
   sources: ["jee-advanced-syllabus", "nta-jee-syllabus", "ncert-chem-exemplar", "jee-advanced-paper-archive"],
   sourceNote:
-    "Use only official Advanced papers for current-scope paper examples. Record polymer, monomer, classification axis, repeat unit, paper identity, and official URL. Keep the Main paper module hidden while the topic remains absent from the Main syllabus. Do not publish counts or trends.",
+    "Use only official Advanced papers for current-scope paper examples.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: JEE Advanced Organic and Polymer Chemistry educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: polymer classification, named-polymer monomer mapping, and current JEE Advanced scope. Minimum qualification: postgraduate degree in Chemistry, preferably with polymer or macromolecular chemistry exposure.",

@@ -306,7 +306,7 @@ export const jeePhysicsRayOptics: ChapterContent = {
           "Wave Optics extends the same light source into interference, diffraction and polarization, and Optics remains the page for choosing between the two models on a mixed question.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -900,7 +900,7 @@ export const jeePhysicsRayOptics: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Optics is the umbrella page that helps choose between the ray model and the wave model for a given question. Ray Optics, this page, covers only reflection, refraction, lenses, prisms and instruments. Wave Optics separately covers interference, diffraction and polarization, which are not repeated here.",
+              text: "Optics is the overview page that helps choose between the ray model and the wave model for a given question. Ray Optics, this page, covers only reflection, refraction, lenses, prisms and instruments. Wave Optics separately covers interference, diffraction and polarization, which are not repeated here.",
             },
           ],
         },
@@ -1045,7 +1045,7 @@ export const jeePhysicsRayOptics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted. This page is scoped to geometrical optics only; interference, diffraction and polarization content lives on the Wave Optics page.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. This page is scoped to geometrical optics only; interference, diffraction and polarization content lives on the Wave Optics page.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",

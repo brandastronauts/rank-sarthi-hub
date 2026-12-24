@@ -248,7 +248,7 @@ export const jeePhysicsSurfaceTension: ChapterContent = {
           "Fluid Mechanics extends the same pressure reasoning to moving fluids, viscosity, Stokes' law, terminal velocity and Bernoulli's theorem.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -770,7 +770,7 @@ export const jeePhysicsSurfaceTension: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official current JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official current JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in mechanical properties of fluids, surface energy and capillary phenomena.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE teaching and solution-review experience, covering surface energy, excess pressure across curved surfaces, angle of contact, wetting and capillary rise.",

@@ -16,7 +16,7 @@ export const neetBiologyLivingWorld: ChapterContent = {
   slug: "living-world",
   url: "/neet/biology/living-world",
   canonicalIntent:
-    "Teach the verified Unit 1 foundations that let students talk precisely about biodiversity, classification, taxonomy, systematics, species, taxonomic hierarchy and binomial nomenclature without overclaiming a universal philosophical definition of life.",
+    "Learn the Unit 1 basics: biodiversity, classification, taxonomy, systematics, species, taxonomic hierarchy and binomial nomenclature.",
 
   heroChips: [
     "Mapped to NEET UG 2026 Unit 1 (Diversity in Living World)",
@@ -33,7 +33,7 @@ export const neetBiologyLivingWorld: ChapterContent = {
         },
       ],
     },
-    { type: "note", tone: "caution", children: [{ text: "Taxonomic aids such as herbaria, museums, botanical gardens and zoological parks are not explicitly named in the verified 2026 NEET Unit 1 bullet used here. If retained for NCERT context, they require a CONTEXTUAL / VERIFY BEFORE INDEXATION label." }] },
+    { type: "note", tone: "caution", children: [{ text: "Taxonomic aids such as herbaria, museums, botanical gardens and zoological parks are not explicitly named in the verified 2026 NEET Unit 1 bullet used here." }] },
     { type: "note", tone: "info", children: [{ text: "This page does not publish invented weightage, expected question counts or trend percentages." }] },
   ],
 
@@ -78,7 +78,7 @@ export const neetBiologyLivingWorld: ChapterContent = {
           [{ text: "Systematics is the broader study of diversity and relationships, including taxonomic organisation in the textbook framework; it is not just memorising category names." }],
           [{ text: "Nomenclature provides standard scientific naming conventions; it is not classification itself." }],
         ] },
-        { type: "note", tone: "caution", children: [{ text: "The exact scope wording should be NCERT-reviewed before publication because textbooks may phrase the taxonomy-systematics relationship carefully." }] },
+        { type: "note", tone: "caution", children: [{ text: "Textbooks describe the link between taxonomy and systematics in slightly different ways, so use the NCERT wording." }] },
       ],
     },
     {
@@ -91,12 +91,12 @@ export const neetBiologyLivingWorld: ChapterContent = {
     {
       id: "binomial-nomenclature",
       title: "5. Binomial nomenclature",
-      body: [{ type: "paragraph", children: [{ text: "The two-part scientific name relationship is: genus name plus specific epithet under the naming convention. Formatting rules, authorship notation and exact examples should be checked against the current NCERT text before indexation. Original examples are used only if source-verified." }] }],
+      body: [{ type: "paragraph", children: [{ text: "The two-part scientific name relationship is: genus name plus specific epithet under the naming convention. Original examples are used only if source-verified." }] }],
     },
     {
       id: "taxonomic-aids-boundary",
       title: "6. Taxonomic aids boundary",
-      body: [{ type: "note", tone: "caution", children: [{ text: "Taxonomic aids such as herbaria, museums, botanical gardens and zoological parks are present in some NCERT/school syllabus contexts but are not explicitly named in the verified 2026 NEET Unit 1 bullet used here. Any retained taxonomic-aids block must be labelled CONTEXTUAL / VERIFY BEFORE INDEXATION rather than presented as explicit official 2026 scope." }] }],
+      body: [{ type: "note", tone: "caution", children: [{ text: "Taxonomic aids such as herbaria, museums, botanical gardens and zoological parks are present in some NCERT/school syllabus contexts but are not explicitly named in the verified 2026 NEET Unit 1 bullet used here." }] }],
     },
   ],
 
@@ -110,9 +110,9 @@ export const neetBiologyLivingWorld: ChapterContent = {
         ["What is the chapter about?", "The Unit 1 foundations: what is living, biodiversity, need for classification, taxonomy vs systematics, species and taxonomic hierarchy, and binomial nomenclature."],
         ["What is the central method choice?", "Check whether a question is asking about grouping (classification/taxonomy/systematics) or naming (nomenclature) before answering."],
         ["Where do most mistakes begin?", "Using taxonomy, systematics and nomenclature interchangeably, and treating one characteristic of life as universally sufficient."],
-        ["Are taxonomic aids current official scope?", "No. They are not listed in the verified 2026 Unit 1 bullet and are treated as CONTEXTUAL / VERIFY BEFORE INDEXATION if retained."],
+        ["Are taxonomic aids current official scope?", "No. They are not listed in the verified 2026 Unit 1 bullet."],
       ],
-      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET UG 2026 syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "term-distinction-matrix",

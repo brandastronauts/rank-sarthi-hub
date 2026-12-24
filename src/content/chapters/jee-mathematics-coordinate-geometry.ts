@@ -20,7 +20,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
   slug: "coordinate-geometry",
   url: "/jee/mathematics/coordinate-geometry",
   canonicalIntent:
-    "Choose an analytic representation for a planar geometry problem, understand coordinates, distance, section, slope and locus at overview level, and route to Straight Lines, Circles or the appropriate conic without duplicating focused pages.",
+    "Understand coordinates, distance, section, slope and locus, then open Straight Lines, Circles or the right conic page.",
 
   heroChips: [
     "Explicit unit in the JEE Main 2026 Mathematics syllabus",
@@ -41,7 +41,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This page owns representation and routing, while focused pages own complete line, circle and conic methods.",
+          text: "This page covers representation and routing, while focused pages own complete line, circle and conic methods.",
         },
       ],
     },
@@ -99,7 +99,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
     {
       id: "reasoning-architecture",
       title: "1. Follow the fixed reasoning path",
-      keyIdea: "Geometric condition -> coordinate variables -> distance/slope relation -> simplify -> identify model -> route -> validate geometrically.",
+      keyIdea: "Geometric condition -> coordinate variables -> distance/slope relation -> simplify -> identify model -> open the matching page -> validate geometrically.",
       body: [
         {
           type: "paragraph",
@@ -158,14 +158,14 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
     },
     {
       id: "routing-boundary",
-      title: "5. Route to the focused page instead of duplicating it",
-      keyIdea: "This umbrella owns overview-level representation; complete line, circle and conic methods live on their own pages.",
+      title: "5. Open the page for that topic",
+      keyIdea: "This overview covers overview-level representation; complete line, circle and conic methods live on their own pages.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "Once a locus is identified as a line, circle or conic, the complete method set for tangents, normals, intersections and parametric forms belongs to the corresponding focused page, not to this umbrella.",
+              text: "Once a locus is identified as a line, circle or conic, the complete method set for tangents, normals, intersections and parametric forms belongs to its own page, not to this overview.",
             },
           ],
         },
@@ -190,7 +190,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
         ],
         [
           "Where do most mistakes begin?",
-          "Treating this umbrella page as a full conic formula sheet, using the slope formula for a vertical line, and squaring a locus condition without checking equivalence.",
+          "Treating this overview page as a full conic formula sheet, using the slope formula for a vertical line, and squaring a locus condition without checking equivalence.",
         ],
         [
           "What should come before Coordinate Geometry?",
@@ -201,7 +201,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
           "Straight Lines, Circles and Conic Sections, each owning the complete method set for its own object.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -319,7 +319,7 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Method selector: identify the locus model first",
-      columns: ["Condition signal", "Route"],
+      columns: ["Condition signal", "Page"],
       rows: [
         ["Equal distance from two fixed points", "Squared-distance comparison"],
         ["Fixed distance from one point", "Circle route"],
@@ -363,9 +363,9 @@ export const jeeMathematicsCoordinateGeometry: ChapterContent = {
   mistakes: [
     {
       id: "umbrella-as-formula-sheet",
-      mistake: "Treating the umbrella page as a full conic formula sheet.",
-      why: [{ type: "paragraph", children: [{ text: "This page owns representation and routing at overview level, not the complete formula set owned by focused conic pages." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Use the method selector to route to Straight Lines, Circles or the correct conic page for full formulas." }] }],
+      mistake: "Treating the overview page as a full conic formula sheet.",
+      why: [{ type: "paragraph", children: [{ text: "This page covers representation and routing at overview level, not the complete formula set, which is on the conic pages." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Use the method selector to choose Straight Lines, Circles or the correct conic page for full formulas." }] }],
       errorType: "knowledge-gap",
     },
     {

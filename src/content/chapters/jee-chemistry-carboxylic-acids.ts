@@ -240,7 +240,7 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
           "Amines and Biomolecules extend acid-derivative and carbon-chain reasoning further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -264,7 +264,7 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
           "Treat named preparations, reduction, halogenation and derivative formation as Advanced-depth unless independently confirmed for Main.",
         ],
       ],
-      note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, both linked in the sources section below. Decarboxylation is not presented as owned current scope because it is not named in either current official document.",
+      note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, both linked in the sources section below. Decarboxylation is not presented as current syllabus content because it is not named in either current official document.",
     },
     {
       id: "prerequisite-check",
@@ -456,9 +456,9 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
     },
     {
       id: "decarboxylation-scope-assumption",
-      mistake: "Adding decarboxylation as current owned scope without official support.",
+      mistake: "Assuming decarboxylation is in the current syllabus.",
       why: [{ type: "paragraph", children: [{ text: "Decarboxylation is not named in the current JEE Main or JEE Advanced syllabus entries reviewed for this chapter." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Check the official syllabus mapping table on this page before assuming decarboxylation is owned current scope." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the official syllabus mapping table on this page before assuming decarboxylation is current syllabus content." }] }],
       errorType: "needs-review",
     },
   ],
@@ -538,7 +538,7 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "It is not named as a separate topic in the current JEE Main 2026 or JEE Advanced 2026 syllabus entries reviewed for this page, so it is not presented here as owned current scope.",
+              text: "It is not named as a separate topic in the current JEE Main 2026 or JEE Advanced 2026 syllabus entries reviewed for this page, so it is not presented here as current syllabus content.",
             },
           ],
         },
@@ -561,7 +561,7 @@ export const jeeChemistryCarboxylicAcids: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "ncert-chem-carbonyl-acids", "nta-jee-main-question-papers", "jee-advanced-paper-archive"],
   sourceNote:
-    "Scope statements are drawn only from the current JEE Main 2026 and JEE Advanced 2026 syllabus documents and NCERT Aldehydes, Ketones and Carboxylic Acids. Decarboxylation is deliberately not asserted as owned current scope because it is not named in these documents. No weightage, frequency, or PYQ-count claim is made from official paper archives; they are cited for provenance handling only.",
+    "Scope statements are drawn only from the current JEE Main 2026 and JEE Advanced 2026 syllabus documents and NCERT Aldehydes, Ketones and Carboxylic Acids. Decarboxylation is deliberately not asserted as current syllabus content because it is not named in these documents. No weightage, frequency, or PYQ-count claim is made from official paper archives; they are cited for provenance handling only.",
   contributorPolicy: [
     "Author: unassigned. Ideal author type is a JEE Organic Chemistry educator experienced in carboxyl and acid-derivative chemistry.",
     "Academic reviewer: unassigned. Required specialisation is physical organic acidity, carboxylic-acid preparation, reduction, alpha-halogenation and nucleophilic acyl chemistry, with a postgraduate degree in Chemistry or a closely related discipline.",

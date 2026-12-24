@@ -23,7 +23,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
   slug: "calculus",
   url: "/jee/mathematics/calculus",
   canonicalIntent:
-    "Understand what Calculus studies, choose the correct calculus model, see how limits, derivatives, integrals and differential equations connect, and route into the focused chapter that owns the full method.",
+    "Understand what Calculus studies, see how limits, derivatives, integrals and differential equations connect, and open the right chapter.",
 
   heroChips: [
     "Editorial routing umbrella, not a single official NTA unit",
@@ -105,57 +105,57 @@ export const jeeMathematicsCalculus: ChapterContent = {
     {
       id: "approaching-value",
       title: "1. Is the target an approaching value?",
-      keyIdea: "Route to Limits and Continuity when the question asks what a function approaches.",
+      keyIdea: "Go to Limits and Continuity when the question asks what a function approaches.",
       body: [
-        { type: "paragraph", children: [{ text: "Limit: behaviour of a function near an input. Continuity: agreement of the local limit with the function value. Both are owned in detail by Limits and Continuity." }] },
+        { type: "paragraph", children: [{ text: "Limit: behaviour of a function near an input. Continuity: agreement of the local limit with the function value. Both are covered in detail in Limits and Continuity." }] },
       ],
     },
     {
       id: "local-change",
       title: "2. Is it an instantaneous or local change?",
-      keyIdea: "Route to Differentiation for local rate or tangent slope.",
+      keyIdea: "Go to Differentiation for local rate or tangent slope.",
       body: [
-        { type: "paragraph", children: [{ text: "Derivative: local rate of change or tangent slope when defined. Owned in detail by Differentiation." }] },
+        { type: "paragraph", children: [{ text: "Derivative: local rate of change or tangent slope when defined. Covered in detail in Differentiation." }] },
       ],
     },
     {
       id: "behaviour-decision",
       title: "3. Is it a behaviour decision such as increasing, maximum or minimum?",
-      keyIdea: "Route to Application of Derivatives for monotonicity, extrema, tangents and normals.",
+      keyIdea: "Go to Application of Derivatives for monotonicity, extrema, tangents and normals.",
       body: [
-        { type: "paragraph", children: [{ text: "Derivative application: a decision made using derivative information. Owned in detail by Application of Derivatives." }] },
+        { type: "paragraph", children: [{ text: "Derivative application: a decision made using derivative information. Covered in detail in Application of Derivatives." }] },
       ],
     },
     {
       id: "antiderivative",
       title: "4. Is it an antiderivative?",
-      keyIdea: "Route to Integration for indefinite integrals.",
+      keyIdea: "Go to Integration for indefinite integrals.",
       body: [
-        { type: "paragraph", children: [{ text: "Antiderivative: a function whose derivative is the integrand. Owned in detail by Integration." }] },
+        { type: "paragraph", children: [{ text: "Antiderivative: a function whose derivative is the integrand. Covered in detail in Integration." }] },
       ],
     },
     {
       id: "bounded-accumulation",
       title: "5. Is it a bounded accumulated value?",
-      keyIdea: "Route to Definite Integrals when fixed limits are supplied.",
+      keyIdea: "Go to Definite Integrals when fixed limits are supplied.",
       body: [
-        { type: "paragraph", children: [{ text: "Definite integral: oriented accumulated quantity over fixed limits. Owned in detail by Definite Integrals." }] },
+        { type: "paragraph", children: [{ text: "Definite integral: oriented accumulated quantity over fixed limits. Covered in detail in Definite Integrals." }] },
       ],
     },
     {
       id: "geometric-area",
       title: "6. Is the target geometric area?",
-      keyIdea: "Route to Area Under Curves and confirm the sign analysis for a geometric magnitude.",
+      keyIdea: "Go to Area Under Curves and confirm the sign analysis for a geometric magnitude.",
       body: [
-        { type: "paragraph", children: [{ text: "Geometric area: nonnegative magnitude of a bounded planar region. Owned in detail by Area Under Curves." }] },
+        { type: "paragraph", children: [{ text: "Geometric area: nonnegative magnitude of a bounded planar region. Covered in detail in Area Under Curves." }] },
       ],
     },
     {
       id: "unknown-function-constrained",
       title: "7. Is the unknown function constrained through derivatives?",
-      keyIdea: "Route to Differential Equations when dy/dx or a higher derivative appears with the unknown function.",
+      keyIdea: "Go to Differential Equations when dy/dx or a higher derivative appears with the unknown function.",
       body: [
-        { type: "paragraph", children: [{ text: "Differential equation: an equation involving an unknown function and its derivatives. Owned in detail by Differential Equations." }] },
+        { type: "paragraph", children: [{ text: "Differential equation: an equation involving an unknown function and its derivatives. Covered in detail in Differential Equations." }] },
       ],
     },
   ],
@@ -212,7 +212,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
         ],
         [
           "What is the central method choice?",
-          "Identify the mathematical object the question targets, then route to the focused chapter that owns the full method for that object.",
+          "Identify the mathematical object the question targets, then go to the focused chapter that covers the full method for that object.",
         ],
         [
           "Where do most mistakes begin?",
@@ -224,10 +224,10 @@ export const jeeMathematicsCalculus: ChapterContent = {
         ],
         [
           "What comes after it?",
-          "Limits and Continuity is the first focused route; Differentiation, Application of Derivatives, Integration, Definite Integrals, Area Under Curves and Differential Equations follow.",
+          "Limits and Continuity is the first topic page; Differentiation, Application of Derivatives, Integration, Definite Integrals, Area Under Curves and Differential Equations follow.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -246,13 +246,13 @@ export const jeeMathematicsCalculus: ChapterContent = {
           "Differentiation-side topics",
           "Unit 7: limits, continuity, differentiability, derivative rules, rate of change, increasing/decreasing functions, maxima and minima.",
           "Explicit Differential Calculus: limit algebra, L'Hospital rule, continuity of composites, intermediate value property, chain rule, tangents and normals, monotonicity, second derivatives, extrema, Rolle's theorem, Lagrange's mean value theorem.",
-          "Route to Limits and Continuity, Differentiation and Application of Derivatives for full method detail.",
+          "Go to Limits and Continuity, Differentiation and Application of Derivatives for full method detail.",
         ],
         [
           "Integration-side topics",
           "Unit 8: integration as antiderivative, substitution, parts, partial fractions, Fundamental Theorem, definite-integral properties, areas bounded by simple curves. Unit 9: ordinary differential equations.",
           "Explicit Integral Calculus: indefinite standard integrals, definite integrals as limits of sums, definite-integral properties, Fundamental Theorem, integration by parts, substitution, partial fractions, areas, formation and solution of ordinary differential equations.",
-          "Route to Integration, Definite Integrals, Area Under Curves and Differential Equations for full method detail.",
+          "Go to Integration, Definite Integrals, Area Under Curves and Differential Equations for full method detail.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus Units 7-9 and JEE Advanced 2026 syllabus Differential and Integral Calculus sections, linked in the sources section below.",
@@ -276,7 +276,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Mathematical object definitions and their owning chapter",
-      columns: ["Object", "Umbrella meaning", "Owned in detail by"],
+      columns: ["Object", "Umbrella meaning", "Covered in detail in"],
       rows: [
         ["Limit", "Behaviour of a function near an input", "/jee/mathematics/limits-continuity"],
         ["Continuity", "Agreement of local limit with function value", "/jee/mathematics/limits-continuity"],
@@ -292,8 +292,8 @@ export const jeeMathematicsCalculus: ChapterContent = {
       id: "method-selector",
       jump: true,
       slot: "concepts",
-      heading: "Method selector: question cue to route",
-      columns: ["Question cue", "Route"],
+      heading: "Method selector: from question clue to chapter",
+      columns: ["Question cue", "Page"],
       rows: [
         ["\"approaches\", \"limit\", \"continuous at\"", "Limits and Continuity"],
         ["\"differentiate\", \"slope\", \"instantaneous rate\"", "Differentiation"],
@@ -317,7 +317,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
           id: "worked-example",
           title: "Find the largest value of f(x)=x(4-x) on [0,4]",
           body: [
-            { type: "paragraph", children: [{ text: "Known: the target is not an antiderivative or a limit; it is a maximum on a closed interval. Method choice: route to Application of Derivatives." }] },
+            { type: "paragraph", children: [{ text: "Known: the target is not an antiderivative or a limit; it is a maximum on a closed interval. Method choice: go to Application of Derivatives." }] },
             { type: "paragraph", children: [{ text: "At the focused-method level: f'(x)=4-2x, so the interior critical point is x=2. Compare f(0)=0, f(2)=4, f(4)=0." }] },
             { type: "paragraph", children: [{ text: "Result: largest value is 4. Validation: the endpoint comparison confirms that the interior critical point actually gives the global maximum on the stated interval." }] },
           ],
@@ -330,8 +330,8 @@ export const jeeMathematicsCalculus: ChapterContent = {
     {
       id: "calculus-as-single-formula-chapter",
       mistake: "Treating Calculus as a single formula chapter.",
-      why: [{ type: "paragraph", children: [{ text: "Calculus spans several distinct method families, each owned by its own focused chapter." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Identify which mathematical object the question targets and route to the focused chapter." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Calculus spans several distinct method families, each with its own chapter." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Identify which mathematical object the question targets and go to the focused chapter." }] }],
       errorType: "knowledge-gap",
     },
     {
@@ -345,7 +345,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
       id: "indefinite-integral-with-fixed-limits",
       mistake: "Using an indefinite integral when fixed limits are supplied.",
       why: [{ type: "paragraph", children: [{ text: "Fixed limits require the Fundamental Theorem and definite-integral evaluation, not a general antiderivative with +C." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route to Definite Integrals when the problem supplies fixed lower and upper limits." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Go to Definite Integrals when the problem supplies fixed lower and upper limits." }] }],
       errorType: "decision-error",
     },
     {
@@ -371,9 +371,9 @@ export const jeeMathematicsCalculus: ChapterContent = {
     },
     {
       id: "umbrella-instead-of-focused-route",
-      mistake: "Using the umbrella page instead of the focused route for complete method teaching.",
+      mistake: "Using the overview page instead of the topic page for complete method teaching.",
       why: [{ type: "paragraph", children: [{ text: "This page intentionally keeps formulas minimal and does not reproduce full method tables to avoid cannibalising the focused chapters." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route to the focused chapter for the full method, formula table and worked practice." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Go to the focused chapter for the full method, formula table and worked practice." }] }],
       errorType: "needs-review",
     },
   ],
@@ -383,43 +383,43 @@ export const jeeMathematicsCalculus: ChapterContent = {
       label: "Limits and Continuity",
       url: "/jee/mathematics/limits-continuity",
       relation: "forward",
-      description: "First focused route: behaviour a function approaches and agreement of local limit with function value.",
+      description: "First topic page: behaviour a function approaches and agreement of local limit with function value.",
     },
     {
       label: "Differentiation",
       url: "/jee/mathematics/differentiation",
       relation: "forward",
-      description: "Owns local rate of change and tangent slope in full method detail.",
+      description: "Covers local rate of change and tangent slope in full method detail.",
     },
     {
       label: "Application of Derivatives",
       url: "/jee/mathematics/application-of-derivatives",
       relation: "forward",
-      description: "Owns monotonicity, extrema, tangents and normals in full method detail.",
+      description: "Covers monotonicity, extrema, tangents and normals in full method detail.",
     },
     {
       label: "Integration",
       url: "/jee/mathematics/integration",
       relation: "forward",
-      description: "Owns antiderivative methods in full method detail.",
+      description: "Covers antiderivative methods in full method detail.",
     },
     {
       label: "Definite Integrals",
       url: "/jee/mathematics/definite-integrals",
       relation: "forward",
-      description: "Owns bounded accumulation and the Fundamental Theorem application in full method detail.",
+      description: "Covers bounded accumulation and the Fundamental Theorem application in full method detail.",
     },
     {
       label: "Area Under Curves",
       url: "/jee/mathematics/area-under-curves",
       relation: "forward",
-      description: "Owns geometric area magnitude and sign analysis in full method detail.",
+      description: "Covers geometric area magnitude and sign analysis in full method detail.",
     },
     {
       label: "Differential Equations",
       url: "/jee/mathematics/differential-equations",
       relation: "forward",
-      description: "Owns unknown-function-with-derivative equations in full method detail.",
+      description: "Covers unknown-function-with-derivative equations in full method detail.",
     },
     {
       label: "Trigonometry",
@@ -467,7 +467,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
     },
     {
       question: "Which JEE Calculus chapter should I use for maxima?",
-      answer: [{ type: "paragraph", children: [{ text: "Application of Derivatives owns maxima, minima, monotonicity, and tangent/normal method detail." }] }],
+      answer: [{ type: "paragraph", children: [{ text: "Application of Derivatives covers maxima, minima, monotonicity, and tangent/normal method detail." }] }],
     },
     {
       question: "Is Calculus a single JEE Main 2026 unit?",
@@ -477,7 +477,7 @@ export const jeeMathematicsCalculus: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
-    "This umbrella page routes to focused chapters and intentionally keeps formulas minimal to prevent cannibalisation. No calculus question is labelled a PYQ based on a broad umbrella label alone; exact official provenance and method must be verified at the focused-chapter level. No frequency, weightage or expected-question claim is published.",
+    "This overview keeps formulas short. Each chapter page gives the full method. We do not list weightage or expected questions.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: JEE Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: Calculus and Mathematical Analysis. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",

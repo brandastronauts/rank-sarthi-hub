@@ -102,7 +102,7 @@ export const jeeChemistryIsolationOfMetals: ChapterContent = {
     {
       "id": "exam-ownership",
       "slot": "scope",
-      "heading": "Exam ownership",
+      "heading": "Exam",
       "concepts": [
         {
           "id": "exam-ownership-overview",
@@ -867,7 +867,7 @@ export const jeeChemistryIsolationOfMetals: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach the official metals as "
+              "text": "Learn the official metals as "
             },
             {
               "text": "case studies in extraction logic",
@@ -1086,7 +1086,7 @@ export const jeeChemistryIsolationOfMetals: ChapterContent = {
     "jee-advanced-syllabus",
     "ncert-textbooks-index"
   ],
-  "sourceNote": "Official scope: JEE Advanced: Isolation of Metals; Concept support: Metallurgy, thermodynamics, redox and electrochemistry concepts. NCERT is concept support only; the official 2026 syllabus controls exam ownership. All sources checked 28 September 2026.",
+  "sourceNote": "Official scope: JEE Advanced: Isolation of Metals; Concept support: Metallurgy, thermodynamics, redox and electrochemistry concepts. NCERT is concept support only; follow the official 2026 syllabus. All sources checked 28 September 2026.",
   "pageReview": {
     "reviewerProfileId": "prabhat-kumar",
     "reviewStatus": "REVIEWER_ASSIGNED",

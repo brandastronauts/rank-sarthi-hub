@@ -19,7 +19,7 @@ export const ndaWingsArmy: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The Army Wing route should help a candidate understand the Army pathway through NDA without pretending that an early preference guarantees a later arm, regiment, posting or appointment."
+          "text": "The Army Wing takes you through joint training at NDA and then Army training before commissioning. Choosing the Army as a preference does not guarantee a particular arm, regiment, posting or appointment."
         }
       ]
     }
@@ -42,14 +42,14 @@ export const ndaWingsArmy: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The current UPSC NDA notification is the authority for Army Wing educational eligibility, age conditions, vacancies and selection rules. Keep exact eligibility on "
+                  "text": "The current UPSC NDA notification is the authority for Army Wing educational eligibility, age conditions, vacancies and selection rules. The full rules are on "
                 },
                 {
                   "text": "/nda/eligibility",
                   "code": true
                 },
                 {
-                  "text": "; this page should link to it rather than duplicate the full rule set."
+                  "text": "."
                 }
               ]
             }
@@ -78,7 +78,7 @@ export const ndaWingsArmy: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The page should explain:"
+                  "text": "In simple terms:"
                 }
               ]
             },
@@ -204,11 +204,11 @@ export const ndaWingsArmy: InfoPageContent = {
     {
       "kind": "prose",
       "id": "questions-this-page-should-answer-briefly",
-      "heading": "Questions this page should answer briefly",
+      "heading": "Quick answers",
       "concepts": [
         {
           "id": "questions-this-page-should-answer-briefly-intro",
-          "title": "Questions this page should answer briefly",
+          "title": "Quick answers",
           "body": [
             {
               "type": "paragraph",
@@ -218,14 +218,14 @@ export const ndaWingsArmy: InfoPageContent = {
                   "bold": true
                 },
                 {
-                  "text": " Route the candidate to the current "
+                  "text": " No. UPSC asks for Class 12 under the 10+2 pattern or equivalent for the Army Wing. Physics, Chemistry and Mathematics are required for the Air Force and Naval Wings. Check the "
                 },
                 {
                   "text": "/nda/eligibility",
                   "code": true
                 },
                 {
-                  "text": " page and current UPSC notification. Do not reuse Navy/Air Force education rules."
+                  "text": " page and the current UPSC notification before you apply."
                 }
               ]
             },
@@ -237,7 +237,7 @@ export const ndaWingsArmy: InfoPageContent = {
                   "bold": true
                 },
                 {
-                  "text": " Do not imply that. The application/service preference stage is not a guaranteed regiment-selection tool."
+                  "text": " No. The application asks for service preferences, and it does not let you choose or reserve a regiment."
                 }
               ]
             },

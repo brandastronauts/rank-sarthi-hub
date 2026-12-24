@@ -65,7 +65,7 @@ export const jeePreviousYearPapers: InfoPageContent = {
           title: "Older Main cycles and rights",
           body: [
             { type: "paragraph", children: [{ text: "This release does not manufacture a broad Main year archive out of secondary sites. Older cycles will be added under the same provenance model: an authority-hosted file, or an explicitly labelled verified copy, or nothing at all." }] },
-            { type: "note", tone: "source", children: [{ text: "External official files are linked, never copied onto Rank Sarthi hosting. Local rehosting stays RIGHTS_REVIEW_REQUIRED." }] }
+            { type: "note", tone: "source", children: [{ text: "Official files open on the official website." }] }
           ],
         },
       ],

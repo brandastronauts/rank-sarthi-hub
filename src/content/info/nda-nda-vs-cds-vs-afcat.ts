@@ -13,7 +13,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
   "contentStatus": "draft",
   "title": "NDA vs CDS vs AFCAT: Which Defence Entry Fits Your Stage and Qualification?",
   "eyebrow": "NDA vs CDS vs AFCAT",
-  "intent": "Compare NDA, CDS and AFCAT by exam owner, education stage, service scope and post-written selection using official UPSC and IAF sources.",
+  "intent": "Compare NDA, CDS and AFCAT by conducting body, education stage, service scope and post-written selection using official UPSC and IAF sources.",
   "answer": [
     {
       "type": "paragraph",
@@ -41,7 +41,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
       ],
       "rows": [
         [
-          "Exam owner",
+          "Conducted by",
           "UPSC",
           "UPSC",
           "Indian Air Force"
@@ -119,17 +119,17 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
     {
       "kind": "prose",
       "id": "important-boundary",
-      "heading": "Important boundary",
+      "heading": "Which exam is right for you",
       "concepts": [
         {
           "id": "important-boundary-intro",
-          "title": "Important boundary",
+          "title": "Which exam is right for you",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page does not declare one exam \"better\". It compares official entry stage, ownership and eligibility. Exact age windows, branch qualifications, commission type and vacancies are cycle-dependent and must be checked in the current notification."
+                  "text": "No exam is better in general. The right one depends on your education stage, age and the service you want. Age windows, qualifications, commission type and vacancies change by cycle, so check the current notification."
                 }
               ]
             }
@@ -172,7 +172,7 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA vs CDS vs AFCAT: Eligibility, Stage & Defence Entry Comparison",
-    "description": "Compare NDA, CDS and AFCAT by exam owner, education stage, service scope and post-written selection using official UPSC and IAF sources.",
+    "description": "Compare NDA, CDS and AFCAT by conducting body, education stage, service scope and post-written selection using official UPSC and IAF sources.",
     "ogType": "article"
   }
 };

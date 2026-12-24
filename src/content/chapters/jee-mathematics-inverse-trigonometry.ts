@@ -255,7 +255,7 @@ export const jeeMathematicsInverseTrigonometry: ChapterContent = {
           "Limits and Continuity and Differentiation use inverse trigonometric functions and their derivative bridges further.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -385,7 +385,7 @@ export const jeeMathematicsInverseTrigonometry: ChapterContent = {
       id: "tangent-sum-identity-without-correction",
       mistake: "Using an inverse-tangent sum identity without quadrant correction.",
       why: [{ type: "paragraph", children: [{ text: "Inverse-tangent addition formulas require branch and quadrant corrections that are not published here." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Do not apply inverse-tangent addition formulas without the corrections; treat them as requiring separate SME condition review." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Do not apply inverse-tangent addition formulas without checking their conditions and corrections." }] }],
       errorType: "needs-review",
     },
     {
@@ -460,7 +460,7 @@ export const jeeMathematicsInverseTrigonometry: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar-12-inverse-trig"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims and the NCERT Class XII inverse trigonometric functions exemplar for principal-value branch treatment. No frequency, weightage or expected-question claim is published.",
+    "Check the official JEE Main and JEE Advanced syllabus and the NCERT Class XII inverse trigonometric functions exemplar for principal-value branch treatment. No frequency, weightage or expected-question claim is published.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: JEE Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: Algebra and Trigonometry. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",

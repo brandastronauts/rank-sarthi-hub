@@ -27,7 +27,7 @@ export const ndaGirlsInNda: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The important point is not to create a separate folklore-based rulebook for women. Use the same official selection architecture, then verify the standards and vacancies that are specifically notified for female candidates and for the chosen service."
+          "text": "Women go through the same official selection process. What you need to verify separately are the standards and vacancies notified for female candidates and for your chosen service."
         }
       ]
     }
@@ -178,7 +178,7 @@ export const ndaGirlsInNda: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Female standards must be sourced from the current official medical appendices and service instructions. Do not infer them from male tables, and do not assume that one common rule applies to Army, Navy and Air Force."
+                  "text": "Check female standards in the current official medical appendices and service instructions. Do not work them out from male tables, and do not assume that one common rule applies to the Army, Navy and Air Force."
                 }
               ]
             },
@@ -186,7 +186,7 @@ export const ndaGirlsInNda: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Rank Sarthi must never tell an individual that she is medically fit or will be rejected. The official medical assessment determines that."
+                  "text": "Only the official medical assessment can decide whether a candidate is fit. No website or coaching centre can tell you in advance."
                 }
               ]
             }
@@ -215,7 +215,7 @@ export const ndaGirlsInNda: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The Air Force's official NDA material confirms NDA entry for male and female candidates and describes subsequent Air Force training. Equivalent service-specific statements on this page should remain tied to official sources and the current UPSC notification."
+                  "text": "The Air Force's official NDA material confirms NDA entry for male and female candidates and describes the Air Force training that follows. For the Army and Navy, check the current UPSC notification and the official service websites."
                 }
               ]
             }
@@ -250,7 +250,7 @@ export const ndaGirlsInNda: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Use the current UPSC exam scheme. Do not invent a separate exam pattern by gender."
+                  "text": "The exam pattern is the same for men and women. Use the current UPSC exam scheme."
                 }
               ]
             }

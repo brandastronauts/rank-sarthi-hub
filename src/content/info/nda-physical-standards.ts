@@ -32,7 +32,7 @@ export const ndaPhysicalStandards: InfoPageContent = {
           "bold": true
         },
         {
-          "text": " Use the NDA and Naval Academy Examination (II), 2026 notification and its medical appendices as the governing source for this page. Do not copy a height, weight, vision or anthropometric value from an older coaching page into production."
+          "text": " Use the NDA and Naval Academy Examination (II), 2026 notification and its medical appendices as the governing source for this page. Do not rely on height, weight or vision values from older coaching pages."
         }
       ]
     }
@@ -196,7 +196,7 @@ export const ndaPhysicalStandards: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The production page should show the current official table or an accurately transcribed, reviewer-checked summary only after source verification. A number without its service, sex, age, concession rule and measurement context is incomplete."
+                  "text": "Always read the current official table. A number without its service, sex, age, concession rule and measurement context is incomplete."
                 }
               ]
             }
@@ -288,11 +288,11 @@ export const ndaPhysicalStandards: InfoPageContent = {
     {
       "kind": "prose",
       "id": "common-mistakes-this-page-should-prevent",
-      "heading": "Common mistakes this page should prevent",
+      "heading": "Common mistakes to avoid",
       "concepts": [
         {
           "id": "common-mistakes-this-page-should-prevent-intro",
-          "title": "Common mistakes this page should prevent",
+          "title": "Common mistakes to avoid",
           "body": [
             {
               "type": "list",

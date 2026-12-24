@@ -174,7 +174,7 @@ export const jeeMathematicsDefiniteIntegrals: ChapterContent = {
           "Area Under Curves converts signed definite integrals into nonnegative geometric area; Differential Equations builds on integration technique separately.",
         ],
       ],
-      note: "Official JEE syllabus documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE syllabus documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -237,7 +237,7 @@ export const jeeMathematicsDefiniteIntegrals: ChapterContent = {
         ["Expression paired by x and a+b-x", "Reflection property"],
         ["Piecewise but integrable", "Split at change points"],
         ["Singularity inside interval", "Do not apply ordinary rules blindly; this scope does not expand into improper-integral theory"],
-        ["Question asks geometric area", "Route to Area Under Curves after sign analysis"],
+        ["Question asks geometric area", "Go to Area Under Curves after sign analysis"],
       ],
     },
   ],

@@ -69,7 +69,7 @@ export const neetSyllabus: SyllabusContent = {
     columns: ["Item", "Verified position"],
     rows: [
       ["Latest official NEET UG syllabus", "NEET (UG) 2026, academic session 2026-27"],
-      ["Official owner", "National Medical Commission (UGMEB), published through the NTA source stack"],
+      ["Conducted by", "National Medical Commission (UGMEB), published through the NTA source stack"],
       ["Physics official unit count", "20 units"],
       ["Chemistry official unit count", "20 units"],
       ["Biology official unit count", "10 units"],
@@ -93,7 +93,7 @@ export const neetSyllabus: SyllabusContent = {
     id: "wording-boundary",
     heading: "Official wording vs Rank Sarthi navigation",
     intro:
-      "The unit headings below are the academic source boundary. Rank Sarthi's URL registry contains broader umbrellas, focused children and some historical routes. Those routes are useful for navigation but are never presented as official syllabus wording.",
+      "The unit headings below are the official ones. Rank Sarthi also has overview pages and some background topics, which are not official syllabus headings.",
     columns: ["Layer", "What it shows", "Where to check it"],
     rows: [
       [
@@ -103,12 +103,12 @@ export const neetSyllabus: SyllabusContent = {
       ],
       [
         "Rank Sarthi navigation for Biology",
-        "The explicit route-status map for all 38 registered Biology routes",
+        "The explicit topic status map for all 38 Biology pages",
         "/neet/syllabus/biology",
       ],
       [
         "Rank Sarthi navigation for Physics and Chemistry",
-        "Route-by-route current-status classification is not yet performed",
+        "Topic-by-topic status is not available yet",
         "Planned Physics and Chemistry syllabus pages, not yet built",
       ],
     ],
@@ -124,7 +124,7 @@ export const neetSyllabus: SyllabusContent = {
       officialLabel: "Official syllabus — NMC / NTA",
       editorialLabel: "Rank Sarthi learning structure",
       intro:
-        "Every row below uses the official unit heading exactly as published. Rank Sarthi's own chapter and route naming is a separate navigation layer, shown only where a built route exists.",
+        "Every row uses the official unit heading. Rank Sarthi page names may differ.",
       readingNotes: [
         "Subject is the official NEET syllabus subject.",
         "Unit uses the official NMC/NTA unit heading.",
@@ -217,9 +217,9 @@ export const neetSyllabus: SyllabusContent = {
     columns: ["Step", "Action"],
     rows: [
       ["1", "Start with the official unit list for your subject."],
-      ["2", "Open the Biology route map at /neet/syllabus/biology to see verified route status for Biology."],
-      ["3", "Use the Biology subject hub at /neet/biology to select the owned Rank Sarthi learning route."],
-      ["4", "Check a route's official-scope label before interpreting exam relevance."],
+      ["2", "Open the Biology topic map at /neet/syllabus/biology to see the status of each Biology topic."],
+      ["3", "Use the Biology subject hub at /neet/biology to select the matching Rank Sarthi page."],
+      ["4", "Check a topic's syllabus label before you decide how important it is."],
       ["5", "Physics and Chemistry subject syllabus and hub pages are still planned; use the official syllabus document directly until they are built."],
     ],
     note: "No coaching-style chapter list or unofficial weightage is treated as syllabus authority on this page.",
@@ -227,7 +227,7 @@ export const neetSyllabus: SyllabusContent = {
 
   relatedLinks: [
     { label: "NEET hub", url: "/neet", relation: "up" },
-    { label: "NEET Biology syllabus and route map", url: "/neet/syllabus/biology", relation: "forward" },
+    { label: "NEET Biology syllabus and topic map", url: "/neet/syllabus/biology", relation: "forward" },
     { label: "NEET Biology hub", url: "/neet/biology", relation: "related" },
     { label: "NCERT mapping methodology", url: "/neet/ncert-mapping", relation: "related" },
     { label: "NEET exam overview", url: "/neet/neet-exam", relation: "prerequisite" },
@@ -245,7 +245,7 @@ export const neetSyllabus: SyllabusContent = {
       answer: [
         {
           type: "paragraph",
-          children: [{ text: "No. They are navigation and learning routes. Official scope comes from the current NMC/NTA syllabus. For Biology, the explicit route-status map is at /neet/syllabus/biology." }],
+          children: [{ text: "No. They are navigation and learning pages. Official scope comes from the current NMC/NTA syllabus. For Biology, the explicit topic status map is at /neet/syllabus/biology." }],
         },
       ],
     },
@@ -272,7 +272,7 @@ export const neetSyllabus: SyllabusContent = {
   seo: {
     title: "NEET UG 2026 Syllabus: Physics, Chemistry & Biology | Rank Sarthi",
     description:
-      "View the verified NEET UG 2026 official syllabus structure with 20 Physics units, 20 Chemistry units and 10 Biology units, plus the Biology route map.",
+      "View the verified NEET UG 2026 official syllabus structure with 20 Physics units, 20 Chemistry units and 10 Biology units, plus the Biology topic map.",
     ogTitle: "NEET UG 2026 Syllabus",
     ogDescription: "Official NEET UG 2026 syllabus structure, verified against NMC/NTA sources, with Biology route ownership.",
   },

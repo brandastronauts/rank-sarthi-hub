@@ -14,7 +14,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
   "chapter": "JEE Experimental Skills: Measurement, Experiments and Graph Reasoning",
   "slug": "experimental-skills",
   "url": "/jee/physics/experimental-skills",
-  "canonicalIntent": "Students need one authoritative learning destination for the practical/measurement scope that appears as JEE Main Unit 20: Experimental Skills and overlaps with the experimental-measurement portion of JEE Advanced Physics: General. The page should help a student interpret apparatus, observations and graphs rather than memorise disconnected laboratory instructions.",
+  "canonicalIntent": "Learn to read apparatus, record observations and use graphs for JEE Main Unit 20, Experimental Skills, and the experimental part of JEE Advanced Physics.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -113,7 +113,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
     {
       "id": "exam-ownership",
       "slot": "scope",
-      "heading": "Exam ownership",
+      "heading": "Exam",
       "concepts": [
         {
           "id": "exam-ownership-overview",
@@ -128,7 +128,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
                     "bold": true
                   },
                   {
-                    "text": " CURRENT, complete ownership of Unit 20 Experimental Skills."
+                    "text": " covers all of Unit 20 Experimental Skills."
                   }
                 ],
                 [
@@ -142,7 +142,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
                 ],
                 [
                   {
-                    "text": "The page must not imply that every Main experiment is separately named in the Advanced syllabus."
+                    "text": "The JEE Advanced syllabus does not name every JEE Main experiment separately."
                   }
                 ]
               ]
@@ -1365,7 +1365,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "A vernier compares two scales whose division sizes differ slightly. A reading combines the main-scale reading with the coinciding vernier division, followed by zero correction. The page should show internal diameter, external diameter and depth as three measurement geometries rather than three separate “chapters.”"
+              "text": "A vernier compares two scales whose division sizes differ slightly. A reading combines the main-scale reading with the coinciding vernier division, followed by zero correction. Practise reading internal diameter, external diameter and depth."
             }
           ]
         }
@@ -2004,7 +2004,7 @@ export const jeePhysicsExperimentalSkills: ChapterContent = {
     "jee-advanced-syllabus",
     "ncert-textbooks-index"
   ],
-  "sourceNote": "Official scope: JEE Main: Unit 20 Experimental Skills; JEE Advanced: Physics General experimental/measurement scope; Concept support: Measurement, mechanics, fluids, waves, electricity, optics, semiconductors. NCERT is concept support only; the official 2026 syllabus controls exam ownership. All sources checked 28 September 2026.",
+  "sourceNote": "Official scope: JEE Main: Unit 20 Experimental Skills; JEE Advanced: Physics General experimental/measurement scope; Concept support: Measurement, mechanics, fluids, waves, electricity, optics, semiconductors. NCERT is concept support only; follow the official 2026 syllabus. All sources checked 28 September 2026.",
   "pageReview": {
     "reviewerProfileId": "ashwin-m",
     "reviewStatus": "REVIEWER_ASSIGNED",

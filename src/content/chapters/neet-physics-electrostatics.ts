@@ -13,7 +13,7 @@ export const neetPhysicsElectrostatics: ChapterContent = {
   "chapter": "NEET Electrostatics: Electric Fields, Potential, Gauss Law and Capacitance",
   "slug": "electrostatics",
   "url": "/neet/physics/electrostatics",
-  "canonicalIntent": "Teach the complete current Unit 11 as one coherent electrostatic model: charge interactions -> field -> flux/Gauss law -> potential/energy -> conductors/dielectrics -> capacitance. Because the frozen Physics registry has no separate capacitance route, this page owns the capacitor portion rather than treating it as an orphan.",
+  "canonicalIntent": "Learn Unit 11 as one connected model: charges, field, flux and Gauss's law, potential and energy, conductors and dielectrics, and capacitance.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsElectrostatics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -61,14 +61,14 @@ export const neetPhysicsElectrostatics: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Exact owner of NEET UG 2026 Physics Unit 11: Electrostatics",
+    "unit": "Covers NEET UG 2026 Physics Unit 11: Electrostatics",
     "topics": [
       "Physical situation and concept model",
       "Electric field and dipoles",
       "Gauss law and symmetry",
       "Potential and energy",
       "Conductors and dielectrics",
-      "Capacitance ownership"
+      "Capacitance"
     ],
     "syllabusUrl": "/neet/syllabus/physics"
   },
@@ -145,13 +145,13 @@ export const neetPhysicsElectrostatics: ChapterContent = {
     },
     {
       "id": "electrostatics-c6",
-      "title": "6. Capacitance ownership",
+      "title": "6. Capacitance",
       "body": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "Capacitance is explicitly inside Unit 11 and there is no separate frozen capacitor route. This page therefore owns series/parallel combinations, parallel-plate capacitance with and without a dielectric, and stored energy. Battery-connected and isolated-capacitor situations must be distinguished before applying energy or charge relations."
+              "text": "Capacitance is explicitly inside Unit 11 and there is no separate capacitor page. This page therefore covers series/parallel combinations, parallel-plate capacitance with and without a dielectric, and stored energy. Battery-connected and isolated-capacitor situations must be distinguished before applying energy or charge relations."
             }
           ]
         }

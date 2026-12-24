@@ -13,7 +13,7 @@ export const neetPhysicsMagnetism: ChapterContent = {
   "chapter": "NEET Magnetism: Magnetic Forces, Fields, Dipoles and Galvanometer",
   "slug": "magnetism",
   "url": "/neet/physics/magnetism",
-  "canonicalIntent": "Merge the official Unit 13 content into one defensible route without inventing removed topics. The page covers fields produced by currents, force on moving charges/current conductors, current loops/dipoles, bar-magnet equivalence, magnetic materials and moving-coil galvanometer. Earth magnetism is deliberately excluded from the current core because it is not explicitly listed in the verified 2026 unit.",
+  "canonicalIntent": "Learn Unit 13: fields produced by currents, force on moving charges and conductors, current loops and dipoles, bar magnets, magnetic materials and the moving-coil galvanometer. Earth's magnetism is not listed in the 2026 unit.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsMagnetism: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsMagnetism: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Editorial route owning the full current content of NEET UG 2026 Physics Unit 13: Magnetic Effects of Current and Magnetism",
+    "unit": "Covers the full current content of NEET UG 2026 Physics Unit 13: Magnetic Effects of Current and Magnetism",
     "topics": [
       "Direction first, algebra second",
       "Force on a moving charge",
@@ -151,7 +151,7 @@ export const neetPhysicsMagnetism: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Do not import Earth magnetism merely because older chapter structures or coaching notes include it. It is not an explicit 2026 Unit 13 bullet in the verified source."
+              "text": "You do not need Earth magnetism merely because older chapter structures or coaching notes include it. It is not an explicit 2026 Unit 13 bullet in the verified source."
             }
           ]
         }
@@ -454,7 +454,7 @@ export const neetPhysicsMagnetism: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Remove current-scope badge; official Unit 13 does not list it."
+              "text": "Official Unit 13 does not list it."
             }
           ]
         }

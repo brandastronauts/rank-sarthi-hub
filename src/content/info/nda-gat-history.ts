@@ -218,7 +218,7 @@ export const ndaGatHistory: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -228,7 +228,7 @@ export const ndaGatHistory: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Optional-subject depth, historiography debates and invented chapter weightage are not imported."
+                  "text": "You do not need the depth of a civil services optional subject, or debates between historians."
                 }
               ]
             }

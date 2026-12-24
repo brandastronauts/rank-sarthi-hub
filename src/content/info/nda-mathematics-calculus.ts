@@ -13,13 +13,13 @@ export const ndaMathematicsCalculus: InfoPageContent = {
   "contentStatus": "draft",
   "title": "NDA Calculus: Functions, Limits, Continuity and Derivatives",
   "eyebrow": "Calculus",
-  "intent": "Learn the NDA-specific Calculus scope, formulas, conditions, worked reasoning, common errors and question approach without invented weightage.",
+  "intent": "Learn the NDA-specific Calculus scope, formulas, conditions, worked reasoning, common errors and question approach.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "NDA Calculus on this route focuses on functions, limits, continuity, derivatives, second derivatives, increasing / decreasing behaviour and maxima / minima. Integration and differential equations are handled on their dedicated frozen routes."
+          "text": "NDA Calculus on this page focuses on functions, limits, continuity, derivatives, second derivatives, increasing / decreasing behaviour and maxima / minima. Integration and differential equations are handled on their own pages."
         }
       ]
     }
@@ -32,31 +32,31 @@ export const ndaMathematicsCalculus: InfoPageContent = {
     {
       "kind": "prose",
       "id": "official-syllabus-ownership",
-      "heading": "Official syllabus ownership",
+      "heading": "What the UPSC syllabus covers",
       "concepts": [
         {
           "id": "official-syllabus-ownership-intro",
-          "title": "Official syllabus ownership",
+          "title": "What the UPSC syllabus covers",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Owned by the "
+                  "text": "Covers the "
                 },
                 {
                   "text": "Differential Calculus",
                   "bold": true
                 },
                 {
-                  "text": " portion of the UPSC NDA Mathematics syllabus, with only a short bridge to the related integral-calculus route. Full integration methods are owned by "
+                  "text": " portion of the UPSC NDA Mathematics syllabus, with only a short link to integral calculus. Full integration methods are on "
                 },
                 {
                   "text": "/nda/mathematics/integration",
                   "code": true
                 },
                 {
-                  "text": ", and differential equations are owned by "
+                  "text": ", and differential equations are covered in "
                 },
                 {
                   "text": "/nda/mathematics/differential-equations",
@@ -74,11 +74,11 @@ export const ndaMathematicsCalculus: InfoPageContent = {
     {
       "kind": "prose",
       "id": "exact-nda-relevant-scope",
-      "heading": "Exact NDA-relevant scope",
+      "heading": "Topics to cover",
       "concepts": [
         {
           "id": "exact-nda-relevant-scope-intro",
-          "title": "Exact NDA-relevant scope",
+          "title": "Topics to cover",
           "body": [
             {
               "type": "paragraph",
@@ -327,11 +327,11 @@ export const ndaMathematicsCalculus: InfoPageContent = {
     {
       "kind": "prose",
       "id": "manual-pi-v1-1-error-mapping",
-      "heading": "Manual PI v1.1 error mapping",
+      "heading": "Find out why you lost marks",
       "concepts": [
         {
           "id": "manual-pi-v1-1-error-mapping-intro",
-          "title": "Manual PI v1.1 error mapping",
+          "title": "Find out why you lost marks",
           "body": [
             {
               "type": "list",
@@ -409,7 +409,7 @@ export const ndaMathematicsCalculus: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Classify the item as function / mapping, limit, continuity, direct differentiation or application of derivative. Simplify algebra before taking a limit or derivative. For maxima / minima, write the candidate condition and then classify. If the item is dominated by integration or a differential equation, move to the dedicated frozen route rather than duplicating methods here."
+                  "text": "Classify the item as function / mapping, limit, continuity, direct differentiation or application of derivative. Simplify algebra before taking a limit or derivative. For maxima / minima, write the candidate condition and then classify. If the item is dominated by integration or a differential equation, use the page for that topic."
                 }
               ]
             },
@@ -417,51 +417,8 @@ export const ndaMathematicsCalculus: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Negative marking is a real exam condition, but this page does not promise a universal attempt threshold. Use method certainty and option evidence before committing to a low-confidence answer."
+                  "text": "Negative marking is a real exam condition, but there is no universal number of questions to attempt. Use method certainty and option evidence before committing to a low-confidence answer."
                 }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "reviewer-requirement",
-      "heading": "Reviewer requirement",
-      "concepts": [
-        {
-          "id": "reviewer-requirement-intro",
-          "title": "Reviewer requirement",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Written by: UNASSIGNED"
-                  }
-                ],
-                [
-                  {
-                    "text": "Academically reviewed by: UNASSIGNED"
-                  }
-                ],
-                [
-                  {
-                    "text": "Last reviewed: pending human review"
-                  }
-                ],
-                [
-                  {
-                    "text": "Required reviewer: NDA Mathematics faculty with demonstrable subject competence."
-                  }
-                ],
-                [
-                  {
-                    "text": "Sources checked: visible."
-                  }
-                ]
               ]
             }
           ]
@@ -499,7 +456,7 @@ export const ndaMathematicsCalculus: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "NDA Calculus on this route focuses on functions, limits, continuity, derivatives and derivative applications; integration and differential equations have separate frozen routes."
+              "text": "NDA Calculus on this page focuses on functions, limits, continuity, derivatives and derivative applications; integration and differential equations have their own pages."
             }
           ]
         }
@@ -519,7 +476,7 @@ export const ndaMathematicsCalculus: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Calculus 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",
-    "description": "Learn the NDA-specific Calculus scope, formulas, conditions, worked reasoning, common errors and question approach without invented weightage.",
+    "description": "Learn the NDA-specific Calculus scope, formulas, conditions, worked reasoning, common errors and question approach.",
     "ogType": "article"
   }
 };

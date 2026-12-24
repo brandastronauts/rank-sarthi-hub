@@ -18,7 +18,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
   slug: "transport-in-plants",
   url: "/neet/biology/transport-in-plants",
   canonicalIntent:
-    "Provide a transparent plant-physiology foundation on water/solute transport while preserving the verified fact that Transport in Plants is not explicitly listed in current NEET UG 2026 Plant Physiology scope.",
+    "Learn water and solute transport as background reading. Transport in Plants is not listed in the NEET UG 2026 syllabus.",
 
   heroChips: [
     "Current NEET UG 2026 status: Not explicitly listed in the verified official syllabus.",
@@ -38,7 +38,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "The verified 2026 Plant Physiology unit lists Photosynthesis, Respiration, and Plant Growth and Development, but does not explicitly list Transport in Plants. This frozen route may remain as a contextual foundation for diffusion, osmosis, water potential, root water pathways, xylem transport, transpiration and phloem translocation, but must not appear as a current Unit 4 child.",
+          text: "The verified 2026 Plant Physiology unit lists Photosynthesis, Respiration, and Plant Growth and Development, but does not explicitly list Transport in Plants. This route may remain as a contextual foundation for diffusion, osmosis, water potential, root water pathways, xylem transport, transpiration and phloem translocation, but must not appear as a current Unit 4 child.",
         },
       ],
     },
@@ -47,7 +47,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       tone: "info",
       children: [
         {
-          text: "It is not presented as a current Unit 4 chapter and carries no current-scope badge, importance label, weightage or frequency claim. Current Plant Physiology navigation continues through Photosynthesis, Respiration, and Plant Growth and Development on the Plant Physiology umbrella route.",
+          text: "Current Plant Physiology navigation continues through Photosynthesis, Respiration, and Plant Growth and Development on the Plant Physiology overview page.",
         },
       ],
     },
@@ -89,7 +89,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The route is retained as a foundational Plant Biology resource in the frozen architecture. It must not be surfaced as a current Unit 4 syllabus child. Current Plant Physiology navigation remains focused on Photosynthesis, Respiration, and Plant Growth and Development through the frozen Plant Physiology umbrella.",
+              text: "The page is retained as a foundational Plant Biology resource in the architecture. It must not be surfaced as a current Unit 4 syllabus child. Current Plant Physiology navigation remains focused on Photosynthesis, Respiration, and Plant Growth and Development through the Plant Physiology overview.",
             },
           ],
         },
@@ -127,7 +127,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
           type: "note",
           tone: "caution",
           children: [
-            { text: "The page should not say that all mineral uptake is passive or that all membrane transport requires ATP." },
+            { text: "Do not say that all mineral uptake is passive or that all membrane transport requires ATP." },
           ],
         },
       ],
@@ -323,7 +323,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       id: "membrane-transport-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Membrane-transport dataset",
+      heading: "Membrane-transport table",
       columns: ["Process", "Direction", "Membrane protein", "Direct metabolic-energy requirement", "High-risk distinction"],
       rows: [
         ["Simple diffusion", "Down gradient", "Not necessarily", "No", "Not selective carrier transport"],
@@ -347,7 +347,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       id: "long-distance-transport-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Long-distance transport dataset",
+      heading: "Long-distance transport table",
       columns: ["System", "Main cargo", "Driving relationship", "Direction"],
       rows: [
         ["Xylem", "Water + mineral ions", "Transpiration pull/cohesion-tension; root pressure can assist in some contexts", "Mainly root to shoot"],
@@ -358,7 +358,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       id: "transpiration-factor-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Transpiration-factor dataset",
+      heading: "Transpiration-factor table",
       columns: ["Factor class", "Factor", "General relationship at NCERT depth"],
       rows: [
         ["External", "Temperature", "Higher temperature can increase evaporation demand"],
@@ -376,7 +376,7 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       id: "treated-as-current-unit-4",
       mistake: "Route presented as a current NEET UG 2026 Unit 4 topic.",
       why: [{ type: "paragraph", children: [{ text: "The verified 2026 Unit 4 does not explicitly list Transport in Plants as a separate current topic." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Keep the historical/not-currently-listed status for this route." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Keep the historical/not-currently-listed status for this page." }] }],
       errorType: "decision-error",
     },
     {
@@ -421,19 +421,19 @@ export const neetBiologyTransportInPlants: ChapterContent = {
       label: "Plant Physiology",
       url: "/neet/biology/plant-physiology",
       relation: "related",
-      description: "Contextual link only; do not render this route as a current Unit 4 child of Plant Physiology.",
+      description: "Contextual link only; do not render this page as a current Unit 4 child of Plant Physiology.",
     },
     {
       label: "Photosynthesis",
       url: "/neet/biology/photosynthesis",
       relation: "related",
-      description: "Current Unit 4 owner; conceptual physiology connection through stomatal behaviour only.",
+      description: "Unit 4 topic; conceptual physiology connection through stomatal behaviour only.",
     },
     {
       label: "Respiration in Plants",
       url: "/neet/biology/respiration-in-plants",
       relation: "related",
-      description: "Current Unit 4 owner for plant respiration processes.",
+      description: "Unit 4 page for plant respiration processes.",
     },
     {
       label: "Anatomy of Plants",

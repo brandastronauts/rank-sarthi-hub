@@ -151,17 +151,17 @@ export const ndaSyllabusMathematics: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "boundary-intro",
-          "title": "Boundary",
+          "title": "How deep to study",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page owns official syllabus scope. It does not publish unofficial chapter weightage or historical PYQ frequency."
+                  "text": "UPSC does not publish chapter weightage, so cover the full syllabus."
                 }
               ]
             }

@@ -375,7 +375,7 @@ export const jeePhysicsLawsOfMotion: ChapterContent = {
         ["Governing law", "The Newton's-law or momentum form actually applied."],
         ["First failed decision", "The earliest point the attempted solution went wrong."],
       ],
-      note: "Publish no chapter count until the classification set, inclusion rules, and reviewer sign-off are visible.",
+      note: "Do not rely on question counts unless the source explains how questions were classified.",
     },
   ],
 

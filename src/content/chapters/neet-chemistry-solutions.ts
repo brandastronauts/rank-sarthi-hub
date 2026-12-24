@@ -13,7 +13,7 @@ export const neetChemistrySolutions: ChapterContent = {
   "chapter": "Solutions for NEET: Raoult Law, Colligative Properties and van't Hoff Factor",
   "slug": "solutions",
   "url": "/neet/chemistry/solutions",
-  "canonicalIntent": "Own official Unit 5: concentration terms, vapour pressure/Raoult law, ideal and non-ideal solutions at current depth, colligative properties, molecular-mass determination and van't Hoff factor with applicability conditions.",
+  "canonicalIntent": "Learn Unit 5: concentration terms, vapour pressure/Raoult law, ideal and non-ideal solutions, colligative properties, molecular-mass determination and van't Hoff factor with applicability conditions.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistrySolutions: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }

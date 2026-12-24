@@ -325,7 +325,7 @@ export const jeeMathematicsComplexNumbers: ChapterContent = {
           "Sequences and Series and Calculus continue to build on algebraic manipulation and representation.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -351,7 +351,7 @@ export const jeeMathematicsComplexNumbers: ChapterContent = {
           "Polar form, triangle inequality, cube roots of unity",
           "Not separately named.",
           "Explicitly includes polar representation, triangle inequality and cube roots of unity, with geometric interpretations.",
-          "Do not present these as explicit Main 2026 bullets.",
+          "Not listed explicitly in the JEE Main 2026 syllabus.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, linked in the sources section below.",
@@ -566,7 +566,7 @@ export const jeeMathematicsComplexNumbers: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims. Keep polar form, principal argument, triangle-inequality equality case and cube roots of unity labelled as explicit Advanced-only content. Do not publish counts or trends.",
+    "Check the official JEE Main and JEE Advanced syllabus. Polar form, principal argument, triangle-inequality equality case and cube roots of unity are listed differently in the two exams.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: complex analysis foundations, algebra and JEE Mathematics. Minimum qualification: postgraduate qualification in Mathematics, Applied Mathematics or equivalent.",

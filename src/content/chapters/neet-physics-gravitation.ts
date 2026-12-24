@@ -13,13 +13,13 @@ export const neetPhysicsGravitation: ChapterContent = {
   "chapter": "NEET Gravitation: g, Potential, Escape Velocity and Satellites",
   "slug": "gravitation",
   "url": "/neet/physics/gravitation",
-  "canonicalIntent": "Own the complete official Unit 6 Gravitation intent: universal law, variation of g, Kepler laws, potential/potential energy, escape velocity, circular satellite motion, orbital velocity, time period and satellite energy.",
+  "canonicalIntent": "Learn Unit 6: universal law of gravitation, variation of g, Kepler's laws, potential and potential energy, escape velocity, circular satellite motion, orbital velocity, time period and satellite energy.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Gravitation is the single canonical Rank Sarthi owner for official Unit 6. Use inverse-square force outside a spherically symmetric mass, distinguish gravitational potential from potential energy, and apply satellite/escape formulas only under the central spherical-body and idealized orbit conditions stated with each relation."
+          "text": "Gravitation is Unit 6 of the NEET UG 2026 Physics syllabus. Use inverse-square force outside a spherically symmetric mass, distinguish gravitational potential from potential energy, and apply satellite/escape formulas only under the central spherical-body and idealized orbit conditions stated with each relation."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsGravitation: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -219,8 +219,8 @@ export const neetPhysicsGravitation: ChapterContent = {
       "expression": "g_d = g_0(1-d/R)",
       "meaning": "Depth variation, uniform density",
       "variables": [],
-      "useWhen": "Requires uniform-density spherical Earth model; d depth below surface. Do not present as exact for real Earth.",
-      "accessibleText": "Depth variation, uniform density: g_d = g_0(1-d/R). Requires uniform-density spherical Earth model; d depth below surface. Do not present as exact for real Earth."
+      "useWhen": "Requires uniform-density spherical Earth model; d depth below surface. It is not exact for the real Earth.",
+      "accessibleText": "Depth variation, uniform density: g_d = g_0(1-d/R). Requires uniform-density spherical Earth model; d depth below surface. It is not exact for the real Earth."
     },
     {
       "id": "gravitation-f5",
@@ -439,7 +439,7 @@ export const neetPhysicsGravitation: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "What is the canonical Rank Sarthi Gravitation page?",
+      "question": "What is the main Rank Sarthi Gravitation page?",
       "answer": [
         {
           "type": "paragraph",

@@ -13,13 +13,13 @@ export const neetPhysicsThermalProperties: ChapterContent = {
   "chapter": "NEET Thermal Properties: Expansion, Calorimetry, Latent Heat and Heat Transfer",
   "slug": "thermal-properties",
   "url": "/neet/physics/thermal-properties",
-  "canonicalIntent": "Own the thermal segment explicitly embedded in official Unit 7: heat, temperature, thermal expansion, specific heat, calorimetry, change of state, latent heat, and heat transfer by conduction, convection and radiation.",
+  "canonicalIntent": "Learn the thermal part of Unit 7: heat, temperature, thermal expansion, specific heat, calorimetry, change of state, latent heat, and conduction, convection and radiation.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Thermal Properties owns the heat-and-temperature portion of official Unit 7. Use it for thermal expansion, specific heat, calorimetry, phase change, latent heat and heat transfer. Thermodynamics begins only when the question is about equilibrium, state variables, heat/work/internal energy and thermodynamic laws/processes."
+          "text": "Thermal Properties covers the heat-and-temperature portion of official Unit 7. Use it for thermal expansion, specific heat, calorimetry, phase change, latent heat and heat transfer. Thermodynamics begins only when the question is about equilibrium, state variables, heat/work/internal energy and thermodynamic laws/processes."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsThermalProperties: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }

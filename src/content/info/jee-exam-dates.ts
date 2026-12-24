@@ -20,7 +20,7 @@ export const jeeExamDates: InfoPageContent = {
     { type: "paragraph", children: [{ text: "JEE Main 2027 Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027. Session 2 is on 2, 3, 4, 5, 6 and 7 April 2027. The dates come from the NTA 2027 Information Bulletin. The latest completed verified cycle is 2026: Session 1 Paper 1 ran on 21, 22, 23, 24 and 28 January with the result on 16 February, and Session 2 Paper 1 ran on 2, 4, 5, 6 and 8 April with the result on 20 April." }] },
     { type: "note", tone: "source", children: [{ text: "The January dates replace the earlier tentative calendar of 22 to 24 and 28 to 30 January. Answer-key and result dates are not estimated here because the bulletin does not give them." }] },
   ],
-  freshness: { heading: "Official schedule status", recordIds: ["jee-main-2027-schedule-status", "jee-main-2026-cycle-timeline"], note: "Daily checking in an active window; a new date is published only after human review." },
+  freshness: { heading: "Official schedule status", recordIds: ["jee-main-2027-schedule-status", "jee-main-2026-cycle-timeline"], note: "We check official pages daily during the exam window." },
   blocks: [
     {
       kind: "table",
@@ -42,8 +42,8 @@ export const jeeExamDates: InfoPageContent = {
         ["Session 2 city intimation", "12 March 2027", "SCHEDULED"],
         ["Session 2 admit card", "25 March 2027", "SCHEDULED"],
         ["Session 2 examination", "2, 3, 4, 5, 6 and 7 April 2027", "SCHEDULED"],
-        ["Answer keys", "Date not given in the bulletin", "NOT_OFFICIALLY_ANNOUNCED"],
-        ["Results", "Date not given in the bulletin", "NOT_OFFICIALLY_ANNOUNCED"],
+        ["Answer keys", "Date not given in the bulletin", "Not announced"],
+        ["Results", "Date not given in the bulletin", "Not announced"],
       ],
       jump: true,
     },

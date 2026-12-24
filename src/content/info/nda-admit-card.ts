@@ -18,7 +18,7 @@ export const ndaAdmitCard: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "UPSC uploaded the NDA II 2026 e-Admit Card on 3 September 2026 for the examination on 13 September 2026. Access is through the official UPSC examination page; no download URL is mirrored or fabricated here."
+          "text": "UPSC uploaded the NDA II 2026 e-Admit Card on 3 September 2026 for the examination on 13 September 2026. Access is through the official UPSC examination page."
         }
       ]
     }
@@ -145,7 +145,7 @@ export const ndaAdmitCard: InfoPageContent = {
         ]
       ],
       "jump": true,
-      "intro": "Historical official records are preserved rather than deleted; the live NDA II state is shown first.",
+      "intro": "The latest exam comes first, followed by earlier official records.",
       "note": "Once the examination is over, the live-alert treatment is archived while the verified record history stays visible."
     },
     {
@@ -161,7 +161,7 @@ export const ndaAdmitCard: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The visible status follows the last verified official state. Auto-publish is off: a detected change is reviewed by a person before it appears here."
+                  "text": "The status shown is the last one we verified on official UPSC pages. Check UPSC directly on the day you need it."
                 }
               ]
             }

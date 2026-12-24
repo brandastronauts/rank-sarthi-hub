@@ -13,7 +13,7 @@ export const neetChemistryRedoxReactions: ChapterContent = {
   "chapter": "Redox Reactions for NEET: Oxidation Number, Agents and Balancing",
   "slug": "redox-reactions",
   "url": "/neet/chemistry/redox-reactions",
-  "canonicalIntent": "Teach the redox half of official Unit 7: oxidation/reduction, oxidation number, oxidising/reducing agents and balanced redox equations. The page is a prerequisite for Electrochemistry and must not duplicate cell-potential or conductivity content.",
+  "canonicalIntent": "Learn the redox part of Unit 7: oxidation and reduction, oxidation number, oxidising and reducing agents, and balancing redox equations. Study it before Electrochemistry.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryRedoxReactions: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }

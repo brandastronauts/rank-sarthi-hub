@@ -161,7 +161,7 @@ export const jeeChemistryGaseousState: ChapterContent = {
           "Equilibrium and Chemical Kinetics extend the same state-variable and rate reasoning developed here.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

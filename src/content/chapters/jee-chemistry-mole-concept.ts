@@ -202,7 +202,7 @@ export const jeeChemistryMoleConcept: ChapterContent = {
           "Solutions develops detailed concentration and colligative models, and Redox Reactions develops electron-transfer balancing that also uses mole ratios.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

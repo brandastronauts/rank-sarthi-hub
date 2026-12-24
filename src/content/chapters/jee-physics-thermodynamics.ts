@@ -253,7 +253,7 @@ export const jeePhysicsThermodynamics: ChapterContent = {
           "Kinetic Theory of Gases builds the microscopic picture behind these macroscopic laws.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -459,7 +459,7 @@ export const jeePhysicsThermodynamics: ChapterContent = {
       id: "official-papers",
       jump: true,
       slot: "practice",
-      heading: "Use official previous papers without inventing chapter trends",
+      heading: "Practise with official previous papers",
       concepts: [
         {
           id: "official-repositories",
@@ -912,7 +912,7 @@ export const jeePhysicsThermodynamics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in Thermal Physics and thermodynamic problem solving.",
     "Academic reviewer: postgraduate qualification in Physics, Mechanical Engineering, or a closely relevant discipline, with documented JEE Thermal Physics teaching and assessment experience, covering system boundaries, sign conventions, ideal-gas processes, first and second laws, cycles, Carnot limits, and Main versus Advanced scope.",

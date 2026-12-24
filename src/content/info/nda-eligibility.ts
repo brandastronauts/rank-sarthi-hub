@@ -140,7 +140,7 @@ export const ndaEligibility: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Nationality is governed by the categories and certificate conditions in the current UPSC notice. The production page should reproduce the official categories faithfully, not reduce them to \"Indian citizen only\" if the notice allows other specified categories subject to certificate requirements."
+                  "text": "Nationality is governed by the categories and certificate conditions in the current UPSC notice. Read the full list of categories, which is wider than \"Indian citizen only\" if the notice allows other specified categories subject to certificate requirements."
                 }
               ]
             }

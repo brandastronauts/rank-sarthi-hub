@@ -313,7 +313,7 @@ export const jeePhysicsWaveOptics: ChapterContent = {
           "Electromagnetic Waves extends the wave description to the full spectrum, and Dual Nature of Matter examines where the wave model itself needs modification.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -858,7 +858,7 @@ export const jeePhysicsWaveOptics: ChapterContent = {
       label: "Ray Optics",
       url: "/jee/physics/ray-optics",
       relation: "prerequisite",
-      description: "Geometrical optics owned separately from this wave-model page.",
+      description: "Geometrical optics is covered on the Ray Optics page.",
     },
     {
       label: "Optics",
@@ -878,7 +878,7 @@ export const jeePhysicsWaveOptics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted. Where the two official documents differ in listed scope, the difference is stated explicitly rather than merged.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Where the two official documents differ in listed scope, the difference is stated explicitly rather than merged.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
@@ -895,6 +895,6 @@ export const jeePhysicsWaveOptics: ChapterContent = {
       "Official JEE Main and Advanced 2026 scope for Wave Optics, a concept map from Huygens principle to polarisation, a method selector, condition-aware formula cards and an error diagnosis framework. No invented weightage.",
     ogTitle: "Wave Optics for JEE: understand light as a wave, method by method",
     ogDescription:
-      "Official syllabus mapping, prerequisites, concept architecture, formula conditions and error diagnosis for JEE Wave Optics.",
+      "Official syllabus mapping, prerequisites, concept structure, formula conditions and error diagnosis for JEE Wave Optics.",
   },
 };

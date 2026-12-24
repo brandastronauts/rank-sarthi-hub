@@ -13,7 +13,7 @@ export const neetChemistryElectrochemistry: ChapterContent = {
   "chapter": "Electrochemistry for NEET: Cells, Nernst Equation and Conductivity",
   "slug": "electrochemistry",
   "url": "/neet/chemistry/electrochemistry",
-  "canonicalIntent": "Teach the electrochemistry half of official Unit 7: metallic/electrolytic conduction, conductivity and molar conductivity, Kohlrausch relation, electrochemical cells, electrode/cell potentials, Nernst equation, Gibbs/equilibrium connection and current-scope named cells.",
+  "canonicalIntent": "Learn the electrochemistry half of Unit 7: metallic/electrolytic conduction, conductivity and molar conductivity, Kohlrausch relation, electrochemical cells, electrode/cell potentials, Nernst equation, Gibbs/equilibrium connection and current-scope named cells.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryElectrochemistry: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }

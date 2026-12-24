@@ -13,7 +13,7 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
   "contentStatus": "draft",
   "title": "NDA Matrices and Determinants: Operations, Inverse and Linear Equations",
   "eyebrow": "Matrices Determinants",
-  "intent": "Learn the NDA-specific Matrices Determinants scope, formulas, conditions, worked reasoning, common errors and question approach without invented weightage.",
+  "intent": "Learn the NDA-specific Matrices Determinants scope, formulas, conditions, worked reasoning, common errors and question approach.",
   "answer": [
     {
       "type": "paragraph",
@@ -32,17 +32,17 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
     {
       "kind": "prose",
       "id": "official-syllabus-ownership",
-      "heading": "Official syllabus ownership",
+      "heading": "What the UPSC syllabus covers",
       "concepts": [
         {
           "id": "official-syllabus-ownership-intro",
-          "title": "Official syllabus ownership",
+          "title": "What the UPSC syllabus covers",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Owned by UPSC NDA Mathematics syllabus. Exact NDA-relevant scope: Types of matrices and matrix operations; determinants and basic properties; adjoint and inverse of a square matrix; solution of systems of two or three linear equations by Cramer's Rule and matrix method."
+                  "text": "The UPSC NDA Mathematics syllabus covers: Types of matrices and matrix operations; determinants and basic properties; adjoint and inverse of a square matrix; solution of systems of two or three linear equations by Cramer's Rule and matrix method."
                 }
               ]
             }
@@ -53,11 +53,11 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
     {
       "kind": "prose",
       "id": "exact-nda-relevant-scope",
-      "heading": "Exact NDA-relevant scope",
+      "heading": "Topics to cover",
       "concepts": [
         {
           "id": "exact-nda-relevant-scope-intro",
-          "title": "Exact NDA-relevant scope",
+          "title": "Topics to cover",
           "body": [
             {
               "type": "paragraph",
@@ -295,11 +295,11 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
     {
       "kind": "prose",
       "id": "manual-pi-v1-1-error-mapping",
-      "heading": "Manual PI v1.1 error mapping",
+      "heading": "Find out why you lost marks",
       "concepts": [
         {
           "id": "manual-pi-v1-1-error-mapping-intro",
-          "title": "Manual PI v1.1 error mapping",
+          "title": "Find out why you lost marks",
           "body": [
             {
               "type": "list",
@@ -385,51 +385,8 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Negative marking is a real exam condition, but this page does not promise a universal attempt threshold. Use method certainty and option evidence before committing to a low-confidence answer."
+                  "text": "Negative marking is a real exam condition, but there is no universal number of questions to attempt. Use method certainty and option evidence before committing to a low-confidence answer."
                 }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "reviewer-requirement",
-      "heading": "Reviewer requirement",
-      "concepts": [
-        {
-          "id": "reviewer-requirement-intro",
-          "title": "Reviewer requirement",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Written by: UNASSIGNED"
-                  }
-                ],
-                [
-                  {
-                    "text": "Academically reviewed by: UNASSIGNED"
-                  }
-                ],
-                [
-                  {
-                    "text": "Last reviewed: pending human review"
-                  }
-                ],
-                [
-                  {
-                    "text": "Required reviewer: NDA Mathematics faculty with demonstrable subject competence."
-                  }
-                ],
-                [
-                  {
-                    "text": "Sources checked: visible."
-                  }
-                ]
               ]
             }
           ]
@@ -482,7 +439,7 @@ export const ndaMathematicsMatricesDeterminants: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Matrices Determinants 2026: Concepts, Formulas & Exam Approach | Rank Sarthi",
-    "description": "Learn the NDA-specific Matrices Determinants scope, formulas, conditions, worked reasoning, common errors and question approach without invented weightage.",
+    "description": "Learn the NDA-specific Matrices Determinants scope, formulas, conditions, worked reasoning, common errors and question approach.",
     "ogType": "article"
   }
 };

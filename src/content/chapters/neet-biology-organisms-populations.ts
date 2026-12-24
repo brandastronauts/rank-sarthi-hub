@@ -239,7 +239,7 @@ export const neetBiologyOrganismsPopulations: ChapterContent = {
       id: "population-attribute-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Population-attribute dataset",
+      heading: "Population-attribute table",
       columns: ["Attribute", "Level", "Direction/meaning"],
       rows: [
         ["Density N", "Population", "Abundance in defined context"],
@@ -255,7 +255,7 @@ export const neetBiologyOrganismsPopulations: ChapterContent = {
       id: "growth-model-dataset",
       jump: true,
       slot: "concepts",
-      heading: "Growth-model dataset",
+      heading: "Growth-model table",
       columns: ["Model", "Equation", "Resource condition", "Key parameter"],
       rows: [
         ["Exponential", "dN/dt = rN", "Effectively unlimited", "r intrinsic rate"],
@@ -311,7 +311,7 @@ export const neetBiologyOrganismsPopulations: ChapterContent = {
     {
       id: "commensalism-scope-error",
       mistake: "Presenting commensalism as an explicitly named 2026 interaction.",
-      why: [{ type: "paragraph", children: [{ text: "The verified current interaction list names mutualism, competition, predation and parasitism; commensalism remains NCERT context only." }] }],
+      why: [{ type: "paragraph", children: [{ text: "The current interaction list names mutualism, competition, predation and parasitism; commensalism remains NCERT context only." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Check the interaction sign matrix's 2026 status column before claiming commensalism is explicit current scope." }] }],
       errorType: "decision-error",
     },

@@ -245,7 +245,7 @@ export const jeeMathematicsParabola: ChapterContent = {
           "Explicitly included.",
         ],
       ],
-      note: "Do not present Advanced-only formula detail as explicit Main wording.",
+      note: "Some formula details here are listed only in the JEE Advanced syllabus.",
     },
     {
       id: "method-selector",
@@ -353,13 +353,13 @@ export const jeeMathematicsParabola: ChapterContent = {
       label: "Ellipse",
       url: "/jee/mathematics/ellipse",
       relation: "related",
-      description: "Related conic with 0<e<1, sharing the same reasoning architecture.",
+      description: "Related conic with 0<e<1, sharing the same reasoning.",
     },
     {
       label: "Hyperbola",
       url: "/jee/mathematics/hyperbola",
       relation: "related",
-      description: "Related conic with e>1, sharing the same reasoning architecture.",
+      description: "Related conic with e>1, sharing the same reasoning.",
     },
     {
       label: "Application of Derivatives",
@@ -416,7 +416,7 @@ export const jeeMathematicsParabola: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "jee-advanced-syllabus", "nta-jee-main-2026-syllabus-pdf", "ncert-math-exemplar"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims and official archives for paper examples. Record orientation, focus, directrix, parameter, and validation for every worked item. Do not publish counts or trends.",
+    "Check the official JEE Main and JEE Advanced syllabus and official archives for paper examples.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: JEE Analytic Geometry educator.",
     "Academically reviewed by: unassigned. Reviewer specialisation: Analytic Geometry SME, postgraduate Mathematics or Applied Mathematics or equivalent.",

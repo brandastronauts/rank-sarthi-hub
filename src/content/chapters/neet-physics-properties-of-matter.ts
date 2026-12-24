@@ -13,13 +13,13 @@ export const neetPhysicsPropertiesOfMatter: ChapterContent = {
   "chapter": "NEET Properties of Solids and Liquids: Elasticity, Fluids, Viscosity and Surface Tension",
   "slug": "properties-of-matter",
   "url": "/neet/physics/properties-of-matter",
-  "canonicalIntent": "Own the mechanical solids-and-fluids portion of official Unit 7: elasticity, fluid pressure, Pascal law, viscosity, Stokes/terminal velocity, streamline/turbulent flow, Bernoulli and surface tension/capillarity. Thermal content is carved out to Thermal Properties.",
+  "canonicalIntent": "Learn the mechanical part of Unit 7: elasticity, fluid pressure, Pascal's law, viscosity, terminal velocity, streamline and turbulent flow, Bernoulli's principle, surface tension and capillarity.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "This Rank Sarthi route owns the mechanical part of official Unit 7. It covers stress-strain and elastic moduli, fluid pressure and Pascal law, viscosity and terminal velocity, flow/Bernoulli relationships, surface tension, excess pressure and capillary rise. Temperature, expansion, calorimetry, phase change and heat transfer belong to Thermal Properties."
+          "text": "This page covers the mechanical part of official Unit 7. It covers stress-strain and elastic moduli, fluid pressure and Pascal law, viscosity and terminal velocity, flow/Bernoulli relationships, surface tension, excess pressure and capillary rise. Temperature, expansion, calorimetry, phase change and heat transfer belong to Thermal Properties."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsPropertiesOfMatter: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }
@@ -152,7 +152,7 @@ export const neetPhysicsPropertiesOfMatter: ChapterContent = {
           "items": [
             [
               {
-                "text": "Unit 7 split diagram: mechanical vs thermal ownership"
+                "text": "Unit 7 split diagram: mechanical and thermal topics"
               }
             ]
           ]

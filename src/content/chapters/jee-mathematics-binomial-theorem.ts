@@ -21,7 +21,7 @@ export const jeeMathematicsBinomialTheorem: ChapterContent = {
   slug: "binomial-theorem",
   url: "/jee/mathematics/binomial-theorem",
   canonicalIntent:
-    "Expand a binomial with a positive integral index, identify a general or middle term, and use binomial-coefficient properties without drifting into generalized binomial-series claims.",
+    "Expand a binomial with a positive integral index, find a general or middle term, and use the properties of binomial coefficients.",
 
   heroChips: [
     "Positive integral index only: no generalized binomial series",
@@ -103,7 +103,7 @@ export const jeeMathematicsBinomialTheorem: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Confirm n is a positive integer for the official theorem used here. A non-integral or negative index is not part of this route's scope.",
+              text: "Confirm n is a positive integer for the official theorem used here. A non-integral or negative index is not part of this page's scope.",
             },
           ],
         },
@@ -263,7 +263,7 @@ export const jeeMathematicsBinomialTheorem: ChapterContent = {
         ["What should come before Binomial Theorem?", "Permutations and Combinations, for the combinations notation used in coefficients."],
         ["What comes after it?", "Probability builds on counting and coefficient reasoning in later problems."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

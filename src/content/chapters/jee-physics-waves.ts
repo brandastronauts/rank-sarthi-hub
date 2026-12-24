@@ -247,7 +247,7 @@ export const jeePhysicsWaves: ChapterContent = {
           "Optics extends wave reasoning to light, and Kinetic Theory of Gases connects to the speed of sound in a gas.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -413,7 +413,7 @@ export const jeePhysicsWaves: ChapterContent = {
           "No frequency table from an unreviewed question sample.",
         ],
       ],
-      note: "Classification of a question by chapter and subtopic happens only after human academic review.",
+      note: "Many questions combine more than one topic.",
     },
   ],
 
@@ -830,7 +830,7 @@ export const jeePhysicsWaves: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Doppler and speed-of-sound formulas are scoped to JEE Advanced only, matching the official syllabus wording. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Doppler and speed-of-sound formulas are scoped to JEE Advanced only, matching the official syllabus wording. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Physics teaching or curriculum-review experience with oscillations, waves and acoustics.",

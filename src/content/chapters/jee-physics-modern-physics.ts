@@ -712,7 +712,7 @@ export const jeePhysicsModernPhysics: ChapterContent = {
       label: "Dual Nature of Matter",
       url: "/jee/physics/dual-nature-of-matter",
       relation: "forward",
-      description: "Deeper treatment of photon and matter-wave evidence beyond this umbrella map.",
+      description: "Deeper treatment of photon and matter-wave evidence beyond this overview map.",
     },
     {
       label: "Atoms and Nuclei",
@@ -758,7 +758,7 @@ export const jeePhysicsModernPhysics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in quantum, atomic and nuclear Physics.",
     "Academic reviewer: postgraduate qualification in Physics or equivalent research or engineering qualification, with documented Modern Physics teaching and assessment experience, covering the photoelectric effect, matter waves, Bohr model limits, spectra, nuclear binding, radioactive decay, X-rays and JEE scope distinctions.",

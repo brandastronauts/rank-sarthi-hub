@@ -13,7 +13,7 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
   "contentStatus": "draft",
   "title": "SSB interview questions: prepare your thinking, not a memorised answer bank",
   "eyebrow": "SSB Questions",
-  "intent": "Use reflection prompts and preparation frameworks for SSB interview questions without memorised model answers or invented assessor logic.",
+  "intent": "Use reflection prompts and preparation frameworks for SSB interview questions, so your answers stay honest and personal.",
   "answer": [
     {
       "type": "paragraph",
@@ -268,7 +268,7 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
                   "code": true
                 },
                 {
-                  "text": " for the current-affairs owner page and the archive only when a verified dataset exists."
+                  "text": " for the current affairs guide."
                 }
               ]
             }
@@ -395,11 +395,11 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
     {
       "kind": "prose",
       "id": "what-this-page-will-never-publish",
-      "heading": "What this page will never publish",
+      "heading": "What to avoid when preparing",
       "concepts": [
         {
           "id": "what-this-page-will-never-publish-intro",
-          "title": "What this page will never publish",
+          "title": "What to avoid when preparing",
           "body": [
             {
               "type": "list",
@@ -471,7 +471,7 @@ export const ndaSsbInterviewQuestions: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "SSB Interview Questions: Prepare Without Scripts | Rank Sarthi",
-    "description": "Use reflection prompts and preparation frameworks for SSB interview questions without memorised model answers or invented assessor logic.",
+    "description": "Use reflection prompts and preparation frameworks for SSB interview questions, so your answers stay honest and personal.",
     "ogType": "article"
   }
 };

@@ -208,7 +208,7 @@ export const jeePhysicsGravitation: ChapterContent = {
           "Electrostatics reuses the same inverse-square field and potential structure, and Rotational Motion extends circular-motion reasoning.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -668,7 +668,7 @@ export const jeePhysicsGravitation: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter, field, potential, g variation, circular orbit, Kepler relation, geostationary condition, or escape, requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in gravitation, energy methods, and orbital mechanics.",
     "Academically reviewed by: Unassigned. Required expertise: classical mechanics and Newtonian gravitation. Required qualification: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented JEE Physics teaching expertise.",

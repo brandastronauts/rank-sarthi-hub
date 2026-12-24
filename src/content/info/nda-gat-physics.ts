@@ -120,7 +120,7 @@ export const ndaGatPhysics: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Teach concept, unit, basic relationship and everyday application. JEE-level derivations and advanced numerical problem sets are not imported."
+                  "text": "Learn concept, unit, basic relationship and everyday application. JEE-level derivations and advanced numerical problem sets are not imported."
                 }
               ]
             }

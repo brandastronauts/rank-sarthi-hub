@@ -226,7 +226,7 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
           "Environmental Chemistry and Polymers continue the applied Chemistry path.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -354,7 +354,7 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
           "Do not call every surfactant a soap.",
         ],
       ],
-      note: "Named NCERT examples for the six drug classes and artificial sweeteners require reviewer sign-off on the current edition, spelling, classification and medical-safety wording before an expandable example list is added. Sources: JEE Advanced 2026 syllabus and NCERT Chemistry in Everyday Life exemplar, linked in the sources section below.",
+      note: "Sources: JEE Advanced 2026 syllabus and NCERT Chemistry in Everyday Life exemplar, linked in the sources section below.",
     },
   ],
 
@@ -384,7 +384,7 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
       id: "medical-advice-overreach",
       mistake: "Giving medicine advice from a Chemistry classification page.",
       why: [{ type: "paragraph", children: [{ text: "This page provides syllabus-level chemical education, not personal medical guidance, dosage or treatment recommendations." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Keep every answer at the level of classification and mechanism, and route any personal health question to a qualified professional." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Keep every answer at the level of classification and mechanism, and take any personal health question to a qualified professional." }] }],
       errorType: "needs-review",
     },
     {
@@ -436,13 +436,13 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
       label: "Biomolecules",
       url: "/jee/chemistry/biomolecules",
       relation: "related",
-      description: "Owns biological macromolecule structure; this chapter does not repeat that scope.",
+      description: "Covers biological macromolecule structure; this chapter does not repeat that scope.",
     },
     {
       label: "Surface Chemistry",
       url: "/jee/chemistry/surface-chemistry",
       relation: "related",
-      description: "Owns micelle theory, which underlies the cleansing mechanism discussed here.",
+      description: "Covers micelle theory, which underlies the cleansing mechanism discussed here.",
     },
     {
       label: "Environmental Chemistry",
@@ -536,7 +536,7 @@ export const jeeChemistryChemistryEverydayLife: ChapterContent = {
     "ncert-chem-syllabus",
   ],
   sourceNote:
-    "Evidence boundary: Chemistry in Everyday Life is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. This page is syllabus-level chemistry only; it contains no dosage, treatment or personal medical advice, and no chapter weightage, question frequency or forecast is asserted.",
+    "Sources: Chemistry in Everyday Life is a JEE Advanced-only 2026 topic and is not a separate JEE Main 2026 unit. This page is syllabus-level chemistry only; it contains no dosage, treatment or personal medical advice, and we do not list chapter weightage or predicted questions.",
   contributorPolicy: [
     "Author: a JEE Organic or Applied Chemistry educator experienced in structure-interaction explanations and safety-bounded teaching.",
     "Academic reviewer: postgraduate qualification in Medicinal Chemistry, Pharmaceutical Chemistry, Organic Chemistry, or a closely related discipline; the cleansing module may additionally be reviewed by a Physical or Colloid Chemist.",

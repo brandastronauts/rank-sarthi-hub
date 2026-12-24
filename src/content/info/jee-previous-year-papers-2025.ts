@@ -47,7 +47,7 @@ export const jeePreviousYearPapers2025: InfoPageContent = {
     "nta-jee-main-s2-provisional-notice-2025",
     "nta-jee-main-s2-final-key-2025",
   ],
-  sourceNote: "Paper access does not establish a reviewed question-level analysis dataset. External resources are linked and not rehosted.",
+  sourceNote: "We link to the official papers and have not published a question-by-question analysis.",
   contributorPolicy: [
     "Written by: JEE resource and source-verification editor",
     "Fact-checked by: Exam-process reviewer",

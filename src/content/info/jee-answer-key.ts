@@ -20,14 +20,14 @@ export const jeeAnswerKey: InfoPageContent = {
     { type: "paragraph", children: [{ text: "Official final Paper 1 answer keys are verified for both JEE Main 2026 sessions: 16 February 2026 for Session 1 and 20 April 2026 for Session 2. The provisional stage is represented through the official NTA challenge notices of 4 February and 11 April 2026 rather than a claimed direct key PDF." }] },
     { type: "note", tone: "source", children: [{ text: "A recorded response sheet and an answer-key challenge notice are not final answer keys. Each is labelled for what it is." }] },
   ],
-  freshness: { heading: "Official key status", recordIds: ["jee-main-2026-s1-p1-final-key", "jee-main-2026-s2-p1-final-key"], note: "Daily checking while a key is awaited; the published value moves only after human review." },
+  freshness: { heading: "Official key status", recordIds: ["jee-main-2026-s1-p1-final-key", "jee-main-2026-s2-p1-final-key"], note: "We check for updates daily while a key is awaited." },
   blocks: [
     {
       kind: "table",
       id: "main-key-states",
       heading: "2026 key timeline by session",
       intro: "Latest completed cycle first.",
-      columns: ["Session", "Provisional key / challenge notice", "Challenge closes", "Final Paper 1 key", "Source owner"],
+      columns: ["Session", "Provisional key / challenge notice", "Challenge closes", "Final Paper 1 key", "Source"],
       rows: [
         ["Session 1", "4 Feb 2026", "6 Feb 2026, 23:50 IST", "16 Feb 2026", "National Testing Agency"],
         ["Session 2", "11 Apr 2026", "13 Apr 2026, 23:50 IST", "20 Apr 2026", "National Testing Agency"],

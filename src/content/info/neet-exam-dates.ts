@@ -29,7 +29,7 @@ export const neetExamDates: InfoPageContent = {
   eyebrow: "Official timeline",
   intent: "See what is officially announced now, separated from the completed 2026 cycle",
   chips: ["Official NTA", "Event-separated", "No predicted dates"],
-  meta: [{ label: "Source owner", value: "National Testing Agency" }],
+  meta: [{ label: "Source", value: "National Testing Agency" }],
   lastVerified: "10 September 2026",
   answer: [
     {
@@ -53,7 +53,7 @@ export const neetExamDates: InfoPageContent = {
   freshness: {
     heading: "Official schedule status",
     recordIds: ["neet-2027-schedule-status", "neet-2026-cycle-timeline"],
-    note: "Checking runs against the official NTA sources only; a new date is published after human review.",
+    note: "Dates come only from official NTA sources.",
   },
   blocks: [
     {
@@ -61,7 +61,7 @@ export const neetExamDates: InfoPageContent = {
       id: "neet-2027-status",
       heading: "NEET UG 2027 official status",
       intro: "Every 2027 field stays explicit until the owning authority publishes a source.",
-      columns: ["Milestone", "Status", "Value", "Source owner", "Last verified"],
+      columns: ["Milestone", "Status", "Value", "Source", "Last verified"],
       rows: [
         ["Information bulletin", "NOT_ANNOUNCED", "Not officially announced", "National Testing Agency", "10 Sep 2026"],
         ["Application opens", "NOT_ANNOUNCED", "Not officially announced", "National Testing Agency", "10 Sep 2026"],

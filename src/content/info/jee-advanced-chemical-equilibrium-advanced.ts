@@ -1,9 +1,8 @@
 import type { InfoPageContent } from "../types";
 
 /**
- * Transcribed from the accepted Rank Sarthi Final JEE + Main Buildable
- * Production Package (production date 13 September 2026). Data only: no
- * page-specific component, CSS or schema change.
+ * Original topic page: method table, three solved problems and practice with
+ * answers. Topic list follows the official JEE (Advanced) 2026 syllabus PDF.
  */
 export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
   "url": "/jee/jee-advanced/chemical-equilibrium-advanced",
@@ -11,88 +10,78 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
   "slug": "jee-advanced/chemical-equilibrium-advanced",
   "exam": "JEE Advanced 2026",
   "contentStatus": "draft",
-  "title": "Chemical Equilibrium for JEE Advanced: Reasoning and Method Selection",
+  "title": "Chemical Equilibrium for JEE Advanced: Methods and Solved Problems",
   "eyebrow": "JEE Advanced chapter",
-  "intent": "Work through Chemical Equilibrium at JEE Advanced depth: official scope, method selection, conditions and verification.",
+  "intent": "Choose the right method for Chemical Equilibrium questions, follow three solved problems and test yourself.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "This route owns the JEE Advanced treatment of Chemical Equilibrium. The stable academic core is reusable, but the visible page must add Advanced-level modelling, condition handling and non-routine method selection without inventing weightage or PYQ frequency."
+          "text": "In JEE Advanced, equilibrium questions test whether you can set up the right expression before you calculate. Compare Q with K to find the direction, write amounts in moles, then convert to pressure or concentration."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "This page covers both chemical and ionic equilibrium, with solved problems on dissociation under pressure, a mixture that is not at equilibrium, and an acid during titration."
         }
       ]
     }
   ],
   "chips": [
-    "Official-syllabus scope",
-    "Academic review pending"
+    "Official 2026 syllabus scope",
+    "3 solved problems"
   ],
   "meta": [
     {
-      "label": "Exam ownership",
+      "label": "Exam",
       "value": "JEE Advanced"
-    },
-    {
-      "label": "Review state",
-      "value": "Pending human academic review"
     }
   ],
   "blocks": [
     {
       "kind": "prose",
-      "id": "official-syllabus-boundary",
-      "heading": "Official syllabus boundary",
+      "id": "syllabus",
+      "heading": "What the official syllabus covers",
       "concepts": [
         {
-          "id": "official-syllabus-boundary-intro",
-          "title": "Official syllabus boundary",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Chemical and ionic equilibrium: equilibrium constants, reaction quotient, Gibbs-energy relation, Le Chatelier response, acid-base systems, buffers, hydrolysis and solubility equilibrium."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Scope comes from the official JEE (Advanced) syllabus. JEE Main scope is owned by its own pages."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "advanced-reasoning-workflow",
-      "heading": "Advanced reasoning workflow",
-      "concepts": [
-        {
-          "id": "advanced-reasoning-workflow-intro",
-          "title": "Advanced reasoning workflow",
+          "id": "syllabus-list",
+          "title": "Chemical Equilibrium topics in the 2026 syllabus",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "Write the balanced equilibrium and identify the correct activity/concentration model before forming K."
+                    "text": "Law of mass action, Kp, Kc and the reaction quotient"
                   }
                 ],
                 [
                   {
-                    "text": "Compare Q with K before predicting direction."
+                    "text": "ΔG and ΔG° in equilibrium"
                   }
                 ],
                 [
                   {
-                    "text": "For ionic systems, enforce mass balance, charge balance, and approximations transparently."
+                    "text": "Le Chatelier’s principle for concentration, temperature and pressure"
+                  }
+                ],
+                [
+                  {
+                    "text": "pH, buffers and hydrolysis of salts"
+                  }
+                ],
+                [
+                  {
+                    "text": "Solubility product and the common ion effect"
+                  }
+                ],
+                [
+                  {
+                    "text": "Brønsted and Lewis acids and bases"
                   }
                 ]
               ]
@@ -102,57 +91,60 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
       ]
     },
     {
-      "kind": "prose",
-      "id": "core-relationships",
-      "heading": "Core relationships and representations",
-      "concepts": [
-        {
-          "id": "core-relationships-intro",
-          "title": "Core relationships and representations",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "ΔG° = -RT ln K"
-                  }
-                ],
-                [
-                  {
-                    "text": "Kp and Kc used with stoichiometric gas relationships when applicable"
-                  }
-                ],
-                [
-                  {
-                    "text": "pH = -log10[H+] within the stated model"
-                  }
-                ],
-                [
-                  {
-                    "text": "Ksp expressions follow dissolution stoichiometry"
-                  }
-                ]
-              ]
-            }
-          ]
-        }
+      "kind": "table",
+      "id": "choose-method",
+      "heading": "Which method fits the question?",
+      "columns": [
+        "What you see",
+        "What to do",
+        "Check first"
+      ],
+      "rows": [
+        [
+          "Mixture contains reactants and products",
+          "Find Q first, then the direction",
+          "Use the same units as for K"
+        ],
+        [
+          "Gas dissociates and pressure is given",
+          "Use degree of dissociation α and mole fractions",
+          "Total moles change with α"
+        ],
+        [
+          "Weak acid partly neutralised",
+          "Henderson equation with moles",
+          "Both the acid and its salt are present"
+        ],
+        [
+          "Weak acid fully neutralised",
+          "Hydrolysis of the salt",
+          "Use the new, larger volume"
+        ],
+        [
+          "Sparingly soluble salt with a common ion",
+          "Put the common ion concentration into Ksp",
+          "The solubility is much smaller than that concentration"
+        ]
       ]
     },
     {
       "kind": "prose",
-      "id": "practice-design",
-      "heading": "Practice design",
+      "id": "solved-problems",
+      "heading": "Three solved problems",
       "concepts": [
         {
-          "id": "practice-design-intro",
-          "title": "Practice design",
+          "id": "solved-1",
+          "title": "1. Pressure and degree of dissociation",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Use a four-stage progression:"
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "N₂O₄ ⇌ 2NO₂ is 50% dissociated at a total pressure of 1 bar. At the same temperature, what pressure makes it 25% dissociated?"
                 }
               ]
             },
@@ -161,83 +153,148 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
               "items": [
                 [
                   {
-                    "text": "Model recognition: identify the governing object, variables, assumptions and admissible domain."
+                    "text": "From 1 mole, the amounts are 1 − α and 2α. The total is 1 + α."
                   }
                 ],
                 [
                   {
-                    "text": "Condition handling: state the conditions under which a formula, theorem, reaction path or conservation law is valid."
+                    "text": "Kp = [2αP/(1 + α)]² ÷ [(1 − α)P/(1 + α)] = 4α²P/(1 − α²)."
                   }
                 ],
                 [
                   {
-                    "text": "Multi-concept integration: combine two or more ideas only when the problem structure requires it."
+                    "text": "With α = 0.5 and P = 1: Kp = 1/0.75 = 1.33."
                   }
                 ],
                 [
                   {
-                    "text": "Verification: test units, signs, limiting cases, geometry, chemical plausibility or mathematical domain before accepting the result."
+                    "text": "With α = 0.25: 1.33 = 0.25P/0.9375, so P = 5 bar."
                   }
                 ]
               ],
               "ordered": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "conceptual-traps",
-      "heading": "Conceptual traps to surface",
-      "concepts": [
-        {
-          "id": "conceptual-traps-intro",
-          "title": "Conceptual traps to surface",
-          "body": [
+            },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Applying a familiar formula outside its conditions."
-                  }
-                ],
-                [
-                  {
-                    "text": "Treating a memorised pattern as proof of method."
-                  }
-                ],
-                [
-                  {
-                    "text": "Ignoring a hidden constraint, domain restriction, sign convention, reagent condition or geometry."
-                  }
-                ],
-                [
-                  {
-                    "text": "Using an answer from an official paper as a substitute for the reasoning that leads to it."
-                  }
-                ]
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "Higher pressure favours the side with fewer gas molecules, so α should fall. It does. Kp has not changed, because the temperature is the same."
+                }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "paper-practice-rule",
-      "heading": "Paper practice rule",
-      "concepts": [
+        },
         {
-          "id": "paper-practice-rule-intro",
-          "title": "Paper practice rule",
+          "id": "solved-2",
+          "title": "2. A mixture that is not at equilibrium",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The official JEE Advanced paper archive is linked as a whole-paper resource. Rank Sarthi does not claim chapter-wise PYQ frequency and does not tag individual questions to this route, because the reviewed question-level mapping dataset does not exist yet."
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "For H₂ + I₂ ⇌ 2HI, Kc = 49. A 1 L vessel holds 1 mol of each of the three gases. Find the equilibrium amounts."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Q = 1²/(1 × 1) = 1, which is less than 49. The reaction goes forward."
+                  }
+                ],
+                [
+                  {
+                    "text": "Let x mol of H₂ react. (1 + 2x)²/(1 − x)² = 49."
+                  }
+                ],
+                [
+                  {
+                    "text": "Take the square root: (1 + 2x)/(1 − x) = 7, so x = 2/3."
+                  }
+                ],
+                [
+                  {
+                    "text": "H₂ = I₂ = 0.33 mol and HI = 2.33 mol."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "Check: (2.33/0.33)² = 49. Taking the square root works because both sides are perfect squares, so there is no need to solve a quadratic."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solved-3",
+          "title": "3. Two points on one titration",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Question. ",
+                  "bold": true
+                },
+                {
+                  "text": "100 mL of 0.2 M acetic acid (pKa = 4.74) is titrated with 0.2 M NaOH. Find the pH after adding (a) 50 mL, (b) 100 mL."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "(a) 20 mmol of acid meets 10 mmol of base. This leaves 10 mmol acid and 10 mmol salt."
+                  }
+                ],
+                [
+                  {
+                    "text": "The mixture is a buffer: pH = 4.74 + log(10/10) = 4.74."
+                  }
+                ],
+                [
+                  {
+                    "text": "(b) All 20 mmol is now salt, in 200 mL, so its concentration is 0.1 M."
+                  }
+                ],
+                [
+                  {
+                    "text": "For a salt of a weak acid and strong base, pH = 7 + ½(pKa + log C) = 7 + ½(4.74 − 1) = 8.87."
+                  }
+                ]
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Check your thinking. ",
+                  "bold": true
+                },
+                {
+                  "text": "The Henderson equation fails at (b), because there is no free acid left. Using 0.2 M instead of 0.1 M is the other usual slip."
                 }
               ]
             }
@@ -247,44 +304,34 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
     },
     {
       "kind": "prose",
-      "id": "scope-boundary",
-      "heading": "Scope boundary",
+      "id": "mistakes",
+      "heading": "Mistakes that cost marks",
       "concepts": [
         {
-          "id": "scope-boundary-intro",
-          "title": "Scope boundary",
+          "id": "mistakes-list",
+          "title": "Common mistakes in Chemical Equilibrium",
           "body": [
             {
               "type": "list",
               "items": [
                 [
                   {
-                    "text": "No chapter weightage."
+                    "text": "Thinking that a catalyst or a change of pressure changes K. Only temperature does."
                   }
                 ],
                 [
                   {
-                    "text": "No most-asked-topic claim."
+                    "text": "Saying an inert gas always shifts equilibrium. At constant volume it has no effect."
                   }
                 ],
                 [
                   {
-                    "text": "No expected number of questions."
+                    "text": "Leaving pure solids and liquids in the expression for K."
                   }
                 ],
                 [
                   {
-                    "text": "No invented paper example."
-                  }
-                ],
-                [
-                  {
-                    "text": "No JEE Main page copied across with only the title changed."
-                  }
-                ],
-                [
-                  {
-                    "text": "Academic review remains mandatory before indexation."
+                    "text": "Taking the pH of 10⁻⁸ M HCl as 8. Water’s own H⁺ cannot be ignored there."
                   }
                 ]
               ]
@@ -292,6 +339,40 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
           ]
         }
       ]
+    },
+    {
+      "kind": "table",
+      "id": "practice",
+      "heading": "Practice questions with answers",
+      "intro": "Solve each question on paper before you read the answer.",
+      "columns": [
+        "Question",
+        "Answer",
+        "Key step"
+      ],
+      "rows": [
+        [
+          "Find ΔG° at 298 K for a reaction with K = 100.",
+          "−11.4 kJ/mol",
+          "−8.314 × 298 × ln 100"
+        ],
+        [
+          "Ksp of AgCl is 1.8 × 10⁻¹⁰. Find its solubility in 0.1 M NaCl.",
+          "1.8 × 10⁻⁹ M",
+          "s × 0.1 = Ksp"
+        ],
+        [
+          "PCl₅ ⇌ PCl₃ + Cl₂ is at equilibrium. Argon is added at constant pressure. What happens?",
+          "More PCl₅ dissociates",
+          "The volume grows, so partial pressures fall"
+        ],
+        [
+          "Find the pH of 10⁻⁸ M HCl at 25 °C.",
+          "6.98",
+          "Solve [H⁺]² − 10⁻⁸[H⁺] − 10⁻¹⁴ = 0"
+        ]
+      ],
+      "note": "These are original Rank Sarthi practice questions, not questions from an official paper."
     }
   ],
   "relatedLinks": [
@@ -319,13 +400,18 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
       "label": "JEE Chemistry: Ionic Equilibrium",
       "url": "/jee/chemistry/ionic-equilibrium",
       "relation": "related"
+    },
+    {
+      "label": "Electrochemistry for JEE Advanced",
+      "url": "/jee/jee-advanced/electrochemistry-advanced",
+      "relation": "related"
     }
   ],
   "sourceRefs": [
     "jee-advanced-syllabus",
     "jee-advanced-paper-archive"
   ],
-  "sourceNote": "Official JEE (Advanced) syllabus and paper-archive pages are the only sources used for scope on this route.",
+  "sourceNote": "The topic list follows the official JEE (Advanced) 2026 syllabus. The practice questions are original.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",
@@ -333,10 +419,38 @@ export const jeeAdvancedChemicalEquilibriumAdvanced: InfoPageContent = {
     "Sources checked: visible",
     "Reviewer requirement: JEE Advanced subject faculty"
   ],
-  "lastVerified": "13 September 2026",
+  "lastVerified": "24 December 2026",
   "seo": {
-    "title": "Chemical Equilibrium JEE Advanced: Concepts & Practice | Rank Sarthi",
-    "description": "Build deeper JEE Advanced chemical equilibrium reasoning with condition handling, method selection, multi-concept modelling and clear official-syllabus boundaries.",
+    "title": "Chemical Equilibrium for JEE Advanced: Solved Problems",
+    "description": "Solve dissociation under pressure, a mixture not at equilibrium and titration pH for JEE Advanced, with a method table and practice answers.",
     "ogType": "article"
-  }
+  },
+  "faqs": [
+    {
+      "question": "When can I ignore x in (C − x)?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "When x is small compared with C. A common check is that x is under 5% of C. Work it out, test it, and solve the full quadratic if it fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the difference between ΔG and ΔG° at equilibrium?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "At equilibrium ΔG is zero. ΔG° is a fixed value at a given temperature, equal to −RT ln K, and is zero only when K = 1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 };

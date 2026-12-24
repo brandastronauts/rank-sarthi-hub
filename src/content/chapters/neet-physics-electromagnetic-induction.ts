@@ -13,7 +13,7 @@ export const neetPhysicsElectromagneticInduction: ChapterContent = {
   "chapter": "NEET Electromagnetic Induction: Flux, Faraday, Lenz and Inductance",
   "slug": "electromagnetic-induction",
   "url": "/neet/physics/electromagnetic-induction",
-  "canonicalIntent": "Own the induction half of official Unit 14 while keeping AC content separate. The current core is magnetic flux change, Faraday law, induced emf/current, Lenz law, eddy currents, self inductance and mutual inductance.",
+  "canonicalIntent": "Learn the induction part of Unit 14: magnetic flux change, Faraday's law, induced emf and current, Lenz's law, eddy currents, self inductance and mutual inductance.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsElectromagneticInduction: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -56,7 +56,7 @@ export const neetPhysicsElectromagneticInduction: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Focused owner of the electromagnetic-induction portion of NEET UG 2026 Physics Unit 14",
+    "unit": "Covers the electromagnetic-induction portion of NEET UG 2026 Physics Unit 14",
     "topics": [
       "What changes matters",
       "Faraday and Lenz",
@@ -118,7 +118,7 @@ export const neetPhysicsElectromagneticInduction: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach eddy currents qualitatively as circulating currents induced in bulk conductors by changing flux, with magnetic/thermal consequences at NCERT depth."
+              "text": "Learn eddy currents qualitatively as circulating currents induced in bulk conductors by changing flux, with magnetic/thermal consequences at NCERT depth."
             }
           ]
         }
@@ -146,7 +146,7 @@ export const neetPhysicsElectromagneticInduction: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "A moving conductor cutting magnetic flux is a useful NCERT induction example. Because the 2026 official bullet list does not separately name \"motional emf,\" keep it subordinate/contextual rather than giving it a false independent current-scope badge."
+              "text": "A moving conductor cutting magnetic flux is a useful NCERT induction example."
             }
           ]
         }

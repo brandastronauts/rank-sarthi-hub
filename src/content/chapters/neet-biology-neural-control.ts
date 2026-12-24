@@ -20,7 +20,7 @@ export const neetBiologyNeuralControl: ChapterContent = {
   slug: "neural-control",
   url: "/neet/biology/neural-control",
   canonicalIntent:
-    "Cover the explicit NEET UG 2026 neural-control scope — neuron and nerves, CNS/PNS/visceral relationships and nerve-impulse generation/conduction — while separating it clearly from contextual, non-explicit sensory content.",
+    "Learn neurons and nerves, the central, peripheral and visceral nervous systems, and how nerve impulses are generated and conducted.",
 
   heroChips: [
     "NEET UG 2026 current scope, explicitly bounded",
@@ -275,7 +275,7 @@ export const neetBiologyNeuralControl: ChapterContent = {
         ["NCERT support, not separately named", "Synaptic transmission"],
         ["Contextual / not explicit current scope", "Eye; ear; sensory reception as a separate module; reflex as a separate module"],
       ],
-      note: "This boundary reflects the verified NEET UG 2026 wording as recorded in this package; it does not restore older preparation-material content by default.",
+      note: "This follows the NEET UG 2026 syllabus wording. Older books may include extra topics.",
     },
   ],
 

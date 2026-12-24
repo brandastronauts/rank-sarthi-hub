@@ -229,7 +229,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
           "Waves extends oscillator behaviour to propagating disturbances, and Alternating Current uses the same oscillator analogy after circuit prerequisites.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -344,7 +344,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
       rows: [
         ["Source", "Use the official JEE Main question papers and the official JEE Advanced archive only"],
         ["Tagging", "Attach a question to this chapter only after academic review confirms the model actually tested"],
-        ["Filters", "Expose filters for SHM identification, spring systems, pendulums, energy and damped or driven response only after reviewer verification"],
+        ["Filters", "Practise by type: identifying SHM, spring systems, pendulums, energy, and damped or driven motion"],
         ["Held back", "No counts, frequency claims, trend charts, predicted weightage or expected-question numbers are published"],
       ],
     },
@@ -583,7 +583,7 @@ export const jeePhysicsSimpleHarmonicMotion: ChapterContent = {
     { label: "Work, Energy and Power", url: "/jee/physics/work-energy-power", relation: "prerequisite", description: "Energy conservation underlies energy exchange in SHM." },
     { label: "Rotational Motion", url: "/jee/physics/rotational-motion", relation: "same-unit", description: "Shares angular quantities and small-oscillation reasoning with angular SHM." },
     { label: "Kinematics", url: "/jee/physics/kinematics", relation: "same-unit", description: "Shares graph reading and derivative reasoning with SHM's position and velocity equations." },
-    { label: "Waves", url: "/jee/physics/waves", relation: "forward", description: "Extends oscillator behaviour to propagating disturbances; owns progressive and standing wave questions." },
+    { label: "Waves", url: "/jee/physics/waves", relation: "forward", description: "Extends oscillator behaviour to propagating disturbances; covers progressive and standing wave questions." },
     { label: "Alternating Current", url: "/jee/physics/alternating-current", relation: "forward", description: "Uses the oscillator analogy after circuit prerequisites are in place." },
   ],
 

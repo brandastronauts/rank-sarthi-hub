@@ -13,13 +13,13 @@ export const neetChemistryAmines: ChapterContent = {
   "chapter": "NEET Amines and Diazonium Salts: Basicity, Identification and Synthetic Role",
   "slug": "amines",
   "url": "/neet/chemistry/amines",
-  "canonicalIntent": "Own all current Unit 18 scope, including diazonium salts even though the route slug is narrower.",
+  "canonicalIntent": "Learn all of Unit 18, including diazonium salts.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The current Unit 18 includes preparation, properties, reactions and uses of nitrogen-containing organic compounds; amine nomenclature/classification/structure/basic character and identification of primary, secondary and tertiary amines; and diazonium salts with their importance in synthetic organic chemistry. This route must therefore include diazonium salts."
+          "text": "The current Unit 18 includes preparation, properties, reactions and uses of nitrogen-containing organic compounds; amine nomenclature/classification/structure/basic character and identification of primary, secondary and tertiary amines; and diazonium salts with their importance in synthetic organic chemistry. This page therefore include diazonium salts."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryAmines: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE). Official relationship: Unit 18: Organic Compounds Containing Nitrogen."
+          "text": "Scope status: Current official NEET UG 2026 scope. Official relationship: Unit 18: Organic Compounds Containing Nitrogen."
         }
       ]
     }
@@ -159,7 +159,7 @@ export const neetChemistryAmines: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Because Unit 18 explicitly names diazonium salts, this route must own them."
+              "text": "Because Unit 18 explicitly names diazonium salts, this page covers them."
             }
           ]
         },
@@ -406,7 +406,7 @@ export const neetChemistryAmines: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

@@ -70,7 +70,7 @@ export const neetBiologyRespirationInPlants: ChapterContent = {
       label: "Plant Physiology",
       url: "/neet/biology/plant-physiology",
       relation: "up",
-      description: "Current Unit 4 umbrella that routes to this focused Respiration page.",
+      description: "Unit 4 overview that links to this Respiration page.",
     },
   ],
 

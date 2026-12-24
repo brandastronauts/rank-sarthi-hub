@@ -17,7 +17,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
   slug: "environmental-issues",
   url: "/neet/biology/environmental-issues",
   canonicalIntent:
-    "Retain a source-controlled environmental Biology context page for pollution and environmental-change concepts while explicitly stating that Environmental Issues is not listed as a current NEET UG 2026 Unit 10 topic.",
+    "Learn pollution and environmental change as background reading. Environmental Issues is not listed in Unit 10 of the NEET UG 2026 syllabus.",
 
   heroChips: [
     "Current NEET UG 2026 status: Not explicitly listed in the verified official syllabus.",
@@ -37,7 +37,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "Environmental Issues remains in the frozen Rank Sarthi architecture as a contextual Biology resource. This page explains stable NCERT concepts such as air and water pollution, eutrophication, biomagnification, solid waste, greenhouse effect, ozone depletion and deforestation.",
+          text: "Environmental Issues is kept here as a contextual Biology resource. This page explains stable NCERT concepts such as air and water pollution, eutrophication, biomagnification, solid waste, greenhouse effect, ozone depletion and deforestation.",
         },
       ],
     },
@@ -46,7 +46,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       tone: "info",
       children: [
         {
-          text: "It is not presented as a current Unit 10 chapter and carries no current-scope badge, importance label, weightage or frequency claim. Current ecology navigation continues through Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
+          text: "Current ecology navigation continues through Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
         },
       ],
     },
@@ -57,7 +57,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "prerequisite",
-      description: "Ecology umbrella concepts precede this contextual environmental resource.",
+      description: "This overview concepts precede this contextual environmental resource.",
     },
     {
       label: "NEET Biology",
@@ -88,7 +88,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The frozen Rank Sarthi architecture retains the route as a contextual environmental Biology resource. It is not a current Unit 10 child. Current ecology navigation should continue through Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
+              text: "This page is kept for background reading and is not part of the current Unit 10. For the current ecology topics, study Organisms and Populations, Ecosystem, and Biodiversity and Conservation.",
             },
           ],
         },
@@ -240,7 +240,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       id: "environmental-process-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Environmental-process dataset",
+      heading: "Environmental-process table",
       columns: ["Concept", "Trigger/input", "Biological/environmental consequence", "Boundary"],
       rows: [
         ["Air pollution", "Particulate/gaseous pollutants", "Organism and environmental injury/stress", "No current AQI/legal limits"],
@@ -272,7 +272,7 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       id: "treated-as-current-unit-10",
       mistake: "Route treated as current NEET UG 2026 Unit 10 child.",
       why: [{ type: "paragraph", children: [{ text: "The verified 2026 Unit 10 does not explicitly list Environmental Issues as a separate current topic." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Retain the historical/not-currently-listed status for this route." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Retain the historical/not-currently-listed status for this page." }] }],
       errorType: "decision-error",
     },
     {
@@ -310,25 +310,25 @@ export const neetBiologyEnvironmentalIssues: ChapterContent = {
       label: "Biodiversity and Conservation",
       url: "/neet/biology/biodiversity-conservation",
       relation: "related",
-      description: "Current-topic owner for biodiversity loss and conservation concepts.",
+      description: "Page for biodiversity loss and conservation concepts.",
     },
     {
       label: "Ecosystem",
       url: "/neet/biology/ecosystem",
       relation: "related",
-      description: "Current Unit 10 owner for ecosystem structure and process.",
+      description: "Unit 10 page for ecosystem structure and process.",
     },
     {
       label: "Organisms and Populations",
       url: "/neet/biology/organisms-populations",
       relation: "related",
-      description: "Current Unit 10 owner for population-level ecology.",
+      description: "Unit 10 page for population-level ecology.",
     },
     {
       label: "Ecology",
       url: "/neet/biology/ecology",
       relation: "prerequisite",
-      description: "Ecology umbrella concepts preceding this contextual resource.",
+      description: "This overview concepts preceding this contextual resource.",
     },
   ],
 

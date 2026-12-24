@@ -305,7 +305,7 @@ export const jeePhysicsKineticTheoryOfGases: ChapterContent = {
           "Thermodynamics uses these specific heats inside processes and the first and second laws, and Thermal Properties covers expansion, calorimetry and heat transfer for the same substances.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -354,7 +354,7 @@ export const jeePhysicsKineticTheoryOfGases: ChapterContent = {
       jump: true,
       slot: "scope",
       heading: "Scope boundary with Thermodynamics and Thermal Properties",
-      columns: ["Topic", "Owned here", "Owned elsewhere"],
+      columns: ["Topic", "Covered here", "Covered elsewhere"],
       rows: [
         [
           "Ideal gas equation",
@@ -877,7 +877,7 @@ export const jeePhysicsKineticTheoryOfGases: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official JEE Main syllabus and the JEE (Advanced) 2026 syllabus, both re-checked on 8 September 2026. JEE Advanced groups thermal topics into one Thermal Physics block rather than a dedicated kinetic-theory unit, and that difference is stated rather than smoothed over. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official JEE Main syllabus and the JEE (Advanced) 2026 syllabus, both re-checked on 8 September 2026. JEE Advanced groups thermal topics into one Thermal Physics block rather than a dedicated kinetic-theory unit, and that difference is stated rather than smoothed over. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
@@ -894,6 +894,6 @@ export const jeePhysicsKineticTheoryOfGases: ChapterContent = {
       "Official JEE Main and Advanced scope for Kinetic Theory of Gases, a concept map from molecular assumptions to specific heats, a method selector, condition-aware formula cards and an error diagnosis framework. No invented weightage.",
     ogTitle: "Kinetic Theory of Gases for JEE: from molecular model to specific heats",
     ogDescription:
-      "Official syllabus mapping, prerequisites, concept architecture, formula conditions and error diagnosis for JEE Kinetic Theory of Gases.",
+      "Official syllabus mapping, prerequisites, concept structure, formula conditions and error diagnosis for JEE Kinetic Theory of Gases.",
   },
 };

@@ -22,7 +22,7 @@ export const neetBiologyPlantKingdom: ChapterContent = {
   slug: "plant-kingdom",
   url: "/neet/biology/plant-kingdom",
   canonicalIntent:
-    "Help students discriminate the plant groups explicitly named in the current syllabus using body organisation, vascular tissue, seed status and reproductive relationships, without turning the chapter into a generic botany encyclopedia.",
+    "Tell apart the plant groups named in the current syllabus using body organisation, vascular tissue, seeds and reproduction.",
 
   heroChips: [
     "Mapped to NEET UG 2026, Unit 1",
@@ -203,7 +203,7 @@ export const neetBiologyPlantKingdom: ChapterContent = {
         ["What should come before Plant Kingdom?", "Living World and Biological Classification, for classification criteria and the five-kingdom framework."],
         ["What comes after it?", "Morphology of Plants and Anatomy of Plants, which carry flowering-plant organ and tissue detail."],
       ],
-      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "group-discrimination-matrix",
@@ -217,7 +217,7 @@ export const neetBiologyPlantKingdom: ChapterContent = {
         ["Pteridophytes", "Present", "No seeds", "Vascular spore-bearing plant relationship", "Do not infer seed formation from vascular tissue"],
         ["Gymnosperms", "Present", "Present", "Seed plant without angiosperm fruit enclosure", "Do not equate seed with fruit"],
       ],
-      note: "The exact wording of algae/bryophyte organisation and reproductive phase should be SME-checked before indexation.",
+      note: "Use the NCERT wording for the organisation and reproductive phases of algae and bryophytes.",
     },
   ],
 
@@ -267,7 +267,7 @@ export const neetBiologyPlantKingdom: ChapterContent = {
 
   sources: ["ncert-biology-11-contents", "nmc-neet-ug-2026-syllabus", "ncert-exemplar-index"],
   sourceNote:
-    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Plant Kingdom. Examples, subgroup details and life-cycle phase statements require current NCERT verification before publication.",
+    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) and the official NCERT Biology Class XI chapter Plant Kingdom.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

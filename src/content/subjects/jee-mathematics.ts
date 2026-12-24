@@ -38,7 +38,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
       children: [
         { text: "Direct answer: ", bold: true },
         {
-          text: "JEE Mathematics is a connected system of representations and transformations. Sets and functions define objects, algebra transforms them, coordinate geometry locates them, calculus studies change and accumulation, vectors describe direction and space, and probability reasons under uncertainty. Check current scope in the Mathematics syllabus, then use the complete 30-route map below and start with the earliest place where you cannot represent the problem correctly.",
+          text: "JEE Mathematics is a connected system of representations and transformations. Sets and functions define objects, algebra transforms them, coordinate geometry locates them, calculus studies change and accumulation, vectors describe direction and space, and probability reasons under uncertainty. Check current scope in the Mathematics syllabus, then use the complete 30-topic map below and start with the earliest place where you cannot represent the problem correctly.",
         },
       ],
     },
@@ -54,7 +54,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
         "Build calculus",
         "Follow Functions > Limits and Continuity > Differentiation > Applications of Derivatives > Integration.",
       ],
-      ["Build coordinate geometry", "Follow Straight Lines > Circles > Conic Sections and the focused conic routes."],
+      ["Build coordinate geometry", "Follow Straight Lines > Circles > Conic Sections and the conic topic pages."],
       ["Build spatial reasoning", "Stabilise Vectors before 3D Geometry."],
       ["Repair a wrong attempt", "Separate recognition, method selection, and execution evidence."],
     ],
@@ -63,8 +63,8 @@ export const jeeMathematicsHub: SubjectHubContent = {
 
   architecture: {
     id: "concept-architecture",
-    heading: "Mathematics concept architecture",
-    columns: ["Layer", "Core question", "Connected route path"],
+    heading: "How Mathematics topics connect",
+    columns: ["Layer", "Core question", "Connected pages"],
     rows: [
       [
         "Language and mapping",
@@ -79,7 +79,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
       [
         "Shape and locus",
         "Which equation, parameter, or geometric condition represents the figure?",
-        "Straight Lines > Circles > Conics > focused conic routes",
+        "Straight Lines > Circles > Conics > conic topic pages",
       ],
       [
         "Change",
@@ -110,25 +110,25 @@ export const jeeMathematicsHub: SubjectHubContent = {
   },
 
   chapterMap: {
-    heading: "All approved Mathematics chapter routes",
+    heading: "All Mathematics chapters",
     scopeNote:
-      "Scope labels: Both means the route's topic is represented in the official Main and Advanced 2026 syllabi, sometimes inside a broader official section. No current mapping means neither current document lists the registry topic. These are scope labels, not weightage or difficulty claims.",
+      "Both means the topic is in the JEE Main and JEE Advanced 2026 syllabi, sometimes inside a broader section. No current mapping means neither syllabus lists it. The labels do not show weightage or difficulty.",
     contextualHeading: "Contextual resource, not current 2026 syllabus",
     contextualNote:
-      "This route has no current JEE Main 2026 or JEE Advanced 2026 Mathematics mapping. It is kept as a contextual reference only and must not be presented as current exam scope.",
+      "This chapter is not in the JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus. It is kept for background reading.",
     expectedCount: 30,
     notes: [
       {
         url: "/jee/mathematics/calculus",
         scope: "Both",
         order: 1,
-        note: "Umbrella route connecting functions, limits, derivatives, integrals, areas, and differential equations.",
+        note: "Overview page connecting functions, limits, derivatives, integrals, areas, and differential equations.",
       },
       {
         url: "/jee/mathematics/coordinate-geometry",
         scope: "Both",
         order: 2,
-        note: "Umbrella route organising lines, circles, conics, loci, and coordinate transformations.",
+        note: "Overview page organising lines, circles, conics, loci, and coordinate transformations.",
       },
       {
         url: "/jee/mathematics/complex-numbers",
@@ -230,19 +230,19 @@ export const jeeMathematicsHub: SubjectHubContent = {
         url: "/jee/mathematics/parabola",
         scope: "Both",
         order: 19,
-        note: "Focused conic route for standard form, focus-directrix geometry, parameters, tangents, and normals.",
+        note: "Topic page on standard form, focus-directrix geometry, parameters, tangents, and normals.",
       },
       {
         url: "/jee/mathematics/ellipse",
         scope: "Both",
         order: 20,
-        note: "Focused conic route for focal geometry, eccentricity, parameters, tangents, and normals.",
+        note: "Topic page on focal geometry, eccentricity, parameters, tangents, and normals.",
       },
       {
         url: "/jee/mathematics/hyperbola",
         scope: "Both",
         order: 21,
-        note: "Focused conic route for focal geometry, asymptotic structure, parameters, tangents, and normals.",
+        note: "Topic page on focal geometry, asymptotic structure, parameters, tangents, and normals.",
       },
       {
         url: "/jee/mathematics/quadratic-equations",
@@ -267,13 +267,13 @@ export const jeeMathematicsHub: SubjectHubContent = {
         scope: "No current mapping",
         order: 25,
         contextual: true,
-        note: "Approved registry route kept as a contextual reference. It is not listed in the official JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus and must not be shown as current scope.",
+        note: "Background reading only. It is not listed in the JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus.",
       },
       {
         url: "/jee/mathematics/conic-sections",
         scope: "Both",
         order: 26,
-        note: "Umbrella route connecting circle, parabola, ellipse, and hyperbola through shared locus and parameter ideas.",
+        note: "Overview page connecting circle, parabola, ellipse, and hyperbola through shared locus and parameter ideas.",
       },
       {
         url: "/jee/mathematics/inverse-trigonometry",
@@ -303,7 +303,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
   },
 
   pyqNote:
-    "The approved Mathematics previous-year-paper destination is /jee/previous-year-papers/mathematics. It is rendered only when official paper provenance, answer or solution status, and route state are verified. This hub does not claim recurring topics, expected questions, or difficulty percentages.",
+    "Practise with the official papers on the JEE previous year papers page. We do not list recurring topics, expected questions or difficulty percentages.",
 
   diagnosis: {
     id: "diagnosis",
@@ -361,13 +361,13 @@ export const jeeMathematicsHub: SubjectHubContent = {
       ],
     },
     {
-      question: "Why are Calculus, Coordinate Geometry, and Conic Sections separate from their child routes?",
+      question: "Why do Calculus, Coordinate Geometry and Conic Sections have overview pages?",
       answer: [
         {
           type: "paragraph",
           children: [
             {
-              text: "They are approved umbrella routes. They organise a connected system, while focused routes solve a narrower intent.",
+              text: "These are overview pages that connect related chapters. The chapter pages teach each method in full.",
             },
           ],
         },
@@ -380,7 +380,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
           type: "paragraph",
           children: [
             {
-              text: "It is not listed in the official JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus. The registry route is kept for context and must not be presented as current official scope.",
+              text: "It is not listed in the JEE Main 2026 or JEE Advanced 2026 Mathematics syllabus. The page is kept for background reading.",
             },
           ],
         },
@@ -393,7 +393,7 @@ export const jeeMathematicsHub: SubjectHubContent = {
           type: "paragraph",
           children: [
             {
-              text: "No approved paper dataset and methodology is supplied. This hub prioritises prerequisites and method relationships instead.",
+              text: "We have not published a reliable analysis of past papers, so this page focuses on prerequisites and methods instead.",
             },
           ],
         },

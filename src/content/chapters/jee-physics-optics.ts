@@ -328,7 +328,7 @@ export const jeePhysicsOptics: ChapterContent = {
       id: "official-papers",
       jump: true,
       slot: "practice",
-      heading: "Use official previous papers without inventing chapter trends",
+      heading: "Practise with official previous papers",
       concepts: [
         {
           id: "official-repositories",
@@ -354,7 +354,7 @@ export const jeePhysicsOptics: ChapterContent = {
               tone: "caution",
               children: [
                 {
-                  text: "Separate \"Optics umbrella\" tagging from focused Ray Optics and Wave Optics tagging during editorial review to avoid double counting and cannibalisation. This page does not claim a verified number of Optics questions per year, a guaranteed chapter weightage, a trend percentage, or an independently unchecked topic-tagged PYQ list.",
+                  text: "This page does not claim a verified number of Optics questions per year, a guaranteed chapter weightage, a trend percentage, or an independently unchecked topic-tagged PYQ list.",
                 },
               ],
             },
@@ -789,7 +789,7 @@ export const jeePhysicsOptics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Ideal author type: a JEE Physics educator or academic content specialist experienced in geometrical and wave optics.",
     "Required reviewer expertise: Cartesian sign conventions, optical instruments, prism optics, interference, diffraction, polarization and official scope boundaries.",

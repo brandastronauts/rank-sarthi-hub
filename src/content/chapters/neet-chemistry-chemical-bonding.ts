@@ -13,7 +13,7 @@ export const neetChemistryChemicalBonding: ChapterContent = {
   "chapter": "Chemical Bonding for NEET: VSEPR, Hybridisation, MOT and Hydrogen Bonding",
   "slug": "chemical-bonding",
   "url": "/neet/chemistry/chemical-bonding",
-  "canonicalIntent": "Own official Unit 3: ionic/covalent bonding, energetic and polarity ideas at required depth, Fajan considerations, VSEPR geometry, valence-bond/hybridisation, resonance, molecular orbital theory, metallic bonding and hydrogen bonding.",
+  "canonicalIntent": "Learn Unit 3: ionic/covalent bonding, energetic and polarity ideas, Fajan considerations, VSEPR geometry, valence-bond/hybridisation, resonance, molecular orbital theory, metallic bonding and hydrogen bonding.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryChemicalBonding: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -399,7 +399,7 @@ export const neetChemistryChemicalBonding: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use NCERT/SME source rather than extrapolating."
+              "text": "Use the NCERT value instead of guessing from a pattern."
             }
           ]
         }

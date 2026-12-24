@@ -349,7 +349,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
           "Current Electricity uses potential difference and circuit energy ideas, and capacitance connects forward to circuit behaviour.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -765,7 +765,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
       id: "official-papers",
       jump: true,
       slot: "practice",
-      heading: "Use official previous papers without inventing chapter trends",
+      heading: "Practise with official previous papers",
       concepts: [
         {
           id: "official-repositories",
@@ -815,7 +815,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "No approved topic-tagged dataset, sample definition or review method was supplied for this page. Publishing a chapter weightage or frequency from competitor claims would create false precision. To enable those blocks later, the dataset must identify:",
+                  text: "We do not list chapter weightage, because we have not published a checked question-by-question analysis. Before you trust a weightage figure elsewhere, check that it states:",
                 },
               ],
             },
@@ -827,7 +827,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
                 [{ text: "Official paper source for every item" }],
                 [{ text: "Topic-tagging rules" }],
                 [{ text: "Handling of multi-concept questions" }],
-                [{ text: "Reviewer and review date" }],
+                [{ text: "Who checked it and when" }],
                 [{ text: "Counts and denominators" }],
                 [{ text: "A clear label that historical observations do not guarantee future questions" }],
               ],
@@ -1907,7 +1907,7 @@ export const jeePhysicsElectrostatics: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. Formula and concept explanations are checked against NCERT Class 12 Physics Part I and standard SI electrostatics. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. Formula and concept explanations are checked against NCERT Class 12 Physics Part I and standard SI electrostatics. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a physics education writer experienced in converting senior-secondary Physics into student-facing JEE learning structures.",
     "Academic reviewer: postgraduate qualification in Physics or a closely related field, plus recent JEE Main and JEE Advanced teaching or curriculum-review experience.",
@@ -1924,6 +1924,6 @@ export const jeePhysicsElectrostatics: ChapterContent = {
       "Official JEE Main and Advanced 2026 scope for Electrostatics, a concept map, method selector, condition-aware formula cards and an error diagnosis framework. No invented weightage.",
     ogTitle: "Electrostatics for JEE: understand the chapter as one connected system",
     ogDescription:
-      "Official syllabus mapping, prerequisites, concept architecture, formula conditions and error diagnosis for JEE Electrostatics.",
+      "Official syllabus mapping, prerequisites, concept structure, formula conditions and error diagnosis for JEE Electrostatics.",
   },
 };

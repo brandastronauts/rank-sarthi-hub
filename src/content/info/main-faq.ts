@@ -41,7 +41,7 @@ export const mainFaq: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Answers stay short and route you to the owning page for detailed exam facts. Full syllabus, eligibility, refund, pricing and product documentation is not duplicated inside the FAQ."
+                  "text": "These are short answers. Each one links to the page with the full details."
                 }
               ]
             }
@@ -152,7 +152,7 @@ export const mainFaq: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Predictor routes remain blocked until Rank Sarthi has a validated methodology, a current official dataset, tested outputs and stated limitations."
+              "text": "No. We will offer a predictor only after we have tested the method on current official data."
             }
           ]
         }
@@ -165,7 +165,7 @@ export const mainFaq: InfoPageContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. A download appears only when the actual reviewed asset exists and the file destination has passed QA."
+              "text": "No. We list a download only when the file is ready."
             }
           ]
         }
@@ -215,7 +215,7 @@ export const mainFaq: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "Destinations resolve against the frozen Rank Sarthi route registry, so planned and blocked routes never appear as links.",
+  "sourceNote": "Each link opens a page that is live now.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

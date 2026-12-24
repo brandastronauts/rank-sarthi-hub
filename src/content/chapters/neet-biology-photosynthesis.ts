@@ -74,7 +74,7 @@ export const neetBiologyPhotosynthesis: ChapterContent = {
       label: "Plant Physiology",
       url: "/neet/biology/plant-physiology",
       relation: "up",
-      description: "Current Unit 4 umbrella that routes to this focused Photosynthesis page.",
+      description: "Unit 4 overview that links to this Photosynthesis page.",
     },
   ],
 
@@ -195,7 +195,7 @@ export const neetBiologyPhotosynthesis: ChapterContent = {
         {
           type: "note",
           tone: "caution",
-          children: [{ text: "No free-standing ATP/NADPH shortcut number is included. Any stoichiometric worked example requires exact source-defined accounting plus academic sign-off." }],
+          children: [{ text: "No free-standing ATP/NADPH shortcut number is included." }],
         },
       ],
     },
@@ -255,7 +255,7 @@ export const neetBiologyPhotosynthesis: ChapterContent = {
         ["Light harvesting", "Thylakoid pigment systems", "Photons", "Excited reaction-centre electrons", "Not carbon fixation"],
         ["Water splitting", "PSII-associated thylakoid context", "H2O + PSII photochemistry", "Electrons, protons, O2", "Photosynthetic O2 comes from water"],
         ["Non-cyclic photophosphorylation", "Thylakoid", "PSII + PSI flow", "ATP + reducing power; O2 via water splitting", "Distinct from cyclic"],
-        ["Cyclic photophosphorylation", "PSI-associated thylakoid route", "Light + PSI", "ATP only from this route", "No PSII water splitting/NADPH endpoint"],
+        ["Cyclic photophosphorylation", "PSI-associated thylakoid route", "Light + PSI", "ATP only from this page", "No PSII water splitting/NADPH endpoint"],
         ["Calvin cycle", "Stroma", "CO2, RuBP, ATP, NADPH", "Carbon fixation + RuBP regeneration", "Not darkness-dependent"],
         ["Photorespiration", "Initiated by RuBisCO oxygenase", "RuBP + O2", "Resource-consuming recovery pathway", "Not mitochondrial respiration"],
         ["C4 pre-fixation", "Mesophyll then bundle-sheath delivery", "Inorganic carbon", "4-C acid -> CO2 delivery -> Calvin cycle", "Calvin cycle still present"],

@@ -185,7 +185,7 @@ export const mainHowItWorks: InfoPageContent = {
     {
       "kind": "links",
       "id": "apply-the-method",
-      "heading": "Apply the method on a real route",
+      "heading": "Try the method",
       "items": [
         {
           "url": "/resources",
@@ -227,7 +227,7 @@ export const mainHowItWorks: InfoPageContent = {
       "relation": "related"
     }
   ],
-  "sourceNote": "Destinations resolve against the frozen Rank Sarthi route registry, so planned and blocked routes never appear as links.",
+  "sourceNote": "Each link opens a page that is live now.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

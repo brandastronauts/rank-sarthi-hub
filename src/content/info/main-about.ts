@@ -18,7 +18,7 @@ export const mainAbout: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Rank Sarthi is an exam-preparation platform organised around JEE, NEET and NDA learning routes, verified exam resources and a Preparation Intelligence method that turns attempt evidence into a prioritised improvement plan."
+          "text": "Rank Sarthi is an exam-preparation platform organised around JEE, NEET and NDA learning pages, verified exam resources and a Preparation Intelligence method that turns attempt evidence into a prioritised improvement plan."
         }
       ]
     },
@@ -27,7 +27,7 @@ export const mainAbout: InfoPageContent = {
       "tone": "caution",
       "children": [
         {
-          "text": "Academic profiles publish only approved information. Evidence-pending claims remain unpublished, and reviewer-pool membership does not indicate review of a specific page."
+          "text": "Faculty profiles show approved information only. A faculty profile does not mean that person has reviewed a particular page."
         }
       ]
     }
@@ -49,7 +49,7 @@ export const mainAbout: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Preparation becomes noisy when students collect content, tests and advice without a clear way to decide what to fix next. Rank Sarthi is structured to make preparation more navigable: understand the exam, work through the correct syllabus and subject routes, use verified resources, then use evidence from practice to decide the next priority."
+                  "text": "Preparation becomes noisy when students collect content, tests and advice without a clear way to decide what to fix next. Rank Sarthi is structured to make preparation more navigable: understand the exam, work through the correct syllabus and subject pages, use verified resources, then use evidence from practice to decide the next priority."
                 }
               ]
             }
@@ -118,7 +118,7 @@ export const mainAbout: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "For cycle-dependent facts, the owning official body is the authority. Official dates, eligibility, answer keys, results, cutoffs and syllabus scope are not copied from coaching competitors. Where a fact is not officially announced or a dataset is not ready, the site says so rather than filling the gap with estimates."
+                  "text": "For cycle-dependent facts, the owning official body is the authority. Official dates, eligibility, answer keys, results, cutoffs and syllabus scope are not copied from coaching competitors. Where a fact is not officially announced or an analysis is not ready, the site says so rather than filling the gap with estimates."
                 }
               ]
             }

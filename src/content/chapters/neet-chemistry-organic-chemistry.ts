@@ -13,13 +13,13 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
   "chapter": "NEET Organic Chemistry: Purification, Nomenclature, Isomerism and Reaction Logic",
   "slug": "organic-chemistry",
   "url": "/neet/chemistry/organic-chemistry",
-  "canonicalIntent": "Own the broad current Organic Chemistry architecture where no dedicated frozen route fully matches Units 13 and 14, then route into Hydrocarbons and functional-group children without duplicating them.",
+  "canonicalIntent": "Learn the organic chemistry basics in Units 13 and 14 before you start Hydrocarbons and the functional-group chapters.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "For NEET UG 2026, this route should own the current foundational organic scope that sits before the functional-group chapters: purification and characterisation, classification and nomenclature, structural/stereoisomerism, bond fission, reactive intermediates, electrophiles/nucleophiles, electronic effects and the logic of substitution, addition, elimination and rearrangement. It should then route students into Hydrocarbons, Halogen, Oxygen, Nitrogen and Biomolecules pages."
+          "text": "For NEET UG 2026, this page covers the current foundational organic scope that sits before the functional-group chapters: purification and characterisation, classification and nomenclature, structural/stereoisomerism, bond fission, reactive intermediates, electrophiles/nucleophiles, electronic effects and the logic of substitution, addition, elimination and rearrangement. It should then route students into Hydrocarbons, Halogen, Oxygen, Nitrogen and Biomolecules pages."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (umbrella route) (CURRENT_OFFICIAL_SCOPE_UMBRELLA). Official relationship: Units 13-14: Purification and Characterisation of Organic Compounds + Some Basic Principles of Organic Chemistry."
+          "text": "Scope status: Current official NEET UG 2026 scope (overview page). Official relationship: Units 13-14: Purification and Characterisation of Organic Compounds + Some Basic Principles of Organic Chemistry."
         }
       ]
     }
@@ -56,7 +56,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Current official NEET UG 2026 scope (umbrella route)",
+    "unit": "Current official NEET UG 2026 scope (overview page)",
     "topics": [
       "Purification and characterisation",
       "Classification, nomenclature and isomerism",
@@ -75,7 +75,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use the official Unit 13 boundary. Teach purification as a property-based selection problem, not as a list:"
+              "text": "Use the official Unit 13 boundary. Learn purification as a property-based selection problem, not as a list:"
             }
           ]
         },
@@ -136,7 +136,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Isomerism must separate structural isomerism from stereoisomerism. Do not introduce JEE Advanced-only stereochemical machinery. The page should focus on the distinctions necessary to recognise that the same molecular formula can represent different connectivities or spatial arrangements."
+              "text": "Separate structural isomerism from stereoisomerism. The same molecular formula can represent different connectivities or different spatial arrangements. You do not need JEE Advanced-level stereochemistry."
             }
           ]
         }
@@ -205,7 +205,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach the effects as *electron-density explanations*:"
+              "text": "Learn the effects as *electron-density explanations*:"
             }
           ]
         },
@@ -269,7 +269,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The four current reaction classes named in Unit 14 are substitution, addition, elimination and rearrangement. This route owns their *logic*, not the detailed reaction inventory of each child page."
+              "text": "The four current reaction classes named in Unit 14 are substitution, addition, elimination and rearrangement. This page covers their *logic*, not the detailed reaction inventory of each child page."
             }
           ]
         }
@@ -285,7 +285,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "items": [
             [
               {
-                "text": "No large reaction list belongs on this umbrella."
+                "text": "No large reaction list belongs on this overview."
               }
             ],
             [
@@ -436,7 +436,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Hold the claim and route it to Organic Chemistry SME review."
+              "text": "Check the current NCERT chapter and the official syllabus."
             }
           ]
         }
@@ -506,7 +506,7 @@ export const neetChemistryOrganicChemistry: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

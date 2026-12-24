@@ -13,7 +13,7 @@ export const neetPhysicsHub: SubjectHubContent = {
   "exam": "NEET (UG)",
   "eyebrow": "NEET · Physics",
   "title": "NEET Physics: 20 Official Units, Topic Guides and Study Paths",
-  "intent": "Own NEET Physics subject-level navigation, organize all 30 Physics routes into useful learning clusters, distinguish direct official owners from editorial umbrellas and merged routes, and route students to focused content without a weightage table.",
+  "intent": "Find the right NEET Physics topic, see how the 30 topics group together, and check which ones match an official unit.",
   "answer": [
     {
       "type": "paragraph",
@@ -115,7 +115,7 @@ export const neetPhysicsHub: SubjectHubContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The page should teach the student to ask before calculating: What system is being modeled? Which quantities are vectors? What sign convention is in use? What approximation is being made? Is the formula valid for this situation? What unit or dimensional check can catch an error?"
+          "text": "Learn the student to ask before calculating: What system is being modeled? Which quantities are vectors? What sign convention is in use? What approximation is being made? Is the formula valid for this situation? What unit or dimensional check can catch an error?"
         }
       ]
     },
@@ -144,9 +144,9 @@ export const neetPhysicsHub: SubjectHubContent = {
   ],
   "chapterMap": {
     "heading": "Supporting topic guides and study guides",
-    "scopeNote": "Scope labels follow the accepted route-ownership reconciliation. Current official scope means the route owns content explicit in the official NEET UG 2026 syllabus. Partial or merged official scope means the route covers part of a current unit or merges official wording. Contextual umbrella route means the route is a navigation layer, not an official heading. Not currently listed means the topic is not explicit in the current official syllabus. Overview means a study guide spanning several official units.",
-    "contextualHeading": "Contextual / historical routes",
-    "contextualNote": "These routes are not current official NEET UG 2026 headings. They are preserved for context or route control only and must not be treated as current exam scope.",
+    "scopeNote": "Current official scope means the page covers content explicit in the official NEET UG 2026 syllabus. Partial or merged official scope means the page covers part of a current unit or merges official wording. Overview page means the page is a navigation layer, not an official heading. Not currently listed means the topic is not explicit in the current official syllabus. Overview means a study guide spanning several official units.",
+    "contextualHeading": "Background topics",
+    "contextualNote": "These topics are not separate units in the NEET UG 2026 syllabus. Use them for background reading only.",
     "expectedCount": 30,
     "notes": [
       {
@@ -165,7 +165,7 @@ export const neetPhysicsHub: SubjectHubContent = {
         "url": "/neet/physics/optics",
         "scope": "current official scope",
         "order": 3,
-        "note": "Official Unit 16: Optics. Unit-level owner; focused ray/wave routes split depth."
+        "note": "Official Unit 16: Optics. Main page for the unit; see Ray Optics and Wave Optics for detail."
       },
       {
         "url": "/neet/physics/electrostatics",
@@ -207,13 +207,13 @@ export const neetPhysicsHub: SubjectHubContent = {
         "url": "/neet/physics/gravitation",
         "scope": "current official scope",
         "order": 10,
-        "note": "Official Unit 6: Gravitation. Canonical content owner."
+        "note": "Official Unit 6: Gravitation. Main page for this topic."
       },
       {
         "url": "/neet/physics/kinematics",
         "scope": "current official scope",
         "order": 11,
-        "note": "Official Unit 2: Kinematics. Unit-level owner with Motion in Plane carved out as a focused child."
+        "note": "Official Unit 2: Kinematics. Main page for the unit with Motion in Plane carved out as a topic page."
       },
       {
         "url": "/neet/physics/laws-of-motion",
@@ -237,7 +237,7 @@ export const neetPhysicsHub: SubjectHubContent = {
         "url": "/neet/physics/properties-of-matter",
         "scope": "partial or merged official scope",
         "order": 15,
-        "note": "Mechanical solids/fluids owner within official Unit 7: Properties of Solids and Liquids."
+        "note": "Covers mechanical solids and fluids in official Unit 7: Properties of Solids and Liquids."
       },
       {
         "url": "/neet/physics/kinetic-theory",
@@ -297,7 +297,7 @@ export const neetPhysicsHub: SubjectHubContent = {
         "url": "/neet/physics/semiconductor-electronics",
         "scope": "current official scope",
         "order": 25,
-        "note": "Canonical Rank Sarthi owner for official Unit 19: Electronic Devices."
+        "note": "Main page for official Unit 19: Electronic Devices."
       },
       {
         "url": "/neet/physics/units-measurements",
@@ -346,7 +346,7 @@ export const neetPhysicsHub: SubjectHubContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. It routes by official scope, concept dependency and learning intent."
+              "text": "No. It is organised by the official syllabus and by which concepts you need first."
             }
           ]
         }

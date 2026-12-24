@@ -21,7 +21,7 @@ export const neetExam: InfoPageContent = {
       type: "paragraph",
       children: [
         {
-          text: "NEET (UG) is the national entrance examination administered by the National Testing Agency for undergraduate medical admissions covered by the official framework. For the verified 2026 pattern, candidates answered 180 compulsory questions in 180 minutes for 720 marks: 45 Physics, 45 Chemistry and 90 Biology. Correct answers carried +4, incorrect answers -1 and unanswered questions 0. The 2026 result was declared on 16 July 2026. NEET UG 2027 details are not yet treated as official in this package.",
+          text: "NEET (UG) is the national entrance examination administered by the National Testing Agency for undergraduate medical admissions covered by the official framework. For the verified 2026 pattern, candidates answered 180 compulsory questions in 180 minutes for 720 marks: 45 Physics, 45 Chemistry and 90 Biology. Correct answers carried +4, incorrect answers -1 and unanswered questions 0. The 2026 result was declared on 16 July 2026.",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const neetExam: InfoPageContent = {
               tone: "caution",
               children: [
                 {
-                  text: "These 2026 eligibility rules must not be treated as a 2027 guarantee. When the next bulletin appears, this eligibility module must be re-verified before indexation.",
+                  text: "These are the 2026 eligibility rules. The rules for 2027 may change, so check the NEET UG 2027 information bulletin when NTA publishes it.",
                 },
               ],
             },

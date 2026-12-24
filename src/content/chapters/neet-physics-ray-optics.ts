@@ -13,7 +13,7 @@ export const neetPhysicsRayOptics: ChapterContent = {
   "chapter": "NEET Ray Optics: Mirrors, Lenses, TIR, Prism and Instruments",
   "slug": "ray-optics",
   "url": "/neet/physics/ray-optics",
-  "canonicalIntent": "Own the geometrical-optics half of Unit 16 with strict New Cartesian sign conventions and model conditions. It covers reflection, spherical mirrors, refraction at plane/spherical surfaces, lenses/lens maker, TIR, magnification/power, lens combinations, prism and microscope/telescope.",
+  "canonicalIntent": "Learn the ray optics part of Unit 16 with the New Cartesian sign convention: reflection, spherical mirrors, refraction, lenses, total internal reflection, magnification, power, prism, microscope and telescope.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsRayOptics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsRayOptics: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Focused owner of the geometrical-optics portion of NEET UG 2026 Physics Unit 16",
+    "unit": "Covers the geometrical-optics portion of NEET UG 2026 Physics Unit 16",
     "topics": [
       "Sign convention is mandatory",
       "Reflection and spherical mirrors",
@@ -96,7 +96,7 @@ export const neetPhysicsRayOptics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Teach image construction and the mirror formula together. Magnification sign should connect to image orientation. Avoid memorizing \"concave means negative\" without tying it to the chosen axis and incident-light direction."
+              "text": "Learn image construction and the mirror formula together. Magnification sign should connect to image orientation. Avoid memorizing \"concave means negative\" without tying it to the chosen axis and incident-light direction."
             }
           ]
         }

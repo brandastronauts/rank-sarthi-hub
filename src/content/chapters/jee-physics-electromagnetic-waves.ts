@@ -30,7 +30,7 @@ export const jeePhysicsElectromagneticWaves: ChapterContent = {
   slug: "electromagnetic-waves",
   url: "/jee/physics/electromagnetic-waves",
   canonicalIntent:
-    "Describe how a changing electric field predicts a magnetic field, how self-sustaining electric and magnetic fields propagate as transverse waves in vacuum and in media, and how the electromagnetic spectrum is organised, without duplicating AC circuit behaviour or mechanical wave motion.",
+    "Describe how a changing electric field produces a magnetic field, how electromagnetic waves travel in vacuum and in media, and how the electromagnetic spectrum is organised.",
 
   heroChips: [
     "Mapped to JEE Main 2026 and JEE Advanced 2026",
@@ -258,7 +258,7 @@ export const jeePhysicsElectromagneticWaves: ChapterContent = {
           "Ray Optics and Wave Optics treat visible light as a specific electromagnetic wave band with its own geometric and interference behaviour.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -362,7 +362,7 @@ export const jeePhysicsElectromagneticWaves: ChapterContent = {
         [
           "Radiation pressure or momentum",
           "Apply only the elementary, qualitative relation the syllabus specifies",
-          "Do not introduce a derivation beyond syllabus scope",
+          "You do not need a derivation beyond syllabus scope",
         ],
         [
           "Naming or ordering a spectrum band",
@@ -832,7 +832,7 @@ export const jeePhysicsElectromagneticWaves: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in electromagnetism and field-propagation teaching.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Electromagnetic Waves teaching and solution-review experience, covering displacement current, Maxwell's equations at syllabus level, transverse propagation, energy, intensity, momentum and the spectrum.",

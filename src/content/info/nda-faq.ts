@@ -11,15 +11,15 @@ export const ndaFaq: InfoPageContent = {
   "slug": "faq",
   "exam": "NDA & NA (II) 2026",
   "contentStatus": "draft",
-  "title": "NDA FAQ: brief answers with links to the canonical owner pages",
+  "title": "NDA FAQ: short answers with links to the full guides",
   "eyebrow": "NDA FAQ",
-  "intent": "Brief, source-backed answers to common NDA questions with links to the canonical eligibility, SSB, standards and preparation pages.",
+  "intent": "Short answers to common NDA questions on eligibility, SSB, physical standards and preparation, with links to the full guides.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "This FAQ is a routing layer. It should answer quickly and send the reader to the page that owns the full rule or process."
+          "text": "Get a quick answer here, then open the linked guide for the full rule or process."
         }
       ]
     }
@@ -189,7 +189,7 @@ export const ndaFaq: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The current Air Force terminology is CPSS. PABT is a legacy term that still appears in historical/transition context. See "
+                  "text": "The current Air Force test is called CPSS. PABT is the older name, and forms still write CPSS/PABT together. See "
                 },
                 {
                   "text": "/nda/pabt-test",
@@ -357,7 +357,7 @@ export const ndaFaq: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The archive route exists, but it must not be backfilled with fabricated entries. It should go live only when a reviewed source-backed dataset exists. See "
+                  "text": "The archive is not available yet. Until it is, use the current affairs guide: "
                 },
                 {
                   "text": "/nda/gat/current-affairs/archive",
@@ -370,208 +370,6 @@ export const ndaFaq: InfoPageContent = {
             }
           ]
         }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "schema-note",
-      "heading": "Schema note",
-      "concepts": [
-        {
-          "id": "schema-note-intro",
-          "title": "Schema note",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Do not add FAQPage markup merely to chase rich results. Keep visible Q&A useful and use the frozen site schema implementation appropriate to the template."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Reviewer gate:",
-                  "bold": true
-                },
-                {
-                  "text": " NDA official-source editor, with high-risk answers inheriting the reviewer gates of their canonical owner pages."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "final-qa",
-      "heading": "FINAL QA",
-      "concepts": [
-        {
-          "id": "readiness-totals",
-          "title": "Readiness totals",
-          "body": [
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "CONTENT_COMPLETE_REVIEW_REQUIRED",
-                    "code": true
-                  },
-                  {
-                    "text": ": "
-                  },
-                  {
-                    "text": "13",
-                    "bold": true
-                  }
-                ],
-                [
-                  {
-                    "text": "EVIDENCE_DATA_BLOCKED",
-                    "code": true
-                  },
-                  {
-                    "text": ": "
-                  },
-                  {
-                    "text": "1",
-                    "bold": true
-                  },
-                  {
-                    "text": " ("
-                  },
-                  {
-                    "text": "/nda/coaching-centres",
-                    "code": true
-                  },
-                  {
-                    "text": ")"
-                  }
-                ],
-                [
-                  {
-                    "text": "PRODUCT_DATA_BLOCKED",
-                    "code": true
-                  },
-                  {
-                    "text": ": "
-                  },
-                  {
-                    "text": "1",
-                    "bold": true
-                  },
-                  {
-                    "text": " ("
-                  },
-                  {
-                    "text": "/nda/gat/current-affairs/archive",
-                    "code": true
-                  },
-                  {
-                    "text": ")"
-                  }
-                ],
-                [
-                  {
-                    "text": "EVIDENCE_BLOCKED",
-                    "code": true
-                  },
-                  {
-                    "text": ": "
-                  },
-                  {
-                    "text": "1",
-                    "bold": true
-                  },
-                  {
-                    "text": " ("
-                  },
-                  {
-                    "text": "/nda/success-stories",
-                    "code": true
-                  },
-                  {
-                    "text": ")"
-                  }
-                ],
-                [
-                  {
-                    "text": "INDEX_READY",
-                    "code": true
-                  },
-                  {
-                    "text": ": "
-                  },
-                  {
-                    "text": "0",
-                    "bold": true
-                  }
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "STOP.",
-                  "bold": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "table",
-      "id": "final-qa-table",
-      "heading": "FINAL QA",
-      "columns": [
-        "Control",
-        "Result"
-      ],
-      "rows": [
-        [
-          "Routes expected",
-          "16"
-        ],
-        [
-          "Routes accounted",
-          "16"
-        ],
-        [
-          "Fake SSB logic",
-          "0"
-        ],
-        [
-          "Medical diagnosis",
-          "0"
-        ],
-        [
-          "Fake proof",
-          "0"
-        ],
-        [
-          "Fake coaching rankings",
-          "0"
-        ],
-        [
-          "Invented CPSS/PABT rules",
-          "0"
-        ],
-        [
-          "Fake current-affairs archive entries",
-          "0"
-        ],
-        [
-          "2027 assumptions",
-          "0"
-        ]
       ]
     }
   ],
@@ -641,7 +439,7 @@ export const ndaFaq: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA FAQ 2026: SSB, Standards, Girls, CPSS & More | Rank Sarthi",
-    "description": "Brief, source-backed answers to common NDA questions with links to the canonical eligibility, SSB, standards and preparation pages.",
+    "description": "Short answers to common NDA questions on eligibility, SSB, physical standards and preparation, with links to the full guides.",
     "ogType": "article"
   }
 };

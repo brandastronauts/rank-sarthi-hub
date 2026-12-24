@@ -13,13 +13,13 @@ export const neetPhysicsElectromagneticWaves: ChapterContent = {
   "chapter": "NEET Electromagnetic Waves: Displacement Current, Properties and Spectrum",
   "slug": "electromagnetic-waves",
   "url": "/neet/physics/electromagnetic-waves",
-  "canonicalIntent": "Teach the complete current Unit 15 at qualitative NEET depth: displacement current, transverse electromagnetic waves, field relationships, spectrum order and applications, while avoiding university-level Maxwell-equation derivations.",
+  "canonicalIntent": "Learn Unit 15 at NEET depth: displacement current, transverse electromagnetic waves, field relationships, the order of the spectrum and applications.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "NEET UG 2026 Unit 15 explicitly includes displacement current, electromagnetic-wave characteristics, transverse nature, the electromagnetic spectrum from radio waves through gamma rays, and applications. The page should explain the field relationships qualitatively and use only the compact vacuum relations needed at NEET depth."
+          "text": "NEET UG 2026 Unit 15 explicitly includes displacement current, electromagnetic-wave characteristics, transverse nature, the electromagnetic spectrum from radio waves through gamma rays, and applications. This page explains the field relationships qualitatively and use only the compact vacuum relations needed at NEET depth."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsElectromagneticWaves: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsElectromagneticWaves: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Exact owner of NEET UG 2026 Physics Unit 15: Electromagnetic Waves",
+    "unit": "Covers NEET UG 2026 Physics Unit 15: Electromagnetic Waves",
     "topics": [
       "Displacement-current concept",
       "Transverse electromagnetic wave",

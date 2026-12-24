@@ -110,7 +110,7 @@ export const ndaPhysicalFitness: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "A qualified reviewer should check any detailed plan before publication."
+                  "text": "Ask a doctor or a qualified trainer before you start a demanding plan, especially after an injury or illness."
                 }
               ]
             }
@@ -316,7 +316,7 @@ export const ndaPhysicalFitness: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page must never answer:"
+                  "text": "Only the official medical board can answer these questions:"
                 }
               ]
             },

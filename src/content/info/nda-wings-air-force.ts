@@ -50,7 +50,7 @@ export const ndaWingsAirForce: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not freeze old branch names or vacancy numbers into evergreen copy. Display the current UPSC notification's categories at publication time."
+                  "text": "Branch names and vacancy numbers can change, so check the current UPSC notification."
                 }
               ]
             }
@@ -99,7 +99,7 @@ export const ndaWingsAirForce: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page should link to the full SSB guide rather than reproduce every task."
+                  "text": "The SSB interview guide explains each task in detail."
                 }
               ]
             }
@@ -128,14 +128,14 @@ export const ndaWingsAirForce: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The frozen Rank Sarthi URL "
+                  "text": "See "
                 },
                 {
                   "text": "/nda/pabt-test",
                   "code": true
                 },
                 {
-                  "text": " exists for architecture/search continuity, but visible content there must lead with CPSS."
+                  "text": " for what CPSS/PABT status means, which option to select and the one-attempt rule."
                 }
               ]
             }
@@ -164,7 +164,7 @@ export const ndaWingsAirForce: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not promise Fighter, Transport or Helicopter allocation to a candidate based only on preference."
+                  "text": "A preference alone does not decide whether you fly fighters, transport aircraft or helicopters."
                 }
               ]
             }

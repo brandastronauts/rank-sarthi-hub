@@ -13,7 +13,7 @@ export const neetChemistryThermodynamics: ChapterContent = {
   "chapter": "Chemical Thermodynamics for NEET: Delta U, Enthalpy, Entropy and Gibbs Energy",
   "slug": "thermodynamics",
   "url": "/neet/chemistry/thermodynamics",
-  "canonicalIntent": "Own official Unit 4 with explicit chemistry sign conventions: system/surroundings, state functions, internal energy, heat/work, enthalpy, heat capacity, Hess law and enthalpy changes, entropy, Gibbs energy, spontaneity and the standard Gibbs/equilibrium relation.",
+  "canonicalIntent": "Learn Unit 4 with explicit chemistry sign conventions: system/surroundings, state functions, internal energy, heat/work, enthalpy, heat capacity, Hess law and enthalpy changes, entropy, Gibbs energy, spontaneity and the standard Gibbs/equilibrium relation.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryThermodynamics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }

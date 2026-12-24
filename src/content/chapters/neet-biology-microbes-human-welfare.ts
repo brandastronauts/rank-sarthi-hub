@@ -225,7 +225,7 @@ export const neetBiologyMicrobesHumanWelfare: ChapterContent = {
       id: "microbe-process-product",
       jump: true,
       slot: "concepts",
-      heading: "Microbe-process-product dataset",
+      heading: "Microbe-process-product table",
       intro: "Verified against current NCERT Microbes in Human Welfare relationships.",
       columns: ["Microbe", "Process", "Product/application"],
       rows: [

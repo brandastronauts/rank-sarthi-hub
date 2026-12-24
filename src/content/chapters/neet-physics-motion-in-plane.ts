@@ -13,7 +13,7 @@ export const neetPhysicsMotionInPlane: ChapterContent = {
   "chapter": "NEET Motion in Plane: Vectors, Projectiles and Circular Motion",
   "slug": "motion-in-plane",
   "url": "/neet/physics/motion-in-plane",
-  "canonicalIntent": "Own the two-dimensional/vector-focused subset of official Unit 2: vector operations, resolution, relative velocity, projectile motion and uniform circular motion.",
+  "canonicalIntent": "Learn the two-dimensional part of Unit 2: vector operations, resolution, relative velocity, projectile motion and uniform circular motion.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsMotionInPlane: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }

@@ -13,7 +13,7 @@ export const neetPhysicsDualNatureRadiation: ChapterContent = {
   "chapter": "NEET Dual Nature of Matter and Radiation: Photoelectric Effect and Matter Waves",
   "slug": "dual-nature-radiation",
   "url": "/neet/physics/dual-nature-radiation",
-  "canonicalIntent": "Teach the verified NEET UG 2026 Unit 17 scope through photoelectric observations, Einstein's photoelectric equation and de Broglie matter waves, with explicit separation of frequency, intensity, threshold and stopping-potential effects.",
+  "canonicalIntent": "Learn the NEET UG 2026 Unit 17 scope through photoelectric observations, Einstein's photoelectric equation and de Broglie matter waves, with explicit separation of frequency, intensity, threshold and stopping-potential effects.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsDualNatureRadiation: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -128,7 +128,7 @@ export const neetPhysicsDualNatureRadiation: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The exact graph and apparatus labels must be reviewer-checked and rendered clearly."
+              "text": "Learn to label the graph and the apparatus correctly."
             }
           ]
         }

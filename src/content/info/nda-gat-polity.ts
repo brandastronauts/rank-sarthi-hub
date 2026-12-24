@@ -32,7 +32,7 @@ export const ndaGatPolity: InfoPageContent = {
     {
       "kind": "prose",
       "id": "scope-control",
-      "heading": "Scope control",
+      "heading": "What the syllabus covers",
       "concepts": [
         {
           "id": "s",
@@ -81,7 +81,7 @@ export const ndaGatPolity: InfoPageContent = {
     {
       "kind": "prose",
       "id": "blocks",
-      "heading": "Recommended content blocks",
+      "heading": "What to study",
       "concepts": [
         {
           "id": "constitution",
@@ -145,7 +145,7 @@ export const ndaGatPolity: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -155,7 +155,7 @@ export const ndaGatPolity: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not expand into a UPSC Civil Services polity course. Detailed case law, obscure constitutional articles and current political opinion are avoided unless directly necessary to explain a verified current event."
+                  "text": "You do not need a civil services polity course. Detailed case law and rarely used constitutional articles are beyond this level."
                 }
               ]
             }

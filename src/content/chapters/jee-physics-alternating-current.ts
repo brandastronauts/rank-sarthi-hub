@@ -45,7 +45,7 @@ export const jeePhysicsAlternatingCurrent: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This page owns sinusoidal response, phasors, impedance, resonance, average power and transformer behaviour. Electromagnetic Induction owns the flux-change laws and inductance origins that feed into this circuit response.",
+          text: "This page covers sinusoidal response, phasors, impedance, resonance, average power and transformer behaviour. Electromagnetic Induction covers the flux-change laws and inductance origins that feed into this circuit response.",
         },
       ],
     },
@@ -238,7 +238,7 @@ export const jeePhysicsAlternatingCurrent: ChapterContent = {
           "Electromagnetic Waves and Communication Systems extend the same frequency-dependent reasoning to signal transmission.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -646,7 +646,7 @@ export const jeePhysicsAlternatingCurrent: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first. Flux-change and Lenz-law depth is deliberately routed to Electromagnetic Induction rather than duplicated here.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Flux-change and Lenz-law depth is covered in Electromagnetic Induction.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in AC circuit analysis, phasors and electrical machines.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Alternating Current teaching and solution-review experience, covering RMS values, reactance, series LCR resonance, power factor, and transformer behaviour.",

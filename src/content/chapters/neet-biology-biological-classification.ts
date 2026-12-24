@@ -22,7 +22,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
   slug: "biological-classification",
   url: "/neet/biology/biological-classification",
   canonicalIntent:
-    "Teach the current NEET/NCERT classification framework and group distinctions, while clearly separating the exam-textbook five-kingdom model from modern phylogenetic frameworks that may use different classifications.",
+    "Learn the current NEET/NCERT classification framework and group distinctions, while clearly separating the exam-textbook five-kingdom model from modern phylogenetic frameworks that may use different classifications.",
 
   heroChips: [
     "Mapped to NEET UG 2026, Unit 1",
@@ -124,7 +124,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
           type: "note",
           tone: "caution",
           children: [
-            { text: "Exact group subdivisions and examples must be checked against current NCERT before publication rather than generated from memory." },
+            { text: "Learn the group subdivisions and examples from the current NCERT chapter." },
           ],
         },
       ],
@@ -138,7 +138,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Teach prokaryotic organisation as the anchor, then layer NCERT group distinctions and examples. Do not import modern bacterial taxonomy or genomic clades as if they were part of the NEET 2026 five-kingdom syllabus.",
+              text: "Learn prokaryotic organisation as the anchor, then layer NCERT group distinctions and examples. You do not need modern bacterial taxonomy or genomic clades because the NEET 2026 syllabus uses the five-kingdom system.",
             },
           ],
         },
@@ -270,7 +270,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
           "Plant Kingdom and Animal Kingdom, which carry the detailed group-level classification for plants and animals.",
         ],
       ],
-      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so none is asserted here.",
+      note: "The official NEET syllabus defines content scope. It does not publish chapter weightage, so we do not list any here.",
     },
     {
       id: "five-kingdom-overview",
@@ -278,13 +278,13 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
       slot: "concepts",
       heading: "Five-kingdom overview",
       intro: "High-level matrix for orientation; detailed Plant Kingdom and Animal Kingdom teaching lives in their own chapters.",
-      columns: ["Kingdom/group", "Cell organisation focus", "Nutrition/organisation cue", "Route depth"],
+      columns: ["Kingdom/group", "Cell organisation focus", "Nutrition/organisation cue", "Depth needed"],
       rows: [
         ["Monera", "Prokaryotic", "Group-specific modes vary", "Current detail here"],
         ["Protista", "Eukaryotic, primarily unicellular textbook grouping", "Diverse modes", "Current detail here"],
         ["Fungi", "Eukaryotic", "Heterotrophic absorptive relationship at NCERT depth", "Current detail here"],
-        ["Plantae", "Eukaryotic multicellular plant framework", "Plant-group depth elsewhere", "Route to Plant Kingdom"],
-        ["Animalia", "Eukaryotic multicellular animal framework", "Animal-group depth elsewhere", "Route to Animal Kingdom"],
+        ["Plantae", "Eukaryotic multicellular plant framework", "Plant-group depth elsewhere", "Go to Plant Kingdom"],
+        ["Animalia", "Eukaryotic multicellular animal framework", "Animal-group depth elsewhere", "Go to Animal Kingdom"],
       ],
     },
     {
@@ -337,8 +337,8 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
     {
       id: "unverified-modern-detail",
       mistake: "Adds unverified modern classification detail.",
-      why: [{ type: "paragraph", children: [{ text: "Modern phylogenetic revisions are not part of the verified current official scope for this chapter." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Hold any such detail until source and SME review confirms it belongs in current scope." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Modern phylogenetic revisions are not part of the current official scope for this chapter." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the current NCERT chapter and the official syllabus." }] }],
       errorType: "needs-review",
     },
   ],
@@ -352,7 +352,7 @@ export const neetBiologyBiologicalClassification: ChapterContent = {
 
   sources: ["ncert-biology-11-contents", "nmc-neet-ug-2026-syllabus", "ncert-exemplar-index"],
   sourceNote:
-    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) published through the NTA NEET source stack, and the official NCERT Biology Class XI chapter Biological Classification. Group subgroup details and examples require current NCERT verification before publication.",
+    "Verified against the NEET UG 2026 syllabus (Unit 1: Diversity in Living World) published through the NTA NEET source stack, and the official NCERT Biology Class XI chapter Biological Classification.",
 
   contributorPolicy: [
     "Written by: UNASSIGNED",

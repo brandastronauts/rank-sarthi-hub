@@ -13,7 +13,7 @@ export const neetPhysicsOscillations: ChapterContent = {
   "chapter": "NEET Oscillations and Waves: SHM, Spring Energy and Simple Pendulum Conditions",
   "slug": "oscillations",
   "url": "/neet/physics/oscillations",
-  "canonicalIntent": "Own the oscillation/SHM portion of official Unit 10: periodic motion, period/frequency/phase, ideal SHM equation, spring oscillator, SHM energy and simple pendulum with small-angle conditions.",
+  "canonicalIntent": "Learn the oscillations part of Unit 10: periodic motion, period, frequency and phase, SHM equation, spring oscillator, SHM energy and the simple pendulum at small angles.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsOscillations: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }
@@ -79,7 +79,7 @@ export const neetPhysicsOscillations: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Periodic motion repeats after a time interval. SHM is a special oscillatory motion in which the restoring acceleration is proportional to displacement and opposite in direction. The page must prevent students from labeling every periodic motion as SHM."
+              "text": "Periodic motion repeats after a time interval. SHM is a special oscillatory motion in which the restoring acceleration is proportional to displacement and opposite in direction. Not every periodic motion is SHM."
             }
           ]
         }

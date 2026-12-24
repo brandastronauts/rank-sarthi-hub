@@ -13,13 +13,13 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
   "chapter": "NEET Haloalkanes and Haloarenes: C-X Bond, Substitution and Elimination Logic",
   "slug": "haloalkanes-haloarenes",
   "url": "/neet/chemistry/haloalkanes-haloarenes",
-  "canonicalIntent": "Own Unit 16 halogen-compound scope, clearly separating haloalkanes from haloarenes and connecting C-X bond behaviour to substitution/elimination decisions.",
+  "canonicalIntent": "Learn the halogen compounds in Unit 16, how haloalkanes differ from haloarenes, and how the C-X bond affects substitution and elimination.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The 2026 syllabus explicitly includes preparation, properties and reactions of organic halogen compounds, nature of the C-X bond, mechanisms of substitution reactions, uses and environmental effects of chloroform, iodoform, freons and DDT. This page should distinguish haloalkane and haloarene reactivity rather than treating all C-X bonds as equivalent."
+          "text": "The 2026 syllabus explicitly includes preparation, properties and reactions of organic halogen compounds, nature of the C-X bond, mechanisms of substitution reactions, uses and environmental effects of chloroform, iodoform, freons and DDT. Distinguish haloalkane and haloarene reactivity rather than treating all C-X bonds as equivalent."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE). Official relationship: Unit 16: Organic Compounds Containing Halogens."
+          "text": "Scope status: Current official NEET UG 2026 scope. Official relationship: Unit 16: Organic Compounds Containing Halogens."
         }
       ]
     }
@@ -114,7 +114,7 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "In a haloalkane, halogen is bonded to an sp3 carbon; in a haloarene, halogen is directly bonded to an aromatic sp2 carbon. This structural difference changes bond character and reaction behaviour. The page should make the structure distinction before teaching any mechanism."
+              "text": "In a haloalkane, halogen is bonded to an sp3 carbon; in a haloarene, halogen is directly bonded to an aromatic sp2 carbon. This structural difference changes bond character and reaction behaviour. Make the structure distinction before teaching any mechanism."
             }
           ]
         }
@@ -206,7 +206,7 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Aryl C-X bonds behave differently from ordinary alkyl C-X bonds because the carbon is sp2 and resonance gives the bond partial double-bond character. Therefore direct nucleophilic substitution under ordinary haloalkane conditions is less facile. Keep explanation at NCERT/NEET depth; do not import advanced benzyne chemistry unless explicitly needed."
+              "text": "Aryl C-X bonds behave differently from ordinary alkyl C-X bonds because the carbon is sp2 and resonance gives the bond partial double-bond character. Therefore direct nucleophilic substitution under ordinary haloalkane conditions is less facile. Keep explanation at NCERT/NEET depth; you do not need advanced benzyne chemistry unless explicitly needed."
             }
           ]
         }
@@ -220,7 +220,7 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The official syllabus specifically names chloroform, iodoform, freons and DDT. Teach only accurate, source-safe context: historical/industrial or laboratory use where appropriate and environmental/health concerns at the textbook level. Do not present obsolete uses as present-day recommendations."
+              "text": "The official syllabus specifically names chloroform, iodoform, freons and DDT. Do not present obsolete uses as present-day recommendations."
             }
           ]
         }
@@ -430,7 +430,7 @@ export const neetChemistryHaloalkanesHaloarenes: ChapterContent = {
   ],
   "faqs": [
     {
-      "question": "Is this route current for NEET UG 2026?",
+      "question": "Is this topic in the NEET UG 2026 syllabus?",
       "answer": [
         {
           "type": "paragraph",

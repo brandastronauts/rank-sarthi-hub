@@ -3,6 +3,7 @@ import type { PageRecipe } from "@/lib/recipe";
 import type { ChapterContent, ChapterSlot } from "@/content/types";
 import { subjectFacultyFor } from "@/content/subject-faculty";
 import { officialUnitLabel } from "@/content/physics-units";
+import { sectionLinks, sectionLinksHeading } from "@/content/section-links";
 
 /**
  * T06 — Chapter recipe.
@@ -44,6 +45,11 @@ export function chapterRecipe(
     });
   }
   const at = (slot: ChapterSlot): PageRecipe["slots"] => bySlot.get(slot) ?? [];
+
+  const moreLinks = sectionLinks(
+    content.url,
+    [...content.prerequisites, ...content.relatedChapters, ...(content.links ?? [])].map((l) => l.url),
+  );
 
   return {
     template: "T06",
@@ -179,6 +185,12 @@ export function chapterRecipe(
         when: content.relatedChapters.length + (content.links?.length ?? 0) > 0,
       },
       ...at("related"),
+      {
+        block: "B36",
+        id: "more-in-section",
+        props: { links: moreLinks, heading: sectionLinksHeading(content.url), jumpHidden: true },
+        when: moreLinks.length > 0,
+      },
       {
         block: "B37",
         id: "sources",

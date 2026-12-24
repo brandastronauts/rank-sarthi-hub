@@ -35,7 +35,7 @@ export const jeeAdvanced: InfoPageContent = {
         ["2026 organising institute", "Indian Institute of Technology Roorkee"],
         ["2026 examination", "Held on 17 May 2026"],
         ["2026 result and final keys", "Published on 1 June 2026"],
-        ["Official owner", "JEE Advanced 2027 organising institute, IIT Delhi"],
+        ["Conducted by", "JEE Advanced 2027 organising institute, IIT Delhi"],
         ["Last verified", "24 December 2026, IST"],
       ],
       note: "The 2026 organising institute and dates are historical facts. Only the 2027 details listed above are confirmed. Do not carry other 2026 dates or rules into 2027.",
@@ -129,11 +129,11 @@ export const jeeAdvanced: InfoPageContent = {
     {
       kind: "prose",
       id: "advanced-learning-route",
-      heading: "Your Advanced learning route",
+      heading: "Your Advanced learning path",
       concepts: [
         {
           id: "advanced-learning-route-body",
-          title: "Your Advanced learning route",
+          title: "Your Advanced learning path",
           body: [
             {
               type: "list",
@@ -181,17 +181,17 @@ export const jeeAdvanced: InfoPageContent = {
     {
       kind: "prose",
       id: "information-gain-utility",
-      heading: "Information-gain utility",
+      heading: "Choose your starting point",
       concepts: [
         {
           id: "information-gain-utility-body",
-          title: "Information-gain utility",
+          title: "Choose your starting point",
           body: [
             {
               type: "paragraph",
               children: [
                 {
-                  text: "The page replaces a vague \u201cMain is easier, Advanced is harder\u201d comparison with a preparation-decision model: scope control, relationship depth, method selection, exact paper instructions and cycle-specific eligibility.",
+                  text: "JEE Advanced is not only a harder JEE Main. Start with the syllabus if you are unsure what is covered, the eligibility page if you are checking whether you can apply, or the topic pages below if you want practice in choosing a method.",
                 },
               ],
             },
@@ -210,21 +210,21 @@ export const jeeAdvanced: InfoPageContent = {
     { label: "JEE Advanced answer key", url: "/jee/jee-advanced/answer-key", relation: "forward", description: "Official answer key status and notices." },
     { label: "JEE Advanced cutoff", url: "/jee/jee-advanced/cutoff", relation: "forward", description: "Official qualifying marks by category." },
     { label: "JEE Advanced exam dates", url: "/jee/jee-advanced/exam-dates", relation: "forward", description: "Official schedule milestones." },
-    { label: "Thermodynamics (Advanced)", url: "/jee/jee-advanced/thermodynamics-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Electrostatics (Advanced)", url: "/jee/jee-advanced/electrostatics-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Rotational Dynamics (Advanced)", url: "/jee/jee-advanced/rotational-dynamics", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Organic Chemistry (Advanced)", url: "/jee/jee-advanced/organic-chemistry-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Coordination Chemistry (Advanced)", url: "/jee/jee-advanced/coordination-chemistry-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Calculus (Advanced)", url: "/jee/jee-advanced/calculus-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Vectors 3D (Advanced)", url: "/jee/jee-advanced/vectors-3d-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Probability (Advanced)", url: "/jee/jee-advanced/probability-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Complex Numbers (Advanced)", url: "/jee/jee-advanced/complex-numbers-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Mechanics (Advanced)", url: "/jee/jee-advanced/mechanics-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Modern Physics (Advanced)", url: "/jee/jee-advanced/modern-physics-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Chemical Equilibrium (Advanced)", url: "/jee/jee-advanced/chemical-equilibrium-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Electrochemistry (Advanced)", url: "/jee/jee-advanced/electrochemistry-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Coordinate Geometry (Advanced)", url: "/jee/jee-advanced/coordinate-geometry-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
-    { label: "Integral Calculus (Advanced)", url: "/jee/jee-advanced/integral-calculus-advanced", relation: "forward", description: "Advanced-level reasoning and method selection." },
+    { label: "Thermodynamics (Advanced)", url: "/jee/jee-advanced/thermodynamics-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Electrostatics (Advanced)", url: "/jee/jee-advanced/electrostatics-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Rotational Dynamics (Advanced)", url: "/jee/jee-advanced/rotational-dynamics", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Organic Chemistry (Advanced)", url: "/jee/jee-advanced/organic-chemistry-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Coordination Chemistry (Advanced)", url: "/jee/jee-advanced/coordination-chemistry-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Calculus (Advanced)", url: "/jee/jee-advanced/calculus-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Vectors 3D (Advanced)", url: "/jee/jee-advanced/vectors-3d-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Probability (Advanced)", url: "/jee/jee-advanced/probability-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Complex Numbers (Advanced)", url: "/jee/jee-advanced/complex-numbers-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Mechanics (Advanced)", url: "/jee/jee-advanced/mechanics-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Modern Physics (Advanced)", url: "/jee/jee-advanced/modern-physics-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Chemical Equilibrium (Advanced)", url: "/jee/jee-advanced/chemical-equilibrium-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Electrochemistry (Advanced)", url: "/jee/jee-advanced/electrochemistry-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Coordinate Geometry (Advanced)", url: "/jee/jee-advanced/coordinate-geometry-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
+    { label: "Integral Calculus (Advanced)", url: "/jee/jee-advanced/integral-calculus-advanced", relation: "forward", description: "Method table, three solved problems and practice answers." },
     { label: "JEE Syllabus", url: "/jee/syllabus", relation: "related", description: "Compare verified syllabus coverage" },
     { label: "Physics", url: "/jee/physics", relation: "related", description: "Enter chapter learning paths" },
     { label: "Chemistry", url: "/jee/chemistry", relation: "related", description: "Enter chapter learning paths" },

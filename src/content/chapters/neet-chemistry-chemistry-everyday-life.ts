@@ -13,7 +13,7 @@ export const neetChemistryChemistryEverydayLife: ChapterContent = {
   "chapter": "Chemistry in Everyday Life: Foundation Concepts and Current NEET UG 2026 Status",
   "slug": "chemistry-everyday-life",
   "url": "/neet/chemistry/chemistry-everyday-life",
-  "canonicalIntent": "Retain the old everyday-life chemistry route as contextual foundation with strong safety controls and no fake current exam relevance.",
+  "canonicalIntent": "Learn the chemistry of everyday life as background reading. It is not a separate unit in the NEET UG 2026 syllabus, and this page is not health advice.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistryChemistryEverydayLife: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED). Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
         }
       ]
     }
@@ -140,7 +140,7 @@ export const neetChemistryChemistryEverydayLife: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No content on this page may be phrased as personal health advice. Statements about pharmaceuticals are limited to chemistry classification/mechanism concepts already supported by the source and human review."
+              "text": "This page covers the chemistry of medicines only. It is not health advice."
             }
           ]
         }
@@ -348,7 +348,7 @@ export const neetChemistryChemistryEverydayLife: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

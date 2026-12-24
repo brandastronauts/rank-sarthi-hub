@@ -32,6 +32,34 @@ export const ndaExamDates: InfoPageContent = {
   "blocks": [
     {
       "kind": "table",
+      "id": "nda-i-2027-dates",
+      "heading": "NDA (I) 2027 dates",
+      "columns": [
+        "Event",
+        "Official date"
+      ],
+      "rows": [
+        [
+          "Notification published",
+          "2 December 2026"
+        ],
+        [
+          "Last date to apply, as printed in the notification",
+          "22 December 2026, 6:00 PM"
+        ],
+        [
+          "Written exam",
+          "11 April 2027"
+        ],
+        [
+          "Course start",
+          "1 January 2028 (159th NDA Course and 121st INAC Course)"
+        ]
+      ],
+      "note": "From the UPSC NDA & NA (I) 2027 notification. Check the UPSC website for any change to the application deadline."
+    },
+    {
+      "kind": "table",
       "id": "nda-i-2026",
       "heading": "NDA I 2026 milestones",
       "columns": [
@@ -173,17 +201,17 @@ export const ndaExamDates: InfoPageContent = {
     {
       "kind": "prose",
       "id": "freshness-rule",
-      "heading": "How this page stays correct",
+      "heading": "Where these dates come from",
       "concepts": [
         {
           "id": "rule",
-          "title": "Manual review before publication",
+          "title": "Where these dates come from",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Event updates are detected against official UPSC pages only, and every detected change requires human review before it appears here. If a source cannot be rechecked, the last verified value is preserved rather than replaced by an assumption."
+                  "text": "Dates come only from official UPSC pages and are checked before they appear here. Confirm them on the UPSC website before you make travel or application plans."
                 }
               ]
             }
@@ -232,6 +260,7 @@ export const ndaExamDates: InfoPageContent = {
     }
   ],
   "sourceRefs": [
+    "upsc-nda-i-2027-notification",
     "upsc-nda-i-2026-exam-page",
     "upsc-nda-i-2026-written-result-roll",
     "upsc-nda-exam-page",
@@ -253,7 +282,7 @@ export const ndaExamDates: InfoPageContent = {
   },
   "freshness": {
     "heading": "Verified event state",
-    "intro": "Each monitored field carries its own authority, verification date and fallback rule.",
+    "intro": "Each date shows its official source and when we last checked it.",
     "recordIds": [
       "nda-i-2026-cycle-timeline",
       "nda-ii-2026-cycle-timeline"

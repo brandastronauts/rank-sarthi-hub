@@ -25,7 +25,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
   slug: "plant-physiology",
   url: "/neet/biology/plant-physiology",
   canonicalIntent:
-    "Serve as the current NEET UG 2026 Plant Physiology umbrella for the verified Unit 4 map: route deep Photosynthesis and Respiration content to their focused child pages, and own complete current-scope treatment of Plant Growth and Development.",
+    "See how the topics in Unit 4, Plant Physiology, connect, and study Plant Growth and Development in full.",
 
   heroChips: [
     "Current NEET UG 2026 Unit 4 umbrella",
@@ -46,7 +46,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This umbrella page owns the complete current Growth and Development layer, while the two dedicated process pages own deeper Photosynthesis and Respiration content.",
+          text: "This overview page covers the complete current Growth and Development layer, while the two dedicated process pages cover deeper Photosynthesis and Respiration content.",
         },
       ],
     },
@@ -260,15 +260,15 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
     {
       id: "unit-4-map",
       slot: "scope",
-      heading: "Current Unit 4 ownership map",
+      heading: "Current Unit 4 topics",
       jump: true,
       intro: "Verified current NEET UG 2026 Unit 4 scope, cross-checked against current NCERT Biology Class XI Unit IV contents.",
-      columns: ["Topic", "Owning route", "Depth here"],
+      columns: ["Topic", "Go to page", "Depth here"],
       rows: [
-        ["Photosynthesis", "/neet/biology/photosynthesis", "Overview and dependency only; deep content owned by the child page."],
-        ["Respiration", "/neet/biology/respiration-in-plants", "Overview and dependency only; deep content owned by the child page."],
-        ["Plant Growth and Development", "/neet/biology/plant-physiology", "Focused, complete ownership on this page."],
-        ["Transport in Plants", "Not routed as current Unit 4 scope", "Excluded under the frozen classification for this site."],
+        ["Photosynthesis", "/neet/biology/photosynthesis", "Overview only. See the topic page for detail."],
+        ["Respiration", "/neet/biology/respiration-in-plants", "Overview only. See the topic page for detail."],
+        ["Plant Growth and Development", "/neet/biology/plant-physiology", "Covered in full on this page."],
+        ["Transport in Plants", "Not routed as current Unit 4 scope", "Excluded under the classification for this site."],
       ],
       note: "Current NCERT Class XI contents place Photosynthesis in Higher Plants, Respiration in Plants and Plant Growth and Development together in Unit IV.",
     },
@@ -277,7 +277,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
       slot: "concepts",
       heading: "Plant growth regulators: relationship and high-risk confusion",
       jump: true,
-      columns: ["Regulator", "Source-verified NCERT relationship", "High-risk confusion"],
+      columns: ["Regulator", "NCERT NCERT relationship", "High-risk confusion"],
       rows: [
         ["Auxin", "Commonly promotes cell elongation; involved in apical dominance, rooting and developmental responses.", "Not a universal promoter in every tissue/concentration."],
         ["Gibberellin", "Promotes stem/internode elongation and can support bolting and other growth transitions.", "Do not interchange with cytokinin merely because both can support growth."],
@@ -289,7 +289,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
     {
       id: "growth-process-dataset",
       slot: "concepts",
-      heading: "Growth-process dataset: defining relationships and confusion controls",
+      heading: "Growth-process table: defining relationships and confusion controls",
       jump: true,
       columns: ["Process", "Defining relationship", "What changes", "Confusion control"],
       rows: [
@@ -310,7 +310,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
         ["Core role", "Captures light energy and builds reduced carbon compounds.", "Releases usable energy from organic substrates and generates intermediates."],
         ["Main organelle context", "Chloroplast.", "Cytosol plus mitochondria in the aerobic sequence."],
         ["Carbon direction", "CO2 fixation.", "Oxidation/decarboxylation of substrates."],
-        ["Detailed owner", "/neet/biology/photosynthesis", "/neet/biology/respiration-in-plants"],
+        ["Go to page", "/neet/biology/photosynthesis", "/neet/biology/respiration-in-plants"],
       ],
     },
   ],
@@ -347,8 +347,8 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
     {
       id: "transport-in-plants-scope-assumption",
       mistake: "Assuming Transport in Plants is included as current Unit 4 scope because it appears in older Plant Physiology treatments.",
-      why: [{ type: "paragraph", children: [{ text: "The frozen current NEET UG 2026 classification for this site does not restore Transport in Plants as current Unit 4 scope." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Check the unit ownership map on this page before assuming Transport in Plants is tested current scope." }] }],
+      why: [{ type: "paragraph", children: [{ text: "The current NEET UG 2026 classification for this site does not restore Transport in Plants as current Unit 4 scope." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Check the unit table on this page before assuming Transport in Plants is tested current scope." }] }],
       errorType: "needs-review",
     },
   ],
@@ -412,7 +412,7 @@ export const neetBiologyPlantPhysiology: ChapterContent = {
     },
     {
       question: "Where is Plant Growth and Development covered on this site?",
-      answer: [{ type: "paragraph", children: [{ text: "On this Plant Physiology umbrella page, because no separate dedicated Plant Growth and Development route exists in the current URL set." }] }],
+      answer: [{ type: "paragraph", children: [{ text: "On this Plant Physiology overview page, because no separate dedicated Plant Growth and Development route exists in the current URL set." }] }],
     },
     {
       question: "What is the difference between dedifferentiation and redifferentiation?",

@@ -338,9 +338,9 @@ export const jeeMathematicsThreeDGeometry: ChapterContent = {
         ["What is the central method choice?", "Fix point and nonzero direction, test the relationship between lines, then select the dot, cross or triple-product method for the required quantity."],
         ["Where do most mistakes begin?", "Calling nonparallel lines skew without an intersection test, dividing by a zero direction ratio, and presenting plane formulas as JEE Main 2026 scope."],
         ["What should come before this chapter?", "Vectors and Coordinate Geometry, for direction-vector and coordinate reasoning."],
-        ["What comes after it?", "Onward practice depends on verified route and paper availability."],
+        ["What comes after it?", "Onward practice depends on route and paper availability."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

@@ -18,7 +18,7 @@ export const neetBiologyReproduction: ChapterContent = {
   slug: "reproduction",
   url: "/neet/biology/reproduction",
   canonicalIntent:
-    "Provide the current Unit 6 route map across flowering-plant reproduction, human reproduction and reproductive health, and route each query to the correct focused chapter without duplicating child-topic content.",
+    "See how the three Unit 6 topics connect: sexual reproduction in flowering plants, human reproduction and reproductive health.",
 
   heroChips: [
     "Contextual umbrella for NEET UG 2026 Unit 6",
@@ -31,7 +31,7 @@ export const neetBiologyReproduction: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "For NEET UG 2026, the current Reproduction unit consists of Sexual Reproduction in Flowering Plants, Human Reproduction and Reproductive Health. This route is a navigation and relationship page. It does not restore the older standalone Reproduction in Organisms chapter as current official scope.",
+          text: "For NEET UG 2026, the current Reproduction unit consists of Sexual Reproduction in Flowering Plants, Human Reproduction and Reproductive Health. This page is a navigation and relationship page. It does not restore the older standalone Reproduction in Organisms chapter as current official scope.",
         },
       ],
     },
@@ -40,7 +40,7 @@ export const neetBiologyReproduction: ChapterContent = {
       tone: "info",
       children: [
         {
-          text: "This page is a contextual umbrella. It does not duplicate the mechanism-level content owned by the three focused child chapters.",
+          text: "This page is a contextual umbrella. It does not duplicate the mechanism-level content owned by the three topic page chapters.",
         },
       ],
     },
@@ -80,8 +80,8 @@ export const neetBiologyReproduction: ChapterContent = {
   conceptBlocks: [
     {
       id: "current-unit-6-ownership",
-      title: "1. Current Unit 6 ownership",
-      keyIdea: "The umbrella routes to three verified current child topics and does not own their mechanism-level content.",
+      title: "1. What Unit 6 includes",
+      keyIdea: "The overview page to three current topics and does not cover their mechanism-level content.",
       body: [
         {
           type: "paragraph",
@@ -114,7 +114,7 @@ export const neetBiologyReproduction: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Flowering-plant reproduction owns anther and ovule development, pollen and embryo-sac formation, pollination, pollen-pistil interaction, double fertilisation, seed/fruit formation, apomixis, parthenocarpy and polyembryony.",
+              text: "Flowering-plant reproduction covers anther and ovule development, pollen and embryo-sac formation, pollination, pollen-pistil interaction, double fertilisation, seed/fruit formation, apomixis, parthenocarpy and polyembryony.",
             },
           ],
         },
@@ -128,7 +128,7 @@ export const neetBiologyReproduction: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Human Reproduction owns male/female systems, testis/ovary microscopic anatomy, spermatogenesis, oogenesis, menstrual-cycle relationships, fertilisation, blastocyst formation, implantation, pregnancy/placenta at elementary depth, parturition and lactation.",
+              text: "Human Reproduction covers male/female systems, testis/ovary microscopic anatomy, spermatogenesis, oogenesis, menstrual-cycle relationships, fertilisation, blastocyst formation, implantation, pregnancy/placenta at elementary depth, parturition and lactation.",
             },
           ],
         },
@@ -142,7 +142,7 @@ export const neetBiologyReproduction: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "Reproductive Health owns the academic public-health and reproductive-technology layer: reproductive-health need, STI prevention concept, birth-control categories, MTP concept, amniocentesis, infertility and elementary ART categories named in the official syllabus.",
+              text: "Reproductive Health covers the academic public-health and reproductive-technology layer: reproductive-health need, STI prevention concept, birth-control categories, MTP concept, amniocentesis, infertility and elementary ART categories named in the official syllabus.",
             },
           ],
         },
@@ -166,7 +166,7 @@ export const neetBiologyReproduction: ChapterContent = {
           type: "note",
           tone: "caution",
           children: [
-            { text: "The route must never imply that an older broad asexual-reproduction chapter is part of current 2026 Unit 6 merely because it exists in older textbook editions." },
+            { text: "Asexual reproduction appears in older textbooks but is not part of the 2026 Unit 6." },
           ],
         },
       ],
@@ -178,8 +178,8 @@ export const neetBiologyReproduction: ChapterContent = {
       id: "route-selection-dataset",
       slot: "scope",
       jump: true,
-      heading: "Route-selection dataset",
-      columns: ["Student need", "Correct owner", "Why"],
+      heading: "Choosing the right topic",
+      columns: ["Student need", "Go to page", "Why"],
       rows: [
         ["Pollen, embryo sac, double fertilisation", "/neet/biology/sexual-reproduction-plants", "Flowering-plant reproductive mechanism"],
         ["Spermatogenesis, oogenesis, menstrual cycle", "/neet/biology/human-reproduction", "Human reproductive mechanism"],
@@ -227,7 +227,7 @@ export const neetBiologyReproduction: ChapterContent = {
     {
       id: "old-reproduction-in-organisms",
       mistake: "Treating the older standalone Reproduction in Organisms chapter as current scope.",
-      why: [{ type: "paragraph", children: [{ text: "This route only maps the three verified Unit 6 topics for NEET UG 2026." }] }],
+      why: [{ type: "paragraph", children: [{ text: "This page only maps the three verified Unit 6 topics for NEET UG 2026." }] }],
       fix: [{ type: "paragraph", children: [{ text: "Use only sexual reproduction in flowering plants, human reproduction and reproductive health as current Unit 6 scope." }] }],
       errorType: "decision-error",
     },

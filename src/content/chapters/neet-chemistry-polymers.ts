@@ -13,13 +13,13 @@ export const neetChemistryPolymers: ChapterContent = {
   "chapter": "Polymers: Foundation Chemistry and Current NEET UG 2026 Status",
   "slug": "polymers",
   "url": "/neet/chemistry/polymers",
-  "canonicalIntent": "Preserve the frozen Polymers route as a transparent foundation/context page without implying a current standalone NEET unit.",
+  "canonicalIntent": "Learn polymers as background reading. Polymers is not a separate unit in the NEET UG 2026 syllabus.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Polymers is not explicitly listed as a standalone unit in the verified NEET UG 2026 Chemistry syllabus. Polymerisation does appear as a reaction within current Unit 15 Hydrocarbons. This page should therefore remain a contextual foundation and must not appear in current-syllabus navigation as an examinable standalone unit."
+          "text": "Polymers is not explicitly listed as a standalone unit in the verified NEET UG 2026 Chemistry syllabus. Polymerisation does appear as a reaction within current Unit 15 Hydrocarbons. Use this page for background reading."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistryPolymers: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT15_OVERLAP). Official relationship: No standalone Polymers unit in verified NEET UG 2026 Chemistry syllabus; polymerisation appears within Unit 15 Hydrocarbons."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: No standalone Polymers unit in verified NEET UG 2026 Chemistry syllabus; polymerisation appears within Unit 15 Hydrocarbons."
         }
       ]
     }
@@ -162,7 +162,7 @@ export const neetChemistryPolymers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "If older NCERT examples such as nylon, Buna-S, neoprene or biodegradable polymers are retained, label them CONTEXTUAL / HISTORICAL FOUNDATION and verify against the exact textbook edition before publication. Do not attach weightage, PYQ frequency or “must study” labels."
+              "text": "Older NCERT editions cover nylon, Buna-S, neoprene and biodegradable polymers. Treat them as background reading."
             }
           ]
         }
@@ -178,7 +178,7 @@ export const neetChemistryPolymers: ChapterContent = {
           "items": [
             [
               {
-                "text": "Current-safe overlap example: n CH2=CH2 -> (-CH2-CH2-)n as the general polyethene formation relationship. Conditions/catalyst details should be added only when source-verified and relevant."
+                "text": "Current-safe overlap example: n CH2=CH2 -> (-CH2-CH2-)n as the general polyethene formation relationship. Conditions/catalyst details should be added only when and relevant."
               }
             ]
           ]
@@ -203,7 +203,7 @@ export const neetChemistryPolymers: ChapterContent = {
   "mistakes": [
     {
       "id": "polymers-m1",
-      "mistake": "Assumes frozen URL means current syllabus",
+      "mistake": "Assumes this page means the topic is in the current syllabus",
       "why": [
         {
           "type": "paragraph",
@@ -395,7 +395,7 @@ export const neetChemistryPolymers: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT15_OVERLAP."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

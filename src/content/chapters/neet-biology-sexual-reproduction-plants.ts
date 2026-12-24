@@ -12,7 +12,7 @@ export const neetBiologySexualReproductionPlants: ChapterContent = {
   slug: "sexual-reproduction-plants",
   url: "/neet/biology/sexual-reproduction-plants",
   canonicalIntent:
-    "Teach flower reproductive structures, gametophyte development, pollination, pollen-pistil interaction, double fertilisation and post-fertilisation outcomes at NEET/NCERT depth.",
+    "Learn flower reproductive structures, gametophyte development, pollination, pollen-pistil interaction, double fertilisation and post-fertilisation outcomes at NEET/NCERT depth.",
 
   heroChips: [
     "Current NEET UG 2026 Unit 6 scope",
@@ -48,7 +48,7 @@ export const neetBiologySexualReproductionPlants: ChapterContent = {
       label: "Reproduction",
       url: "/neet/biology/reproduction",
       relation: "up",
-      description: "Unit 6 umbrella and route map.",
+      description: "Unit 6 umbrella and topic map.",
     },
   ],
 
@@ -262,7 +262,7 @@ export const neetBiologySexualReproductionPlants: ChapterContent = {
       id: "gametophyte-comparison",
       slot: "concepts",
       jump: true,
-      heading: "Male versus female gametophyte dataset",
+      heading: "Male versus female gametophyte table",
       columns: ["Process", "Starting meiotic cell", "Meiotic products", "Functional gametophyte relationship"],
       rows: [
         ["Microsporogenesis", "Pollen mother cell", "Four microspores", "Each microspore can develop into a pollen grain"],
@@ -273,7 +273,7 @@ export const neetBiologySexualReproductionPlants: ChapterContent = {
       id: "double-fertilisation-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Double-fertilisation dataset",
+      heading: "Double-fertilisation table",
       columns: ["Fusion", "Participants", "Product", "Ploidy"],
       rows: [
         ["Syngamy", "Male gamete + egg", "Zygote", "2n"],

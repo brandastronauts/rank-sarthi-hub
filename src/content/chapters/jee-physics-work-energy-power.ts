@@ -229,7 +229,7 @@ export const jeePhysicsWorkEnergyPower: ChapterContent = {
           "Rotational Motion extends energy and momentum ideas to rigid bodies, and Gravitation and Simple Harmonic Motion apply energy accounting in their own contexts.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -369,7 +369,7 @@ export const jeePhysicsWorkEnergyPower: ChapterContent = {
         ],
         [
           "How are questions classified by topic?",
-          "Filters for variable-force work, conservation, power, vertical-circle constraints, and collisions are shown only after a reviewer verifies each classification.",
+          "Practise by type: variable-force work, conservation, power, vertical circles and collisions.",
         ],
         [
           "Are counts, trends, or predicted frequencies published here?",
@@ -776,7 +776,7 @@ export const jeePhysicsWorkEnergyPower: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in mechanics, energy methods, and collision analysis.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Work, Energy and Power teaching and solution-review experience, covering variable-force work, conservation boundaries, spring energy, vertical-circle constraints, and collision classification.",

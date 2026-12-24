@@ -242,7 +242,7 @@ export const jeeChemistryAlcoholsPhenolsEthers: ChapterContent = {
           "Aldehydes and Ketones extend oxidation products of alcohols into carbonyl chemistry.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -527,7 +527,7 @@ export const jeeChemistryAlcoholsPhenolsEthers: ChapterContent = {
 
   faqs: [
     {
-      question: "Is decarboxylation or every Advanced reaction owned by this chapter treated as Main scope?",
+      question: "Is decarboxylation or every Advanced reaction covered in this chapter treated as Main scope?",
       answer: [
         {
           type: "paragraph",

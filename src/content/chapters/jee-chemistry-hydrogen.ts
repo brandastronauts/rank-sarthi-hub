@@ -85,7 +85,7 @@ export const jeeChemistryHydrogen: ChapterContent = {
     {
       "id": "exam-ownership",
       "slot": "scope",
-      "heading": "Exam ownership",
+      "heading": "Exam",
       "concepts": [
         {
           "id": "exam-ownership-overview",
@@ -199,7 +199,7 @@ export const jeeChemistryHydrogen: ChapterContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page owns the Advanced Hydrogen chapter. It does not turn into:"
+                  "text": "This page covers the Advanced Hydrogen chapter. It does not turn into:"
                 }
               ]
             },
@@ -1056,7 +1056,7 @@ export const jeeChemistryHydrogen: ChapterContent = {
     "jee-advanced-syllabus",
     "ncert-textbooks-index"
   ],
-  "sourceNote": "Official scope: JEE Advanced: Hydrogen; Concept support: Hydrogen, hydrides, water and peroxide concepts. NCERT is concept support only; the official 2026 syllabus controls exam ownership. All sources checked 28 September 2026.",
+  "sourceNote": "Official scope: JEE Advanced: Hydrogen; Concept support: Hydrogen, hydrides, water and peroxide concepts. NCERT is concept support only; follow the official 2026 syllabus. All sources checked 28 September 2026.",
   "pageReview": {
     "reviewerProfileId": "vinod-kumar",
     "reviewStatus": "REVIEWER_ASSIGNED",

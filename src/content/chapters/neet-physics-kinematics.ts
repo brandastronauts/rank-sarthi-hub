@@ -13,7 +13,7 @@ export const neetPhysicsKinematics: ChapterContent = {
   "chapter": "NEET Kinematics: Motion in a Straight Line, Graphs and Constant Acceleration",
   "slug": "kinematics",
   "url": "/neet/physics/kinematics",
-  "canonicalIntent": "Own official Unit 2 at unit level while giving focused depth to one-dimensional motion, graphs and uniformly accelerated motion; Motion in Plane owns the vector/projectile/circular-motion child depth.",
+  "canonicalIntent": "Learn Unit 2 with a focus on one-dimensional motion, graphs and uniformly accelerated motion. Vectors, projectiles and circular motion are on the Motion in Plane page.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsKinematics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -116,7 +116,7 @@ export const neetPhysicsKinematics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Official Unit 2 also includes scalars/vectors, vector operations, relative velocity, Motion in Plane, projectile motion and uniform circular motion. Those two-dimensional components are owned in depth by /neet/physics/motion-in-plane; this Kinematics page remains the unit owner and one-dimensional foundation."
+              "text": "Official Unit 2 also includes scalars/vectors, vector operations, relative velocity, Motion in Plane, projectile motion and uniform circular motion. Those two-dimensional components are covered in depth in /neet/physics/motion-in-plane; this Kinematics page remains the main unit page and one-dimensional foundation."
             }
           ]
         }

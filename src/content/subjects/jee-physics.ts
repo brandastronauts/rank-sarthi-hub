@@ -60,7 +60,7 @@ export const jeePhysicsHub: SubjectHubContent = {
 
   architecture: {
     id: "concept-architecture",
-    heading: "Physics concept architecture",
+    heading: "How Physics topics connect",
     columns: ["Concept system", "Core question", "Suggested dependency chain"],
     rows: [
       [
@@ -109,10 +109,10 @@ export const jeePhysicsHub: SubjectHubContent = {
   chapterMap: {
     heading: "Supporting topic guides and study guides",
     scopeNote:
-      "Scope labels: Both means the topic is present in the current official Main and Advanced syllabi. Main means explicit current Main scope without a corresponding explicit Advanced topic. No current mapping means neither checked 2026 syllabus lists the registry topic. Labels describe scope, not weightage or difficulty.",
+      "Scope labels: Both means the topic is present in the current official Main and Advanced syllabi. Main means explicit current Main scope without a corresponding explicit Advanced topic. No current mapping means neither checked 2026 syllabus lists the topic. Labels describe scope, not weightage or difficulty.",
     contextualHeading: "Contextual resource, not current 2026 syllabus",
     contextualNote:
-      "This route has no current JEE Main 2026 or JEE Advanced 2026 mapping. It is kept as a contextual and historical reference only and must not be treated as current exam scope.",
+      "This page has no current JEE Main 2026 or JEE Advanced 2026 mapping. It is kept as a contextual and historical reference only and must not be treated as current exam scope.",
     expectedCount: 31,
     notes: [
       {
@@ -306,7 +306,7 @@ export const jeePhysicsHub: SubjectHubContent = {
   },
 
   pyqNote:
-    "The approved Physics previous-year-paper destination is /jee/previous-year-papers/physics. It is linked only when the paper inventory, official file provenance, answers or solutions, and route state are verified. This hub does not publish unsupported chapter-frequency claims.",
+    "The official JEE papers are on the previous year papers page. We do not list how often each chapter appears.",
 
   diagnosis: {
     id: "diagnosis",
@@ -386,7 +386,7 @@ export const jeePhysicsHub: SubjectHubContent = {
           type: "paragraph",
           children: [
             {
-              text: "No approved historical dataset and methodology has been supplied. Official syllabus scope and prerequisite structure are shown instead.",
+              text: "We have not published a reliable analysis of past papers, so this page shows the official syllabus and prerequisites instead.",
             },
           ],
         },
@@ -399,7 +399,7 @@ export const jeePhysicsHub: SubjectHubContent = {
           type: "paragraph",
           children: [
             {
-              text: "Confirm prerequisites, learn the concept architecture, understand formula conditions, practise method selection, diagnose losses, and retest with fresh questions.",
+              text: "Confirm prerequisites, learn the concept structure, understand formula conditions, practise method selection, diagnose losses, and retest with fresh questions.",
             },
           ],
         },

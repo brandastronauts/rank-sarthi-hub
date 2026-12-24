@@ -150,7 +150,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter routes."
+                    "text": "Open the matching Rank Sarthi subject hub for explanations and chapter pages."
                   }
                 ],
                 [
@@ -160,7 +160,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "Keep JEE Advanced scope separate. A topic common to both exams can share stable academic core, but the exam ownership, depth and official-scope label must remain exam-specific."
+                    "text": "JEE Advanced has its own syllabus. Some topics appear in both exams, but the depth can differ, so check each syllabus separately."
                   }
                 ]
               ],
@@ -194,7 +194,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "No fabricated 2027 syllabus change."
+                    "text": "Check the 2027 syllabus on the official website."
                   }
                 ],
                 [
@@ -250,7 +250,7 @@ export const jeeSyllabusPhysics: InfoPageContent = {
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "JEE Main Physics Syllabus 2026: 20 Official Units | Rank Sarthi",
-    "description": "See the official JEE Main 2026 Physics syllabus across 20 units, with clear scope boundaries and links to Rank Sarthi Physics learning routes.",
+    "description": "See the official JEE Main 2026 Physics syllabus across 20 units, with clear scope boundaries and links to Rank Sarthi Physics learning pages.",
     "ogType": "article"
   }
 };

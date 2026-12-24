@@ -147,17 +147,17 @@ export const ndaSyllabusPhysics: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "boundary-intro",
-          "title": "Boundary",
+          "title": "How deep to study",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not import JEE or NEET physics depth. NDA GAT Physics is an exam-specific General Knowledge component and should be taught to the level indicated by the official syllabus and verified NDA papers."
+                  "text": "You do not need JEE or NEET depth. NDA Physics is part of General Knowledge, so study to the level of the official syllabus and past NDA papers."
                 }
               ]
             }

@@ -13,7 +13,7 @@ export const neetPhysicsWaveOptics: ChapterContent = {
   "chapter": "NEET Wave Optics: Huygens, Interference, Diffraction and Polarisation",
   "slug": "wave-optics",
   "url": "/neet/physics/wave-optics",
-  "canonicalIntent": "Own the wave-optics half of Unit 16 with visible approximation conditions for YDSE and diffraction. The page covers Huygens principle, laws of reflection/refraction through Huygens reasoning, coherent interference, YDSE fringe width, single-slit diffraction/central maximum and polarisation/Brewster law.",
+  "canonicalIntent": "Learn the wave optics part of Unit 16: Huygens' principle, reflection and refraction, interference, YDSE fringe width, single-slit diffraction, polarisation and Brewster's law.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsWaveOptics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsWaveOptics: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Focused owner of the wave-optics portion explicitly listed inside NEET UG 2026 Physics Unit 16",
+    "unit": "Covers the wave-optics portion explicitly listed inside NEET UG 2026 Physics Unit 16",
     "topics": [
       "Wavefronts and Huygens",
       "Interference",

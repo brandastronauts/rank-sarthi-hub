@@ -13,7 +13,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
   "chapter": "NEET Electronic Devices: Diodes, Rectifiers, Optoelectronic Devices and Logic Gates",
   "slug": "semiconductor-electronics",
   "url": "/neet/physics/semiconductor-electronics",
-  "canonicalIntent": "Own the frozen semiconductor route while accurately mapping it to official Unit 19, Electronic Devices. Teach the listed diode/device/logic content and use intrinsic/extrinsic and p-type/n-type ideas only as supporting foundations where academically necessary, not as invented official sub-bullets.",
+  "canonicalIntent": "Learn Unit 19, Electronic Devices: diodes and their characteristics, rectification, LED, photodiode, solar cell, Zener diode and logic gates.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Official mapping: Unit 19, Electronic Devices. Verified explicit current content includes: - semiconductors, - semiconductor diode: I-V characteristics in forward and reverse bias, - diode as rectifier, - I-V characteristics of LED, - photodiode, - solar cell, - Zener diode, - Zener diode as voltage regulator, - logic gates OR, AND, NOT, NAND and NOR. The frozen route title \"Semiconductor Electronics\" is an editorial owner for this official unit. Supporting intrinsic/extrinsic, p-type/n-type and p-n-junction explanations may be used to make the listed devices understandable, but they must not be presented as extra official syllabus bullets without source support",
+    "unit": "Official mapping: Unit 19, Electronic Devices. Verified explicit current content includes: - semiconductors, - semiconductor diode: I-V characteristics in forward and reverse bias, - diode as rectifier, - I-V characteristics of LED, - photodiode, - solar cell, - Zener diode, - Zener diode as voltage regulator, - logic gates OR, AND, NOT, NAND and NOR. This page covers that unit. Supporting intrinsic/extrinsic, p-type/n-type and p-n-junction explanations may be used to make the listed devices understandable, but they must not be presented as extra official syllabus bullets without source support",
     "topics": [
       "Minimum foundation",
       "Diode behaviour",
@@ -96,7 +96,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "A p-n-junction diode behaves differently in forward and reverse bias. The page should teach the shape and meaning of the current-voltage characteristic rather than replace the real device with an unconditional ideal-switch statement."
+              "text": "A p-n-junction diode behaves differently in forward and reverse bias. Learn the shape and meaning of the current-voltage characteristic instead of replacing the real device with an unconditional ideal-switch statement."
             }
           ]
         },
@@ -125,7 +125,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Do not introduce the Shockley diode equation as required NEET core when it is not part of the explicit current unit."
+              "text": "You do not need the Shockley diode equation because it is not part of the current unit."
             }
           ]
         }
@@ -139,7 +139,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "A diode's directional conduction allows AC-to-pulsating-DC rectification. Teach the functional role and current path with an original circuit diagram. Do not add unnecessary electronics engineering depth."
+              "text": "A diode's directional conduction allows AC-to-pulsating-DC rectification. Learn the functional role and current path with an original circuit diagram. Do not add unnecessary electronics engineering depth."
             }
           ]
         }
@@ -182,7 +182,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The page should not flatten all three into \"light diodes.\""
+              "text": "Do not flatten all three into \"light diodes.\""
             }
           ]
         }
@@ -249,7 +249,7 @@ export const neetPhysicsSemiconductorElectronics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Use truth tables as the primary representation. Do not import XOR/XNOR as current official gate scope unless a later official source explicitly includes them."
+              "text": "Use truth tables as the primary representation. You do not need XOR/XNOR because they are not in the current syllabus."
             }
           ]
         }

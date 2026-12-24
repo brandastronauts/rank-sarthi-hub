@@ -156,17 +156,17 @@ export const ndaSyllabusGeneralKnowledge: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "boundary-intro",
-          "title": "Boundary",
+          "title": "How deep to study",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page owns the General Knowledge syllabus. It does not promise that the approximate proportions will translate into exact question counts."
+                  "text": "The proportions are approximate. They do not tell you the exact number of questions in a paper."
                 }
               ]
             }

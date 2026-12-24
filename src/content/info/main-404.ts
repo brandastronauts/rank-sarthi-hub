@@ -65,7 +65,7 @@ export const main404: InfoPageContent = {
       "relation": "up"
     }
   ],
-  "sourceNote": "Destinations resolve against the frozen Rank Sarthi route registry, so planned and blocked routes never appear as links.",
+  "sourceNote": "Each link opens a page that is live now.",
   "lastVerified": "13 September 2026",
   "seo": {
     "title": "Page Not Found | Rank Sarthi",

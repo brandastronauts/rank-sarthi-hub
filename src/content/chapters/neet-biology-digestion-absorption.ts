@@ -19,7 +19,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
   slug: "digestion-absorption",
   url: "/neet/biology/digestion-absorption",
   canonicalIntent:
-    "Provide a transparent foundational Biology resource on human digestion and nutrient absorption while clearly stating that Digestion and Absorption is not explicitly listed in the verified NEET UG 2026 syllabus.",
+    "Learn human digestion and nutrient absorption as background reading. This topic is not listed in the NEET UG 2026 syllabus.",
 
   heroChips: [
     "Current NEET UG 2026 status: Not explicitly listed in the verified official syllabus.",
@@ -39,7 +39,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This page remains in the frozen Rank Sarthi architecture as a foundational human-physiology resource. It explains the alimentary canal, digestive glands, mechanical and chemical digestion, the main end products of carbohydrate/protein/fat digestion, absorption in the small intestine, assimilation and the large intestine's role.",
+          text: "This page is kept here as a foundational human-physiology resource. It explains the alimentary canal, digestive glands, mechanical and chemical digestion, the main end products of carbohydrate/protein/fat digestion, absorption in the small intestine, assimilation and the large intestine's role.",
         },
       ],
     },
@@ -48,7 +48,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
       tone: "info",
       children: [
         {
-          text: "It is not presented as a current Unit 5 NEET UG 2026 chapter, and it carries no current-scope badge, importance label, weightage or PYQ frequency claim.",
+          text: "It is not listed in Unit 5 of the NEET UG 2026 syllabus, so treat it as background reading.",
         },
       ],
     },
@@ -104,7 +104,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
           type: "paragraph",
           children: [
             {
-              text: "The frozen Rank Sarthi architecture retains this route as a contextual Biology foundation. It is not a current-syllabus child of Human Physiology and must not receive current-scope badges, current exam-importance labels, weightage, PYQ frequency or predicted-question claims.",
+              text: "This page is kept for background reading. Digestion and Absorption is not listed in the current Human Physiology unit, so study the listed topics first.",
             },
           ],
         },
@@ -221,7 +221,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
       id: "alimentary-canal-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Alimentary-canal dataset",
+      heading: "Alimentary-canal table",
       columns: ["Segment", "Core foundation role", "High-risk distinction"],
       rows: [
         ["Mouth/buccal cavity", "Ingestion, mastication, saliva mixing, starch digestion begins", "Digestion begins before stomach"],
@@ -236,7 +236,7 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
       id: "digestive-gland-dataset",
       slot: "concepts",
       jump: true,
-      heading: "Digestive-gland dataset",
+      heading: "Digestive-gland table",
       columns: ["Gland/organ", "Secretion/function", "Key correction"],
       rows: [
         ["Salivary glands", "Saliva + salivary amylase", "Starts starch digestion"],
@@ -264,8 +264,8 @@ export const neetBiologyDigestionAbsorption: ChapterContent = {
     {
       id: "treated-as-current-chapter",
       mistake: "Page treated as a current NEET UG 2026 Unit 5 chapter.",
-      why: [{ type: "paragraph", children: [{ text: "Digestion and Absorption is not explicitly listed in the verified current syllabus." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Treat this route as a historical/not-currently-listed contextual resource, not a current chapter." }] }],
+      why: [{ type: "paragraph", children: [{ text: "Digestion and Absorption is not explicitly listed in the current syllabus." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Treat this page as a historical/not-currently-listed contextual resource, not a current chapter." }] }],
       errorType: "decision-error",
     },
     {

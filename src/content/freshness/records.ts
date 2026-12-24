@@ -289,7 +289,7 @@ export const freshDataRecords: FreshDataRecord[] = [
     cycle: "2026",
     field: "rankSarthiAnalysisStatus",
     fieldLabel: "Rank Sarthi analysis readiness",
-    currentValue: "No approved analysed dataset supplied",
+    currentValue: "No analysis published yet",
     status: "VERIFIED",
     sourceRef: "INTERNAL-DATASET-REGISTER",
     sourceUrl: "https://ranksarthi.com/jee/analysis",

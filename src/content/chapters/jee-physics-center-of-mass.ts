@@ -289,7 +289,7 @@ export const jeePhysicsCenterOfMass: ChapterContent = {
           "Rotational Motion extends the same particle-system reasoning to torque, angular momentum and moment of inertia, and Work, Energy and Power supplies the energy side of collision analysis.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -894,7 +894,7 @@ export const jeePhysicsCenterOfMass: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, which use terse wording for this unit. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, which use terse wording for this unit. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physics educator or academic content specialist experienced in mechanics, particle systems and collision analysis.",
     "Academic reviewer: postgraduate qualification in Physics or an engineering degree with documented JEE Centre of Mass teaching and solution-review experience, covering discrete and continuous centre of mass, momentum conservation, impulse, and one- and two-dimensional collisions with the coefficient of restitution.",

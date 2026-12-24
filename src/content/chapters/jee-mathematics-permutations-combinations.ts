@@ -264,7 +264,7 @@ export const jeeMathematicsPermutationsCombinations: ChapterContent = {
         ["What should come before this chapter?", "Sets and Relations, for set-based case distinction."],
         ["What comes after it?", "Binomial Theorem uses combinations notation; Probability builds on counting models."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

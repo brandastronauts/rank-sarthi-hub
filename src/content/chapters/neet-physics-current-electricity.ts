@@ -13,7 +13,7 @@ export const neetPhysicsCurrentElectricity: ChapterContent = {
   "chapter": "NEET Current Electricity: Drift, Ohm's Law, Circuits and Bridges",
   "slug": "current-electricity",
   "url": "/neet/physics/current-electricity",
-  "canonicalIntent": "Teach charge flow from microscopic drift to macroscopic circuit laws, while making the validity limits of Ohm's law and each network formula visible. The page owns the full Unit 12 current scope, including cells, Kirchhoff laws, Wheatstone bridge and metre bridge.",
+  "canonicalIntent": "Learn Unit 12, from drift velocity to circuit laws: Ohm's law and its limits, cells, Kirchhoff's laws, Wheatstone bridge and metre bridge.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsCurrentElectricity: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -56,7 +56,7 @@ export const neetPhysicsCurrentElectricity: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Exact owner of NEET UG 2026 Physics Unit 12: Current Electricity",
+    "unit": "Covers NEET UG 2026 Physics Unit 12: Current Electricity",
     "topics": [
       "From drift to conventional current",
       "Ohm's law with a condition",
@@ -90,7 +90,7 @@ export const neetPhysicsCurrentElectricity: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Do not write \"V = IR always.\" Ohm's law is a material/device behavior under fixed relevant physical conditions when current is proportional to applied potential difference. The official syllabus explicitly includes both Ohmic and non-Ohmic V-I characteristics, so the page should use graphs to distinguish constant-resistance behavior from nonlinear devices."
+              "text": "Do not write \"V = IR always.\" Ohm's law is a material/device behavior under fixed relevant physical conditions when current is proportional to applied potential difference. The official syllabus explicitly includes both Ohmic and non-Ohmic V-I characteristics, so use graphs to distinguish constant-resistance behavior from nonlinear devices."
             }
           ]
         }

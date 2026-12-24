@@ -70,7 +70,7 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "A manufactured list of “most important current affairs” is not published unless it comes from a defined, reviewed editorial pipeline."
+                  "text": "UPSC does not publish a list of most important current affairs, so be careful with any list that claims to be one."
                 }
               ]
             }
@@ -198,7 +198,7 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
                 ],
                 [
                   {
-                    "text": "coaching-only importance labels."
+                    "text": "importance labels used only by coaching centres."
                   }
                 ]
               ]
@@ -296,11 +296,11 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
     {
       "kind": "prose",
       "id": "categories",
-      "heading": "Recommended categories",
+      "heading": "How to organise your notes",
       "concepts": [
         {
           "id": "cat",
-          "title": "Editorial organisation only",
+          "title": "A way to organise notes",
           "body": [
             {
               "type": "paragraph",
@@ -314,7 +314,7 @@ export const ndaGatCurrentAffairs: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "These categories are editorial organisation only. They are not claimed as separate UPSC sections, and no daily entries are fabricated here."
+                  "text": "These categories are only a way to organise your notes. They are not separate UPSC sections."
                 }
               ]
             }

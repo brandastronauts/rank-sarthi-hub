@@ -47,7 +47,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "This page owns flux change, induced emf, direction, motional emf, eddy currents and inductance. Detailed sinusoidal circuit behaviour belongs on ",
+          text: "This page covers flux change, induced emf, direction, motional emf, eddy currents and inductance. Detailed sinusoidal circuit behaviour belongs on ",
         },
         { text: "Alternating Current", href: "/jee/physics/alternating-current" },
         { text: "." },
@@ -279,7 +279,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
           "Alternating Current continues into time-varying circuit behaviour, generators and transformers.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -309,10 +309,10 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
           "Both documents expect the same core inductance relationships.",
         ],
         [
-          "Route boundary with circuits",
+          "Scope boundary with circuits",
           "The same official Main unit continues into alternating current, generator and transformer topics.",
           "Advanced lists a wider circuit set, including RC, LR, LC and series LCR circuits with DC and AC sources.",
-          "Keep detailed sinusoidal circuit analysis on the Alternating Current page; this page owns flux change, direction and inductance definitions.",
+          "For sinusoidal circuits, see the Alternating Current page. This page covers flux change, direction and inductance.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE (Advanced) 2026 syllabus, both linked in the sources section below.",
@@ -439,7 +439,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
         ["7", "Energy check"],
       ],
       note:
-        "Use official papers and keep AC-specific questions with the Alternating Current route unless induction is the central tested idea. Publish no count or trend.",
+        "Use official papers and keep AC-specific questions with the Alternating Current page unless induction is the central tested idea.",
     },
   ],
 
@@ -692,7 +692,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "This page owns flux change, induced emf, direction, motional emf, eddy currents and inductance. Detailed sinusoidal circuit behaviour, generators and transformers continue on Alternating Current.",
+                  text: "This page covers flux change, induced emf, direction, motional emf, eddy currents and inductance. Detailed sinusoidal circuit behaviour, generators and transformers continue on Alternating Current.",
                 },
               ],
             },
@@ -827,7 +827,7 @@ export const jeePhysicsElectromagneticInduction: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Ideal author type: a JEE Physics educator or academic content specialist experienced in electromagnetic induction and circuit reasoning.",
     "Required reviewer expertise: flux orientation, Faraday and Lenz laws, motional emf, inductance, energy conservation, transients, and EMI versus AC route ownership.",

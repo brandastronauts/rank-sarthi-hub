@@ -224,7 +224,7 @@ export const jeeChemistryRedoxReactions: ChapterContent = {
           "Electrochemistry develops cell potential, electrode, and Nernst reasoning that build on redox roles.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

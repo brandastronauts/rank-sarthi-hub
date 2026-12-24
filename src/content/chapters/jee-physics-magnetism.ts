@@ -440,7 +440,7 @@ export const jeePhysicsMagnetism: ChapterContent = {
       id: "official-papers",
       jump: true,
       slot: "practice",
-      heading: "Use official previous papers without inventing chapter trends",
+      heading: "Practise with official previous papers",
       concepts: [
         {
           id: "official-repositories",
@@ -909,7 +909,7 @@ export const jeePhysicsMagnetism: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Ideal author: a JEE Physics educator or academic content specialist experienced in electromagnetism and vector-based problem solving.",
     "Academic reviewer: master's degree or higher in Physics or Electrical Engineering, or equivalent qualification with documented JEE Magnetism teaching and solution-review experience, covering Biot-Savart and Ampere methods, magnetic force and trajectories, dipole torque, galvanometer conversion, materials, and official scope distinctions.",

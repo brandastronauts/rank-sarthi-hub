@@ -220,7 +220,7 @@ export const jeePhysicsSemiconductors: ChapterContent = {
           "Communication Systems applies devices to signal transmission, and Electromagnetic Waves extends the broader Modern Physics family context.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -235,7 +235,7 @@ export const jeePhysicsSemiconductors: ChapterContent = {
           "Semiconductor material and diode characteristics",
           "Semiconductors and semiconductor-diode current-voltage characteristics in forward and reverse bias are explicitly listed.",
           "No semiconductor or electronic-device topic is explicitly listed in the current official syllabus.",
-          "Do not claim an Advanced mapping for this chapter.",
+          "This chapter is not listed in the JEE Advanced syllabus.",
         ],
         [
           "Rectification and light or power devices",
@@ -660,7 +660,7 @@ export const jeePhysicsSemiconductors: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and the current Advanced syllabus does not explicitly list semiconductors or electronic devices, so no Advanced mapping is claimed. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and the current Advanced syllabus does not explicitly list semiconductors or electronic devices, so no Advanced mapping is claimed. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in semiconductor devices, circuits, and logic.",
     "Academically reviewed by: Unassigned. Required expertise: solid-state or semiconductor Physics, basic electronic devices, rectifier circuits, and digital logic. Required qualification: postgraduate degree in Physics, Electronics, Electrical Engineering, or a closely related discipline, with device and JEE-scope expertise.",

@@ -220,7 +220,7 @@ export const jeeChemistryHydrocarbons: ChapterContent = {
           "Haloalkanes and Haloarenes extends substitution reasoning to carbon-halogen bonds; Polymers extends the addition and condensation ideas introduced here.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -549,7 +549,7 @@ export const jeeChemistryHydrocarbons: ChapterContent = {
     "ncert-chem-hydrocarbons",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, and reaction, mechanism and condition detail is tied to NCERT Hydrocarbons. Electron effects and intermediate stability are kept on the Organic Basics route. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, and reaction, mechanism and condition detail follows NCERT Hydrocarbons. Electron effects and intermediate stability are kept on the Organic Basics page. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Organic Chemistry educator experienced in reaction-mechanism teaching.",
     "Academic reviewer: postgraduate degree in Chemistry, preferably Organic Chemistry, or a closely related discipline with documented organic-reaction expertise.",

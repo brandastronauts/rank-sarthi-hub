@@ -175,7 +175,7 @@ export const jeeChemistryChemicalBonding: ChapterContent = {
           "Coordination Compounds extends bonding into ligand-metal geometry, and Hydrocarbons and Organic Basics apply this structural reasoning to organic molecules.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

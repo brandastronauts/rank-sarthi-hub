@@ -309,7 +309,7 @@ export const jeeMathematicsProbability: ChapterContent = {
         ["What should come before this chapter?", "Permutations and Combinations for sample-space counting, and Sets and Relations for event modelling."],
         ["What comes after it?", "Statistics extends random-variable mean and variance further."],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",

@@ -65,7 +65,7 @@ export function BlogCard({ article, featured = false }: { article: BlogArticle; 
               <li key={tag}>
                 <Link
                   to="/blog"
-                  search={{ page: 1, tag }}
+                  search={{ tag }}
                   className="rounded-full border border-border px-2 py-0.5 text-[0.7rem] text-muted-foreground transition-colors hover:border-accent hover:text-accent"
                 >
                   {tag}

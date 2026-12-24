@@ -13,7 +13,7 @@ export const neetPhysicsWaves: ChapterContent = {
   "chapter": "NEET Oscillations and Waves: Progressive Waves, Standing Waves, Organ Pipes and Beats",
   "slug": "waves",
   "url": "/neet/physics/waves",
-  "canonicalIntent": "Own the wave portion of official Unit 10: wave motion, longitudinal/transverse waves, travelling-wave speed/relation, superposition/reflection, standing waves in strings and organ pipes, harmonics and beats.",
+  "canonicalIntent": "Learn the waves part of Unit 10: longitudinal and transverse waves, speed of a travelling wave, superposition, reflection, standing waves in strings and organ pipes, harmonics and beats.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsWaves: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Focused part of a larger current official unit (PARTIAL_OR_MERGED_SCOPE)."
+          "text": "Scope status: Focused part of a larger current official unit."
         }
       ]
     }

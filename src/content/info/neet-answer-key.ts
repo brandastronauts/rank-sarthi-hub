@@ -36,7 +36,7 @@ export const neetAnswerKey: InfoPageContent = {
   eyebrow: "Official keys",
   intent: "Open the correct official key for the exact examination event you sat",
   chips: ["Official NTA only", "Event-separated", "Provisional vs final"],
-  meta: [{ label: "Source owner", value: "National Testing Agency" }],
+  meta: [{ label: "Source", value: "National Testing Agency" }],
   lastVerified: "10 September 2026",
   answer: [
     {
@@ -60,7 +60,7 @@ export const neetAnswerKey: InfoPageContent = {
   freshness: {
     heading: "Official key status",
     recordIds: ["neet-2026-reexam-final-key", "neet-2026-original-final-key"],
-    note: "Detection is automatic; publication is not. A newly detected official key appears here only after human review.",
+    note: "A new official key appears here after we check it.",
   },
   blocks: [
     {

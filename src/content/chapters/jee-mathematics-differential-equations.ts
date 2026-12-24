@@ -163,10 +163,10 @@ export const jeeMathematicsDifferentialEquations: ChapterContent = {
         ],
         [
           "What comes after it?",
-          "Onward practice through previous-year papers, where route state and provenance permit.",
+          "Practise with official previous year papers.",
         ],
       ],
-      note: "Official JEE syllabus documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "Official JEE syllabus documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -186,7 +186,7 @@ export const jeeMathematicsDifferentialEquations: ChapterContent = {
           "Formation of differential equations",
           "Not separately named in the current Main Unit 9 wording.",
           "Explicitly includes formation of ordinary differential equations.",
-          "Treat formation as Advanced-explicit only; do not present it as current Main-explicit scope.",
+          "Forming differential equations is listed explicitly only in the JEE Advanced syllabus.",
         ],
       ],
       note: "Sources: official Main Unit 9 and official Advanced Integral Calculus differential-equation scope, linked in the sources section below.",
@@ -339,7 +339,7 @@ export const jeeMathematicsDifferentialEquations: ChapterContent = {
       label: "Mathematics Previous Year Papers",
       url: "/jee/previous-year-papers/mathematics",
       relation: "forward",
-      description: "Onward practice route, rendered only when approved route state and paper provenance permit.",
+      description: "Practise with official previous year papers.",
     },
   ],
 

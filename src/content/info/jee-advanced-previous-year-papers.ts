@@ -321,7 +321,7 @@ export const jeeAdvancedPreviousYearPapers: InfoPageContent = {
           ],
         },
       ],
-      note: "Official files open on the JEE Advanced channel in a new tab. Rank Sarthi does not rehost them; local hosting stays RIGHTS_REVIEW_REQUIRED.",
+      note: "Official files open on the JEE Advanced channel in a new tab.",
       jump: true,
     },
     {

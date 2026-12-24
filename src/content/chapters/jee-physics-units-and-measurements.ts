@@ -302,7 +302,7 @@ export const jeePhysicsUnitsAndMeasurements: ChapterContent = {
           "No frequency or prediction claim is published for any official question.",
         ],
       ],
-      note: "Official-paper handling follows the source hierarchy: official paper archives are the only paper sources used, and any tagging requires human academic review first.",
+      note: "Use the official paper archives when you practise previous year questions.",
     },
   ],
 
@@ -600,7 +600,7 @@ export const jeePhysicsUnitsAndMeasurements: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the current official NTA JEE Main syllabus and JEE Advanced syllabus, with NCERT Physics XI and XII used to verify measurement rules and standard conditions. No chapter weightage, question frequency, or forecast is asserted. Official papers are linked for evidence-safe practice, and any question classified by chapter requires human academic review first.",
+    "Sources: syllabus mapping follows the current official NTA JEE Main syllabus and JEE Advanced syllabus, with NCERT Physics XI and XII used to verify measurement rules and standard conditions. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Written by: Unassigned. Ideal author type: a JEE Physics educator experienced in experimental skills and quantitative reporting.",
     "Academically reviewed by: Unassigned. Required expertise: experimental Physics, metrology fundamentals, uncertainty, and JEE practical-skill conventions. Required qualification: postgraduate degree in Physics or a closely related experimental science or engineering discipline, with relevant measurement expertise.",

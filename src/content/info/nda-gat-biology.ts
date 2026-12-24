@@ -19,7 +19,7 @@ export const ndaGatBiology: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "UPSC names the official section “General Science”, not Biology. This route is a student-friendly biology slice of that official scope, kept at elementary depth."
+          "text": "UPSC names the official section “General Science”, not Biology. This page covers the biology part of it at an elementary level."
         }
       ]
     }
@@ -117,7 +117,7 @@ export const ndaGatBiology: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -127,7 +127,7 @@ export const ndaGatBiology: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "NEET Biology scope is not copied here. Advanced genetics, biochemistry, detailed taxonomy, molecular biology and clinical diagnosis are excluded unless a future UPSC notification explicitly expands the scope."
+                  "text": "You do not need NEET-level Biology for this paper. Advanced genetics, biochemistry, detailed taxonomy, molecular biology and clinical diagnosis are outside the notified scope."
                 }
               ]
             }

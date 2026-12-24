@@ -13,7 +13,7 @@ export const neetPhysicsThermodynamics: ChapterContent = {
   "chapter": "NEET Thermodynamics: First Law, Isothermal and Adiabatic Processes",
   "slug": "thermodynamics",
   "url": "/neet/physics/thermodynamics",
-  "canonicalIntent": "Teach official Unit 8: thermal equilibrium, zeroth law, temperature concept, heat/work/internal energy, first law, isothermal and adiabatic processes, and second-law reversible/irreversible process distinction.",
+  "canonicalIntent": "Learn Unit 8: thermal equilibrium, zeroth law, temperature concept, heat/work/internal energy, first law, isothermal and adiabatic processes, and second-law reversible/irreversible process distinction.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsThermodynamics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -88,7 +88,7 @@ export const neetPhysicsThermodynamics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "This package uses the NCERT-style form Q = ΔU + W, with Q>0 for heat supplied to the system and W>0 for work done by the system on the surroundings. Equivalent conventions are possible, but mixing them inside one solution produces sign errors."
+              "text": "This page uses the NCERT-style form Q = ΔU + W, with Q>0 for heat supplied to the system and W>0 for work done by the system on the surroundings. Equivalent conventions are possible, but mixing them inside one solution produces sign errors."
             }
           ]
         }

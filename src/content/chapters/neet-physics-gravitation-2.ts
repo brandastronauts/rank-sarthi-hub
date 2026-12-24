@@ -19,7 +19,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "NEET UG 2026 has one official Gravitation unit, and the attached Rank Sarthi architecture also has a separate gravitation-2 URL without a defensible second academic owner. This route must not publish a near-duplicate article. It should point students to the canonical Gravitation page and remain under duplicate-intent review."
+          "text": "NEET UG 2026 has one official Gravitation unit, and the attached Rank Sarthi architecture also has a separate gravitation-2 URL without a defensible second academic owner. It should point students to the canonical Gravitation page and remain under duplicate-intent review."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
       "tone": "caution",
       "children": [
         {
-          "text": "Scope status: Duplicate-intent bridge record under route review, not a separate current chapter (DUPLICATE_INTENT_REVIEW_REQUIRED)."
+          "text": "Scope status:"
         }
       ]
     }
@@ -53,7 +53,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
   "syllabusMapping": {
     "unit": "Duplicate-intent bridge record under route review, not a separate current chapter",
     "topics": [
-      "Why this route is different",
+      "Why this page is different",
       "Content behavior",
       "Governance handoff"
     ],
@@ -62,13 +62,13 @@ export const neetPhysicsGravitation2: ChapterContent = {
   "conceptBlocks": [
     {
       "id": "gravitation-2-c1",
-      "title": "1. Why this route is different",
+      "title": "1. Why this page is different",
       "body": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "The official syllabus has one Unit 6: Gravitation. NCERT organization likewise provides one Gravitation learning owner. No separate official 'Gravitation Part 2' chapter has been identified. Therefore this frozen route cannot honestly be treated as a second complete chapter page."
+              "text": "The official syllabus has one Unit 6: Gravitation. NCERT organization likewise provides one Gravitation learning owner. No separate official 'Gravitation Part 2' chapter has been identified. Therefore this route cannot honestly be treated as a second complete chapter page."
             }
           ]
         }
@@ -96,7 +96,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "P01 does not change routes, canonicals, redirects or application architecture. A later SEO/product governance decision may choose a redirect/canonical/bridge implementation based on technical constraints and search evidence. Until then, the content state remains DUPLICATE_INTENT_REVIEW_REQUIRED, draft and noindex."
+              "text": "P01 does not change routes, canonicals, redirects or application architecture. A later SEO/product governance decision may choose a redirect/canonical/bridge implementation based on technical constraints and search evidence."
             }
           ]
         }
@@ -165,19 +165,19 @@ export const neetPhysicsGravitation2: ChapterContent = {
   "contentStatus": "draft",
   "meta": {
     "title": "Gravitation 2 Route Review | Rank Sarthi",
-    "description": "This frozen route does not create a second NEET Gravitation chapter. Use the canonical Gravitation page for current Unit 6 learning content.",
+    "description": "This route does not create a second NEET Gravitation chapter. Use the canonical Gravitation page for current Unit 6 learning content.",
     "ogTitle": "Gravitation 2 Route Review | Rank Sarthi",
-    "ogDescription": "This frozen route does not create a second NEET Gravitation chapter. Use the canonical Gravitation page for current Unit 6 learning content.",
+    "ogDescription": "This route does not create a second NEET Gravitation chapter. Use the canonical Gravitation page for current Unit 6 learning content.",
     "ogType": "article"
   },
   "formulas": [
     {
       "id": "gravitation-2-f1",
-      "expression": "No independent Gravitation formula bank is permitted on this route.",
+      "expression": "No independent Gravitation formula bank is permitted on this page.",
       "meaning": "Formula ownership",
       "variables": [],
-      "useWhen": "All Unit 6 formulas are owned by /neet/physics/gravitation.",
-      "accessibleText": "Formula ownership: No independent Gravitation formula bank is permitted on this route.. All Unit 6 formulas are owned by /neet/physics/gravitation."
+      "useWhen": "All Unit 6 formulas are covered in /neet/physics/gravitation.",
+      "accessibleText": "Formulas: No independent Gravitation formula bank is permitted on this page.. All Unit 6 formulas are covered in /neet/physics/gravitation."
     },
     {
       "id": "gravitation-2-f2",
@@ -274,7 +274,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Concept being tested: Duplicate-intent decision"
+              "text": "Concept being tested:"
             }
           ]
         },
@@ -290,7 +290,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Decisive condition: The official source does not create a separate satellite unit; the canonical Gravitation page already owns satellites, orbital speed, period and energy."
+              "text": "Decisive condition: The official source does not create a separate satellite unit; the canonical Gravitation page already covers satellites, orbital speed, period and energy."
             }
           ]
         },
@@ -298,7 +298,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Method choice: Do not split by paragraph order alone. Preserve one academic owner and keep this route as a bridge/review state."
+              "text": "Method choice: Do not split by paragraph order alone. Preserve one academic owner and keep this page as a bridge/review state."
             }
           ]
         },
@@ -357,7 +357,7 @@ export const neetPhysicsGravitation2: ChapterContent = {
       ]
     },
     {
-      "question": "Why is this route noindex?",
+      "question": "Why is this page separate?",
       "answer": [
         {
           "type": "paragraph",

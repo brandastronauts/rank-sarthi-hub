@@ -44,7 +44,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "A correct solution states the origin and axis before calculating torque, angular momentum, or moment of inertia. Rotational Motion owns rigid-body and rolling depth; centre of mass reasoning has its own focused page.",
+          text: "A correct solution states the origin and axis before calculating torque, angular momentum, or moment of inertia. Rotational Motion covers rigid-body and rolling depth; centre of mass reasoning has its own focused page.",
         },
       ],
     },
@@ -231,7 +231,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
           "Gravitation extends torque and angular momentum ideas to orbital motion, and Elasticity extends rigid-body force reasoning to deformable bodies.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -246,7 +246,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
           "Centre of mass and rotational concepts",
           "Centre of mass and rotational concepts are explicitly listed.",
           "Systems and centre of mass are explicitly listed.",
-          "This page owns rigid-body and rolling depth; centre-of-mass depth belongs to its own focused page.",
+          "This page covers rigid-body and rolling depth; centre-of-mass depth belongs to its own focused page.",
         ],
         [
           "Torque, angular momentum, and conservation",
@@ -387,7 +387,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
           "A question is tagged to this chapter only after academic review confirms it tests torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision reasoning.",
         ],
         [
-          "Route ownership",
+          "What this page covers",
           "Centre-of-mass-only questions are not merged into this page; they belong to the focused Center of Mass route.",
         ],
         [
@@ -796,7 +796,7 @@ export const jeePhysicsRotationalMotion: ChapterContent = {
     "nta-jee-main-question-papers",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents. No chapter weightage, question frequency, or forecast is asserted. Official questions are tagged to this chapter only after academic review for torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision content, and centre-of-mass-only questions are kept on the dedicated Center of Mass page.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents. We do not list chapter weightage or predicted questions, because no official source publishes them. Official questions are tagged to this chapter only after academic review for torque, moment of inertia, rolling, equilibrium, angular momentum, or rigid-body collision content, and centre-of-mass-only questions are kept on the dedicated Center of Mass page.",
   contributorPolicy: [
     "Author: a JEE Physics educator with strong rigid-body and mechanics teaching experience.",
     "Academic reviewer: postgraduate degree in Physics or a closely related discipline, or an engineering degree with documented JEE Physics teaching expertise, covering classical mechanics, rigid-body dynamics, rolling, equilibrium, and collisions.",

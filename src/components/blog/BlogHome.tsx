@@ -14,11 +14,11 @@ function CategoryFilters({ active }: { active: BlogCategory | undefined }) {
     <div className="mt-8 overflow-x-auto pb-2" role="group" aria-label="Filter articles by category">
       <div className="flex min-w-max gap-2 md:min-w-0 md:flex-wrap">
         <Button asChild type="button" size="sm" variant={!active ? "default" : "outline"} aria-pressed={!active}>
-          <Link to="/blog" search={{ page: 1 }}>All</Link>
+          <Link to="/blog" search={{}}>All</Link>
         </Button>
         {CATEGORIES.map((item) => (
           <Button key={item} asChild type="button" size="sm" variant={active === item ? "default" : "outline"} aria-pressed={active === item}>
-            <Link to="/blog" search={{ page: 1, category: item }}>{item}</Link>
+            <Link to="/blog" search={{ category: item }}>{item}</Link>
           </Button>
         ))}
       </div>
@@ -36,7 +36,7 @@ function PaginationBar({
   tag: string | undefined;
 }) {
   if (pagination.totalPages <= 1) return null;
-  const searchFor = (page: number) => ({ page, ...(category ? { category } : {}), ...(tag ? { tag } : {}) });
+  const searchFor = (page: number) => ({ ...(page > 1 ? { page } : {}), ...(category ? { category } : {}), ...(tag ? { tag } : {}) });
   return (
     <nav aria-label="Blog pagination" className="mt-12 flex items-center justify-center gap-3">
       <Button asChild variant="outline" size="sm" disabled={pagination.page <= 1}>
@@ -99,7 +99,7 @@ export function BlogHome({
             {activeTag ? (
               <p className="mt-6 text-sm text-muted-foreground">
                 Showing articles tagged <span className="font-semibold text-primary">{activeTag}</span> ·{" "}
-                <Link to="/blog" search={{ page: 1 }} className="text-accent underline underline-offset-4">Clear</Link>
+                <Link to="/blog" search={{}} className="text-accent underline underline-offset-4">Clear</Link>
               </p>
             ) : null}
 

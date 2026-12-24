@@ -13,7 +13,7 @@ export const neetChemistrySurfaceChemistry: ChapterContent = {
   "chapter": "Surface Chemistry: Adsorption, Colloids and Current NEET UG 2026 Status",
   "slug": "surface-chemistry",
   "url": "/neet/chemistry/surface-chemistry",
-  "canonicalIntent": "Keep Surface Chemistry as contextual foundation while accurately noting the narrow practical-chemistry overlap involving sols.",
+  "canonicalIntent": "Learn surface chemistry as background reading. Only the preparation of sols overlaps with the current practical chemistry unit.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetChemistrySurfaceChemistry: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT20_PRACTICAL_OVERLAP). Official relationship: No standalone Surface Chemistry unit; Unit 20 Practical Chemistry includes preparation of lyophilic and lyophobic sols."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: No standalone Surface Chemistry unit; Unit 20 Practical Chemistry includes preparation of lyophilic and lyophobic sols."
         }
       ]
     }
@@ -69,7 +69,7 @@ export const neetChemistrySurfaceChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The current official syllabus has no standalone Surface Chemistry unit. Unit 20 does explicitly mention preparation of lyophilic and lyophobic sols. Therefore the route is contextual with a narrow current practical overlap."
+              "text": "The current official syllabus has no standalone Surface Chemistry unit. Unit 20 does explicitly mention preparation of lyophilic and lyophobic sols. Therefore the page is contextual with a narrow current practical overlap."
             }
           ]
         }
@@ -111,7 +111,7 @@ export const neetChemistrySurfaceChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The actual current-syllabus checklist and any experiment-specific preparation should be owned by /neet/syllabus/chemistry or the Chemistry hub (C01), not by this historical route. C02 should provide a link/data delta only."
+              "text": "For the current practical chemistry list, see the NEET Chemistry syllabus page."
             }
           ]
         }
@@ -319,7 +319,7 @@ export const neetChemistrySurfaceChemistry: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED_WITH_UNIT20_PRACTICAL_OVERLAP."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }

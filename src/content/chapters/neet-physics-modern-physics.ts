@@ -13,13 +13,13 @@ export const neetPhysicsModernPhysics: ChapterContent = {
   "chapter": "NEET Modern Physics Overview: Dual Nature, Atoms, Nuclei and Electronic Devices",
   "slug": "modern-physics",
   "url": "/neet/physics/modern-physics",
-  "canonicalIntent": "Own the student-facing overview and routing intent commonly described as \"modern physics\" without pretending that \"Modern Physics\" is an official NEET UG 2026 syllabus unit. The page connects the current official Units 17, 18 and 19 to the focused child routes for Dual Nature of Matter and Radiation, Atoms, Nuclei and Semiconductor Electronics.",
+  "canonicalIntent": "See how Units 17, 18 and 19 fit together, and choose between Dual Nature of Matter and Radiation, Atoms, Nuclei and Semiconductor Electronics.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "For NEET UG 2026, the content students often call \"modern physics\" is distributed across three official units: Dual Nature of Matter and Radiation, Atoms and Nuclei, and Electronic Devices. Use this page to identify the physical phenomenon and move to the focused route that owns the depth. Photoelectric effect and matter waves belong to Dual Nature; Rutherford, Bohr and hydrogen spectrum belong to Atoms; mass defect, binding energy, fission and fusion belong to Nuclei; semiconductor devices and logic gates belong to Electronic Devices."
+          "text": "For NEET UG 2026, the content students often call \"modern physics\" is distributed across three official units: Dual Nature of Matter and Radiation, Atoms and Nuclei, and Electronic Devices. Use this page to identify the physical phenomenon and move to the topic page that covers the depth. Photoelectric effect and matter waves belong to Dual Nature; Rutherford, Bohr and hydrogen spectrum belong to Atoms; mass defect, binding energy, fission and fusion belong to Nuclei; semiconductor devices and logic gates belong to Electronic Devices."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit (CONTEXTUAL_UMBRELLA)."
+          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit."
         }
       ]
     }
@@ -71,7 +71,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "\"Modern physics\" is a useful student search label, but it is broader than the official naming in the 2026 syllabus. Rank Sarthi should therefore use it as a map, not as a fifth competing depth page. Its job is to answer one question quickly: which focused physical model should I use?"
+              "text": "\"Modern physics\" is broader than the official unit names in the 2026 syllabus. Use this page as a map to answer one question quickly: which physical model should I use?"
             }
           ]
         }
@@ -85,7 +85,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "If the physical situation involves incident radiation ejecting electrons, threshold frequency, stopping potential, maximum photoelectron kinetic energy, or the wavelength associated with a material particle, the focused owner is /neet/physics/dual-nature-radiation."
+              "text": "If the physical situation involves incident radiation ejecting electrons, threshold frequency, stopping potential, maximum photoelectron kinetic energy, or the wavelength associated with a material particle, the right page is /neet/physics/dual-nature-radiation."
             }
           ]
         },
@@ -115,7 +115,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Atoms owns:"
+              "text": "Atoms covers:"
             }
           ]
         },
@@ -149,7 +149,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Nuclei owns:"
+              "text": "Nuclei covers:"
             }
           ]
         },
@@ -207,7 +207,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "If the problem concerns semiconductor diode behaviour, rectification, LED, photodiode, solar cell, Zener diode/regulation or the listed logic gates, route to /neet/physics/semiconductor-electronics. The child page owns the device behaviour and truth-table work. This umbrella does not duplicate it."
+              "text": "If the problem concerns semiconductor diode behaviour, rectification, LED, photodiode, solar cell, Zener diode/regulation or the listed logic gates, go to /neet/physics/semiconductor-electronics. That page covers the device behaviour and truth-table work."
             }
           ]
         }
@@ -274,7 +274,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Do not add historical topics merely because older books or coaching lists place them under Modern Physics. Current exam scope is controlled by the official 2026 syllabus. When a source and the frozen route differ, the route remains, but its page must state the exact current relationship."
+              "text": "Older books may place extra topics under Modern Physics. Follow the official 2026 syllabus when you decide what to study."
             }
           ]
         }
@@ -290,7 +290,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "items": [
             [
               {
-                "text": "Phenomenon-to-route chooser: starts from the observable or data type and points to one of the four focused children."
+                "text": "Phenomenon-to-topic chooser: starts from the observable or data type and points to one of the four topic pages."
               }
             ],
             [
@@ -331,9 +331,9 @@ export const neetPhysicsModernPhysics: ChapterContent = {
   "contentStatus": "draft",
   "meta": {
     "title": "NEET Modern Physics Overview: Dual Nature, Atoms, Nuclei & Devices | Rank Sarthi",
-    "description": "Map NEET modern-physics intent to the official 2026 units for dual nature, atoms and nuclei, and electronic devices, then open the focused topic owner.",
+    "description": "Map NEET modern-physics intent to the official 2026 units for dual nature, atoms and nuclei, and electronic devices, then open the matching topic page.",
     "ogTitle": "NEET Modern Physics Overview: Dual Nature, Atoms, Nuclei & Devices | Rank Sarthi",
-    "ogDescription": "Map NEET modern-physics intent to the official 2026 units for dual nature, atoms and nuclei, and electronic devices, then open the focused topic owner.",
+    "ogDescription": "Map NEET modern-physics intent to the official 2026 units for dual nature, atoms and nuclei, and electronic devices, then open the matching topic page.",
     "ogType": "article"
   },
   "formulas": [
@@ -497,7 +497,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Hold the current-scope claim and verify the official syllabus."
+              "text": "Check the official syllabus."
             }
           ]
         }
@@ -530,7 +530,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Method selection: This is a photoelectric-effect problem, so route to Dual Nature. Use the energy balance, not atomic-level or nuclear formulas."
+              "text": "Method selection: This is a photoelectric-effect problem, so go to Dual Nature. Use the energy balance, not atomic-level or nuclear formulas."
             }
           ]
         },
@@ -595,7 +595,7 @@ export const neetPhysicsModernPhysics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Not in the verified 2026 Unit 18 wording used by this package, so Rank Sarthi does not treat them as current-core bullets here."
+              "text": "They are not listed in the 2026 Unit 18 wording, so they are not covered here as core topics."
             }
           ]
         }

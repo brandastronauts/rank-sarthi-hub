@@ -13,7 +13,7 @@ export const neetPhysicsNuclei: ChapterContent = {
   "chapter": "NEET Nuclei: Nuclear Size, Mass Defect, Binding Energy, Fission and Fusion",
   "slug": "nuclei",
   "url": "/neet/physics/nuclei",
-  "canonicalIntent": "Teach the verified nuclear portion of current Unit 18: composition and size of nuclei, atomic masses, mass-energy relation, mass defect, binding energy and binding energy per nucleon, plus fission and fusion. Explicitly prevent removed/not-explicit historical radioactivity content from being presented as current-core scope.",
+  "canonicalIntent": "Learn the nuclear part of Unit 18: composition and size of nuclei, atomic masses, mass-energy relation, mass defect, binding energy and binding energy per nucleon, fission and fusion.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsNuclei: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -61,7 +61,7 @@ export const neetPhysicsNuclei: ChapterContent = {
     }
   ],
   "syllabusMapping": {
-    "unit": "Exact mapping: nuclear portion of Unit 18, Atoms and Nuclei. Explicit current scope used here: - composition and size of nucleus, - atomic masses, - mass-energy relation, - mass defect, - binding energy per nucleon and its variation with mass number, - nuclear fission and fusion. Scope correction: radioactive decay, decay law and half-life are not explicitly listed in the verified 2026 Unit 18 wording. They are not current-core blocks in this package",
+    "unit": "Exact mapping: nuclear portion of Unit 18, Atoms and Nuclei. Explicit current scope used here: - composition and size of nucleus, - atomic masses, - mass-energy relation, - mass defect, - binding energy per nucleon and its variation with mass number, - nuclear fission and fusion. Scope correction: radioactive decay, decay law and half-life are not explicitly listed in the verified 2026 Unit 18 wording.",
     "topics": [
       "Composition",
       "Nuclear size",
@@ -260,7 +260,7 @@ export const neetPhysicsNuclei: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Older materials may place radioactivity, decay constant and half-life under \"Nuclei.\" The official 2026 Unit 18 wording verified for this package does not explicitly list those topics. Rank Sarthi therefore does not publish their formula set as current-core content here unless a later official source changes the syllabus."
+              "text": "Older books may place radioactivity, decay constant and half-life under \"Nuclei\". The official 2026 Unit 18 wording does not list these topics, so their formulas are not included here."
             }
           ]
         }
@@ -499,7 +499,7 @@ export const neetPhysicsNuclei: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Verify against live official Unit 18 before publication."
+              "text": "Check Unit 18 of the official syllabus."
             }
           ]
         }
@@ -597,7 +597,7 @@ export const neetPhysicsNuclei: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "They are not explicitly listed in the official wording used by this package, so they are not treated as current-core blocks here."
+              "text": "They are not listed in the official 2026 syllabus wording, so they are not covered here as core topics."
             }
           ]
         }

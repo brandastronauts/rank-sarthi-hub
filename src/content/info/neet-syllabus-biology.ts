@@ -22,7 +22,7 @@ export const neetSyllabusBiology: InfoPageContent = {
   title: "NEET Biology Syllabus 2026: Official Units and Rank Sarthi Route Status",
   eyebrow: "NEET · Syllabus · Biology",
   intent:
-    "Show the current official Biology syllabus and explicitly map all 38 frozen Biology chapter/topic routes to one of four controlled states so an old or contextual URL cannot masquerade as a current official topic.",
+    "See the current official Biology syllabus and check which of our 38 Biology topics are in it.",
   chips: [
     "10 official Biology units",
     "38 registered Biology routes reconciled",
@@ -34,7 +34,7 @@ export const neetSyllabusBiology: InfoPageContent = {
       type: "paragraph",
       children: [
         {
-          text: "The official NEET UG 2026 Biology syllabus contains 10 units, from Diversity in Living World through Ecology and Environment. Rank Sarthi has 38 frozen Biology topic routes, but those routes are not all equivalent to current official syllabus headings. In this reconciliation, 30 routes are current official scope, 4 are contextual umbrellas, 1 is partial or merged scope, and 3 are historical or not currently listed.",
+          text: "The official NEET UG 2026 Biology syllabus contains 10 units, from Diversity in Living World through Ecology and Environment. Rank Sarthi has 38 Biology topics, but those routes are not all equivalent to current official syllabus headings. In this reconciliation, 30 routes are current official scope, 4 are contextual umbrellas, 1 is partial or merged scope, and 3 are historical or not currently listed.",
         },
       ],
     },
@@ -57,26 +57,26 @@ export const neetSyllabusBiology: InfoPageContent = {
         ["9", "Biotechnology and Its Applications"],
         ["10", "Ecology and Environment"],
       ],
-      note: "Official unit count: 10. Frozen Rank Sarthi Biology topic routes: 38. Route statuses below are editorial classifications against the official 2026 syllabus, not replacements for official wording.",
+      note: "Official unit count: 10. Rank Sarthi Biology topics: 38. The labels below show how each topic matches the official 2026 syllabus.",
     },
     {
       kind: "table",
       id: "status-legend",
-      heading: "Route-status legend",
+      heading: "What the labels mean",
       columns: ["Status", "Meaning"],
       rows: [
-        ["Current official scope", "The route owns content explicitly represented in the current official syllabus."],
-        ["Partial or merged scope", "The route overlaps a current unit but its frozen route title is broader or differently segmented than the explicit official wording."],
-        ["Contextual umbrella", "The route is a useful learning or routing layer over current official topics but is not itself treated as an official syllabus heading."],
-        ["Historical, not currently listed", "The frozen route is preserved, but the topic is not explicitly present in the current official 2026 Biology syllabus. Default publication state is contextual or historical, draft and noindex."],
+        ["Current official scope", "The page covers content explicitly represented in the current official syllabus."],
+        ["Partial or merged scope", "The page overlaps a current unit but its page title is broader or differently segmented than the explicit official wording."],
+        ["Contextual umbrella", "An overview that connects current topics. It is not an official syllabus heading."],
+        ["Historical, not currently listed", "We keep the page for background reading, but the topic is not explicitly present in the current official 2026 Biology syllabus."],
       ],
     },
     {
       kind: "table",
       id: "current-official-scope-routes",
-      heading: "Current official scope — 30 routes",
-      intro: "Each route owns content explicitly represented in the current official NEET UG 2026 Biology syllabus.",
-      columns: ["Route slug", "Page", "2026 official relationship", "Editorial boundary"],
+      heading: "Current official scope — 30 topics",
+      intro: "Each page covers content explicitly represented in the current official NEET UG 2026 Biology syllabus.",
+      columns: ["Page", "Page", "2026 official relationship", "Editorial boundary"],
       rows: [
         ["human-physiology", "Human Physiology", "Unit 5: Human Physiology", "Exact current official unit umbrella."],
         ["plant-physiology", "Plant Physiology", "Unit 4: Plant Physiology", "Exact current official unit umbrella."],
@@ -103,7 +103,7 @@ export const neetSyllabusBiology: InfoPageContent = {
         ["principles-of-inheritance", "Principles of Inheritance", "Unit 7: Genetics and Evolution", "Heredity, variation and Mendelian inheritance are explicitly current."],
         ["human-health-disease", "Human Health Disease", "Unit 8: Biology and Human Welfare", "Health and disease topics are explicitly current."],
         ["microbes-human-welfare", "Microbes Human Welfare", "Unit 8: Biology and Human Welfare", "Microbes in human welfare are explicitly current."],
-        ["biotechnology", "Biotechnology", "Unit 9: Biotechnology and Its Applications", "Current official scope process owner for principles and process of genetic engineering."],
+        ["biotechnology", "Biotechnology", "Unit 9: Biotechnology and Its Applications", "Covers the principles and process of genetic engineering."],
         ["biotechnology-applications", "Biotechnology Applications", "Unit 9: Biotechnology and Its Applications", "Application topics are explicitly current."],
         ["organisms-populations", "Organisms Populations", "Unit 10: Ecology and Environment", "Organisms, environment and population topics are explicitly current."],
         ["ecosystem", "Ecosystem", "Unit 10: Ecology and Environment", "Ecosystem topics are explicitly current."],
@@ -113,9 +113,9 @@ export const neetSyllabusBiology: InfoPageContent = {
     {
       kind: "table",
       id: "contextual-umbrella-routes",
-      heading: "Contextual umbrella — 4 routes",
+      heading: "Contextual umbrella — 4 topics",
       intro: "Useful learning or routing layers over current official topics; not themselves official syllabus headings.",
-      columns: ["Route slug", "Page", "2026 official relationship", "Editorial boundary"],
+      columns: ["Page", "Page", "2026 official relationship", "Editorial boundary"],
       rows: [
         ["genetics", "Genetics", "Unit 7: Genetics and Evolution", "Broad routing layer for inheritance, molecular genetics and evolution."],
         ["cell-biology", "Cell Biology", "Unit 3: Cell Structure and Function", "Editorial umbrella aligned to the current cell unit."],
@@ -127,30 +127,30 @@ export const neetSyllabusBiology: InfoPageContent = {
     {
       kind: "table",
       id: "partial-or-merged-scope-routes",
-      heading: "Partial or merged scope — 1 route",
-      intro: "The route overlaps a current unit but its frozen title is broader or differently segmented than the explicit official wording.",
-      columns: ["Route slug", "Page", "2026 official relationship", "Editorial boundary"],
+      heading: "Partial or merged scope — 1 topic",
+      intro: "The page overlaps a current unit but its title is broader or differently segmented than the explicit official wording.",
+      columns: ["Page", "Page", "2026 official relationship", "Editorial boundary"],
       rows: [
         [
           "/neet/biology/structural-organisation-animals",
           "Structural Organisation Animals",
           "Unit 2: Structural Organisation in Animals and Plants",
-          "Current official scope names animal tissues and gives frog morphology, anatomy and functions in brief; the route title is broader than the explicit wording.",
+          "Current official scope names animal tissues and gives frog morphology, anatomy and functions in brief; the page title is broader than the explicit wording.",
         ],
       ],
     },
     {
       kind: "table",
       id: "historical-or-not-currently-listed-routes",
-      heading: "Historical, not currently listed — 3 routes",
-      intro: "Frozen routes preserved for context; the topic is not explicitly present in the current official 2026 Biology syllabus.",
-      columns: ["Route slug", "Page", "2026 official relationship", "Editorial boundary"],
+      heading: "Historical, not currently listed — 3 topics",
+      intro: "Kept for background reading. The topic is not explicitly present in the current official 2026 Biology syllabus.",
+      columns: ["Page", "Page", "2026 official relationship", "Editorial boundary"],
       rows: [
-        ["digestion-absorption", "Digestion Absorption", "Not explicitly listed in the 2026 official Biology syllabus", "Preserve the frozen route only as contextual or historical unless a future official syllabus restores it."],
-        ["environmental-issues", "Environmental Issues", "Not explicitly listed in the 2026 official Biology syllabus", "Preserve the frozen route only as contextual or historical unless a future official syllabus restores it."],
-        ["transport-in-plants", "Transport in Plants", "Not explicitly listed in the 2026 official Biology syllabus", "Preserve the frozen route only as contextual or historical unless a future official syllabus restores it."],
+        ["digestion-absorption", "Digestion Absorption", "Not explicitly listed in the 2026 official Biology syllabus", "Background reading unless a future syllabus adds it."],
+        ["environmental-issues", "Environmental Issues", "Not explicitly listed in the 2026 official Biology syllabus", "Background reading unless a future syllabus adds it."],
+        ["transport-in-plants", "Transport in Plants", "Not explicitly listed in the 2026 official Biology syllabus", "Background reading unless a future syllabus adds it."],
       ],
-      note: "Route status affects content claims and publication/indexation, not route existence. The frozen URL inventory remains unchanged.",
+      note: "Study the current topics first. Use background topics only if you have time.",
     },
     {
       kind: "prose",
@@ -165,7 +165,7 @@ export const neetSyllabusBiology: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "The official Biology syllabus should be connected to NCERT Biology through stable class, book, chapter and concept relationships, not long copied text. NCERT Biology Class XI covers many Unit 1-5 foundations, and Class XII covers reproduction, genetics and evolution, human welfare, biotechnology and ecology areas in the official NCERT Biology sequence. Every route-level NCERT mapping remains subject to the official book, reprint and SME verification.",
+                  text: "The official Biology syllabus should be connected to NCERT Biology through stable class, book, chapter and concept relationships, not long copied text. NCERT Biology Class XI covers many Unit 1-5 foundations, and Class XII covers reproduction, genetics and evolution, human welfare, biotechnology and ecology areas in the official NCERT Biology sequence.",
                 },
               ],
             },
@@ -186,7 +186,7 @@ export const neetSyllabusBiology: InfoPageContent = {
               type: "paragraph",
               children: [
                 {
-                  text: "This page is the canonical boundary controller for Biology. Any Biology hub or chapter page must inherit its route-status label from this verified mapping, not from legacy page names or competitor chapter lists.",
+                  text: "Use this list to check whether a Biology topic is in the current syllabus.",
                 },
               ],
             },
@@ -208,20 +208,20 @@ export const neetSyllabusBiology: InfoPageContent = {
       answer: [{ type: "paragraph", children: [{ text: "Ten official Biology units." }] }],
     },
     {
-      question: "Are all 38 Rank Sarthi Biology routes current syllabus topics?",
+      question: "Are all 38 Biology pages current syllabus topics?",
       answer: [
         {
           type: "paragraph",
           children: [
             {
-              text: "No. The 38 routes include current topics, contextual umbrellas, one partial or merged route and three routes not explicitly listed in the 2026 official syllabus.",
+              text: "No. The 38 topics include current topics, overview pages, one partial topic and three topics that are not listed in the 2026 syllabus.",
             },
           ],
         },
       ],
     },
     {
-      question: "Which registered Biology routes are not explicitly listed in the 2026 official syllabus?",
+      question: "Which registered Biology pages are not explicitly listed in the 2026 official syllabus?",
       answer: [
         {
           type: "paragraph",
@@ -240,7 +240,7 @@ export const neetSyllabusBiology: InfoPageContent = {
           type: "paragraph",
           children: [
             {
-              text: "The frozen architecture must be preserved. The routes can be contextual or historical without being presented as current exam scope.",
+              text: "Some topics are useful background, and many students still search for them. We label them so that you do not mistake them for the current syllabus.",
             },
           ],
         },
@@ -256,10 +256,10 @@ export const neetSyllabusBiology: InfoPageContent = {
   ],
   lastVerified: "9 September 2026",
   seo: {
-    title: "NEET Biology Syllabus 2026: Official Units & Route Map | Rank Sarthi",
+    title: "NEET Biology Syllabus 2026: Official Units & Topics | Rank Sarthi",
     description:
-      "See the official 10-unit NEET Biology syllabus and the status of all 38 Rank Sarthi Biology routes: current, umbrella, partial/merged or historical.",
-    ogTitle: "NEET Biology Syllabus 2026: Official Units & Route Map",
+      "See the official 10-unit NEET Biology syllabus and the status of all 38 Biology pages: current, umbrella, partial/merged or historical.",
+    ogTitle: "NEET Biology Syllabus 2026: Official Units & Topics",
     ogDescription: "The verified boundary between official NEET Biology syllabus scope and Rank Sarthi's Biology route inventory.",
     ogType: "article",
   },

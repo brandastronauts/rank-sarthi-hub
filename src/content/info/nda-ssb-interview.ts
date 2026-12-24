@@ -120,7 +120,7 @@ export const ndaSsbInterview: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "What Rank Sarthi must not say:"
+                  "text": "Do not believe claims that:"
                 }
               ]
             },
@@ -345,7 +345,7 @@ export const ndaSsbInterview: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The official Air Force process states that the psychologist, Ground Testing Officer and interviewing officer participate in the final conference decision. Rank Sarthi should not turn this fact into invented formulas about how individual assessors score candidates."
+                  "text": "The official Air Force process states that the psychologist, Ground Testing Officer and interviewing officer take part in the final conference decision. How individual assessors score candidates is not published, so treat any formula you see as a guess."
                 }
               ]
             }
@@ -528,7 +528,7 @@ export const ndaSsbInterview: InfoPageContent = {
     {
       "kind": "table",
       "id": "information-gain-asset-ssb-practice-audit-table",
-      "heading": "Information-gain asset: SSB practice audit",
+      "heading": "SSB practice audit",
       "columns": [
         "Practice area",
         "Evidence you can record",
@@ -560,8 +560,7 @@ export const ndaSsbInterview: InfoPageContent = {
           "factual accuracy, real examples, reflection",
           "invented achievements"
         ]
-      ],
-      "note": "Reviewer gate: SSB / defence-selection SME required before indexation."
+      ]
     }
   ],
   "relatedLinks": [

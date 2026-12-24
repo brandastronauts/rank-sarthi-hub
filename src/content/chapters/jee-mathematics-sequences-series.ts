@@ -314,7 +314,7 @@ export const jeeMathematicsSequencesSeries: ChapterContent = {
           "Binomial Theorem, Permutations and Combinations, and Probability build on the same algebraic and counting foundations.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -340,7 +340,7 @@ export const jeeMathematicsSequencesSeries: ChapterContent = {
           "Infinite GP and explicit natural-number sums",
           "Not separately stated.",
           "Explicitly includes infinite geometric series and sums of the first n natural numbers, their squares and their cubes.",
-          "Do not present infinite GP or these explicit sums as separately named Main 2026 bullets.",
+          "Infinite GP and these sums are not named separately in the JEE Main 2026 syllabus.",
         ],
       ],
       note: "Sources: JEE Main 2026 syllabus and JEE Advanced 2026 syllabus, linked in the sources section below.",
@@ -568,7 +568,7 @@ export const jeeMathematicsSequencesSeries: ChapterContent = {
 
   sources: ["nta-jee-syllabus", "nta-jee-main-2026-syllabus-pdf", "jee-advanced-syllabus", "ncert-math-exemplar"],
   sourceNote:
-    "Use only official Main and Advanced syllabus documents for scope claims. Keep infinite geometric series and the explicit sums of naturals, squares and cubes labelled as Advanced-only content. Do not publish counts or trends.",
+    "Check the official JEE Main and JEE Advanced syllabus. Infinite geometric series and the explicit sums of naturals, squares and cubes are listed differently in the two exams.",
   contributorPolicy: [
     "Written by: unassigned. Ideal author type: Mathematics education editor.",
     "Academically reviewed by: unassigned. Reviewer specialisation: algebra, sequences, series and inequalities. Minimum qualification: postgraduate Mathematics, Applied Mathematics or equivalent.",

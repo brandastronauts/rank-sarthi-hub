@@ -13,7 +13,7 @@ export const neetPhysicsUnitsMeasurements: ChapterContent = {
   "chapter": "NEET Physics and Measurement: SI Units, Errors, Significant Figures and Dimensions",
   "slug": "units-measurements",
   "url": "/neet/physics/units-measurements",
-  "canonicalIntent": "Teach official Unit 1 measurement concepts with SI units, significant figures, errors, dimensions and dimensional analysis, emphasizing how measurement precision constrains later Physics calculations.",
+  "canonicalIntent": "Learn Unit 1 measurement concepts with SI units, significant figures, errors, dimensions and dimensional analysis, emphasizing how measurement precision constrains later Physics calculations.",
   "directAnswer": [
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@ export const neetPhysicsUnitsMeasurements: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE)."
+          "text": "Scope status: Current official NEET UG 2026 scope."
         }
       ]
     }
@@ -69,7 +69,7 @@ export const neetPhysicsUnitsMeasurements: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "A measured quantity is not only a number. It carries a unit and a precision limit set by the instrument and procedure. The page should teach students to read the least count, record consistent significant figures, and avoid reporting more digits than the data support."
+              "text": "A measured quantity is not only a number. It carries a unit and a precision limit set by the instrument and procedure. Learn to read the least count, record consistent significant figures, and avoid reporting more digits than the data support."
             }
           ]
         }

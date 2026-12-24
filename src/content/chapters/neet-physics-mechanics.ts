@@ -13,13 +13,13 @@ export const neetPhysicsMechanics: ChapterContent = {
   "chapter": "NEET Mechanics Overview: Concept Map, Study Order and Problem-Selection Guide",
   "slug": "mechanics",
   "url": "/neet/physics/mechanics",
-  "canonicalIntent": "Serve as a broad mechanics navigation and concept-architecture page. It should connect measurement, motion, force, energy, rotation, gravitation and mechanical properties without duplicating the focused child routes.",
+  "canonicalIntent": "See how measurement, motion, force, energy, rotation, gravitation and mechanical properties connect, and choose the right chapter.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Mechanics in Rank Sarthi is a navigation umbrella rather than an official standalone NEET UG 2026 unit. Use it to move from measurement and kinematics into force, energy, rotation, gravitation and material/fluid mechanics, then open the focused route that owns the formulas and worked reasoning."
+          "text": "Mechanics in Rank Sarthi is an overview, not an official standalone NEET UG 2026 unit. Use it to move from measurement and kinematics into force, energy, rotation, gravitation and material/fluid mechanics, then open the topic page that covers the formulas and worked reasoning."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetPhysicsMechanics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit (CONTEXTUAL_UMBRELLA)."
+          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit."
         }
       ]
     }
@@ -102,7 +102,7 @@ export const neetPhysicsMechanics: ChapterContent = {
             ],
             [
               {
-                "text": "Kinematics, with Motion in Plane as a focused child"
+                "text": "Kinematics, with Motion in Plane as a topic page"
               }
             ],
             [
@@ -194,7 +194,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "The umbrella should train route selection, not reprint each chapter's formula sheet."
+              "text": "This overview helps you choose the right chapter. The formulas are on the chapter pages."
             }
           ]
         }
@@ -221,7 +221,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "items": [
             [
               {
-                "text": "Question-to-route selector"
+                "text": "Question-to-topic selector"
               }
             ]
           ]
@@ -274,8 +274,8 @@ export const neetPhysicsMechanics: ChapterContent = {
       "expression": "No duplicate master formula sheet.",
       "meaning": "Umbrella formula policy",
       "variables": [],
-      "useWhen": "Focused child routes own formulas and validity conditions.",
-      "accessibleText": "Umbrella formula policy: No duplicate master formula sheet.. Focused child routes own formulas and validity conditions."
+      "useWhen": "Each topic page gives its own formulas and conditions.",
+      "accessibleText": "Umbrella formula policy: No duplicate master formula sheet.. Each topic page gives its own formulas and conditions."
     },
     {
       "id": "mechanics-f2",
@@ -355,7 +355,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Open the focused route that owns formula conditions."
+              "text": "Open the topic page that covers formula conditions."
             }
           ]
         }
@@ -372,7 +372,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Concept being tested: Route selection"
+              "text": "Concept being tested: Topic selection"
             }
           ]
         },
@@ -412,7 +412,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "Unit/sign/condition check: Check the stated model/scope condition, sign convention and SI units where a numerical quantity is involved; for routing/ownership items, verify source ownership and do not invent a numerical check."
+              "text": "Unit, sign and condition check: check the model's conditions, the sign convention and SI units."
             }
           ]
         },
@@ -448,7 +448,7 @@ export const neetPhysicsMechanics: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Focused routes own formulas and conditions."
+              "text": "No. Each topic page gives its own formulas and conditions."
             }
           ]
         }

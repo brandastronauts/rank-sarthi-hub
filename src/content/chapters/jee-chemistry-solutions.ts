@@ -238,7 +238,7 @@ export const jeeChemistrySolutions: ChapterContent = {
           "Ionic Equilibrium develops equilibrium reasoning further, and Electrochemistry and Chemical Kinetics use solution-based concentration language.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -564,7 +564,7 @@ export const jeeChemistrySolutions: ChapterContent = {
       label: "Equilibrium",
       url: "/jee/chemistry/equilibrium",
       relation: "related",
-      description: "Owns chemical and ionic equilibrium and Main's physical-equilibrium placement of Henry law.",
+      description: "Covers chemical and ionic equilibrium and Main's physical-equilibrium placement of Henry law.",
     },
     {
       label: "Gaseous State",
@@ -685,7 +685,7 @@ export const jeeChemistrySolutions: ChapterContent = {
     "ncert-chem-solutions",
   ],
   sourceNote:
-    "Evidence boundary: the syllabus mapping is tied to the official 2026 JEE Main and JEE Advanced documents, including Henry law's differing unit placement between the two exams. Vapour-pressure, colligative and particle-count relations follow NCERT Solutions treatment. No chapter weightage, question frequency or forecast is asserted.",
+    "Sources: syllabus mapping follows the official 2026 JEE Main and JEE Advanced documents, including Henry law's differing unit placement between the two exams. Vapour-pressure, colligative and particle-count relations follow NCERT Solutions treatment. We do not list chapter weightage or predicted questions, because no official source publishes them.",
   contributorPolicy: [
     "Author: a JEE Physical Chemistry educator experienced in solution thermodynamics and numerical method selection.",
     "Academic reviewer: postgraduate qualification in Chemistry, preferably Physical Chemistry or Chemical Thermodynamics, with documented solution-chemistry expertise.",
@@ -702,6 +702,6 @@ export const jeeChemistrySolutions: ChapterContent = {
       "Official JEE Main and Advanced 2026 scope for Solutions, model-selection method for vapour pressure and colligative properties, condition-aware equation cards, and an error diagnosis framework. No invented weightage.",
     ogTitle: "Solutions for JEE: choose the model before the formula",
     ogDescription:
-      "Official syllabus mapping, prerequisites, concept architecture, equation conditions and error diagnosis for JEE Chemistry Solutions.",
+      "Official syllabus mapping, prerequisites, concept structure, equation conditions and error diagnosis for JEE Chemistry Solutions.",
   },
 };

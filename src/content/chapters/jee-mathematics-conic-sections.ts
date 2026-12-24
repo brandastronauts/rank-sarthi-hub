@@ -22,7 +22,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
   slug: "conic-sections",
   url: "/jee/mathematics/conic-sections",
   canonicalIntent:
-    "Compare parabola, ellipse and hyperbola through focus/directrix geometry and eccentricity, choose the correct standard-form family, and route into the focused conic page without duplicating full tangent, normal or parametric treatment.",
+    "Compare parabola, ellipse and hyperbola through focus-directrix geometry and eccentricity, choose the correct standard form, and open the right conic page.",
 
   heroChips: [
     "Standard forms of parabola, ellipse and hyperbola are explicit in JEE Main 2026",
@@ -43,7 +43,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
       type: "paragraph",
       children: [
         {
-          text: "Standard equations then determine orientation and parameters. This umbrella compares families and routes to focused pages rather than reproducing their full formula sets.",
+          text: "Standard equations then determine orientation and parameters. This overview compares families and links to focused pages rather than reproducing their full formula sets.",
         },
       ],
     },
@@ -101,13 +101,13 @@ export const jeeMathematicsConicSections: ChapterContent = {
     {
       id: "reasoning-architecture",
       title: "1. Follow the fixed reasoning path",
-      keyIdea: "Standardise -> inspect signs/denominators -> identify family -> identify orientation -> route -> validate geometry.",
+      keyIdea: "Standardise -> inspect signs/denominators -> identify family -> identify orientation -> open the matching page -> validate geometry.",
       body: [
         {
           type: "paragraph",
           children: [
             {
-              text: "Standardise the given equation, inspect the signs of the squared terms and their denominators, identify which conic family the pattern matches, identify orientation from which denominator is larger or which variable is squared, route to the corresponding focused page, and validate the classification geometrically.",
+              text: "Standardise the given equation, inspect the signs of the squared terms and their denominators, identify which conic family the pattern matches, identify orientation from which denominator is larger or which variable is squared, route to its own page, and validate the classification geometrically.",
             },
           ],
         },
@@ -160,8 +160,8 @@ export const jeeMathematicsConicSections: ChapterContent = {
     },
     {
       id: "umbrella-routing-boundary",
-      title: "5. Route to the focused conic instead of duplicating its methods",
-      keyIdea: "Tangent, normal and parametric detail belong to the focused child page, not this umbrella.",
+      title: "5. Open the page for that conic",
+      keyIdea: "Tangent, normal and parametric detail belong to the topic page, not this overview.",
       body: [
         {
           type: "paragraph",
@@ -192,7 +192,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
         ],
         [
           "Where do most mistakes begin?",
-          "Copying one conic's formula and changing a sign, confusing eccentricity ranges, and duplicating child-page tangent or normal material on this umbrella.",
+          "Copying one conic's formula and changing a sign, confusing eccentricity ranges, and duplicating child-page tangent or normal material on this overview.",
         ],
         [
           "What should come before Conic Sections?",
@@ -203,7 +203,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
           "Parabola, Ellipse and Hyperbola, each owning its complete standard-form, focus, tangent and parametric method set.",
         ],
       ],
-      note: "The official JEE documents define content scope. They do not publish chapter weightage, so none is asserted here.",
+      note: "The official JEE documents define content scope.",
     },
     {
       id: "official-syllabus",
@@ -280,7 +280,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
       heading: "Formula and comparison records with conditions",
       columns: ["Conic", "Standard selector", "Conditions", "Eccentricity", "Routing note"],
       rows: [
-        ["Parabola", "y^2 = 4ax or an orientation variant", "Focused page uses a > 0 and explicit orientation", "e = 1", "Route to Parabola"],
+        ["Parabola", "y^2 = 4ax or an orientation variant", "Focused page uses a > 0 and explicit orientation", "e = 1", "Go to Parabola"],
         ["Ellipse", "x^2/a^2 + y^2/b^2 = 1", "Horizontal-major convention a > b > 0", "0 < e < 1", "Swap orientation when the y semi-axis is larger"],
         ["Hyperbola", "x^2/a^2 - y^2/b^2 = 1", "a, b > 0", "e > 1", "Opposite squared signs"],
       ],
@@ -291,7 +291,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
       jump: true,
       slot: "concepts",
       heading: "Method selector",
-      columns: ["Standardised-equation signal", "Route"],
+      columns: ["Standardised-equation signal", "Page"],
       rows: [
         ["One squared variable absent", "Parabola"],
         ["Two positive squared terms with unequal denominators", "Ellipse"],
@@ -299,7 +299,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
         ["Opposite squared signs", "Hyperbola"],
         ["Focus/directrix ratio given", "Classify by eccentricity"],
         ["Tangent, normal or parameter needed", "Focused child page"],
-        ["Rotated or cross-term equation, or degenerate case", "Verify before indexation"],
+        ["Rotated or cross-term equation, or degenerate case", "Check the official syllabus"],
       ],
     },
   ],
@@ -356,9 +356,9 @@ export const jeeMathematicsConicSections: ChapterContent = {
     },
     {
       id: "umbrella-duplicates-child",
-      mistake: "Duplicating child-page tangent, normal or parametric material on this umbrella.",
-      why: [{ type: "paragraph", children: [{ text: "This page owns comparison and routing at overview level; the full method set for each conic belongs to its own focused page." }] }],
-      fix: [{ type: "paragraph", children: [{ text: "Route to the focused conic page for tangent, normal and parametric detail instead of repeating it here." }] }],
+      mistake: "Duplicating child-page tangent, normal or parametric material on this overview.",
+      why: [{ type: "paragraph", children: [{ text: "This page compares the conics. Each conic has its own page with the full method." }] }],
+      fix: [{ type: "paragraph", children: [{ text: "Open the page for that conic for tangents, normals and parametric forms." }] }],
       errorType: "knowledge-gap",
     },
   ],
@@ -440,7 +440,7 @@ export const jeeMathematicsConicSections: ChapterContent = {
   meta: {
     title: "Conic Sections for JEE 2026: Parabola, Ellipse, Hyperbola",
     description:
-      "Compare JEE parabola, ellipse and hyperbola by standard form, orientation, focus/directrix idea and eccentricity, then choose the focused route.",
+      "Compare JEE parabola, ellipse and hyperbola by standard form, orientation, focus/directrix idea and eccentricity, then choose the topic page.",
     ogTitle: "Conic Sections for JEE 2026",
     ogDescription: "Parabola, ellipse and hyperbola comparison and routing for JEE conic sections.",
     ogType: "article",

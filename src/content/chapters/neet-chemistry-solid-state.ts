@@ -13,13 +13,13 @@ export const neetChemistrySolidState: ChapterContent = {
   "chapter": "Solid State Chemistry: Crystal Foundations and Current NEET UG 2026 Status",
   "slug": "solid-state",
   "url": "/neet/chemistry/solid-state",
-  "canonicalIntent": "Retain Solid State as a foundational physical-chemistry resource while clearly marking it not currently listed.",
+  "canonicalIntent": "Learn the solid state as background reading in physical chemistry. It is not listed in the current NEET syllabus.",
   "directAnswer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Solid State is not explicitly listed as a unit in the verified NEET UG 2026 Chemistry syllabus. Keep this route only as a contextual foundation, visibly separated from current 20-unit Chemistry navigation."
+          "text": "Solid State is not explicitly listed as a unit in the verified NEET UG 2026 Chemistry syllabus. Keep this page only as a contextual foundation, visibly separated from current 20-unit Chemistry navigation."
         }
       ]
     },
@@ -28,7 +28,7 @@ export const neetChemistrySolidState: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED). Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
         }
       ]
     }
@@ -141,7 +141,7 @@ export const neetChemistrySolidState: ChapterContent = {
           "items": [
             [
               {
-                "text": "No reaction inventory is needed. Formula records are contextual and must be labelled as such."
+                "text": "No reaction inventory is needed."
               }
             ]
           ]
@@ -333,7 +333,7 @@ export const neetChemistrySolidState: ChapterContent = {
           "type": "paragraph",
           "children": [
             {
-              "text": "No. Status: HISTORICAL_OR_NOT_CURRENTLY_LISTED."
+              "text": "No. It is not a separate unit in the current official syllabus."
             }
           ]
         }
