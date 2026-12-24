@@ -81,7 +81,7 @@ export const ndaScoreCalculator: InfoPageContent = {
           "—"
         ]
       ],
-      "note": "Configuration version NDA_2026. The approximate values 0.83 and 1.33 are shown for explanation only; the calculation itself uses the exact fractions."
+      "note": "The approximate values 0.83 and 1.33 are shown for explanation only; the calculation itself uses the exact fractions."
     },
     {
       "kind": "prose",

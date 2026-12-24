@@ -19,7 +19,7 @@ export const jeeBlog: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "This hub routes you to real Rank Sarthi JEE exam guides, syllabus pages, subject learning hubs and verified resource pages. It does not invent article URLs and does not label permanent exam or resource pages as blog articles."
+          "text": "Find Rank Sarthi's JEE exam guides, syllabus pages, subject hubs and resources in one place."
         }
       ]
     }
@@ -125,22 +125,22 @@ export const jeeBlog: InfoPageContent = {
           "type": "Resource"
         }
       ],
-      "note": "Cards route to real Rank Sarthi pages. Nothing here carries an invented publication date, author or excerpt."
+      "note": "Each card opens a Rank Sarthi guide."
     },
     {
       "kind": "prose",
       "id": "editorial-rule",
-      "heading": "Editorial rule",
+      "heading": "About these guides",
       "concepts": [
         {
           "id": "editorial-rule-intro",
-          "title": "Editorial rule",
+          "title": "About these guides",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Every card is a routing card to a real frozen destination. Rank Sarthi does not create synthetic post dates, authors, excerpts or Article schema for permanent guides, and this hub does not make mock tests, AI diagnosis, predictors, toppers, pricing or blocked subject-PYQ datasets look operational."
+                  "text": "These cards open permanent guides, not dated articles. For new articles, visit the Rank Sarthi blog."
                 }
               ]
             }

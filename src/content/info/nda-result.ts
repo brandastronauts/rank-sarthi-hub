@@ -30,7 +30,7 @@ export const ndaResult: InfoPageContent = {
   ],
   "freshness": {
     "heading": "Monitored result state",
-    "intro": "Each stage is monitored as its own field.",
+    "intro": "Each stage has its own official announcement.",
     "recordIds": [
       "nda-i-2026-written-result",
       "nda-i-2026-final-result-status",
@@ -136,7 +136,7 @@ export const ndaResult: InfoPageContent = {
     {
       "kind": "prose",
       "id": "stage-separation",
-      "heading": "Stage separation rule",
+      "heading": "Written result is not final selection",
       "concepts": [
         {
           "id": "stages",

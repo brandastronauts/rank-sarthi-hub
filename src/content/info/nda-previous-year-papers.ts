@@ -19,7 +19,7 @@ export const ndaPreviousYearPapers: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "Papers come first on this page. NDA I 2026 Mathematics and General Ability Test papers are available as official UPSC PDFs. NDA II 2026 papers are not published yet because that examination is scheduled for 13 September 2026. Answer keys are treated as separate records and are never inferred from a paper."
+          "text": "Papers come first on this page. NDA I 2026 Mathematics and General Ability Test papers are available as official UPSC PDFs. NDA II 2026 papers are not published yet because that examination is scheduled for 13 September 2026. Answer keys are listed separately once they are published."
         }
       ]
     }
@@ -36,14 +36,14 @@ export const ndaPreviousYearPapers: InfoPageContent = {
       "nda-i-2026-paper-archive",
       "nda-ii-2026-paper-publication"
     ],
-    "note": "A newly detected official source is activated only after human verification."
+    "note": "New papers are added after we check the official source."
   },
   "blocks": [
     {
       "kind": "resources",
       "id": "papers-2026-nda-i",
       "heading": "2026 · NDA I — official UPSC papers",
-      "intro": "Choose the paper. Each row shows its own source owner, trust label and separate answer-key state.",
+      "intro": "Choose the paper. Each row shows the source and whether an answer key is available.",
       "rows": ndaPaperRowsFor("NDA-I-2026"),
       "note": "Files are linked from UPSC and are not rehosted.",
       "jump": true
@@ -54,7 +54,7 @@ export const ndaPreviousYearPapers: InfoPageContent = {
       "heading": "2026 · NDA II — not yet published",
       "intro": "The NDA II 2026 examination is scheduled for 13 September 2026. Both paper actions stay inactive until UPSC publishes an official resource.",
       "rows": ndaPaperRowsFor("NDA-II-2026"),
-      "note": "Coaching PDFs, reconstructed papers and memory-based copies are never shown as official papers.",
+      "note": "Coaching PDFs and memory-based papers are not listed as official papers.",
       "jump": true
     },
     {
@@ -70,7 +70,7 @@ export const ndaPreviousYearPapers: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "For earlier years and events, use the official UPSC previous-question-papers library for year and event discovery. A direct historical link is activated only after that paper URL is individually verified and entered in the registry. URL patterns are never guessed."
+                  "text": "For earlier years, use the official UPSC previous question papers library."
                 }
               ]
             }

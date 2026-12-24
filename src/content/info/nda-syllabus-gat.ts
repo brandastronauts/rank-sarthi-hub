@@ -75,7 +75,7 @@ export const ndaSyllabusGat: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not inflate this official wording into an invented list of guaranteed question types."
+                  "text": "UPSC does not publish a list of guaranteed question types."
                 }
               ]
             }

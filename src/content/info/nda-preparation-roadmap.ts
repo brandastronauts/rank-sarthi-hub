@@ -13,7 +13,7 @@ export const ndaPreparationRoadmap: InfoPageContent = {
   "contentStatus": "draft",
   "title": "NDA preparation roadmap: build a plan from the official syllabus, PYQs and your own error log",
   "eyebrow": "Preparation Roadmap",
-  "intent": "Build an NDA plan from the official syllabus, Maths, GAT, English, PYQs, revision and a manual error log without fake weightage.",
+  "intent": "Build an NDA plan from the official syllabus, Maths, GAT, English, PYQs, revision and an error log.",
   "answer": [
     {
       "type": "paragraph",
@@ -87,7 +87,7 @@ export const ndaPreparationRoadmap: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not add invented chapter weightage. The syllabus tells you scope; PYQs tell you how the official paper has asked within that scope historically."
+                  "text": "UPSC does not publish chapter weightage. The syllabus tells you the scope; PYQs tell you how the official paper has asked within that scope historically."
                 }
               ]
             }
@@ -433,11 +433,11 @@ export const ndaPreparationRoadmap: InfoPageContent = {
     {
       "kind": "prose",
       "id": "weekly-review-without-fake-precision",
-      "heading": "Weekly review without fake precision",
+      "heading": "Weekly review",
       "concepts": [
         {
           "id": "weekly-review-without-fake-precision-intro",
-          "title": "Weekly review without fake precision",
+          "title": "Weekly review",
           "body": [
             {
               "type": "paragraph",
@@ -565,7 +565,7 @@ export const ndaPreparationRoadmap: InfoPageContent = {
   "lastVerified": "12 September 2026",
   "seo": {
     "title": "NDA Preparation Roadmap: Maths, GAT, PYQs & Revision | Rank Sarthi",
-    "description": "Build an NDA plan from the official syllabus, Maths, GAT, English, PYQs, revision and a manual error log without fake weightage.",
+    "description": "Build an NDA plan from the official syllabus, Maths, GAT, English, PYQs, revision and an error log.",
     "ogType": "article"
   }
 };

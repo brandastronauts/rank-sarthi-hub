@@ -175,17 +175,17 @@ export const ndaLifeAfterNda: InfoPageContent = {
     {
       "kind": "prose",
       "id": "how-service-allocation-should-be-explained",
-      "heading": "How service allocation should be explained",
+      "heading": "How service allocation works",
       "concepts": [
         {
           "id": "how-service-allocation-should-be-explained-intro",
-          "title": "How service allocation should be explained",
+          "title": "How service allocation works",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Never write: \"Choose Navy and you will become X.\""
+                  "text": "Choosing a service does not guarantee a particular role in it."
                 }
               ]
             },
@@ -193,7 +193,7 @@ export const ndaLifeAfterNda: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Use: service/course allocation is governed by the current rules, including eligibility, medical fitness, merit, preferences and notified vacancies. Where a current UPSC notice defines the order, reproduce it exactly."
+                  "text": "Service and course allocation follow the current rules: eligibility, medical fitness, merit, preferences and notified vacancies."
                 }
               ]
             }
@@ -204,11 +204,11 @@ export const ndaLifeAfterNda: InfoPageContent = {
     {
       "kind": "prose",
       "id": "what-we-are-deliberately-not-publishing-without-current-verification",
-      "heading": "What we are deliberately not publishing without current verification",
+      "heading": "Claims to treat with caution",
       "concepts": [
         {
           "id": "what-we-are-deliberately-not-publishing-without-current-verification-intro",
-          "title": "What we are deliberately not publishing without current verification",
+          "title": "Claims to treat with caution",
           "body": [
             {
               "type": "list",
@@ -238,14 +238,6 @@ export const ndaLifeAfterNda: InfoPageContent = {
                     "text": "\"typical\" career stories presented as universal."
                   }
                 ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "These can become separate verified guides later if supported by current official policy and an appropriate reviewer."
-                }
               ]
             }
           ]

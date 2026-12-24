@@ -28,7 +28,7 @@ export const neetPhysicsMechanics: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit (CONTEXTUAL_UMBRELLA)."
+          "text": "Scope status: Rank Sarthi learning umbrella, not an official standalone unit."
         }
       ]
     }

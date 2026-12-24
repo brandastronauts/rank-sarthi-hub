@@ -42,7 +42,7 @@ export const ndaWingsNavy: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Official Indian Navy material describes NDA/NA as a Permanent Commission officer-entry route and requires the applicable 10+2 science qualification for the naval entry. Keep the exact current-cycle wording on "
+                  "text": "Official Indian Navy material describes NDA/NA as a Permanent Commission officer-entry route and requires the applicable 10+2 science qualification for the naval entry. The exact requirement for each cycle is on "
                 },
                 {
                   "text": "/nda/eligibility",
@@ -132,7 +132,7 @@ export const ndaWingsNavy: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Rank Sarthi should display a simple distinction box sourced from the current notification, not a coaching-made equivalence."
+                  "text": "Check the current notification for the exact difference before you set your preference."
                 }
               ]
             }

@@ -60,7 +60,7 @@ export const neetAnswerKey: InfoPageContent = {
   freshness: {
     heading: "Official key status",
     recordIds: ["neet-2026-reexam-final-key", "neet-2026-original-final-key"],
-    note: "Detection is automatic; publication is not. A newly detected official key appears here only after human review.",
+    note: "A new official key appears here after we check it.",
   },
   blocks: [
     {

@@ -19,7 +19,7 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "NDA I 2026 was held on 12 April 2026 and UPSC uploaded both question papers on 13 April 2026. This page is a filtered view of the same shared paper registry used by the master hub, restricted to event identity NDA-I-2026."
+          "text": "NDA I 2026 was held on 12 April 2026 and UPSC uploaded both question papers on 13 April 2026. This page lists the papers for that exam only."
         }
       ]
     }
@@ -41,7 +41,7 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
       "kind": "resources",
       "id": "nda-i-2026-papers",
       "heading": "Official NDA I 2026 papers",
-      "intro": "Each row carries its own official source owner and a separate answer-key state.",
+      "intro": "Each row shows the official source and whether an answer key is available.",
       "rows": ndaPaperRowsFor("NDA-I-2026"),
       "note": "Publication date on the UPSC exam page: 13 April 2026. Exam date: 12 April 2026.",
       "jump": true
@@ -59,7 +59,7 @@ export const ndaPreviousYearPapers20261: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page never shows NDA II 2026 resources. Question paper, answer key, result, cutoff and merit each keep their own event ownership."
+                  "text": "NDA II 2026 papers are not listed here, because they belong to a separate exam."
                 }
               ]
             }

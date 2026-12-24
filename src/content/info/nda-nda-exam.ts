@@ -135,7 +135,7 @@ export const ndaNdaExam: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not reduce NDA eligibility to a generic age range. For NDA II 2026, the notice-specific DOB window is "
+                  "text": "NDA eligibility depends on date of birth, not a general age range. For NDA II 2026, the notice-specific DOB window is "
                 },
                 {
                   "text": "1 January 2008 to 1 January 2011",

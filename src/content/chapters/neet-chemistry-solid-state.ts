@@ -28,7 +28,7 @@ export const neetChemistrySolidState: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED). Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: Not explicitly listed in verified NEET UG 2026 Chemistry syllabus."
         }
       ]
     }

@@ -181,17 +181,17 @@ export const jeeAdvanced: InfoPageContent = {
     {
       kind: "prose",
       id: "information-gain-utility",
-      heading: "Information-gain utility",
+      heading: "Choose your starting point",
       concepts: [
         {
           id: "information-gain-utility-body",
-          title: "Information-gain utility",
+          title: "Choose your starting point",
           body: [
             {
               type: "paragraph",
               children: [
                 {
-                  text: "The page replaces a vague \u201cMain is easier, Advanced is harder\u201d comparison with a preparation-decision model: scope control, relationship depth, method selection, exact paper instructions and cycle-specific eligibility.",
+                  text: "JEE Advanced is not only a harder JEE Main. Start with the syllabus if you are unsure what is covered, the eligibility page if you are checking whether you can apply, or the topic pages below if you want practice in choosing a method.",
                 },
               ],
             },

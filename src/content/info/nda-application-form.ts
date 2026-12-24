@@ -141,7 +141,7 @@ export const ndaApplicationForm: InfoPageContent = {
     {
       "kind": "prose",
       "id": "field-rules",
-      "heading": "How milestones are recorded",
+      "heading": "Application milestones to track",
       "concepts": [
         {
           "id": "rules",
@@ -152,17 +152,17 @@ export const ndaApplicationForm: InfoPageContent = {
               "items": [
                 [
                   {
-                    "text": "notification, application deadline, any official fee/payment milestone, edit/correction window and withdrawal window are kept as separate fields;"
+                    "text": "the notification, application deadline, fee payment date, correction window and withdrawal window can all be different dates;"
                   }
                 ],
                 [
                   {
-                    "text": "if a window is not verified for an event, it is omitted rather than inferred;"
+                    "text": "if a window is not listed here, UPSC had not published it when we last checked;"
                   }
                 ],
                 [
                   {
-                    "text": "future NDA cycles are never generated from annual patterns."
+                    "text": "do not assume next year's dates from this year's pattern."
                   }
                 ]
               ]
@@ -185,7 +185,7 @@ export const ndaApplicationForm: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "A future NDA application window is shown only when a real official UPSC source exists. As of 12 September 2026, no such source has been published."
+                  "text": "UPSC published the NDA & NA (I) 2027 notification on 2 December 2026, with the written exam on 11 April 2027. Check the UPSC website for the current application deadline before you apply."
                 }
               ]
             }
@@ -222,6 +222,7 @@ export const ndaApplicationForm: InfoPageContent = {
     }
   ],
   "sourceRefs": [
+    "upsc-nda-i-2027-notification",
     "upsc-nda-i-2026-exam-page",
     "upsc-nda-i-2026-notification",
     "upsc-nda-exam-page",

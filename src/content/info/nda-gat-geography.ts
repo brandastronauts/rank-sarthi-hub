@@ -227,7 +227,7 @@ export const ndaGatGeography: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -237,7 +237,7 @@ export const ndaGatGeography: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "JEE-level mathematical geography, advanced climatology and fabricated map-frequency claims are excluded."
+                  "text": "You do not need mathematical geography or climatology at an advanced level."
                 }
               ]
             }

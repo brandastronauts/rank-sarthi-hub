@@ -28,7 +28,7 @@ export const neetChemistryBiomolecules: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Current official NEET UG 2026 scope (CURRENT_OFFICIAL_SCOPE). Official relationship: Unit 19: Biomolecules."
+          "text": "Scope status: Current official NEET UG 2026 scope. Official relationship: Unit 19: Biomolecules."
         }
       ]
     }

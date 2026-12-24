@@ -169,7 +169,7 @@ export const ndaSelectionProcess: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The SSB is an intelligence and personality assessment process. Do not present coaching interpretations as hidden official scoring rules."
+                  "text": "The SSB is an intelligence and personality assessment process. Coaching interpretations are not official scoring rules."
                 }
               ]
             }
@@ -197,7 +197,7 @@ export const ndaSelectionProcess: InfoPageContent = {
                   "code": true
                 },
                 {
-                  "text": "; this page should not compress medical rules into a simplistic pass/fail checklist."
+                  "text": ", because medical rules cannot be reduced to a simple pass or fail checklist."
                 }
               ]
             }

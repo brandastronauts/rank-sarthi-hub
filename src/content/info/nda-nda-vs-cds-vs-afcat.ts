@@ -119,17 +119,17 @@ export const ndaNdaVsCdsVsAfcat: InfoPageContent = {
     {
       "kind": "prose",
       "id": "important-boundary",
-      "heading": "Important boundary",
+      "heading": "Which exam is right for you",
       "concepts": [
         {
           "id": "important-boundary-intro",
-          "title": "Important boundary",
+          "title": "Which exam is right for you",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This page does not declare one exam \"better\". It compares official entry stage, ownership and eligibility. Exact age windows, branch qualifications, commission type and vacancies are cycle-dependent and must be checked in the current notification."
+                  "text": "No exam is better in general. The right one depends on your education stage, age and the service you want. Age windows, qualifications, commission type and vacancies change by cycle, so check the current notification."
                 }
               ]
             }

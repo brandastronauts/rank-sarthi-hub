@@ -4,6 +4,7 @@ import type { InfoPageContent } from "@/content/types";
 import { changeLogForPage, recordsByIds } from "@/content/freshness/panel";
 import { reviewFor } from "@/content/academic-reviews";
 import { subjectFacultyFor } from "@/content/subject-faculty";
+import { sectionLinks, sectionLinksHeading } from "@/content/section-links";
 
 /**
  * Generic exam-information recipe (JEE Main, Advanced, papers, keys,
@@ -188,6 +189,8 @@ export function infoPageRecipe(
   });
 
 
+  const moreLinks = sectionLinks(content.url, (content.relatedLinks ?? []).map((l) => l.url));
+
   return {
     template: "T12",
     url: content.url,
@@ -243,6 +246,12 @@ export function infoPageRecipe(
         id: "related",
         props: { links: content.relatedLinks ?? [], heading: `Related ${content.exam} pages` },
         when: !!content.relatedLinks?.length,
+      },
+      {
+        block: "B36",
+        id: "more-in-section",
+        props: { links: moreLinks, heading: sectionLinksHeading(content.url), jumpHidden: true },
+        when: moreLinks.length > 0,
       },
       {
         block: "B22",

@@ -181,7 +181,7 @@ export const ndaGatEnglishComprehension: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -191,7 +191,7 @@ export const ndaGatEnglishComprehension: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Fixed passage length, number of passages or question frequency are not claimed without reviewed paper-level evidence."
+                  "text": "The syllabus does not fix the length or number of passages, so practise with different lengths."
                 }
               ]
             }

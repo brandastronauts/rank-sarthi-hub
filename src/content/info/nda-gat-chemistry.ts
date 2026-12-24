@@ -165,7 +165,7 @@ export const ndaGatChemistry: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -175,7 +175,7 @@ export const ndaGatChemistry: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "No JEE or NEET reaction-mechanism depth, advanced physical chemistry or invented numerical weightage."
+                  "text": "You do not need JEE or NEET depth in reaction mechanisms or physical chemistry. UPSC does not publish chapter weightage."
                 }
               ]
             }

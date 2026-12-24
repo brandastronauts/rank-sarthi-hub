@@ -19,7 +19,15 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "This route owns the JEE Advanced treatment of Vectors 3D. The stable academic core is reusable, but the visible page must add Advanced-level modelling, condition handling and non-routine method selection without inventing weightage or PYQ frequency."
+          "text": "JEE Advanced Vectors 3D tests how you choose a method, not only whether you know the formula. The syllabus covers vector algebra and three-dimensional geometry: scalar/vector products, geometric interpretation, direction data, lines and spatial reasoning within official scope."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Use this page to practise recognising the model, checking when a result applies and verifying your answer. If the basics are not secure yet, start with the Vectors chapter linked below."
         }
       ]
     }
@@ -30,23 +38,19 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
   ],
   "meta": [
     {
-      "label": "Exam ownership",
+      "label": "Exam",
       "value": "JEE Advanced"
-    },
-    {
-      "label": "Review state",
-      "value": "Pending human academic review"
     }
   ],
   "blocks": [
     {
       "kind": "prose",
       "id": "official-syllabus-boundary",
-      "heading": "Official syllabus boundary",
+      "heading": "What the official syllabus covers",
       "concepts": [
         {
           "id": "official-syllabus-boundary-intro",
-          "title": "Official syllabus boundary",
+          "title": "What the official syllabus covers",
           "body": [
             {
               "type": "paragraph",
@@ -60,7 +64,7 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Scope comes from the official JEE (Advanced) syllabus. JEE Main scope is owned by its own pages."
+                  "text": "Scope comes from the official JEE (Advanced) syllabus. JEE Main has its own syllabus, covered on the JEE Main pages."
                 }
               ]
             }
@@ -137,11 +141,11 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
     {
       "kind": "prose",
       "id": "practice-design",
-      "heading": "Practice design",
+      "heading": "How to practise",
       "concepts": [
         {
           "id": "practice-design-intro",
-          "title": "Practice design",
+          "title": "How to practise",
           "body": [
             {
               "type": "paragraph",
@@ -184,11 +188,11 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
     {
       "kind": "prose",
       "id": "conceptual-traps",
-      "heading": "Conceptual traps to surface",
+      "heading": "Common mistakes to avoid",
       "concepts": [
         {
           "id": "conceptual-traps-intro",
-          "title": "Conceptual traps to surface",
+          "title": "Common mistakes to avoid",
           "body": [
             {
               "type": "list",
@@ -222,66 +226,26 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
     {
       "kind": "prose",
       "id": "paper-practice-rule",
-      "heading": "Paper practice rule",
+      "heading": "Practise with official papers",
       "concepts": [
         {
           "id": "paper-practice-rule-intro",
-          "title": "Paper practice rule",
+          "title": "Practise with official papers",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The official JEE Advanced paper archive is linked as a whole-paper resource. Rank Sarthi does not claim chapter-wise PYQ frequency and does not tag individual questions to this route, because the reviewed question-level mapping dataset does not exist yet."
+                  "text": "Practise Vectors 3D inside complete official JEE Advanced papers, where you must first recognise which chapter a question belongs to. The official papers are linked below."
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "scope-boundary",
-      "heading": "Scope boundary",
-      "concepts": [
-        {
-          "id": "scope-boundary-intro",
-          "title": "Scope boundary",
-          "body": [
+            },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "No chapter weightage."
-                  }
-                ],
-                [
-                  {
-                    "text": "No most-asked-topic claim."
-                  }
-                ],
-                [
-                  {
-                    "text": "No expected number of questions."
-                  }
-                ],
-                [
-                  {
-                    "text": "No invented paper example."
-                  }
-                ],
-                [
-                  {
-                    "text": "No JEE Main page copied across with only the title changed."
-                  }
-                ],
-                [
-                  {
-                    "text": "Academic review remains mandatory before indexation."
-                  }
-                ]
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The official syllabus does not give chapter weightage, so we do not list expected question counts here."
+                }
               ]
             }
           ]
@@ -320,7 +284,7 @@ export const jeeAdvancedVectors3dAdvanced: InfoPageContent = {
     "jee-advanced-syllabus",
     "jee-advanced-paper-archive"
   ],
-  "sourceNote": "Official JEE (Advanced) syllabus and paper-archive pages are the only sources used for scope on this route.",
+  "sourceNote": "Scope comes only from the official JEE (Advanced) syllabus and paper archive.",
   "contributorPolicy": [
     "Written by: UNASSIGNED",
     "Academically reviewed by: UNASSIGNED",

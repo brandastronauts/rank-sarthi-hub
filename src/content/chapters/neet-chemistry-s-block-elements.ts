@@ -28,7 +28,7 @@ export const neetChemistrySBlockElements: ChapterContent = {
       "tone": "info",
       "children": [
         {
-          "text": "Scope status: Historical / not currently listed in NEET UG 2026 (HISTORICAL_OR_NOT_CURRENTLY_LISTED). Official relationship: Not explicitly listed; Unit 9 mentions s, p, d and f blocks only as periodic-table classification context."
+          "text": "Scope status: Historical / not currently listed in NEET UG 2026. Official relationship: Not explicitly listed; Unit 9 mentions s, p, d and f blocks only as periodic-table classification context."
         }
       ]
     }

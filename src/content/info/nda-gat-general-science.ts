@@ -115,7 +115,7 @@ export const ndaGatGeneralScience: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Keep disease content elementary and factual. This route is not medical advice."
+                  "text": "Study diseases at an elementary, factual level. This page is not medical advice."
                 }
               ]
             }
@@ -169,7 +169,7 @@ export const ndaGatGeneralScience: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "b",
@@ -179,7 +179,7 @@ export const ndaGatGeneralScience: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "No molecular pathways, detailed taxonomy, advanced genetics or medical diagnostics are required unless UPSC explicitly expands its syllabus."
+                  "text": "The notified syllabus does not ask for molecular pathways, detailed taxonomy, advanced genetics or medical diagnostics."
                 }
               ]
             }

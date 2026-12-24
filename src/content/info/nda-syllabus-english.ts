@@ -95,17 +95,17 @@ export const ndaSyllabusEnglish: InfoPageContent = {
     {
       "kind": "prose",
       "id": "boundary",
-      "heading": "Boundary",
+      "heading": "How deep to study",
       "concepts": [
         {
           "id": "boundary-intro",
-          "title": "Boundary",
+          "title": "How deep to study",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not turn coaching conventions such as a fixed list of \"guaranteed\" grammar question types into official syllabus claims. Any practice taxonomy must be labelled Rank Sarthi practice structure, not UPSC wording."
+                  "text": "UPSC does not publish a fixed list of grammar question types. Practice categories used by books and coaching centres are not official wording."
                 }
               ]
             }

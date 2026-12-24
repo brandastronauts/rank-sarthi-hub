@@ -1,39 +1,30 @@
 import type { InfoPageContent } from "../types";
 
 /**
- * Transcribed from the approved Rank Sarthi NDA production package
- * (production date 12 September 2026). Content is data only: no
- * page-specific component, CSS or schema change.
+ * Rewritten 24 December 2026 around what searchers ask ("CPSS/PABT status" on
+ * the AFCAT form). Sources: Indian Air Force AFCAT 01/2027 notification
+ * (para 3.15 and the CPSS eligibility notes) and UPSC NDA & NA (I) 2027
+ * notification (Sec. 3(c) Note 4, Sec. 9, Sec. 10). Data only.
  */
 export const ndaPabtTest: InfoPageContent = {
   "url": "/nda/pabt-test",
   "platform": "nda",
   "slug": "pabt-test",
-  "exam": "NDA & NA (II) 2026",
+  "exam": "CPSS/PABT",
   "contentStatus": "draft",
-  "title": "CPSS for NDA Air Force Flying: what the legacy PABT term means",
-  "eyebrow": "PABT Test Guide",
-  "intent": "Understand the current CPSS terminology for NDA Air Force Flying, where it fits in AFSB and what the legacy PABT term means.",
+  "title": "CPSS/PABT status meaning: what to select in the AFCAT form",
+  "eyebrow": "CPSS / PABT guide",
+  "intent": "Find out what CPSS/PABT status means, which option to choose, and what a pass or fail means for AFCAT and NDA.",
   "answer": [
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The frozen Rank Sarthi URL remains "
-        },
-        {
-          "text": "/nda/pabt-test",
-          "code": true
-        },
-        {
-          "text": ", but the visible page must use the current official terminology: "
-        },
-        {
-          "text": "Computerised Pilot Selection System (CPSS)",
+          "text": "CPSS/PABT status",
           "bold": true
         },
         {
-          "text": "."
+          "text": " asks whether you have already taken the Indian Air Force pilot aptitude test, and with what result. The AFCAT form gives three options: Passed, Failed or Not appeared."
         }
       ]
     },
@@ -41,92 +32,73 @@ export const ndaPabtTest: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "The Indian Air Force's official AFSB guidance describes CPSS as Stage III testing for Flying Branch candidates who have been recommended. It also states that CPSS is a once-in-a-lifetime test and that an earlier CPSS/PABT failure affects future Flying eligibility under the official rules."
+          "text": "If you have never taken the test, select "
+        },
+        {
+          "text": "Not appeared",
+          "bold": true
+        },
+        {
+          "text": ". If you have taken it, select the result you were given."
         }
       ]
     },
     {
-      "type": "note",
-      "tone": "caution",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Terminology note:",
-          "bold": true
-        },
-        {
-          "text": " PABT is legacy terminology that still appears in official transition/history wording. Do not present PABT as the current test name."
+          "text": "CPSS stands for Computerised Pilot Selection System. PABT, the Pilot Aptitude Battery Test, is the older name, so the form shows both."
         }
       ]
     }
   ],
   "chips": [
-    "Official-source checked",
-    "Human review pending"
+    "AFCAT 01/2027 form",
+    "NDA (I) 2027 rules"
   ],
   "blocks": [
     {
-      "kind": "prose",
-      "id": "where-cpss-sits-in-the-process",
-      "heading": "Where CPSS sits in the process",
-      "concepts": [
-        {
-          "id": "where-cpss-sits-in-the-process-intro",
-          "title": "Where CPSS sits in the process",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "At AFSB:"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "Stage I is screening;"
-                  }
-                ],
-                [
-                  {
-                    "text": "Stage II includes psychological tests, group tests and interview;"
-                  }
-                ],
-                [
-                  {
-                    "text": "Stage III CPSS applies to the Flying pathway under the official conditions."
-                  }
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "The current NDA notification should be checked for the NDA-specific rule in force for the cycle."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "kind": "table",
+      "id": "which-option-to-select",
+      "heading": "Which CPSS/PABT status should you select?",
+      "columns": [
+        "Your situation",
+        "Select",
+        "What happens next"
+      ],
+      "rows": [
+        [
+          "You have never taken CPSS or PABT",
+          "Not appeared",
+          "No further CPSS/PABT details are asked for"
+        ],
+        [
+          "You took the test and passed",
+          "Passed",
+          "Fill in the batch number, date of passing, chest number and Air Force Selection Board"
+        ],
+        [
+          "You took the test and failed",
+          "Failed",
+          "You are not eligible to apply for the Flying Branch through AFCAT"
+        ]
+      ],
+      "note": "Based on the CPSS/PABT Status field in the Air Force's AFCAT 01/2027 notification. Enter your true result: the Air Force can cancel a candidature if the details are found to be incorrect."
     },
     {
       "kind": "prose",
-      "id": "what-rank-sarthi-can-say-safely",
-      "heading": "What Rank Sarthi can say safely",
+      "id": "details-if-you-passed",
+      "heading": "If you passed: the details the form asks for",
       "concepts": [
         {
-          "id": "what-rank-sarthi-can-say-safely-intro",
-          "title": "What Rank Sarthi can say safely",
+          "id": "details-if-you-passed-intro",
+          "title": "If you passed: the details the form asks for",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Official sources support the following:"
+                  "text": "Keep the result details from your earlier selection board visit with you. The form asks for:"
                 }
               ]
             },
@@ -135,22 +107,22 @@ export const ndaPabtTest: InfoPageContent = {
               "items": [
                 [
                   {
-                    "text": "the current name is CPSS;"
+                    "text": "CPSS/PABT batch number;"
                   }
                 ],
                 [
                   {
-                    "text": "it is connected to Flying selection;"
+                    "text": "date of passing, in DD-MM-YYYY format;"
                   }
                 ],
                 [
                   {
-                    "text": "the official Air Force guidance treats it as a once-in-a-lifetime assessment;"
+                    "text": "your chest number at that selection board;"
                   }
                 ],
                 [
                   {
-                    "text": "prior failure in CPSS/PABT has consequences for Flying eligibility."
+                    "text": "the Air Force Selection Board where you took the test."
                   }
                 ]
               ]
@@ -161,112 +133,26 @@ export const ndaPabtTest: InfoPageContent = {
     },
     {
       "kind": "prose",
-      "id": "what-rank-sarthi-must-not-invent",
-      "heading": "What Rank Sarthi must not invent",
+      "id": "what-is-cpss-and-pabt",
+      "heading": "What are CPSS and PABT?",
       "concepts": [
         {
-          "id": "what-rank-sarthi-must-not-invent-intro",
-          "title": "What Rank Sarthi must not invent",
+          "id": "what-is-cpss-and-pabt-intro",
+          "title": "What are CPSS and PABT?",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Do not publish:"
+                  "text": "CPSS is the Air Force's test of aptitude for flying. It is given at the Air Force Selection Board to candidates recommended for the Flying Branch, so you do not take it before the written exam or before the interview."
                 }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "unofficial scoring formulas;"
-                  }
-                ],
-                [
-                  {
-                    "text": "a pass-mark guess;"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"secret\" joystick settings or game patterns;"
-                  }
-                ],
-                [
-                  {
-                    "text": "claims that a simulator guarantees success;"
-                  }
-                ],
-                [
-                  {
-                    "text": "an invented list of cognitive traits with assessor weightings;"
-                  }
-                ],
-                [
-                  {
-                    "text": "advice for bypassing or gaming test controls."
-                  }
-                ]
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "id": "how-to-prepare-without-pretending-to-know-the-test",
-      "heading": "How to prepare without pretending to know the test",
-      "concepts": [
-        {
-          "id": "how-to-prepare-without-pretending-to-know-the-test-intro",
-          "title": "How to prepare without pretending to know the test",
-          "body": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Safe preparation focuses on controllables:"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "text": "read the official call-up instructions carefully;"
-                  }
-                ],
-                [
-                  {
-                    "text": "arrive rested and able to follow instructions;"
-                  }
-                ],
-                [
-                  {
-                    "text": "maintain normal concentration and basic computer comfort;"
-                  }
-                ],
-                [
-                  {
-                    "text": "do not rely on leaked or copied test material;"
-                  }
-                ],
-                [
-                  {
-                    "text": "treat commercial \"PABT/CPSS simulators\" as unofficial unless the Air Force explicitly recognises them."
-                  }
-                ]
               ]
             },
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Because CPSS is high-stakes and officially described as once in a lifetime, the page should be conservative rather than speculative."
+                  "text": "PABT was the earlier pilot aptitude test. Older results still count, which is why forms and notifications write CPSS/PABT together."
                 }
               ]
             }
@@ -276,19 +162,119 @@ export const ndaPabtTest: InfoPageContent = {
     },
     {
       "kind": "prose",
-      "id": "cpss-and-service-preference",
-      "heading": "CPSS and service preference",
+      "id": "one-attempt-rule",
+      "heading": "Can you take CPSS again?",
       "concepts": [
         {
-          "id": "cpss-and-service-preference-intro",
-          "title": "CPSS and service preference",
+          "id": "one-attempt-rule-intro",
+          "title": "Can you take CPSS again?",
           "body": [
             {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Choosing Air Force Flying as a preference does not by itself guarantee that pathway. Eligibility, SSB/AFSB outcome, CPSS where applicable, medical fitness, merit, vacancies and official allocation rules all matter."
+                  "text": "No. The Air Force describes CPSS as a once-in-a-lifetime test. For NDA, UPSC states that the grade from your first test applies to every later Air Force Selection Board interview."
                 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "nda-rules-2027",
+      "heading": "CPSS rules for NDA (I) 2027",
+      "concepts": [
+        {
+          "id": "nda-rules-2027-intro",
+          "title": "CPSS rules for NDA (I) 2027",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The NDA rules differ from AFCAT in one important way: failing CPSS closes flying, but not every Air Force route."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "Candidates who choose the Air Force and clear the SSB take CPSS if they are willing, after giving an undertaking."
+                  }
+                ],
+                [
+                  {
+                    "text": "Candidates who fail CPSS cannot apply for the Flying Branch, General Duties (Pilot) or Naval Air Arm."
+                  }
+                ],
+                [
+                  {
+                    "text": "Candidates who failed CPSS/PABT earlier can be considered for Air Force Ground Duty branches if they state their willingness in the exam form."
+                  }
+                ],
+                [
+                  {
+                    "text": "Candidates not tested because they habitually wear glasses can also be considered for Ground Duty if willing."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Read the notification for your own cycle before you fill in service preferences, because these rules can change."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "how-to-prepare",
+      "heading": "How to prepare for CPSS",
+      "concepts": [
+        {
+          "id": "how-to-prepare-intro",
+          "title": "How to prepare for CPSS",
+          "body": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The Air Force does not publish a scoring formula or pass mark for CPSS, so treat any claimed cut-off as unofficial. What you can control:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "text": "read the call-up instructions carefully;"
+                  }
+                ],
+                [
+                  {
+                    "text": "arrive rested, and listen to each instruction before you start;"
+                  }
+                ],
+                [
+                  {
+                    "text": "be comfortable using a computer and following on-screen instructions;"
+                  }
+                ],
+                [
+                  {
+                    "text": "treat commercial CPSS or PABT simulators as practice aids, not as copies of the real test."
+                  }
+                ]
               ]
             }
           ]
@@ -311,13 +297,24 @@ export const ndaPabtTest: InfoPageContent = {
       "label": "Physical Standards",
       "url": "/nda/physical-standards",
       "relation": "related"
+    },
+    {
+      "label": "NDA vs CDS vs AFCAT",
+      "url": "/nda/nda-vs-cds-vs-afcat",
+      "relation": "related"
+    },
+    {
+      "label": "NDA Selection Process",
+      "url": "/nda/selection-process",
+      "relation": "related"
     }
   ],
   "sourceRefs": [
-    "upsc-nda-ii-2026-exam-page",
+    "iaf-afcat-01-2027-notification",
+    "upsc-nda-i-2027-notification",
     "iaf-afsb-testing"
   ],
-  "sourceNote": "Official UPSC and Armed Forces sources are the authority for every exam fact on this page. Rank Sarthi explanation is kept separate from official wording.",
+  "sourceNote": "Form options and flying-branch rules come from the Indian Air Force. NDA rules come from UPSC.",
   "contributorPolicy": [
     "Author: UNASSIGNED",
     "Reviewer: UNASSIGNED",
@@ -328,10 +325,77 @@ export const ndaPabtTest: InfoPageContent = {
     "Publication Blocker: Aviation/CPSS reviewer and current NDA-notification cross-check.",
     "Refresh Trigger: Every NDA notification cycle and any official CPSS policy change."
   ],
-  "lastVerified": "12 September 2026",
+  "lastVerified": "24 December 2026",
   "seo": {
-    "title": "CPSS for NDA Flying: PABT Legacy Term Explained | Rank Sarthi",
-    "description": "Understand the current CPSS terminology for NDA Air Force Flying, where it fits in AFSB and what the legacy PABT term means.",
+    "title": "CPSS/PABT Status Meaning in AFCAT Form: What to Select",
+    "description": "CPSS/PABT status asks if you have taken the Air Force pilot aptitude test. First-time applicants select Not appeared. See each option and the NDA 2027 rules.",
     "ogType": "article"
-  }
+  },
+  "faqs": [
+    {
+      "question": "What does CPSS/PABT status mean in the AFCAT form?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It asks whether you have taken the Air Force pilot aptitude test before, and whether you passed or failed. First-time applicants select Not appeared."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "I am applying for AFCAT for the first time. What should I select?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Select Not appeared, unless you have already taken CPSS or PABT through another entry such as NDA, CDS or NCC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Is CPSS the same as PABT?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They serve the same purpose. CPSS is the current computerised test, and PABT is the older one it replaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "I failed CPSS. Can I still apply for AFCAT?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You cannot apply for the Flying Branch. The restriction in the AFCAT notification is on the Flying Branch, so check the Ground Duty eligibility rules in the current notification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Do I need CPSS for Ground Duty?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "CPSS is given to candidates recommended for flying. It is not part of Ground Duty selection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 };

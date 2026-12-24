@@ -18,7 +18,7 @@ export const ndaCutoff: InfoPageContent = {
       "type": "paragraph",
       "children": [
         {
-          "text": "UPSC has not yet published a numeric 2026 cutoff. Its 8 May 2026 written-result notice states that marks and cutoff marks are uploaded only after the entire process is over and the final result is declared. The verified NDA I 2025 record is shown separately and clearly labelled historical."
+          "text": "UPSC has not yet published a numeric 2026 cutoff. Its 8 May 2026 written-result notice states that marks and cutoff marks are uploaded only after the entire process is over and the final result is declared. The NDA I 2025 cutoff is shown separately for reference."
         }
       ]
     }
@@ -35,7 +35,7 @@ export const ndaCutoff: InfoPageContent = {
       "nda-i-2026-cutoff-status",
       "nda-i-2025-cutoff-historical"
     ],
-    "note": "No numeric cutoff is ever inferred; a new official document requires human verification."
+    "note": "We show a cutoff only after UPSC publishes it."
   },
   "blocks": [
     {
@@ -65,7 +65,7 @@ export const ndaCutoff: InfoPageContent = {
         ]
       ],
       "jump": true,
-      "note": "No numeric value is inferred from the written-result roll list, a coaching estimate or a historical trend."
+      "note": "We do not estimate a cutoff from the result list, coaching estimates or past trends."
     },
     {
       "kind": "table",
@@ -101,7 +101,7 @@ export const ndaCutoff: InfoPageContent = {
     {
       "kind": "prose",
       "id": "terminology",
-      "heading": "Terminology that must stay separate",
+      "heading": "Cutoff terms explained",
       "concepts": [
         {
           "id": "terms",
@@ -136,7 +136,7 @@ export const ndaCutoff: InfoPageContent = {
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Collapsing these into one generic “NDA cutoff” misleads candidates, so this page keeps every row labelled with event identity, stage, metric, marks, marks out of, official source, publication date and current-or-historical status."
+                  "text": "These are different numbers, so check which stage and which exam a cutoff refers to before you compare your marks with it."
                 }
               ]
             }
@@ -148,7 +148,7 @@ export const ndaCutoff: InfoPageContent = {
     {
       "kind": "prose",
       "id": "prohibitions",
-      "heading": "What this page never publishes",
+      "heading": "What we do not publish",
       "concepts": [
         {
           "id": "no",

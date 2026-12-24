@@ -53,7 +53,7 @@ export const neetExamDates: InfoPageContent = {
   freshness: {
     heading: "Official schedule status",
     recordIds: ["neet-2027-schedule-status", "neet-2026-cycle-timeline"],
-    note: "Checking runs against the official NTA sources only; a new date is published after human review.",
+    note: "Dates come only from official NTA sources.",
   },
   blocks: [
     {

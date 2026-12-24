@@ -107,11 +107,11 @@ export const mainBlog: InfoPageContent = {
     {
       "kind": "prose",
       "id": "editorial-rule",
-      "heading": "Editorial rule",
+      "heading": "About these guides",
       "concepts": [
         {
           "id": "editorial-intro",
-          "title": "Editorial rule",
+          "title": "About these guides",
           "body": [
             {
               "type": "paragraph",
